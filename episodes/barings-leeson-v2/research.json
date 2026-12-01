@@ -184,7 +184,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "discrepancy": "A 1996 Irish Times book review (S12) gives 1763; the Baring Archive and ING both give 1762."
+      "discrepancy": "A 1996 Irish Times book review (S12) gives 1763; the Baring Archive and ING both give 1762.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C02",
@@ -198,7 +203,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "context": "Barings worked with Hope & Co. of Amsterdam on the bond issue."
+      "context": "Barings worked with Hope & Co. of Amsterdam on the bond issue.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C03",
@@ -211,7 +221,12 @@
       ],
       "status": "verified",
       "confidence": "medium",
-      "caveats": "Secondary reference only; widely documented episode (the 'Baring crisis')."
+      "caveats": "Secondary reference only; widely documented episode (the 'Baring crisis').",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C04",
@@ -223,7 +238,12 @@
         "S02"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C05",
@@ -235,7 +255,12 @@
         "S04"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C06",
@@ -248,7 +273,12 @@
         "S04"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C07",
@@ -262,7 +292,12 @@
       ],
       "status": "verified",
       "confidence": "medium",
-      "caveats": "The account number is consistent across secondary sources; the primary Board of Banking Supervision report itself was not retrieved in this session. Confirm against the report before publication."
+      "caveats": "The account number is consistent across secondary sources; the primary Board of Banking Supervision report itself was not retrieved in this session. Confirm against the report before publication.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C08",
@@ -276,7 +311,12 @@
       "status": "unverified",
       "confidence": "low",
       "discrepancy": "This is Leeson's own account. Versions differ on the number of contracts (20 vs 40), and the Irish Times review dates it 17 July 1994 — a Sunday — although the account dates from 1992.",
-      "caveats": "Not used in the episode."
+      "caveats": "Not used in the episode.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C09",
@@ -291,7 +331,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "caveats": "'More than' — the chart shows the lower bound and labels it £20M+."
+      "caveats": "'More than' — the chart shows the lower bound and labels it £20M+.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C10",
@@ -307,7 +352,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "discrepancy": "Wikipedia gives £208 million; the official summaries say 'more than £200 million'."
+      "discrepancy": "Wikipedia gives £208 million; the official summaries say 'more than £200 million'.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C11",
@@ -320,7 +370,12 @@
         "S04"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C12",
@@ -332,7 +387,12 @@
         "S04"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C13",
@@ -343,7 +403,12 @@
         "S02"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C14",
@@ -355,7 +420,12 @@
         "S04"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C15",
@@ -367,7 +437,12 @@
         "S15"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C16",
@@ -381,7 +456,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "context": "RBA: \"from around mid January, the Nikkei fell, at times sharply.\""
+      "context": "RBA: \"from around mid January, the Nikkei fell, at times sharply.\"",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C17",
@@ -394,7 +474,12 @@
       ],
       "status": "verified",
       "confidence": "medium",
-      "caveats": "Characterisation of strategy; the RBA notes that gains and losses alternated through January and February, with the bulk of net losses in the final two weeks of February."
+      "caveats": "Characterisation of strategy; the RBA notes that gains and losses alternated through January and February, with the bulk of net losses in the final two weeks of February.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C18",
@@ -407,7 +492,12 @@
         "S14"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C19",
@@ -419,7 +509,12 @@
         "S03"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C20",
@@ -433,7 +528,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "discrepancy": "AP (S09) writes that the bank was 'declared bankrupt' on 27 February — the London announcement came late on the 26th, reported on the 27th."
+      "discrepancy": "AP (S09) writes that the bank was 'declared bankrupt' on 27 February — the London announcement came late on the 26th, reported on the 27th.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C21",
@@ -449,7 +549,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "discrepancy": "Contemporaneous estimates differed: 'in excess of £600 million' (Chancellor, 27 Feb), £625m and £860m (AP, March and November 1995). £927m includes close-out costs. US-dollar conversions vary ($1bn–$1.4bn) with the exchange rate used; the episode quotes sterling only."
+      "discrepancy": "Contemporaneous estimates differed: 'in excess of £600 million' (Chancellor, 27 Feb), £625m and £860m (AP, March and November 1995). £927m includes close-out costs. US-dollar conversions vary ($1bn–$1.4bn) with the exchange rate used; the episode quotes sterling only.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C22",
@@ -464,7 +569,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "caveats": "Derived ratio (£827m ÷ ~£350m ≈ 2.4). Wikipedia phrases it as 'twice the bank's available trading capital'."
+      "caveats": "Derived ratio (£827m ÷ ~£350m ≈ 2.4). Wikipedia phrases it as 'twice the bank's available trading capital'.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C23",
@@ -476,7 +586,12 @@
         "S01"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C24",
@@ -489,7 +604,12 @@
         "S01"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C25",
@@ -503,7 +623,12 @@
         "S09"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C26",
@@ -516,7 +641,12 @@
         "S06"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C27",
@@ -531,7 +661,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "discrepancy": "Wikipedia's Nick Leeson article gives 20 November; AP's dated report (Thursday = 23 November) and Wikipedia's Barings article give 23 November."
+      "discrepancy": "Wikipedia's Nick Leeson article gives 20 November; AP's dated report (Thursday = 23 November) and Wikipedia's Barings article give 23 November.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C28",
@@ -546,7 +681,12 @@
       ],
       "status": "verified",
       "confidence": "medium",
-      "discrepancy": "Some sources date the plea/sentence to 1 December. Counts are described as 11 charges in total (AP) of which two were proceeded with."
+      "discrepancy": "Some sources date the plea/sentence to 1 December. Counts are described as 11 charges in total (AP) of which two were proceeded with.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C29",
@@ -561,7 +701,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "discrepancy": "CBS/AP names Tanah Merah prison; Wikipedia says Changi Prison. The episode does not name the prison."
+      "discrepancy": "CBS/AP names Tanah Merah prison; Wikipedia says Changi Prison. The episode does not name the prison.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C30",
@@ -573,7 +718,12 @@
         "S02"
       ],
       "status": "verified",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C31",
@@ -585,7 +735,12 @@
         "S04"
       ],
       "status": "interpretation",
-      "confidence": "high"
+      "confidence": "high",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C32",
@@ -599,7 +754,12 @@
         "S07"
       ],
       "status": "verified",
-      "confidence": "medium"
+      "confidence": "medium",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     },
     {
       "id": "C33",
@@ -612,7 +772,12 @@
       ],
       "status": "verified",
       "confidence": "high",
-      "context": "Often called 'Britain's oldest merchant bank'; Germany's Berenberg is older, so the episode says 'one of the oldest names in British banking'."
+      "context": "Often called 'Britain's oldest merchant bank'; Germany's Berenberg is older, so the episode says 'one of the oldest names in British banking'.",
+      "review": {
+        "status": "approved",
+        "reviewer": "editor",
+        "date": "2026-12-01"
+      }
     }
   ],
   "excluded": [

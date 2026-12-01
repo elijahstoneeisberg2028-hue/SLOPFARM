@@ -2,11 +2,13 @@
  * Performance — import YouTube Studio exports, browse videos with their linked episodes and key metrics,
  * inspect one video's snapshot history and retention curve, add manual snapshots and link videos to episodes.
  * Every number shown comes from an import, a manual entry or the YouTube Data API — nothing is estimated.
+ * "Sync now" (./YouTubePanels.tsx) pulls YouTube Analytics for the connected channel.
  */
 import React, {useMemo, useState} from 'react';
 import {fmtMetric} from '../../../intel/insights';
 import type {MetricKey, MetricSnapshot, RetentionPoint, VideoRecord} from '../../../intel/schema';
 import {ApiError, Badge, Card, Empty, KV, PageHead, Sparkline, SortableTable, api, fmtDate, useApi, useToast} from '../lib';
+import {YouTubeSyncButton} from './YouTubePanels';
 
 type Video = VideoRecord & {latest: Partial<Record<MetricKey, number>>};
 type Episode = {id: string; title: string};
@@ -318,7 +320,7 @@ export const PerformancePage: React.FC = () => {
 	const linked = videos.filter((v) => v.episodeId).length;
 	return (
 		<>
-			<PageHead kicker="Channel" title="Performance" sub={`${videos.length} video(s) · ${linked} linked to episodes · ${videos.length - linked} unlinked. Metrics come only from YouTube Studio exports, manual entries or the public Data API.`} />
+			<PageHead kicker="Channel" title="Performance" sub={`${videos.length} video(s) · ${linked} linked to episodes · ${videos.length - linked} unlinked. Metrics come only from YouTube Studio exports, manual entries or the public Data API.`} actions={<YouTubeSyncButton onDone={reload} />} />
 			<div className="grid perf-top" style={{marginTop: 20}}>
 				<ImportCard episodes={episodes} onDone={reload} />
 				<Card kicker="Library" title="Videos">

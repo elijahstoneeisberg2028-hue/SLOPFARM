@@ -31,6 +31,12 @@ export const workspacePaths = {
 	config: ws('config'),
 	settings: ws('config', 'settings.json'),
 	scoring: ws('config', 'scoring.json'),
+	/** Google OAuth "Desktop app" client JSON (git-ignored; see docs/YOUTUBE.md). */
+	googleClient: ws('config', 'google-client.json'),
+	/** YouTube OAuth tokens (git-ignored; never printed). */
+	youtubeToken: ws('config', 'youtube-token.json'),
+	/** Last automatic/manual YouTube Analytics sync summary. */
+	youtubeSync: ws('analytics', 'youtube-sync.json'),
 	stories: ws('stories'),
 	story: (id: string) => ws('stories', `${assertSafeId(id, 'story id')}.json`),
 	analytics: ws('analytics'),

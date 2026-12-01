@@ -15,8 +15,9 @@ import {register as analytics} from './analytics';
 import {register as ai} from './ai';
 import {register as settings} from './settings';
 import {register as home} from './home';
+import {register as youtube} from './youtube';
 
 /** Register every feature module's routes and jobs, in a fixed order. */
 export function registerFeatureRoutes(app: Express, ctx: RouteContext): void {
-	for (const register of [hooks, retention, scripts, shots, qc, packaging, radar, analytics, ai, settings, home]) register(app, ctx);
+	for (const register of [hooks, retention, scripts, shots, qc, packaging, radar, analytics, ai, settings, home, youtube]) register(app, ctx);
 }

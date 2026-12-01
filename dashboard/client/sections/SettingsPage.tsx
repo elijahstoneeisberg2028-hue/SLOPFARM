@@ -2,11 +2,13 @@
  * Settings — studio-wide defaults: pacing profile, default duration format, AI provider/model/effort
  * (with the live provider status), SEC EDGAR user agent and the YouTube Data API key's env-var name.
  * Secrets are never stored or shown: only the name of the environment variable and whether it is set.
+ * The YouTube card (channel connection) lives in ./YouTubePanels.tsx.
  */
 import React, {useEffect, useState} from 'react';
 import {FORMATS, PACING_PROFILES} from '../../../intel/profiles';
 import type {StudioSettings} from '../../../intel/schema';
 import {ApiError, Badge, Card, Empty, KV, PageHead, api, fmtDate, go, useApi, useToast} from '../lib';
+import {YouTubeCard} from './YouTubePanels';
 
 type SettingsView = StudioSettings & {youtubeKeySet: boolean};
 type AiStatus = {provider: 'none' | 'manual' | 'anthropic'; available: boolean; model: string; reason: string};
@@ -154,6 +156,8 @@ export const SettingsPage: React.FC = () => {
 						<span className="muted">Used for public view counts (`it analytics fetch`) and saturation checks. The value is never shown.</span>
 					</div>
 				</Card>
+
+				<YouTubeCard />
 
 				<Card kicker="Elsewhere" title="Related settings">
 					<ul className="set-links">

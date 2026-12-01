@@ -14,8 +14,9 @@ import * as story from './commands/story';
 import * as analytics from './commands/analytics';
 import * as ai from './commands/ai';
 import * as studio from './commands/studio';
+import * as youtube from './commands/youtube';
 
-const MODULES: Array<{register: (program: Command) => void}> = [hooks, analyze, script, shots, qc, pkg, story, analytics, ai, studio];
+const MODULES: Array<{register: (program: Command) => void}> = [hooks, analyze, script, shots, qc, pkg, story, analytics, ai, studio, youtube];
 
 /** Add every retention-engine command to the `it` program. */
 export function registerIntelCommands(program: Command): void {

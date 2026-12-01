@@ -14,7 +14,8 @@ Code: `intel/stats.ts`, `intel/insights.ts`, `intel/experiments.ts` (isomorphic)
 | `workspace/analytics/imports/<timestamp>-<hash>-<name>` | byte-for-byte copy of every imported file (audit trail) |
 | `workspace/analytics/experiments/<id>.json` | `Experiment` |
 | `episodes/<id>/lab/features.json` | `EpisodeFeatures` (production features, regenerated on demand) |
-| `workspace/config/settings.json` | `StudioSettings` (pacing default, AI provider, SEC user agent, YouTube key env-var name) |
+| `workspace/config/settings.json` | `StudioSettings` (pacing default, AI provider, SEC user agent, YouTube key env-var name, YouTube upload defaults) |
+| `workspace/analytics/youtube-sync.json` | summary of the last YouTube Analytics sync |
 
 ## Import formats
 
@@ -62,13 +63,9 @@ The latest retention import replaces the stored curve (it is a curve, not a time
 - **Manual snapshots** (`it analytics add`, dashboard form) are stored with `source: manual`; they go through the same validation.
 - **Public statistics** (`it analytics fetch --video <id>`) call YouTube Data API v3 `videos.list?part=statistics,snippet,contentDetails` only when the environment variable named in Settings (`discovery.youtubeApiKeyEnv`, default `YOUTUBE_API_KEY`) is set. It stores views, likes and comments as a `source: api` snapshot (plus publish date/duration when missing). The key is never stored, logged or returned by the API (`youtubeKeySet` is a boolean).
 
-### What the YouTube Analytics API (OAuth) would add — not implemented
+### YouTube Analytics API (connected channel)
 
-The Data API key gives only public counters. The owner-only **YouTube Analytics API v2** (`youtubeAnalytics.reports.query`, OAuth 2.0 scope `yt-analytics.readonly` for the channel owner) would provide, without manual exports:
-- per-video `averageViewDuration`, `averageViewPercentage`, `estimatedMinutesWatched`, `subscribersGained/Lost`, `shares`, `engagedViews` on a daily grain (dimension `day`), so snapshots would have true `periodStart`/`periodEnd`;
-- audience retention via dimension `elapsedVideoTimeRatio` with metrics `audienceWatchRatio` and `relativeRetentionPerformance` (100 points per video);
-- traffic sources (`insightTrafficSourceType`, which would fill `trafficSources`, including the Shorts feed share).
-It needs a Google Cloud OAuth client, a consent flow and refresh-token storage; Shorts "Stayed to watch / Swiped away" is not exposed by the API as of this writing and would still come from Studio exports. Until then, imports are manual by design.
+Connecting the channel (OAuth, see **[docs/YOUTUBE.md](YOUTUBE.md)**) adds an automatic daily sync from the owner-only **YouTube Analytics API v2** (`reports.query`, `ids=channel==MINE`): per-video views, engaged views, watch time, average view duration, average percentage viewed, likes, comments, shares and subscribers gained/lost as one `source: api` snapshot per video per day (with `periodStart`/`periodEnd`), plus the audience-retention curve (`audienceWatchRatio` / `relativeRetentionPerformance` by `elapsedVideoTimeRatio`). Shorts "Stayed to watch / Swiped away" and impressions are not exposed by the API and still come from Studio exports. CLI `it youtube sync [--days N]`, dashboard Performance → Sync now.
 
 ## Production features (`extractFeatures`)
 
@@ -119,4 +116,4 @@ API: `GET /api/analytics/videos`, `GET /api/analytics/videos/:videoId`, `POST /a
 - Experiments are not randomised A/B tests on the platform; arms are sequential uploads, so time effects remain a confound.
 - Imports reflect whatever period the export covered; snapshot periods are not inferred. Compare videos at similar ages where possible.
 - Title auto-linking requires the published title to match the episode or selected packaging title; renamed videos must be linked manually.
-- The YouTube Analytics API (OAuth) is not implemented (see above).
+- The YouTube Analytics API sync covers only the metrics listed above; Shorts feed metrics (stayed to watch / swiped away) still need Studio exports.

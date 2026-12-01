@@ -1,11 +1,13 @@
 /**
  * Packaging — per-episode tab: ranked title options (surface fit, flags, claims, select/override,
  * add), cover frames + thumbnail concepts (evaluation, select), loop-ending analysis, and the
- * publish kit (metadata preview + checklist). Data: /api/episodes/:id/packaging, /publish.
+ * publish kit (metadata preview + checklist), and the "Upload to YouTube" panel (./YouTubePanels.tsx).
+ * Data: /api/episodes/:id/packaging, /publish, /youtube.
  */
 import React from 'react';
 import type {CoverOption, LoopAnalysis, Packaging, TitleOption, TitleStrategy} from '../../../intel/schema';
 import {Badge, Card, Empty, JobPanel, KV, ScoreBar, api, fmtDate, fmtS, useApi, useJob, useToast, type EpisodeTabProps} from '../lib';
+import {YouTubeUploadPanel} from './YouTubePanels';
 
 type Claims = Record<string, {text: string; status: string}>;
 type PkgData = Packaging & {recommendations: {title: string | null; cover: string | null; thumbnail: string | null}; claims: Claims};
@@ -89,6 +91,7 @@ export const PackagingTab: React.FC<EpisodeTabProps> = ({d}) => {
 			) : null}
 
 			<PublishPanel id={id} pub={pub.data} reload={pub.reload} />
+			<YouTubeUploadPanel id={id} />
 		</div>
 	);
 };

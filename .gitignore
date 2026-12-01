@@ -24,3 +24,8 @@ __pycache__/
 .claude/
 episodes/*/render/*-preview.mp4
 episodes/*/render/preview-report.json
+
+# YouTube OAuth client + tokens (never commit)
+workspace/config/google-client*.json
+workspace/config/youtube-token*.json
+client_secret*.json

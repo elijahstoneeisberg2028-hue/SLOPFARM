@@ -12,7 +12,7 @@ import {loadSettings, saveSettings, writeModel} from '../../pipeline/intel/store
 import {StudioSettings as StudioSettingsSchema} from '../../intel/schema';
 import type {RouteContext} from '../context';
 
-const KEYS = ['pacingProfile', 'defaultFormat', 'ai', 'discovery'] as const;
+const KEYS = ['pacingProfile', 'defaultFormat', 'ai', 'discovery', 'youtube'] as const;
 const IGNORED = ['version', 'updatedAt', 'youtubeKeySet'];
 
 const view = (s: StudioSettings) => ({...s, youtubeKeySet: !!process.env[s.discovery.youtubeApiKeyEnv]});

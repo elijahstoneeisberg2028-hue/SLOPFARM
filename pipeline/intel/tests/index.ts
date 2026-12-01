@@ -11,7 +11,7 @@ import {fileURLToPath, pathToFileURL} from 'node:url';
 import {log} from '../../log';
 import type {Check, SuiteRun} from './types';
 
-export const SUITES = ['core', 'store', 'hooks', 'retention', 'scripts', 'shots', 'qc', 'render', 'packaging', 'radar', 'analytics', 'ai', 'home'] as const;
+export const SUITES = ['core', 'store', 'hooks', 'retention', 'scripts', 'shots', 'qc', 'render', 'packaging', 'radar', 'analytics', 'ai', 'home', 'youtube'] as const;
 export type Suite = (typeof SUITES)[number];
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));

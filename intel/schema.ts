@@ -921,6 +921,15 @@ export const StudioSettings = z.object({
 			youtubeApiKeyEnv: z.string().default('YOUTUBE_API_KEY'),
 		})
 		.default({}),
+	/** YouTube upload defaults (pipeline/intel/youtube). Absent = category 27 (Education), no A/S disclosure. */
+	youtube: z
+		.object({
+			/** YouTube video category id (27 = Education). */
+			categoryId: z.string().regex(/^\d+$/).default('27'),
+			/** status.containsSyntheticMedia — the "altered or synthetic content" disclosure. */
+			containsSyntheticMedia: z.boolean().default(false),
+		})
+		.optional(),
 	updatedAt: z.string().optional(),
 });
 export type StudioSettings = z.infer<typeof StudioSettings>;
