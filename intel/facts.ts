@@ -231,8 +231,8 @@ export function extractNumbers(text: string): ExtractedNumber[] {
 		out.push(rec);
 	};
 
-	// Money with a symbol: £827 million, £1, $1.4bn, £20M+, US$5.
-	for (const m of plain.matchAll(/(US\$|[£$€¥])\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:\s?(bn|tn|mn|[mMkKbB]|thousand|million|billion|trillion)(?![\p{L}\d]))?(\+)?/gu)) {
+	// Money with a symbol: £827 million, £1, $1.4bn, $2.3BN (thumbnails use capitals), £20M+, US$5.
+	for (const m of plain.matchAll(/(US\$|[£$€¥])\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:\s?([bB][nN]|[tT][nN]|[mM][nN]|[mMkKbB]|thousand|million|billion|trillion)(?![\p{L}\d]))?(\+)?/gu)) {
 		const mant = parseNum(m[2] + (m[3] ?? ''));
 		const scale = m[4] ? SCALE[m[4].toLowerCase()] : undefined;
 		add(m.index!, m.index! + m[0].length, {

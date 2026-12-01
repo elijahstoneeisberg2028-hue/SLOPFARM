@@ -1,0 +1,588 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "ubs-adoboli",
+  "caseNumber": "002",
+  "meta": {
+    "title": "The $2.3 Billion Secret at UBS",
+    "description": "In 2011 Kweku Adoboli, a director on UBS's ETF desk in London, hid unauthorised bets behind fictitious trades; at one point the bank faced potential losses of $11.8 billion. The final loss was $2.3 billion. In 2012 a jury convicted him of fraud by abuse of position and acquitted him of false accounting; he was sentenced to seven years.",
+    "subject": "Kweku Adoboli and the 2011 UBS unauthorised-trading loss",
+    "period": "2008–2018",
+    "location": "London · Zurich",
+    "hook": "How did one trader hide $11.8 billion of risk?",
+    "tags": [
+      "UBS",
+      "Kweku Adoboli",
+      "rogue trader",
+      "2011",
+      "Delta One",
+      "ETF",
+      "financial history",
+      "fraud"
+    ],
+    "language": "en-GB"
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.2,
+    "leadIn": 0.2
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "narrationVolume": 1,
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "investigative",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "kweku-adoboli",
+    "structure": "investigation",
+    "hookStrategy": "question",
+    "hookId": "hk-e-77ac94d5"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "How did one trader hide **$11.8 billion** of risk?",
+      "visual": {
+        "type": "counter",
+        "label": "Risk hidden · one trader",
+        "from": 0,
+        "to": 11.8,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "BN",
+        "accent": "crimson",
+        "sublabel": "UBS · London · 2011",
+        "rollSeconds": 2.4,
+        "sourceId": "S03",
+        "sourceLabel": "Sentencing remarks, Southwark Crown Court"
+      },
+      "background": {
+        "style": "spotlight",
+        "accent": "crimson",
+        "drift": "push"
+      },
+      "transition": {
+        "type": "ledger",
+        "duration": 0.5
+      },
+      "claims": [
+        "C08",
+        "C05"
+      ]
+    },
+    {
+      "id": "the-trader",
+      "beat": "context",
+      "narration": "*Kweku Adoboli*, a director at UBS in London.",
+      "visual": {
+        "type": "person",
+        "name": "Kweku Adoboli",
+        "role": "Director · ETF desk · UBS London",
+        "detail": "Joined UBS as a trainee, 2003",
+        "silhouette": "male",
+        "caseNumber": "SUBJECT 002",
+        "facts": [
+          {
+            "k": "Division",
+            "v": "Global Synthetic Equities"
+          },
+          {
+            "k": "Desk",
+            "v": "Exchange Traded Funds"
+          }
+        ]
+      },
+      "background": {
+        "style": "charcoal"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.5
+      },
+      "claims": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "the-limits",
+      "beat": "operation",
+      "narration": "His intraday limit: $100 million.",
+      "visual": {
+        "type": "comparison",
+        "title": "Limit vs. exposure",
+        "a": {
+          "label": "Intraday limit",
+          "value": 100,
+          "display": "$100M"
+        },
+        "b": {
+          "label": "Peak potential losses",
+          "value": 11800,
+          "display": "$11.8BN"
+        },
+        "ratioLabel": "118× the limit",
+        "sourceId": "S01",
+        "sourceLabel": "FSA Final Notice; sentencing remarks"
+      },
+      "background": {
+        "style": "grid"
+      },
+      "transition": {
+        "type": "slideUp",
+        "duration": 0.5
+      },
+      "claims": [
+        "C03",
+        "C08"
+      ]
+    },
+    {
+      "id": "fake-hedges",
+      "beat": "operation",
+      "narration": "He hid far bigger bets behind **fictitious trades** that looked like hedges.",
+      "visual": {
+        "type": "document",
+        "docType": "ledger",
+        "header": "UBS AG · LONDON · ETF DESK",
+        "title": "Trade bookings",
+        "lines": [
+          {
+            "text": "Index futures:  S&P 500 · DAX · EuroStoxx"
+          },
+          {
+            "text": "Offset:  forward-settling ETF trades",
+            "highlight": true
+          },
+          {
+            "text": "Counterparty:  none — fictitious",
+            "accent": "crimson"
+          },
+          {
+            "text": "Back office sees:  hedged"
+          },
+          {
+            "text": "",
+            "redact": true
+          }
+        ],
+        "stamp": "Fictitious",
+        "footer": "Stylised reconstruction based on the FSA Final Notice and UBS's statement",
+        "reconstruction": true
+      },
+      "background": {
+        "style": "paper"
+      },
+      "transition": {
+        "type": "ledger",
+        "duration": 0.6
+      },
+      "claims": [
+        "C04",
+        "C05"
+      ]
+    },
+    {
+      "id": "revenue",
+      "beat": "escalation",
+      "narration": "Desk revenue: $9 million in 2010. Then $52 million in a single quarter.",
+      "visual": {
+        "type": "barChart",
+        "title": "ETF desk net revenue",
+        "subtitle": "UBS London",
+        "bars": [
+          {
+            "label": "2010 (full year)",
+            "value": 9,
+            "display": "$9M",
+            "accent": "gold"
+          },
+          {
+            "label": "Q1 2011",
+            "value": 21,
+            "display": "$21M",
+            "accent": "gold"
+          },
+          {
+            "label": "Q2 2011",
+            "value": 52,
+            "display": "$52M",
+            "accent": "crimson"
+          }
+        ],
+        "note": "Line management made no enquiries",
+        "sourceId": "S01",
+        "sourceLabel": "FSA Final Notice to UBS, 2012"
+      },
+      "background": {
+        "style": "terminal"
+      },
+      "transition": {
+        "type": "iris",
+        "duration": 0.6
+      },
+      "claims": [
+        "C03"
+      ]
+    },
+    {
+      "id": "the-email",
+      "beat": "reveal",
+      "narration": "On *14 September 2011*, he revealed it by email.",
+      "visual": {
+        "type": "date",
+        "date": "2011-09-14",
+        "label": "The email",
+        "sublabel": "Unauthorised trading revealed",
+        "style": "typewriter",
+        "accent": "crimson"
+      },
+      "background": {
+        "style": "ink"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.4
+      },
+      "claims": [
+        "C09"
+      ]
+    },
+    {
+      "id": "the-loss",
+      "beat": "reveal",
+      "narration": "The final loss: **$2.3 billion**.",
+      "visual": {
+        "type": "counter",
+        "label": "Final loss · unauthorised trading",
+        "from": 0,
+        "to": 2.3,
+        "decimals": 1,
+        "prefix": "$",
+        "suffix": "BN",
+        "accent": "crimson",
+        "sublabel": "As calculated after positions were closed",
+        "rollSeconds": 1.8,
+        "sourceId": "S01",
+        "sourceLabel": "FSA Final Notice; UBS"
+      },
+      "background": {
+        "style": "vault",
+        "accent": "crimson",
+        "drift": "push"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.5
+      },
+      "claims": [
+        "C13"
+      ]
+    },
+    {
+      "id": "ceo-quits",
+      "beat": "consequences",
+      "narration": "Ten days after the email, chief executive Oswald Grübel resigned.",
+      "visual": {
+        "type": "timeline",
+        "title": "September 2011",
+        "events": [
+          {
+            "date": "14 SEP",
+            "label": "Trading revealed",
+            "accent": "gold"
+          },
+          {
+            "date": "18 SEP",
+            "label": "UBS puts loss at $2.3bn",
+            "accent": "gold"
+          },
+          {
+            "date": "24 SEP",
+            "label": "CEO Oswald Grübel resigns",
+            "detail": "Sergio Ermotti interim CEO",
+            "accent": "crimson"
+          }
+        ]
+      },
+      "background": {
+        "style": "charcoal"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.5
+      },
+      "claims": [
+        "C09",
+        "C12",
+        "C26"
+      ]
+    },
+    {
+      "id": "verdict",
+      "beat": "consequences",
+      "narration": "In 2012, a jury convicted him of *fraud by abuse of position*. It acquitted him of false accounting.",
+      "visual": {
+        "type": "verdict",
+        "court": "Southwark Crown Court",
+        "date": "20 NOVEMBER 2012",
+        "defendant": "Kweku Adoboli",
+        "outcome": "7 YEARS",
+        "charges": [
+          "Fraud by abuse of position × 2 — guilty",
+          "False accounting × 4 — not guilty"
+        ],
+        "note": "Sentenced by Mr Justice Keith the same day"
+      },
+      "background": {
+        "style": "spotlight"
+      },
+      "transition": {
+        "type": "dip",
+        "duration": 0.6
+      },
+      "claims": [
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "camera": {
+        "punch": "on"
+      }
+    },
+    {
+      "id": "the-judge",
+      "beat": "consequences",
+      "narration": "The judge called it the largest trading loss in British banking history. Seven years.",
+      "visual": {
+        "type": "quote",
+        "text": "…you would forever have been known as the man who was responsible for the largest trading loss in British banking history.",
+        "attribution": "Mr Justice Keith · sentencing remarks, 20 November 2012",
+        "context": "Southwark Crown Court",
+        "claimId": "C19"
+      },
+      "background": {
+        "style": "vault",
+        "accent": "gold"
+      },
+      "transition": {
+        "type": "fade",
+        "duration": 0.5
+      },
+      "claims": [
+        "C19",
+        "C18"
+      ]
+    },
+    {
+      "id": "regulators",
+      "beat": "consequences",
+      "narration": "Britain's regulator fined UBS *£29.7 million*.",
+      "visual": {
+        "type": "consequences",
+        "title": "The regulators",
+        "items": [
+          {
+            "label": "UK FSA fine",
+            "value": "£29.7M",
+            "detail": "Systems and controls failings · Nov 2012",
+            "accent": "crimson"
+          },
+          {
+            "label": "FINMA, Switzerland",
+            "value": "No new acquisitions",
+            "detail": "Investment bank · plus caps on risk-weighted assets",
+            "accent": "gold"
+          },
+          {
+            "label": "FINMA finding",
+            "detail": "Serious deficiencies in risk management and controls",
+            "accent": "cream"
+          }
+        ]
+      },
+      "background": {
+        "style": "grid"
+      },
+      "transition": {
+        "type": "slideUp",
+        "duration": 0.5
+      },
+      "claims": [
+        "C22",
+        "C24",
+        "C25"
+      ]
+    },
+    {
+      "id": "deported",
+      "beat": "consequences",
+      "narration": "He served half. In 2018, Britain deported him to Ghana.",
+      "visual": {
+        "type": "map",
+        "center": [
+          -0.3,
+          28.5
+        ],
+        "zoom": 2.4,
+        "zoomTo": 2.7,
+        "highlight": [
+          "United Kingdom",
+          "Ghana"
+        ],
+        "markers": [
+          {
+            "label": "London",
+            "at": [
+              -0.45,
+              51.47
+            ],
+            "accent": "gold",
+            "delay": 0.1
+          },
+          {
+            "label": "Ghana",
+            "at": [
+              -1,
+              7.9
+            ],
+            "accent": "crimson",
+            "delay": 1.2
+          }
+        ],
+        "routes": [
+          {
+            "from": [
+              -0.45,
+              51.47
+            ],
+            "to": [
+              -1,
+              7.9
+            ],
+            "label": "NOV 2018",
+            "accent": "crimson",
+            "delay": 0.4
+          }
+        ],
+        "title": "Deported · November 2018"
+      },
+      "background": {
+        "style": "ink"
+      },
+      "transition": {
+        "type": "dip",
+        "duration": 0.6
+      },
+      "claims": [
+        "C28",
+        "C30"
+      ]
+    },
+    {
+      "id": "final-line",
+      "beat": "final_line",
+      "narration": "That's how: fake hedges, and profits his managers never questioned.",
+      "visual": {
+        "type": "kinetic",
+        "lines": [
+          "*Fake* hedges.",
+          "Profits",
+          "**never questioned.**"
+        ],
+        "style": "impact"
+      },
+      "background": {
+        "style": "spotlight",
+        "accent": "crimson",
+        "drift": "pull"
+      },
+      "transition": {
+        "type": "fade",
+        "duration": 0.8
+      },
+      "claims": [
+        "C05",
+        "C03"
+      ]
+    },
+    {
+      "id": "end-card",
+      "beat": "end_card",
+      "narration": "",
+      "duration": {
+        "fixed": 2.2
+      },
+      "visual": {
+        "type": "endCard",
+        "headline": "Financial history, documented.",
+        "cta": "Sources in the description"
+      },
+      "background": {
+        "style": "vault",
+        "accent": "gold",
+        "drift": "none"
+      },
+      "captions": {
+        "position": "hidden"
+      },
+      "claims": []
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 002 · 2011",
+    "headline": "The $2.3 Billion Secret",
+    "figure": "$2.3BN",
+    "figureLabel": "Trading loss",
+    "figureClaim": "C13",
+    "subject": "Kweku Adoboli",
+    "date": "2011",
+    "illustration": "silhouette",
+    "accent": "crimson"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "episodeId": "ubs-adoboli",
+  "renderedAt": "2026-12-01T06:54:17.231Z",
+  "kind": "master",
+  "output": "ubs-adoboli.mp4",
+  "renderSeconds": 333,
+  "bundleRenderSeconds": 329,
+  "frames": 1821,
+  "fps": 30,
+  "durationSeconds": 60.8,
+  "sizeMB": 20.32,
+  "captionPages": 42,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 4.63,
+      "narration": 3.87,
+      "transition": "ledger"
+    },
+    {
+      "id": "the-trader",
+      "start": 4.13,
+      "duration": 4.2,
+      "narration": 3.4,
+      "transition": "wipe"
+    },
+    {
+      "id": "the-limits",
+      "start": 7.83,
+      "duration": 3.63,
+      "narration": 2.87,
+      "transition": "slideUp"
+    },
+    {
+      "id": "fake-hedges",
+      "start": 10.97,
+      "duration": 4.97,
+      "narration": 4.07,
+      "transition": "ledger"
+    },
+    {
+      "id": "revenue",
+      "start": 15.33,
+      "duration": 7.2,
+      "narration": 6.3,
+      "transition": "iris"
+    },
+    {
+      "id": "the-email",
+      "start": 21.93,
+      "duration": 4.27,
+      "narration": 3.57,
+      "transition": "flash"
+    },
+    {
+      "id": "the-loss",
+      "start": 25.8,
+      "duration": 3.8,
+      "narration": 3.03,
+      "transition": "shutter"
+    },
+    {
+      "id": "ceo-quits",
+      "start": 29.1,
+      "duration": 4.8,
+      "narration": 4,
+      "transition": "wipe"
+    },
+    {
+      "id": "verdict",
+      "start": 33.4,
+      "duration": 7.77,
+      "narration": 6.87,
+      "transition": "dip"
+    },
+    {
+      "id": "the-judge",
+      "start": 40.57,
+      "duration": 5.37,
+      "narration": 4.57,
+      "transition": "fade"
+    },
+    {
+      "id": "regulators",
+      "start": 45.43,
+      "duration": 5.17,
+      "narration": 4.4,
+      "transition": "slideUp"
+    },
+    {
+      "id": "deported",
+      "start": 50.1,
+      "duration": 5.13,
+      "narration": 4.23,
+      "transition": "dip"
+    },
+    {
+      "id": "final-line",
+      "start": 54.63,
+      "duration": 4.67,
+      "narration": 3.6,
+      "transition": "fade"
+    },
+    {
+      "id": "end-card",
+      "start": 58.5,
+      "duration": 2.2,
+      "narration": 0,
+      "transition": "fade"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.83,
+      "truePeak": -5.87,
+      "lra": 2
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 1.7
+    }
+  }
+}

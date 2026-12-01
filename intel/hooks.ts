@@ -179,6 +179,27 @@ function moneyIn(c: ClaimLike): MoneyFact[] {
 		});
 }
 
+/** Words that make a figure a size of risk, not a loss (e.g. "$11.8bn peak exposure"). */
+const EXPOSURE_RE = /\b(exposure|exposed|positions?|risk|limits?|notional|bets?|trading volume|capital)\b/i;
+
+/**
+ * Money figures the claim itself describes as a loss: "loss"/"lost" must sit in the same clause as the
+ * number, and the clause must not describe exposure/positions/limits. A claim that merely mentions losses
+ * somewhere does not turn every figure in it into a loss.
+ */
+function lossMoneyIn(c: ClaimLike): MoneyFact[] {
+	const plain = plainOf(c);
+	const nums = extractNumbers(plain).filter((n) => n.kind === 'money' && n.value !== null && n.value > 0);
+	const keep = new Set<string>();
+	for (const n of nums) {
+		const start = Math.max(0, plain.lastIndexOf(';', n.index) + 1, plain.lastIndexOf('.', n.index - 2) + 1, n.index - 70);
+		const endCandidates = [plain.indexOf(';', n.index), plain.indexOf('. ', n.index), n.index + n.raw.length + 70].filter((x) => x >= 0);
+		const clause = plain.slice(start, Math.min(plain.length, ...endCandidates));
+		if (LOSS_RE.test(clause) && !EXPOSURE_RE.test(clause)) keep.add(n.raw);
+	}
+	return moneyIn(c).filter((m) => [...keep].some((raw) => m.raw.endsWith(raw)));
+}
+
 const pickMax = (xs: MoneyFact[]) => xs.reduce<MoneyFact | null>((a, b) => (!a || b.value > a.value ? b : a), null);
 const pickMin = (xs: MoneyFact[]) => xs.reduce<MoneyFact | null>((a, b) => (!a || b.value < a.value ? b : a), null);
 
@@ -187,7 +208,14 @@ const pickMin = (xs: MoneyFact[]) => xs.reduce<MoneyFact | null>((a, b) => (!a |
  * no slot is filled unless a usable claim states it.
  */
 export function buildFactSheet(ctx: StoryContext): FactSheet {
-	const claims = usableClaims(ctx);
+	// Build hooks from the story's core: the claims the script actually cites. Research dossiers also hold
+	// background claims (e.g. a bank's unrelated earlier losses); each figure is individually supported, but
+	// stitching them into a sentence about the protagonist produces a false hook. Fall back to every usable
+	// claim only when the script does not cite enough yet (e.g. a fresh template).
+	const usable = usableClaims(ctx);
+	const cited = new Set(ctx.scenes.flatMap((s) => s.claims));
+	const core = usable.filter((c) => cited.has(c.id));
+	const claims = core.length >= 5 ? core : usable;
 	const known = ctx.knownNames;
 	const kindOf = (name: string) => extractNames(name, known)[0]?.kind ?? 'other';
 	const mentions = (c: ClaimLike, name: string) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(plainOf(c));
@@ -215,8 +243,8 @@ export function buildFactSheet(ctx: StoryContext): FactSheet {
 
 	const money = claims.flatMap(moneyIn);
 	const biggestMoney = pickMax(money);
-	const loss = pickMax(claims.filter((c) => LOSS_RE.test(plainOf(c)) && !HIDDEN_RE.test(plainOf(c))).flatMap(moneyIn)) ?? pickMax(claims.filter((c) => LOSS_RE.test(plainOf(c))).flatMap(moneyIn));
-	const hidden = pickMax(claims.filter((c) => HIDDEN_RE.test(plainOf(c)) && LOSS_RE.test(plainOf(c))).flatMap(moneyIn));
+	const loss = pickMax(claims.filter((c) => !HIDDEN_RE.test(plainOf(c))).flatMap(lossMoneyIn)) ?? pickMax(claims.flatMap(lossMoneyIn));
+	const hidden = pickMax(claims.filter((c) => HIDDEN_RE.test(plainOf(c))).flatMap(lossMoneyIn));
 	const profit = pickMax(claims.filter((c) => /\bprofits?\b/i.test(plainOf(c))).flatMap(moneyIn));
 	let sale: FactSheet['sale'] = null;
 	for (const c of claims.filter((x) => SALE_RE.test(plainOf(x)))) {

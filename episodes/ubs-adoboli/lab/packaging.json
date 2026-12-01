@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "episodeId": "ubs-adoboli",
+  "updatedAt": "2026-12-01T06:54:21.983Z",
+  "titles": [
+    {
+      "id": "ti-d2621ff1",
+      "text": "$50B Lost by One Trader",
+      "strategy": "specific-number",
+      "claims": [
+        "C27",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Leads with the documented loss in compact feed form.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.57,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.4,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 60%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.86,
+            "weight": 0.15,
+            "reason": "23 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C27)."
+          }
+        ],
+        "total": 75,
+        "flags": [],
+        "explanation": "75/100 · best on channelPage (0.82): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.78,
+          "search": 0.34,
+          "browse": 0.78,
+          "channelPage": 0.82
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-7231691a",
+      "text": "How UBS Lost $50B",
+      "strategy": "how",
+      "claims": [
+        "C27",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Promises the mechanism behind the documented loss.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.77,
+            "weight": 0.2,
+            "reason": "no mystery marker, open question, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.65,
+            "weight": 0.15,
+            "reason": "1 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "4 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names ubs."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.6,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 40%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.74,
+            "weight": 0.15,
+            "reason": "17 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C27)."
+          }
+        ],
+        "total": 79,
+        "flags": [],
+        "explanation": "79/100 · best on shortsFeed (0.89): short and curious, but in the Shorts feed the first frame sells the video, not the title.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.89,
+          "search": 0.56,
+          "browse": 0.89,
+          "channelPage": 0.87
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-c8181de8",
+      "text": "Kweku Adoboli and the Fall of UBS",
+      "strategy": "label",
+      "claims": [
+        "C01",
+        "C27"
+      ],
+      "source": "auto",
+      "rationale": "Plain label: the search terms people actually type.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.22,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "0 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "7 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "Names ubs, adoboli."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.83,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 17%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "33 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 77,
+        "flags": [],
+        "explanation": "77/100 · best on search (0.84): carries the search terms ubs, adoboli.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.61,
+          "search": 0.84,
+          "browse": 0.61,
+          "channelPage": 0.73
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-f73fe352",
+      "text": "$50B in Losses. One Trader.",
+      "strategy": "specific-number",
+      "claims": [
+        "C27"
+      ],
+      "source": "auto",
+      "rationale": "Number first, then the human scale.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.33,
+            "weight": 0.2,
+            "reason": "no mystery marker."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.4,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 60%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.94,
+            "weight": 0.15,
+            "reason": "27 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C27)."
+          }
+        ],
+        "total": 71,
+        "flags": [],
+        "explanation": "71/100 · best on channelPage (0.75): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.67,
+          "search": 0.34,
+          "browse": 0.67,
+          "channelPage": 0.75
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-f3a39949",
+      "text": "The Trader Who Broke UBS",
+      "strategy": "consequence",
+      "claims": [
+        "C27",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Consequence label in the channel style.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.37,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "0 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names ubs."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.5,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 50%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.88,
+            "weight": 0.15,
+            "reason": "24 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 69,
+        "flags": [],
+        "explanation": "69/100 · best on channelPage (0.76): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.69,
+          "search": 0.46,
+          "browse": 0.69,
+          "channelPage": 0.76
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-b8bf2df3",
+      "text": "The $2.3 Billion Secret at UBS",
+      "strategy": "label",
+      "claims": [
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "6 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names ubs."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.83,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 17%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "30 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 84,
+        "flags": [],
+        "explanation": "84/100 · best on channelPage (0.83): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.75,
+          "search": 0.64,
+          "browse": 0.75,
+          "channelPage": 0.83
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-9eec437f",
+      "text": "How did one trader put $11.8 billion at risk unnoticed?",
+      "strategy": "question",
+      "claims": [
+        "C08",
+        "C03"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-e-ba0eeffd (question).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.85,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), open question, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.45,
+            "weight": 0.15,
+            "reason": "1 number(s), 0 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.92,
+            "weight": 0.15,
+            "reason": "10 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.38,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 63%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "55 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C08)."
+          }
+        ],
+        "total": 70,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "55 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "70/100 · best on browse (0.89): clear with some intrigue for browse surfaces. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.74,
+          "search": 0.18,
+          "browse": 0.89,
+          "channelPage": 0.88
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-ddf6508c",
+      "text": "His limit was $100 million. He risked $11.8 billion",
+      "strategy": "contradiction",
+      "claims": [
+        "C03",
+        "C08"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-e-d516f8eb (contradiction).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.77,
+            "weight": 0.2,
+            "reason": "no mystery marker, two figures in tension, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.7,
+            "weight": 0.15,
+            "reason": "2 number(s), 0 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "9 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.67,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 33%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.97,
+            "weight": 0.15,
+            "reason": "51 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C03, C08)."
+          }
+        ],
+        "total": 78,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "51 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "78/100 · best on channelPage (0.91): reads well next to the cover on the channel page. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.75,
+          "search": 0.28,
+          "browse": 0.89,
+          "channelPage": 0.91
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-30f4753a",
+      "text": "He hid $11.8 billion of risk behind fictitious trades",
+      "strategy": "curiosity-gap",
+      "claims": [
+        "C08",
+        "C05"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-e-caf0e397 (mystery).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.85,
+            "weight": 0.2,
+            "reason": "2 mystery/contrast marker(s), clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.45,
+            "weight": 0.15,
+            "reason": "1 number(s), 0 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "9 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.7,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 30%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.91,
+            "weight": 0.15,
+            "reason": "53 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C08)."
+          }
+        ],
+        "total": 75,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "53 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "75/100 · best on browse (0.93): clear with some intrigue for browse surfaces. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.76,
+          "search": 0.18,
+          "browse": 0.93,
+          "channelPage": 0.93
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    },
+    {
+      "id": "ti-8b30a443",
+      "text": "How did one trader hide $11.8 billion of risk?",
+      "strategy": "question",
+      "claims": [
+        "C08",
+        "C05"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-e-77ac94d5 (question).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.85,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), open question, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.45,
+            "weight": 0.15,
+            "reason": "1 number(s), 0 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "9 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.38,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 63%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "46 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C08)."
+          }
+        ],
+        "total": 77,
+        "flags": [],
+        "explanation": "77/100 · best on channelPage (0.95): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.85,
+          "search": 0.18,
+          "browse": 0.93,
+          "channelPage": 0.95
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.433Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-5_85",
+      "kind": "frame",
+      "time": 5.85,
+      "sceneId": "the-trader",
+      "file": "lab/covers/cover-5.85.jpg",
+      "centralVisual": "person: Kweku Adoboli",
+      "text": "Kweku Adoboli",
+      "strategy": "character",
+      "rationale": "After the last reveal (fact 2) has settled, clear of transitions, 2-word caption on screen, shows 002 (supported).",
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.29,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 25 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.85,
+            "weight": 0.25,
+            "reason": "Single focal point 85%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 002 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 55,
+        "flags": [],
+        "explanation": "55/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.37,
+          "search": 0.64,
+          "browse": 0.57
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.503Z"
+    },
+    {
+      "id": "cv-13_62",
+      "kind": "frame",
+      "time": 13.62,
+      "sceneId": "fake-hedges",
+      "file": "lab/covers/cover-13.62.jpg",
+      "centralVisual": "document: Trade bookings",
+      "text": "UBS AG · LONDON · ETF DESK",
+      "strategy": "evidence",
+      "rationale": "After the last reveal (stamp Fictitious) has settled, clear of transitions, 3-word caption on screen, shows 500 (supported).",
+      "claims": [
+        "C04",
+        "C05"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.2,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 41 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 500 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 54,
+        "flags": [],
+        "explanation": "54/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.35,
+          "search": 0.6,
+          "browse": 0.55
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.503Z"
+    },
+    {
+      "id": "cv-28_38",
+      "kind": "frame",
+      "time": 28.38,
+      "sceneId": "the-loss",
+      "file": "lab/covers/cover-28.38.jpg",
+      "centralVisual": "counter: Final loss · unauthorised trading",
+      "text": "$2.3BN",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (counter lands) has settled, clear of transitions, 2-word caption on screen, shows the key figure $2.3BN.",
+      "claims": [
+        "C13"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.44,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 18 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 18,
+        "flags": [
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: $2.3."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: $2.3.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.63,
+          "search": 0.22,
+          "browse": 0.72
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.503Z"
+    },
+    {
+      "id": "cv-37_48",
+      "kind": "frame",
+      "time": 37.48,
+      "sceneId": "verdict",
+      "file": "lab/covers/cover-37.48.jpg",
+      "centralVisual": "verdict: Kweku Adoboli",
+      "text": "Southwark Crown Court",
+      "strategy": "consequence",
+      "rationale": "After the last reveal (note) has settled, clear of transitions, 2-word caption on screen, shows 7, 2, 4 (supported).",
+      "claims": [
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.27,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 34 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 7, 2, 4 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 56,
+        "flags": [],
+        "explanation": "56/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.38,
+          "search": 0.63,
+          "browse": 0.58
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.503Z"
+    },
+    {
+      "id": "cv-48_05",
+      "kind": "frame",
+      "time": 48.05,
+      "sceneId": "regulators",
+      "file": "lab/covers/cover-48.05.jpg",
+      "centralVisual": "consequences: The regulators",
+      "text": "The regulators",
+      "strategy": "consequence",
+      "rationale": "After the last reveal (item FINMA finding) has settled, clear of transitions, 4-word caption on screen, shows £29.7M (supported).",
+      "claims": [
+        "C22",
+        "C24",
+        "C25"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.13,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 35 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) £29.7M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 51,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "51/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.38,
+          "search": 0.57,
+          "browse": 0.37
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.503Z"
+    },
+    {
+      "id": "cv-57_77",
+      "kind": "frame",
+      "time": 57.77,
+      "sceneId": "final-line",
+      "file": "lab/covers/cover-57.77.jpg",
+      "centralVisual": "kinetic",
+      "text": "Fake hedges.",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 3) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C05",
+        "C03"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.67,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 5 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 50,
+        "flags": [],
+        "explanation": "50/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.45,
+          "search": 0.63,
+          "browse": 0.63
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T06:54:18.503Z"
+    }
+  ],
+  "selection": {
+    "title": null,
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 47,
+    "closure": 0.85,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "callback",
+        "description": "The ending does not restate \"$11.8 billion\"; the opening's documented fact can be called back visually (on-screen figure), without adding a spoken fact.",
+        "example": "C08: At its peak (around 8 August 2011) the bank was exposed to potential losses of about $11.8 billion, while UBS's systems showed a risk of only about $2.3 million."
+      },
+      {
+        "kind": "question-return",
+        "description": "One end holds a question; the replay answers or re-asks it.",
+        "example": "\"That's how: fake hedges, and profits his managers never questioned.\" → \"How did one trader hide $11.8 billion of risk?\""
+      },
+      {
+        "kind": "visual-match",
+        "description": "End on a frame that echoes the opening visual (counter: Risk hidden · one trader) instead of kinetic.",
+        "example": "kinetic → counter: Risk hidden · one trader"
+      },
+      {
+        "kind": "cut-to-open",
+        "description": "A silent end card sits between the last line and the replay; a loop cut drops it (or shortens it) so the final line runs straight into the first frame.",
+        "example": "\"…and profits his managers never questioned.\" | \"How did one trader hide $11.8…\""
+      }
+    ],
+    "verdict": "No natural loop (47/100), and none is needed — the story closes on its own (closure 85%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"How did one trader hide $11.8 billion of risk?\"",
+      "Ending (final-line): \"That's how: fake hedges, and profits his managers never questioned.\""
+    ]
+  }
+}

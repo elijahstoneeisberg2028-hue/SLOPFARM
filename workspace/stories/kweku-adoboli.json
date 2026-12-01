@@ -177,11 +177,12 @@
       "updatedAt": "2026-12-01T04:56:31.040Z"
     }
   },
-  "status": "candidate",
+  "status": "in-production",
+  "episodeId": "ubs-adoboli",
   "tags": [
     "wikipedia",
     "wiki-category:Rogue traders"
   ],
   "createdAt": "2026-12-01T04:45:51.470Z",
-  "updatedAt": "2026-12-01T04:56:31.041Z"
+  "updatedAt": "2026-12-01T06:25:33.122Z"
 }

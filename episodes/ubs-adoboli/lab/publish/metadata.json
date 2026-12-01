@@ -1,0 +1,97 @@
+{
+  "episodeId": "ubs-adoboli",
+  "preparedAt": "2026-12-01T06:54:21.989Z",
+  "title": "The $2.3 Billion Secret at UBS",
+  "titleSource": "recommended",
+  "description": "The $2.3 Billion Secret at UBS\n\nIn 2011 Kweku Adoboli, a director on UBS's ETF desk in London, hid unauthorised bets behind fictitious trades; at one point the bank faced potential losses of $11.8 billion. The final loss was $2.3 billion. In 2012 a jury convicted him of fraud by abuse of position and acquitted him of false accounting; he was sentenced to seven years.\n\nSOURCES\n• Final Notice to UBS AG (penalty of £29.7 million, Principles 2 and 3) — Financial Services Authority (now Financial Conduct Authority) (2012-11-25)\n  https://www.fca.org.uk/publication/final-notices/ubs-ag.pdf\n• UBS trading losses in London: FINMA finds major control failures (press release) — Swiss Financial Market Supervisory Authority (FINMA) (2012-11-26)\n  https://www.finma.ch/en/news/2012/11/mm-ubs-london-20121126/\n• R v Kweku Adoboli — Sentencing remarks of Mr. Justice Keith, Southwark Crown Court — Courts and Tribunals Judiciary (judiciary.uk) (2012-11-20)\n  https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/kweku-adoboli-sentencing-remarks-20112012.pdf\n• Final Notice to Kweku (also known as Kwaku) Mawuli Adoboli (prohibition order) — Financial Conduct Authority (2015-10-16)\n  https://www.fca.org.uk/publication/final-notices/kweku-mawuli-adoboli.pdf\n• UBS provides more detailed information on unauthorized trading (media release, Zurich/Basel, 18 September 2011) — UBS AG (Internet Archive capture of ubs.com, 2023-05-28) (2011-09-18)\n  http://web.archive.org/web/20230528013522/https://www.ubs.com/global/en/media/display-page-ndp/en-20110918-ubs_provides_more_detailed_information_on.html\n• Ex-UBS trader Adoboli convicted of fraud — RTÉ News (2012-11-20)\n  https://www.rte.ie/news/business/2012/1120/352857-ex-ubs-trader-adoboli-convicted-of-fraud/\n• UBS rogue trader Kweku Adoboli guilty of fraud (Associated Press) — CBS News / Associated Press (2012-11-20)\n  https://www.cbsnews.com/news/ubs-rogue-trader-kweku-adoboli-guilty-of-fraud/\n• Former UBS trader jailed for seven years after activities led to $2.3bn loss (Financial Times copy) — The Irish Times / Financial Times (2012-11-21)\n  https://www.irishtimes.com/business/financial-services/former-ubs-trader-jailed-for-seven-years-after-activities-led-to-2-3bn-loss-1.554793\n• UBS chief quits over rogue trading loss (agency copy) — Al Jazeera (byline 'By News Agencies'; photo credited to Reuters) (2011-09-25)\n  https://www.aljazeera.com/amp/economy/2011/9/25/ubs-chief-quits-over-rogue-trading-loss\n• Former UBS trader jailed for Britain's biggest fraud deported (Reuters) — Euronews / Reuters (2018-11-15)\n  https://www.euronews.com/2018/11/15/former-ubs-trader-jailed-for-britains-biggest-fraud-deported\n• UBS CEO quits over rogue trader scandal (Reuters) — NBC News / Reuters (2011-09-24)\n  https://www.nbcnews.com/id/wbna44651768\n• UBS trader charged with fraud in London — Al Jazeera (byline 'By News Agencies') (2011-09-19)\n  https://www.aljazeera.com/amp/economy/2011/9/19/ubs-trader-charged-with-fraud-in-london\n• Spectacular fall from grace: Whitechapel trader jailed for UBS fraud (title from URL; PA-style copy) — East London Advertiser\n  https://www.eastlondonadvertiser.co.uk/news/crime/20970822.spectacular-fall-grace-whitechapel-trader-jailed-ubs-fraud/\n\nHeadlines and documents shown are stylised reconstructions, not facsimiles.\nSilhouettes are not likenesses. This channel is documentary storytelling, not investment advice.\n\n#UBS #KwekuAdoboli #roguetrader #2011 #DeltaOne #ETF #financialhistory #fraud\n",
+  "tags": [
+    "UBS",
+    "Kweku Adoboli",
+    "rogue trader",
+    "2011",
+    "Delta One",
+    "ETF",
+    "financial history",
+    "fraud"
+  ],
+  "language": "en-GB",
+  "video": "render/ubs-adoboli.mp4",
+  "captions": "subtitles/ubs-adoboli.srt",
+  "cover": {
+    "time": 37.48,
+    "file": "lab/covers/cover-37.48.jpg",
+    "optionId": "cv-37_48",
+    "selected": false
+  },
+  "thumbnail": {
+    "file": "thumbnail/thumbnail.jpg",
+    "optionId": null,
+    "overrides": null
+  },
+  "checklist": [
+    {
+      "id": "qc",
+      "label": "QC passed",
+      "ok": false,
+      "detail": "no QC report",
+      "fix": "Run `npm run it -- qc ubs-adoboli` and resolve every critical finding."
+    },
+    {
+      "id": "claims",
+      "label": "Cited claims approved by a human",
+      "ok": false,
+      "detail": "0/19 approved · pending: C01, C02, C03, C04, C05, C08, C09, C12…",
+      "fix": "Approve sources in Dashboard → Sources (research.json review.status)."
+    },
+    {
+      "id": "title",
+      "label": "Title selected",
+      "ok": false,
+      "detail": "not selected — recommended \"The $2.3 Billion Secret at UBS\"",
+      "fix": "npm run it -- package ubs-adoboli select title <optionId>"
+    },
+    {
+      "id": "title-accurate",
+      "label": "Title fully supported by research",
+      "ok": true,
+      "detail": "84/100 · best on channelPage (0.83): reads well next to the cover on the channel page.",
+      "fix": "Pick an eligible title; every fact must be backed by a verified claim."
+    },
+    {
+      "id": "cover",
+      "label": "Cover frame selected",
+      "ok": false,
+      "detail": "not selected — recommended 37.48 s (verdict: Kweku Adoboli)",
+      "fix": "npm run it -- package ubs-adoboli select cover <optionId>"
+    },
+    {
+      "id": "thumbnail",
+      "label": "Thumbnail ready",
+      "ok": true,
+      "detail": "thumbnail/thumbnail.jpg",
+      "fix": "npm run it -- thumbnail ubs-adoboli"
+    },
+    {
+      "id": "loop",
+      "label": "Loop ending checked",
+      "ok": true,
+      "detail": "No natural loop (47/100), and none is needed — the story closes on its own (closure 85%). Do not force one.",
+      "fix": "Strengthen the final line from existing claims (see Packaging → Loop)."
+    },
+    {
+      "id": "video",
+      "label": "Master video rendered",
+      "ok": true,
+      "detail": "render/ubs-adoboli.mp4",
+      "fix": "npm run it -- render ubs-adoboli"
+    },
+    {
+      "id": "captions",
+      "label": "Caption file (SRT)",
+      "ok": true,
+      "detail": "subtitles/ubs-adoboli.srt",
+      "fix": "npm run it -- subtitles ubs-adoboli"
+    }
+  ],
+  "ready": false
+}

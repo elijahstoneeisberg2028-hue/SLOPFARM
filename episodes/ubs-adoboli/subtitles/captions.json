@@ -1,0 +1,1117 @@
+{
+  "episodeId": "ubs-adoboli",
+  "fps": 30,
+  "totalSeconds": 60.7,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.26,
+      "end": 1.7274,
+      "position": "lower",
+      "words": [
+        {
+          "text": "How",
+          "start": 0.26,
+          "end": 0.36050000000000004,
+          "emphasis": null
+        },
+        {
+          "text": "did",
+          "start": 0.4208,
+          "end": 0.5414,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 0.6820999999999999,
+          "end": 0.7826,
+          "emphasis": null
+        },
+        {
+          "text": "trader",
+          "start": 0.9032,
+          "end": 1.2449,
+          "emphasis": null
+        },
+        {
+          "text": "hide",
+          "start": 1.3253,
+          "end": 1.5666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.7274,
+      "end": 4.133333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$11.8",
+          "start": 1.7274,
+          "end": 2.6922,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 2.7525000000000004,
+          "end": 3.3957,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "of",
+          "start": 3.456,
+          "end": 3.4962,
+          "emphasis": null
+        },
+        {
+          "text": "risk?",
+          "start": 3.5967000000000002,
+          "end": 3.858,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-trader",
+      "start": 4.426666666666666,
+      "end": 5.801966666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Kweku",
+          "start": 4.426666666666666,
+          "end": 4.768666666666666,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Adoboli,",
+          "start": 4.849066666666666,
+          "end": 5.351966666666666,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-trader",
+      "start": 5.854866666666666,
+      "end": 6.357666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "a",
+          "start": 5.854866666666666,
+          "end": 5.8749666666666664,
+          "emphasis": null
+        },
+        {
+          "text": "director",
+          "start": 5.935266666666666,
+          "end": 6.297366666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-trader",
+      "start": 6.357666666666667,
+      "end": 7.833333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "at",
+          "start": 6.357666666666667,
+          "end": 6.397866666666666,
+          "emphasis": null
+        },
+        {
+          "text": "UBS",
+          "start": 6.558866666666667,
+          "end": 7.041566666666666,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 7.142166666666666,
+          "end": 7.182366666666667,
+          "emphasis": null
+        },
+        {
+          "text": "London.",
+          "start": 7.262866666666666,
+          "end": 7.564566666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-limits",
+      "start": 8.126666666666667,
+      "end": 9.341766666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "His",
+          "start": 8.126666666666667,
+          "end": 8.207266666666666,
+          "emphasis": null
+        },
+        {
+          "text": "intraday",
+          "start": 8.287766666666666,
+          "end": 8.609866666666667,
+          "emphasis": null
+        },
+        {
+          "text": "limit:",
+          "start": 8.690466666666666,
+          "end": 8.891766666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-limits",
+      "start": 9.455566666666666,
+      "end": 10.966666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$100",
+          "start": 9.455566666666666,
+          "end": 9.898466666666666,
+          "emphasis": "gold"
+        },
+        {
+          "text": "million.",
+          "start": 9.979066666666666,
+          "end": 10.703866666666666,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "fake-hedges",
+      "start": 11.26,
+      "end": 12.566199999999998,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 11.26,
+          "end": 11.3203,
+          "emphasis": null
+        },
+        {
+          "text": "hid",
+          "start": 11.3806,
+          "end": 11.501199999999999,
+          "emphasis": null
+        },
+        {
+          "text": "far",
+          "start": 11.6016,
+          "end": 11.8026,
+          "emphasis": null
+        },
+        {
+          "text": "bigger",
+          "start": 11.903099999999998,
+          "end": 12.1442,
+          "emphasis": null
+        },
+        {
+          "text": "bets",
+          "start": 12.2045,
+          "end": 12.4658,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "fake-hedges",
+      "start": 12.566199999999998,
+      "end": 13.932699999999999,
+      "position": "lower",
+      "words": [
+        {
+          "text": "behind",
+          "start": 12.566199999999998,
+          "end": 12.8476,
+          "emphasis": null
+        },
+        {
+          "text": "fictitious",
+          "start": 12.9481,
+          "end": 13.4705,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "trades",
+          "start": 13.571,
+          "end": 13.8926,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "fake-hedges",
+      "start": 13.932699999999999,
+      "end": 15.333333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "that",
+          "start": 13.932699999999999,
+          "end": 14.0533,
+          "emphasis": null
+        },
+        {
+          "text": "looked",
+          "start": 14.093499999999999,
+          "end": 14.2744,
+          "emphasis": null
+        },
+        {
+          "text": "like",
+          "start": 14.3347,
+          "end": 14.4954,
+          "emphasis": null
+        },
+        {
+          "text": "hedges.",
+          "start": 14.5758,
+          "end": 15.0581,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "revenue",
+      "start": 15.626666666666667,
+      "end": 16.773666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Desk",
+          "start": 15.626666666666667,
+          "end": 15.827966666666667,
+          "emphasis": null
+        },
+        {
+          "text": "revenue:",
+          "start": 15.948666666666666,
+          "end": 16.351066666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "revenue",
+      "start": 16.773666666666667,
+      "end": 19.045966666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$9",
+          "start": 16.773666666666667,
+          "end": 16.995066666666666,
+          "emphasis": "gold"
+        },
+        {
+          "text": "million",
+          "start": 17.055366666666668,
+          "end": 17.719466666666666,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 17.799966666666666,
+          "end": 17.840166666666665,
+          "emphasis": null
+        },
+        {
+          "text": "2010.",
+          "start": 17.940766666666665,
+          "end": 18.624966666666666,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "revenue",
+      "start": 19.045966666666665,
+      "end": 20.797866666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 19.045966666666665,
+          "end": 19.14666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "$52",
+          "start": 19.287666666666667,
+          "end": 19.730666666666664,
+          "emphasis": "gold"
+        },
+        {
+          "text": "million",
+          "start": 19.831266666666664,
+          "end": 20.475666666666665,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "revenue",
+      "start": 20.797866666666668,
+      "end": 21.933333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "in",
+          "start": 20.797866666666668,
+          "end": 20.838066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 20.898466666666668,
+          "end": 20.918666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "single",
+          "start": 20.979066666666668,
+          "end": 21.240866666666665,
+          "emphasis": null
+        },
+        {
+          "text": "quarter.",
+          "start": 21.301266666666667,
+          "end": 21.663666666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-email",
+      "start": 22.226666666666667,
+      "end": 24.25756666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "On",
+          "start": 22.226666666666667,
+          "end": 22.286966666666668,
+          "emphasis": null
+        },
+        {
+          "text": "14",
+          "start": 22.327266666666667,
+          "end": 22.89026666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "September",
+          "start": 22.970666666666666,
+          "end": 23.41306666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "2011,",
+          "start": 23.493466666666666,
+          "end": 24.03646666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-email",
+      "start": 24.25756666666667,
+      "end": 25.8,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 24.25756666666667,
+          "end": 24.317966666666667,
+          "emphasis": null
+        },
+        {
+          "text": "revealed",
+          "start": 24.398366666666668,
+          "end": 24.78046666666667,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 24.840766666666667,
+          "end": 24.88096666666667,
+          "emphasis": null
+        },
+        {
+          "text": "by",
+          "start": 24.961366666666667,
+          "end": 25.08206666666667,
+          "emphasis": null
+        },
+        {
+          "text": "email.",
+          "start": 25.242866666666668,
+          "end": 25.52446666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-loss",
+      "start": 26.06,
+      "end": 27.2074,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 26.06,
+          "end": 26.1405,
+          "emphasis": null
+        },
+        {
+          "text": "final",
+          "start": 26.2211,
+          "end": 26.523,
+          "emphasis": null
+        },
+        {
+          "text": "loss:",
+          "start": 26.5834,
+          "end": 26.8652,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-loss",
+      "start": 27.2074,
+      "end": 29.1,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$2.3",
+          "start": 27.2074,
+          "end": 27.9522,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 28.0528,
+          "end": 28.8177,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "ceo-quits",
+      "start": 29.39333333333333,
+      "end": 30.13703333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Ten",
+          "start": 29.39333333333333,
+          "end": 29.534033333333333,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 29.61443333333333,
+          "end": 29.81543333333333,
+          "emphasis": null
+        },
+        {
+          "text": "after",
+          "start": 29.93603333333333,
+          "end": 30.096833333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "ceo-quits",
+      "start": 30.13703333333333,
+      "end": 30.90073333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 30.13703333333333,
+          "end": 30.217433333333332,
+          "emphasis": null
+        },
+        {
+          "text": "email,",
+          "start": 30.297833333333333,
+          "end": 30.59923333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "ceo-quits",
+      "start": 30.90073333333333,
+      "end": 32.06643333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "chief",
+          "start": 30.90073333333333,
+          "end": 31.081633333333333,
+          "emphasis": null
+        },
+        {
+          "text": "executive",
+          "start": 31.182133333333333,
+          "end": 31.624333333333333,
+          "emphasis": null
+        },
+        {
+          "text": "Oswald",
+          "start": 31.724733333333333,
+          "end": 32.00613333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "ceo-quits",
+      "start": 32.06643333333333,
+      "end": 33.4,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Grübel",
+          "start": 32.06643333333333,
+          "end": 32.36793333333333,
+          "emphasis": null
+        },
+        {
+          "text": "resigned.",
+          "start": 32.568933333333334,
+          "end": 33.13163333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "verdict",
+      "start": 33.693333333333335,
+      "end": 34.98693333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "In",
+          "start": 33.693333333333335,
+          "end": 33.733533333333334,
+          "emphasis": null
+        },
+        {
+          "text": "2012,",
+          "start": 33.813833333333335,
+          "end": 34.53693333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "verdict",
+      "start": 35.01903333333333,
+      "end": 36.14383333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "a",
+          "start": 35.01903333333333,
+          "end": 35.03913333333333,
+          "emphasis": null
+        },
+        {
+          "text": "jury",
+          "start": 35.099333333333334,
+          "end": 35.36043333333333,
+          "emphasis": null
+        },
+        {
+          "text": "convicted",
+          "start": 35.44083333333333,
+          "end": 35.882733333333334,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 35.942933333333336,
+          "end": 36.04343333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "verdict",
+      "start": 36.14383333333333,
+      "end": 37.44943333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 36.14383333333333,
+          "end": 36.18403333333333,
+          "emphasis": null
+        },
+        {
+          "text": "fraud",
+          "start": 36.30453333333333,
+          "end": 36.66603333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "by",
+          "start": 36.846833333333336,
+          "end": 36.967333333333336,
+          "emphasis": "gold"
+        },
+        {
+          "text": "abuse",
+          "start": 37.06773333333334,
+          "end": 37.369033333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "verdict",
+      "start": 37.44943333333333,
+      "end": 38.52203333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 37.44943333333333,
+          "end": 37.489533333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "position.",
+          "start": 37.56993333333333,
+          "end": 38.07203333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "verdict",
+      "start": 38.53203333333333,
+      "end": 39.299033333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "It",
+          "start": 38.53203333333333,
+          "end": 38.572433333333336,
+          "emphasis": null
+        },
+        {
+          "text": "acquitted",
+          "start": 38.63303333333333,
+          "end": 38.99633333333333,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 39.036633333333334,
+          "end": 39.13753333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "verdict",
+      "start": 39.299033333333334,
+      "end": 40.56666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 39.299033333333334,
+          "end": 39.359633333333335,
+          "emphasis": null
+        },
+        {
+          "text": "false",
+          "start": 39.46053333333333,
+          "end": 39.72293333333333,
+          "emphasis": null
+        },
+        {
+          "text": "accounting.",
+          "start": 39.80363333333333,
+          "end": 40.28803333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-judge",
+      "start": 40.86,
+      "end": 41.705,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 40.86,
+          "end": 40.9405,
+          "emphasis": null
+        },
+        {
+          "text": "judge",
+          "start": 40.9807,
+          "end": 41.1819,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 41.2423,
+          "end": 41.4434,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 41.4636,
+          "end": 41.5038,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 41.5642,
+          "end": 41.6446,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-judge",
+      "start": 41.705,
+      "end": 43.012699999999995,
+      "position": "lower",
+      "words": [
+        {
+          "text": "largest",
+          "start": 41.705,
+          "end": 42.047,
+          "emphasis": null
+        },
+        {
+          "text": "trading",
+          "start": 42.1275,
+          "end": 42.4494,
+          "emphasis": null
+        },
+        {
+          "text": "loss",
+          "start": 42.509699999999995,
+          "end": 42.730999999999995,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 42.891999999999996,
+          "end": 42.932199999999995,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-judge",
+      "start": 43.012699999999995,
+      "end": 44.439499999999995,
+      "position": "lower",
+      "words": [
+        {
+          "text": "British",
+          "start": 43.012699999999995,
+          "end": 43.254099999999994,
+          "emphasis": null
+        },
+        {
+          "text": "banking",
+          "start": 43.314499999999995,
+          "end": 43.5961,
+          "emphasis": null
+        },
+        {
+          "text": "history.",
+          "start": 43.656499999999994,
+          "end": 43.9985,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-judge",
+      "start": 44.439499999999995,
+      "end": 45.43333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Seven",
+          "start": 44.439499999999995,
+          "end": 44.7046,
+          "emphasis": null
+        },
+        {
+          "text": "years.",
+          "start": 44.786199999999994,
+          "end": 45.153299999999994,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "regulators",
+      "start": 45.72666666666667,
+      "end": 46.791266666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Britain's",
+          "start": 45.72666666666667,
+          "end": 46.06816666666666,
+          "emphasis": null
+        },
+        {
+          "text": "regulator",
+          "start": 46.12846666666666,
+          "end": 46.670766666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "regulators",
+      "start": 46.791266666666665,
+      "end": 50.1,
+      "position": "lower",
+      "words": [
+        {
+          "text": "fined",
+          "start": 46.791266666666665,
+          "end": 47.052366666666664,
+          "emphasis": null
+        },
+        {
+          "text": "UBS",
+          "start": 47.25326666666666,
+          "end": 47.675066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "£29.7",
+          "start": 47.795566666666666,
+          "end": 49.000766666666664,
+          "emphasis": "gold"
+        },
+        {
+          "text": "million.",
+          "start": 49.08116666666666,
+          "end": 49.84446666666666,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "deported",
+      "start": 50.39333333333334,
+      "end": 51.75643333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 50.39333333333334,
+          "end": 50.47453333333333,
+          "emphasis": null
+        },
+        {
+          "text": "served",
+          "start": 50.53543333333334,
+          "end": 50.839733333333335,
+          "emphasis": null
+        },
+        {
+          "text": "half.",
+          "start": 51.00203333333334,
+          "end": 51.30643333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "deported",
+      "start": 51.766333333333336,
+      "end": 52.89373333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "In",
+          "start": 51.766333333333336,
+          "end": 51.80663333333334,
+          "emphasis": null
+        },
+        {
+          "text": "2018,",
+          "start": 51.88713333333334,
+          "end": 52.65213333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "deported",
+      "start": 52.89373333333334,
+      "end": 53.719233333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Britain",
+          "start": 52.89373333333334,
+          "end": 53.17563333333334,
+          "emphasis": null
+        },
+        {
+          "text": "deported",
+          "start": 53.23603333333334,
+          "end": 53.658833333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "deported",
+      "start": 53.719233333333335,
+      "end": 54.63333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "him",
+          "start": 53.719233333333335,
+          "end": 53.819833333333335,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 53.92053333333334,
+          "end": 54.00103333333334,
+          "emphasis": null
+        },
+        {
+          "text": "Ghana.",
+          "start": 54.041333333333334,
+          "end": 54.36343333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "final-line",
+      "start": 54.92666666666667,
+      "end": 55.50986666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "That's",
+          "start": 54.92666666666667,
+          "end": 55.127766666666666,
+          "emphasis": null
+        },
+        {
+          "text": "how:",
+          "start": 55.18816666666667,
+          "end": 55.32886666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "final-line",
+      "start": 55.50986666666667,
+      "end": 56.25396666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "fake",
+          "start": 55.50986666666667,
+          "end": 55.73116666666667,
+          "emphasis": null
+        },
+        {
+          "text": "hedges,",
+          "start": 55.771366666666665,
+          "end": 56.093066666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "final-line",
+      "start": 56.25396666666667,
+      "end": 57.561166666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "and",
+          "start": 56.25396666666667,
+          "end": 56.334466666666664,
+          "emphasis": null
+        },
+        {
+          "text": "profits",
+          "start": 56.43496666666667,
+          "end": 56.81706666666667,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 56.87746666666667,
+          "end": 56.998066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "managers",
+          "start": 57.07856666666667,
+          "end": 57.48076666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "final-line",
+      "start": 57.561166666666665,
+      "end": 58.5,
+      "position": "lower",
+      "words": [
+        {
+          "text": "never",
+          "start": 57.561166666666665,
+          "end": 57.76226666666667,
+          "emphasis": null
+        },
+        {
+          "text": "questioned.",
+          "start": 57.82266666666667,
+          "end": 58.24496666666667,
+          "emphasis": null
+        }
+      ]
+    }
+  ]
+}

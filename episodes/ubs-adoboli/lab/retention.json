@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "episodeId": "ubs-adoboli",
+  "generatedAt": "2026-12-01T06:48:44.101Z",
+  "basis": "narration",
+  "profile": "investigative",
+  "duration": 60.7,
+  "words": 129,
+  "wps": 2.61,
+  "hook": {
+    "text": "How did one trader hide $11.8 billion of risk?",
+    "seconds": 3.86,
+    "firstVisual": "counter: Risk hidden · one trader",
+    "strategy": "question",
+    "score": 78
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 4.6333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-trader",
+        "role": "context",
+        "start": 4.1333,
+        "end": 8.3333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-limits",
+        "role": "escalation",
+        "start": 7.8333,
+        "end": 11.4667,
+        "inferred": false
+      },
+      {
+        "sceneId": "fake-hedges",
+        "role": "escalation",
+        "start": 10.9667,
+        "end": 15.9333,
+        "inferred": false
+      },
+      {
+        "sceneId": "revenue",
+        "role": "escalation",
+        "start": 15.3333,
+        "end": 22.5333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-email",
+        "role": "turn",
+        "start": 21.9333,
+        "end": 26.2,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-loss",
+        "role": "turn",
+        "start": 25.8,
+        "end": 29.6,
+        "inferred": false
+      },
+      {
+        "sceneId": "ceo-quits",
+        "role": "consequence",
+        "start": 29.1,
+        "end": 33.9,
+        "inferred": false
+      },
+      {
+        "sceneId": "verdict",
+        "role": "consequence",
+        "start": 33.4,
+        "end": 41.1667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-judge",
+        "role": "consequence",
+        "start": 40.5667,
+        "end": 45.9333,
+        "inferred": false
+      },
+      {
+        "sceneId": "regulators",
+        "role": "consequence",
+        "start": 45.4333,
+        "end": 50.6,
+        "inferred": false
+      },
+      {
+        "sceneId": "deported",
+        "role": "consequence",
+        "start": 50.1,
+        "end": 55.2333,
+        "inferred": false
+      },
+      {
+        "sceneId": "final-line",
+        "role": "payoff",
+        "start": 54.6333,
+        "end": 59.3,
+        "inferred": false
+      },
+      {
+        "sceneId": "end-card",
+        "role": "endcard",
+        "start": 58.5,
+        "end": 60.7,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 100% of transitions.",
+      "Also resembles mystery (opens on an unknown)."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "How did one trader hide $11.8 billion of risk?",
+      "start": 0.26,
+      "end": 3.858,
+      "words": 9,
+      "syllables": 17,
+      "wps": 2.5,
+      "numbers": [
+        "$11.8 billion"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-trader",
+      "index": 1,
+      "text": "Kweku Adoboli, a director at UBS in London.",
+      "start": 4.427,
+      "end": 7.565,
+      "words": 8,
+      "syllables": 17,
+      "wps": 2.55,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Kweku Adoboli",
+        "London"
+      ],
+      "orgs": [
+        "UBS"
+      ],
+      "passive": false,
+      "newInfo": 4,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-limits",
+      "index": 2,
+      "text": "His intraday limit: $100 million.",
+      "start": 8.127,
+      "end": 10.704,
+      "words": 5,
+      "syllables": 12,
+      "wps": 1.94,
+      "numbers": [
+        "$100 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "fake-hedges",
+      "index": 3,
+      "text": "He hid far bigger bets behind fictitious trades that looked like hedges.",
+      "start": 11.26,
+      "end": 15.058,
+      "words": 12,
+      "syllables": 17,
+      "wps": 3.16,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "revenue",
+      "index": 4,
+      "text": "Desk revenue: $9 million in 2010.",
+      "start": 15.627,
+      "end": 18.625,
+      "words": 6,
+      "syllables": 13,
+      "wps": 2,
+      "numbers": [
+        "$9 million"
+      ],
+      "dates": [
+        "2010"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.2
+    },
+    {
+      "sceneId": "revenue",
+      "index": 5,
+      "text": "Then $52 million in a single quarter.",
+      "start": 19.046,
+      "end": 21.664,
+      "words": 7,
+      "syllables": 15,
+      "wps": 2.67,
+      "numbers": [
+        "$52 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "the-email",
+      "index": 6,
+      "text": "On 14 September 2011, he revealed it by email.",
+      "start": 22.227,
+      "end": 25.525,
+      "words": 9,
+      "syllables": 19,
+      "wps": 2.73,
+      "numbers": [],
+      "dates": [
+        "14 September 2011"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-loss",
+      "index": 7,
+      "text": "The final loss: $2.3 billion.",
+      "start": 26.06,
+      "end": 28.818,
+      "words": 5,
+      "syllables": 11,
+      "wps": 1.81,
+      "numbers": [
+        "$2.3 billion"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "ceo-quits",
+      "index": 8,
+      "text": "Ten days after the email, chief executive Oswald Grübel resigned.",
+      "start": 29.393,
+      "end": 33.132,
+      "words": 10,
+      "syllables": 17,
+      "wps": 2.67,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Oswald Grübel"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.13
+    },
+    {
+      "sceneId": "verdict",
+      "index": 9,
+      "text": "In 2012, a jury convicted him of fraud by abuse of position.",
+      "start": 33.693,
+      "end": 38.072,
+      "words": 12,
+      "syllables": 19,
+      "wps": 2.74,
+      "numbers": [],
+      "dates": [
+        "2012"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "verdict",
+      "index": 10,
+      "text": "It acquitted him of false accounting.",
+      "start": 38.532,
+      "end": 40.288,
+      "words": 6,
+      "syllables": 9,
+      "wps": 3.42,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-judge",
+      "index": 11,
+      "text": "The judge called it the largest trading loss in British banking history.",
+      "start": 40.86,
+      "end": 43.999,
+      "words": 12,
+      "syllables": 19,
+      "wps": 3.82,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "British"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.13
+    },
+    {
+      "sceneId": "the-judge",
+      "index": 12,
+      "text": "Seven years.",
+      "start": 44.44,
+      "end": 45.153,
+      "words": 2,
+      "syllables": 3,
+      "wps": 2.81,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "regulators",
+      "index": 13,
+      "text": "Britain's regulator fined UBS £29.7 million.",
+      "start": 45.727,
+      "end": 49.845,
+      "words": 6,
+      "syllables": 19,
+      "wps": 1.46,
+      "numbers": [
+        "£29.7 million"
+      ],
+      "dates": [],
+      "names": [
+        "Britain"
+      ],
+      "orgs": [
+        "UBS"
+      ],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "deported",
+      "index": 14,
+      "text": "He served half.",
+      "start": 50.393,
+      "end": 51.306,
+      "words": 3,
+      "syllables": 3,
+      "wps": 3.29,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "deported",
+      "index": 15,
+      "text": "In 2018, Britain deported him to Ghana.",
+      "start": 51.766,
+      "end": 54.363,
+      "words": 7,
+      "syllables": 13,
+      "wps": 2.7,
+      "numbers": [],
+      "dates": [
+        "2018"
+      ],
+      "names": [
+        "Britain",
+        "Ghana"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "final-line",
+      "index": 16,
+      "text": "That's how: fake hedges, and profits his managers never questioned.",
+      "start": 54.927,
+      "end": 58.245,
+      "words": 10,
+      "syllables": 15,
+      "wps": 3.01,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.17
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did one trader hide $11.8 billion of risk?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.26,
+          "text": "How did one trader hide $11.8 billion of risk?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L2",
+        "question": "What lies behind \"He hid far bigger bets behind fictitious trades that looked…\"?",
+        "kind": "mystery",
+        "opened": {
+          "sceneId": "fake-hedges",
+          "t": 11.26,
+          "text": "He hid far bigger bets behind fictitious trades that looked like hedges."
+        },
+        "resolved": {
+          "sceneId": "ceo-quits",
+          "t": 29.393,
+          "text": "Ten days after the email, chief executive Oswald Grübel resigned."
+        },
+        "evidence": [
+          "mystery marker: hid, fictitious",
+          "resolved by the outcome that follows + cue \"resigned\""
+        ]
+      }
+    ],
+    "openAtEnd": 1
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 6,
+      "numbers": 1,
+      "names": 3
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 2,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 5,
+      "numbers": 2,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 40,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 40,
+      "t1": 45,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 45,
+      "t1": 50,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 50,
+      "t1": 55,
+      "newInfo": 4,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 55,
+      "t1": 60,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 60,
+      "t1": 60.7,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 60.7,
+    "estimatedSeconds": 61.9,
+    "essentialBeats": 9,
+    "rationale": [
+      "11 narrated scene(s) introduce new verified claims → 8.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "7 distinct names exceed the comfortable 5 → +1 beat(s) of orientation.",
+      "9 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+      "Actual length 60.7 s is 0.7 s over 55–60 s — trim to the essentials.",
+      "Word-rate estimate 61.9 s vs narration 60.7 s (-1.2 s)."
+    ]
+  },
+  "scores": {
+    "overall": 90,
+    "opening": 85,
+    "momentum": 100,
+    "clarity": 90,
+    "curiosity": 76,
+    "payoff": 100,
+    "pacing": 90
+  },
+  "findings": [
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 3.9 s — after the Investigative hook window of 3 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        3.858
+      ],
+      "evidence": [
+        "How did one trader hide $11.8 billion of risk?"
+      ],
+      "suggestion": "Cut the hook to land its key fact within 3 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How did one trader hide $11.8 billion of risk?",
+      "sceneId": "cold-open",
+      "at": [
+        0.26,
+        0.26
+      ],
+      "evidence": [
+        "How did one trader hide $11.8 billion of risk?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    }
+  ]
+}

@@ -10,8 +10,22 @@ npm run doctor                   # environment check
 ```
 Needs Node 20+, Python 3.10–3.13 (3.11 best), FFmpeg. Setup is slow; skip it unless the task needs narration or rendering.
 
+## "Make a new video" — the playbook (the owner is not technical; explain in plain English)
+When asked to make a new video/Short, do this without asking for permission at each step:
+1. **Pick the story.** `npm run it -- story list --sort score` (Story Radar, `workspace/stories/`). Skip stories that already have an episode (`npm run it -- list`). Prefer high score, a twist, clean official sources. Say which and why in one line.
+2. **Create the episode.** `npm run it -- story produce <storyId> --episode <episode-id>`; next case number = highest existing `caseNumber` + 1.
+3. **Research** `research.json` per docs/RESEARCH_STANDARDS.md: primary/official sources first (regulators, courts, Hansard, company filings, wire services), verbatim evidence quotes, exact `legalStage`, discrepancies recorded, unverifiable details in `excluded`; `preparedBy` says it needs human review. Leave every `review.status` pending.
+4. **Independent fact-check** by a separate subagent (fresh eyes): reopen every source, confirm each quote and number, fix or downgrade. Never skip this step.
+5. **Script** `episode.json` per docs/AI_AUTHORING_GUIDE.md, using only verified/interpretation claims, modelled on `episodes/ubs-adoboli` and `episodes/barings-leeson-v2`. Use `npm run it -- hooks <id> generate` / `select <hookId> --reason …` (prefer a hook spoken in ≤ 3 s whose question the final line answers), then iterate `npm run it -- validate <id>` (must pass) and `npm run it -- analyze <id> --estimate` (no critical/major except possibly hook.slow; overall ≥ 80). Aim for 30–45 s unless the story needs more. No photos of real people (silhouettes labelled), reconstructions labelled.
+6. **Produce:** `npm run produce -- <id>` (GPU voice + render + packaging + QC, ~6 min; run in the background). QC must pass; look at a few frames (`ffmpeg -ss <t> … -frames:v 1`) before handing over.
+7. **Hand over:** tell the owner to approve the facts in the dashboard (episode → **Sources** → approve). Never approve claims yourself.
+8. **Upload** only after the owner approves: `npm run it -- youtube upload <id> --dry-run --use-recommended-title`, then without `--dry-run` as **private**. The owner makes it public in YouTube Studio.
+9. Report time taken and roughly how much work it took; suggest committing (`git` branch `retention-engine`).
+Routine videos don't need multi-agent workflows beyond the step-4 fact-check subagent (keeps usage down).
+
 ## Everyday commands
-- `npm run produce -- <id>` — validate → docs → narrate → subtitles → render → thumbnails → QC
+- `npm run produce -- <id>` — validate → documents → story → narrate → subtitles → retention → render → thumbnail → package → QC
+- Story intelligence: `it hooks|analyze|structure|script|shots|pacing|package|loop|publish <id>`, `it story …`, `it analytics …`, `it insights`, `it youtube status|connect|upload|sync`
 - `npm run it -- new <id> --title "…"` · `validate <id>` · `narrate <id>` · `render <id> [--preview]` · `qc <id>` · `frame <id> --seconds 12`
 - `npm run dashboard` → http://localhost:4400
 
@@ -31,4 +45,8 @@ Needs Node 20+, Python 3.10–3.13 (3.11 best), FFmpeg. Setup is slow; skip it u
 - Inspect rendered frames (render/contact-sheet.jpg) after visual changes; QC must pass before delivery.
 
 ## Status (Dec 2026)
-Sample episode `barings-leeson` (Case 001, 59.9 s, studio voice) is complete and QC-passed; its sources await human approval. Possible next steps: a retention-focused "v2" (2-second hook, faster cuts, loop ending, hook variants), more episodes.
+- Retention engine built (see docs/TRANSFORMATION_PROGRESS.md): Story Lab, Shots, Packaging, six-category QC, Story Radar, analytics/insights, YouTube connection. Code on branch `retention-engine`.
+- RTX 5080 setup: torch 2.7.1 cu128; chatterbox-tts installed with `--no-deps` (it pins torch 2.6) — don't "fix" that.
+- YouTube channel connected (INTrades, @interesting.trades); OAuth client + token in `workspace/config/` (git-ignored, never print or commit). Google app in Testing mode expires the connection weekly until published.
+- Uploaded as private: Case 001 `barings-leeson-v2`, Case 002 `ubs-adoboli`. `barings-leeson` (v1) is the original render — leave it untouched.
+- Known open item: hooks often end at ~4.6–5 s (target 3 s) — prefer shorter hooks.

@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "episodeId": "ubs-adoboli",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1,
+  "generatedAt": "2026-12-01T06:48:44.048Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 3.858,
+      "hash": "41708e7391c5a710",
+      "source": "chatterbox",
+      "text": "How did one trader hide $11.8 billion of risk?",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "How",
+          "start": 0.06,
+          "end": 0.1605,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "did",
+          "start": 0.2208,
+          "end": 0.3414,
+          "charStart": 4,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 0.4821,
+          "end": 0.5826,
+          "charStart": 8,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "trader",
+          "start": 0.7032,
+          "end": 1.0449,
+          "charStart": 12,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "hide",
+          "start": 1.1253,
+          "end": 1.3666,
+          "charStart": 19,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "$11.8",
+          "start": 1.5274,
+          "end": 2.4922,
+          "charStart": 24,
+          "charEnd": 29,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 2.5525,
+          "end": 3.1957,
+          "charStart": 30,
+          "charEnd": 37,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "of",
+          "start": 3.256,
+          "end": 3.2962,
+          "charStart": 38,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "risk?",
+          "start": 3.3967,
+          "end": 3.658,
+          "charStart": 41,
+          "charEnd": 46,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "How did one trader hide eleven point eight billion dollars of risk?",
+          "cer": 0.018,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-trader",
+      "file": "audio/narration/the-trader.wav",
+      "duration": 3.3978,
+      "hash": "cac42369ca419019",
+      "source": "chatterbox",
+      "text": "Kweku Adoboli, a director at UBS in London.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Kweku",
+          "start": 0.06,
+          "end": 0.402,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Adoboli,",
+          "start": 0.4824,
+          "end": 0.9853,
+          "charStart": 6,
+          "charEnd": 14,
+          "emphasis": "gold"
+        },
+        {
+          "text": "a",
+          "start": 1.4882,
+          "end": 1.5083,
+          "charStart": 15,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "director",
+          "start": 1.5686,
+          "end": 1.9307,
+          "charStart": 17,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "at",
+          "start": 1.991,
+          "end": 2.0312,
+          "charStart": 26,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "UBS",
+          "start": 2.1922,
+          "end": 2.6749,
+          "charStart": 29,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 2.7755,
+          "end": 2.8157,
+          "charStart": 33,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "London.",
+          "start": 2.8962,
+          "end": 3.1979,
+          "charStart": 36,
+          "charEnd": 43,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Kweku Adoboli, a director at U B S in London.",
+          "cer": 0.176,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-limits",
+      "file": "audio/narration/the-limits.wav",
+      "duration": 2.8372,
+      "hash": "9aaaccb014b7c1f1",
+      "source": "chatterbox",
+      "text": "His intraday limit: $100 million.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "His",
+          "start": 0.06,
+          "end": 0.1406,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "intraday",
+          "start": 0.2211,
+          "end": 0.5432,
+          "charStart": 4,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "limit:",
+          "start": 0.6238,
+          "end": 0.8251,
+          "charStart": 13,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "$100",
+          "start": 1.3889,
+          "end": 1.8318,
+          "charStart": 20,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "million.",
+          "start": 1.9124,
+          "end": 2.6372,
+          "charStart": 25,
+          "charEnd": 33,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "His intraday limit, one hundred million dollars.",
+          "cer": 0.1,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "fake-hedges",
+      "file": "audio/narration/fake-hedges.wav",
+      "duration": 4.0581,
+      "hash": "89461fb1f61fce6d",
+      "source": "chatterbox",
+      "text": "He hid far bigger bets behind fictitious trades that looked like hedges.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.06,
+          "end": 0.1203,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "hid",
+          "start": 0.1806,
+          "end": 0.3012,
+          "charStart": 3,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "far",
+          "start": 0.4016,
+          "end": 0.6026,
+          "charStart": 7,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "bigger",
+          "start": 0.7031,
+          "end": 0.9442,
+          "charStart": 11,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "bets",
+          "start": 1.0045,
+          "end": 1.2658,
+          "charStart": 18,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "behind",
+          "start": 1.3662,
+          "end": 1.6476,
+          "charStart": 23,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "fictitious",
+          "start": 1.7481,
+          "end": 2.2705,
+          "charStart": 30,
+          "charEnd": 40,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "trades",
+          "start": 2.371,
+          "end": 2.6926,
+          "charStart": 41,
+          "charEnd": 47,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "that",
+          "start": 2.7327,
+          "end": 2.8533,
+          "charStart": 48,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "looked",
+          "start": 2.8935,
+          "end": 3.0744,
+          "charStart": 53,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "like",
+          "start": 3.1347,
+          "end": 3.2954,
+          "charStart": 60,
+          "charEnd": 64,
+          "emphasis": null
+        },
+        {
+          "text": "hedges.",
+          "start": 3.3758,
+          "end": 3.8581,
+          "charStart": 65,
+          "charEnd": 72,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "He hid far bigger bets behind fictitious trades that looked like hedges.",
+          "cer": 0.017,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "revenue",
+      "file": "audio/narration/revenue.wav",
+      "duration": 6.297,
+      "hash": "b1a98e8fce7a968b",
+      "source": "chatterbox",
+      "text": "Desk revenue: $9 million in 2010. Then $52 million in a single quarter.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Desk",
+          "start": 0.06,
+          "end": 0.2613,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "revenue:",
+          "start": 0.382,
+          "end": 0.7844,
+          "charStart": 5,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "$9",
+          "start": 1.207,
+          "end": 1.4284,
+          "charStart": 14,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "million",
+          "start": 1.4887,
+          "end": 2.1528,
+          "charStart": 17,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 2.2333,
+          "end": 2.2735,
+          "charStart": 25,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "2010.",
+          "start": 2.3741,
+          "end": 3.0583,
+          "charStart": 28,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "Then",
+          "start": 3.4793,
+          "end": 3.58,
+          "charStart": 34,
+          "charEnd": 38,
+          "emphasis": null
+        },
+        {
+          "text": "$52",
+          "start": 3.721,
+          "end": 4.164,
+          "charStart": 39,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "million",
+          "start": 4.2646,
+          "end": 4.909,
+          "charStart": 43,
+          "charEnd": 50,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 5.2312,
+          "end": 5.2714,
+          "charStart": 51,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 5.3318,
+          "end": 5.352,
+          "charStart": 54,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "single",
+          "start": 5.4124,
+          "end": 5.6742,
+          "charStart": 56,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "quarter.",
+          "start": 5.7346,
+          "end": 6.097,
+          "charStart": 63,
+          "charEnd": 71,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Desk revenue, nine million dollars in twenty ten.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Then fifty-two million dollars in a single quarter.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-email",
+      "file": "audio/narration/the-email.wav",
+      "duration": 3.5577,
+      "hash": "b74b84793dfbb583",
+      "source": "chatterbox",
+      "text": "On 14 September 2011, he revealed it by email.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.06,
+          "end": 0.1203,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "14",
+          "start": 0.1606,
+          "end": 0.7236,
+          "charStart": 3,
+          "charEnd": 5,
+          "emphasis": "gold"
+        },
+        {
+          "text": "September",
+          "start": 0.804,
+          "end": 1.2464,
+          "charStart": 6,
+          "charEnd": 15,
+          "emphasis": "gold"
+        },
+        {
+          "text": "2011,",
+          "start": 1.3268,
+          "end": 1.8698,
+          "charStart": 16,
+          "charEnd": 21,
+          "emphasis": "gold"
+        },
+        {
+          "text": "he",
+          "start": 2.0909,
+          "end": 2.1513,
+          "charStart": 22,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "revealed",
+          "start": 2.2317,
+          "end": 2.6138,
+          "charStart": 25,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 2.6741,
+          "end": 2.7143,
+          "charStart": 34,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "by",
+          "start": 2.7947,
+          "end": 2.9154,
+          "charStart": 37,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "email.",
+          "start": 3.0762,
+          "end": 3.3578,
+          "charStart": 40,
+          "charEnd": 46,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "On the fourteenth of September twenty eleven, he revealed it by email.",
+          "cer": 0.035,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-loss",
+      "file": "audio/narration/the-loss.wav",
+      "duration": 3.0177,
+      "hash": "12b6e29a4294165b",
+      "source": "chatterbox",
+      "text": "The final loss: $2.3 billion.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.06,
+          "end": 0.1405,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "final",
+          "start": 0.2211,
+          "end": 0.523,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "loss:",
+          "start": 0.5834,
+          "end": 0.8652,
+          "charStart": 10,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "$2.3",
+          "start": 1.2074,
+          "end": 1.9522,
+          "charStart": 16,
+          "charEnd": 20,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 2.0528,
+          "end": 2.8177,
+          "charStart": 21,
+          "charEnd": 29,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "The final loss, two point three billion dollars.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "ceo-quits",
+      "file": "audio/narration/ceo-quits.wav",
+      "duration": 3.9983,
+      "hash": "5942bca41923ae37",
+      "source": "chatterbox",
+      "text": "Ten days after the email, chief executive Oswald Grübel resigned.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Ten",
+          "start": 0.06,
+          "end": 0.2007,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 0.2811,
+          "end": 0.4821,
+          "charStart": 4,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "after",
+          "start": 0.6027,
+          "end": 0.7635,
+          "charStart": 9,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.8037,
+          "end": 0.8841,
+          "charStart": 15,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "email,",
+          "start": 0.9645,
+          "end": 1.2659,
+          "charStart": 19,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "chief",
+          "start": 1.5674,
+          "end": 1.7483,
+          "charStart": 26,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "executive",
+          "start": 1.8488,
+          "end": 2.291,
+          "charStart": 32,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "Oswald",
+          "start": 2.3914,
+          "end": 2.6728,
+          "charStart": 42,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "Grübel",
+          "start": 2.7331,
+          "end": 3.0346,
+          "charStart": 49,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "resigned.",
+          "start": 3.2356,
+          "end": 3.7983,
+          "charStart": 56,
+          "charEnd": 65,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Ten days after the email, chief executive Oswald Grübel resigned.",
+          "cer": 0.094,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "verdict",
+      "file": "audio/narration/verdict.wav",
+      "duration": 6.8547,
+      "hash": "3ded021a3aced837",
+      "source": "chatterbox",
+      "text": "In 2012, a jury convicted him of fraud by abuse of position. It acquitted him of false accounting.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.06,
+          "end": 0.1002,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "2012,",
+          "start": 0.1805,
+          "end": 0.9036,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.3857,
+          "end": 1.4058,
+          "charStart": 9,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "jury",
+          "start": 1.466,
+          "end": 1.7271,
+          "charStart": 11,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "convicted",
+          "start": 1.8075,
+          "end": 2.2494,
+          "charStart": 16,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 2.3096,
+          "end": 2.4101,
+          "charStart": 26,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 2.5105,
+          "end": 2.5507,
+          "charStart": 30,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "fraud",
+          "start": 2.6712,
+          "end": 3.0327,
+          "charStart": 33,
+          "charEnd": 38,
+          "emphasis": "gold"
+        },
+        {
+          "text": "by",
+          "start": 3.2135,
+          "end": 3.334,
+          "charStart": 39,
+          "charEnd": 41,
+          "emphasis": "gold"
+        },
+        {
+          "text": "abuse",
+          "start": 3.4344,
+          "end": 3.7357,
+          "charStart": 42,
+          "charEnd": 47,
+          "emphasis": "gold"
+        },
+        {
+          "text": "of",
+          "start": 3.8161,
+          "end": 3.8562,
+          "charStart": 48,
+          "charEnd": 50,
+          "emphasis": "gold"
+        },
+        {
+          "text": "position.",
+          "start": 3.9366,
+          "end": 4.4387,
+          "charStart": 51,
+          "charEnd": 60,
+          "emphasis": "gold"
+        },
+        {
+          "text": "It",
+          "start": 4.8987,
+          "end": 4.9391,
+          "charStart": 61,
+          "charEnd": 63,
+          "emphasis": null
+        },
+        {
+          "text": "acquitted",
+          "start": 4.9997,
+          "end": 5.363,
+          "charStart": 64,
+          "charEnd": 73,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 5.4033,
+          "end": 5.5042,
+          "charStart": 74,
+          "charEnd": 77,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 5.6657,
+          "end": 5.7263,
+          "charStart": 78,
+          "charEnd": 80,
+          "emphasis": null
+        },
+        {
+          "text": "false",
+          "start": 5.8272,
+          "end": 6.0896,
+          "charStart": 81,
+          "charEnd": 86,
+          "emphasis": null
+        },
+        {
+          "text": "accounting.",
+          "start": 6.1703,
+          "end": 6.6547,
+          "charStart": 87,
+          "charEnd": 98,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "In twenty twelve, a jury convicted him of fraud by abuse of position.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "It acquitted him of false accounting.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-judge",
+      "file": "audio/narration/the-judge.wav",
+      "duration": 4.5533,
+      "hash": "f0f780c1ee723148",
+      "source": "chatterbox",
+      "text": "The judge called it the largest trading loss in British banking history. Seven years.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.06,
+          "end": 0.1405,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "judge",
+          "start": 0.1807,
+          "end": 0.3819,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 0.4423,
+          "end": 0.6434,
+          "charStart": 10,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 0.6636,
+          "end": 0.7038,
+          "charStart": 17,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.7642,
+          "end": 0.8446,
+          "charStart": 20,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "largest",
+          "start": 0.905,
+          "end": 1.247,
+          "charStart": 24,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "trading",
+          "start": 1.3275,
+          "end": 1.6494,
+          "charStart": 32,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "loss",
+          "start": 1.7097,
+          "end": 1.931,
+          "charStart": 40,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 2.092,
+          "end": 2.1322,
+          "charStart": 45,
+          "charEnd": 47,
+          "emphasis": null
+        },
+        {
+          "text": "British",
+          "start": 2.2127,
+          "end": 2.4541,
+          "charStart": 48,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "banking",
+          "start": 2.5145,
+          "end": 2.7961,
+          "charStart": 56,
+          "charEnd": 63,
+          "emphasis": null
+        },
+        {
+          "text": "history.",
+          "start": 2.8565,
+          "end": 3.1985,
+          "charStart": 64,
+          "charEnd": 72,
+          "emphasis": null
+        },
+        {
+          "text": "Seven",
+          "start": 3.6395,
+          "end": 3.9046,
+          "charStart": 73,
+          "charEnd": 78,
+          "emphasis": null
+        },
+        {
+          "text": "years.",
+          "start": 3.9862,
+          "end": 4.3533,
+          "charStart": 79,
+          "charEnd": 85,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "The judge called it the largest trading loss in British banking history.",
+          "cer": 0.033,
+          "attempts": 1
+        },
+        {
+          "text": "Seven years.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "regulators",
+      "file": "audio/narration/regulators.wav",
+      "duration": 4.3777,
+      "hash": "27b8fde677fc637b",
+      "source": "chatterbox",
+      "text": "Britain's regulator fined UBS £29.7 million.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Britain's",
+          "start": 0.06,
+          "end": 0.4015,
+          "charStart": 0,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "regulator",
+          "start": 0.4618,
+          "end": 1.0041,
+          "charStart": 10,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "fined",
+          "start": 1.1246,
+          "end": 1.3857,
+          "charStart": 20,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "UBS",
+          "start": 1.5866,
+          "end": 2.0084,
+          "charStart": 26,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "£29.7",
+          "start": 2.1289,
+          "end": 3.3341,
+          "charStart": 30,
+          "charEnd": 35,
+          "emphasis": "gold"
+        },
+        {
+          "text": "million.",
+          "start": 3.4145,
+          "end": 4.1778,
+          "charStart": 36,
+          "charEnd": 44,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Britain's regulator fined U B S twenty-nine point seven million pounds.",
+          "cer": 0.052,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "deported",
+      "file": "audio/narration/deported.wav",
+      "duration": 4.2301,
+      "hash": "2ebe70ab7d174fdb",
+      "source": "chatterbox",
+      "text": "He served half. In 2018, Britain deported him to Ghana.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.06,
+          "end": 0.1412,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "served",
+          "start": 0.2021,
+          "end": 0.5064,
+          "charStart": 3,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "half.",
+          "start": 0.6687,
+          "end": 0.9731,
+          "charStart": 10,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "In",
+          "start": 1.433,
+          "end": 1.4733,
+          "charStart": 16,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "2018,",
+          "start": 1.5538,
+          "end": 2.3188,
+          "charStart": 19,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "Britain",
+          "start": 2.5604,
+          "end": 2.8423,
+          "charStart": 25,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "deported",
+          "start": 2.9027,
+          "end": 3.3255,
+          "charStart": 33,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 3.3859,
+          "end": 3.4865,
+          "charStart": 42,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 3.5872,
+          "end": 3.6677,
+          "charStart": 46,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "Ghana.",
+          "start": 3.708,
+          "end": 4.0301,
+          "charStart": 49,
+          "charEnd": 55,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "He served half.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "In twenty eighteen, Britain deported him to Ghana.",
+          "cer": 0.024,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "final-line",
+      "file": "audio/narration/final-line.wav",
+      "duration": 3.5783,
+      "hash": "145ad33a3b77c8d2",
+      "source": "chatterbox",
+      "text": "That's how: fake hedges, and profits his managers never questioned.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "That's",
+          "start": 0.06,
+          "end": 0.2611,
+          "charStart": 0,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "how:",
+          "start": 0.3215,
+          "end": 0.4622,
+          "charStart": 7,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "fake",
+          "start": 0.6432,
+          "end": 0.8645,
+          "charStart": 12,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "hedges,",
+          "start": 0.9047,
+          "end": 1.2264,
+          "charStart": 17,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "and",
+          "start": 1.3873,
+          "end": 1.4678,
+          "charStart": 25,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "profits",
+          "start": 1.5683,
+          "end": 1.9504,
+          "charStart": 29,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 2.0108,
+          "end": 2.1314,
+          "charStart": 37,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "managers",
+          "start": 2.2119,
+          "end": 2.6141,
+          "charStart": 41,
+          "charEnd": 49,
+          "emphasis": null
+        },
+        {
+          "text": "never",
+          "start": 2.6945,
+          "end": 2.8956,
+          "charStart": 50,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "questioned.",
+          "start": 2.956,
+          "end": 3.3783,
+          "charStart": 56,
+          "charEnd": 67,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "That's how, fake hedges, and profits his managers never questioned.",
+          "cer": 0.019,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "end-card",
+      "file": null,
+      "duration": 0,
+      "hash": "ace1fa2584c230c0",
+      "source": "silent",
+      "text": "",
+      "timing": "none",
+      "words": []
+    }
+  ]
+}

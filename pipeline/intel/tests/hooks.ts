@@ -156,4 +156,15 @@ export const run = async (check: Check): Promise<void> => {
 	} finally {
 		fs.rmSync(path.join(EPISODES, tmp), {recursive: true, force: true});
 	}
+
+	/* Regressions found on ubs-adoboli: exposure figures must never be called losses, and background
+	   claims the script does not cite must not be stitched into hooks about the protagonist. */
+	if (fs.existsSync(path.join(EPISODES, 'ubs-adoboli', 'episode.json'))) {
+		const uctx = loadStoryContext('ubs-adoboli');
+		const uf = buildFactSheet(uctx);
+		check('hooks: exposure figure ($11.8bn) is not treated as the loss', !uf.loss || !/11\.8/.test(uf.loss.raw), uf.loss?.raw ?? 'no loss');
+		const uh = generateHookCandidates(uctx);
+		check('hooks: no hook calls the $11.8bn exposure a loss', !uh.some((h) => /11\.8/.test(h.text) && /\blos(s|ses|t)\b/i.test(h.text)), uh.map((h) => h.text).join(' | '));
+		check('hooks: no hook pins UBS 2008 losses (>$50bn) or a collapse on the trader', !uh.some((h) => /\$?50 ?(bn|billion)|did not survive|collapsed/i.test(h.text)), uh.map((h) => h.text).join(' | '));
+	}
 };

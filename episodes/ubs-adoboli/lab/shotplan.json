@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "episodeId": "ubs-adoboli",
+  "generatedAt": "2026-12-01T06:48:01.622Z",
+  "profile": "investigative",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.2,
+      "duration": 4.73,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "cut",
+      "description": "Open on the counter visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C08",
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-trader-1",
+      "sceneId": "the-trader",
+      "start": -0.233,
+      "duration": 2.85,
+      "technique": "symbol",
+      "visualType": "person",
+      "change": "transition",
+      "description": "Open on the person visual (ledger).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-trader-2",
+      "sceneId": "the-trader",
+      "start": 2.614,
+      "duration": 0.42,
+      "technique": "highlight",
+      "visualType": "person",
+      "change": "highlight",
+      "description": "Highlight \"London\" in the person as it is spoken.",
+      "rationale": "place — \"London\"; 2.2 s since the last change (Investigative 1.5–4 s).",
+      "trigger": "London",
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-limits-1",
+      "sceneId": "the-limits",
+      "start": -0.233,
+      "duration": 2.9,
+      "technique": "chart",
+      "visualType": "comparison",
+      "change": "transition",
+      "description": "Open on the comparison visual (wipe).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C03",
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "fake-hedges-1",
+      "sceneId": "fake-hedges",
+      "start": -0.233,
+      "duration": 4.73,
+      "technique": "document",
+      "visualType": "document",
+      "change": "transition",
+      "description": "Open on the document visual (slideUp).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C04",
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "revenue-1",
+      "sceneId": "revenue",
+      "start": -0.233,
+      "duration": 6.47,
+      "technique": "chart",
+      "visualType": "barChart",
+      "change": "transition",
+      "description": "Open on the barChart visual (ledger).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-email-1",
+      "sceneId": "the-email",
+      "start": -0.233,
+      "duration": 3.04,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (iris).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-email-2",
+      "sceneId": "the-email",
+      "start": 2.807,
+      "duration": 1.73,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"revealed\".",
+      "rationale": "Fills a 4.2 s gap (Investigative max 4 s).",
+      "trigger": "revealed",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-loss-1",
+      "sceneId": "the-loss",
+      "start": -0.2,
+      "duration": 3.23,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (flash).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C13"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "ceo-quits-1",
+      "sceneId": "ceo-quits",
+      "start": -0.233,
+      "duration": 4,
+      "technique": "timeline",
+      "visualType": "timeline",
+      "change": "transition",
+      "description": "Open on the timeline visual (shutter).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C09",
+        "C12",
+        "C26"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "verdict-1",
+      "sceneId": "verdict",
+      "start": -0.233,
+      "duration": 3,
+      "technique": "court-document",
+      "visualType": "verdict",
+      "change": "transition",
+      "description": "Open on the verdict visual (wipe).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "verdict-2",
+      "sceneId": "verdict",
+      "start": 2.764,
+      "duration": 2.51,
+      "technique": "kinetic",
+      "visualType": "verdict",
+      "change": "typography",
+      "description": "Type-punch \"fraud\" on screen.",
+      "rationale": "emphasis — \"fraud\"; 2.0 s since the last change (Investigative 1.5–4 s).",
+      "trigger": "fraud",
+      "claims": [
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "verdict-3",
+      "sceneId": "verdict",
+      "start": 5.276,
+      "duration": 2.09,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"acquitted\".",
+      "rationale": "Fills a 4.6 s gap (Investigative max 4 s).",
+      "trigger": "acquitted",
+      "claims": [
+        "C16",
+        "C17",
+        "C18"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-judge-1",
+      "sceneId": "the-judge",
+      "start": -0.233,
+      "duration": 3.06,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (dip).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C19",
+        "C18"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-judge-2",
+      "sceneId": "the-judge",
+      "start": 2.828,
+      "duration": 2.67,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"British\".",
+      "rationale": "Fills a 5.2 s gap (Investigative max 4 s).",
+      "trigger": "British",
+      "claims": [
+        "C19",
+        "C18"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "regulators-1",
+      "sceneId": "regulators",
+      "start": -0.233,
+      "duration": 3.63,
+      "technique": "cause-effect",
+      "visualType": "consequences",
+      "change": "transition",
+      "description": "Open on the consequences visual (fade).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C22",
+        "C24",
+        "C25"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "deported-1",
+      "sceneId": "deported",
+      "start": -0.233,
+      "duration": 4.63,
+      "technique": "map",
+      "visualType": "map",
+      "change": "transition",
+      "description": "Open on the map visual (slideUp).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C28",
+        "C30"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "final-line-1",
+      "sceneId": "final-line",
+      "start": -0.233,
+      "duration": 4,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (dip).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C05",
+        "C03"
+      ],
+      "priority": "core"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "fake-hedges",
+      "current": "document",
+      "suggested": "lineChart",
+      "reason": "Narration states market \"bets\" that the document visual cannot show. Note: needs a sourced data file (sourceId) — no series is suggested.",
+      "params": {
+        "type": "lineChart",
+        "title": "He hid far bigger bets behind fictitious trades that looked like hedges"
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 12,
+    "maxRepeat": 1,
+    "avgShotSeconds": 3.32,
+    "changesPer10s": 2.91
+  },
+  "findings": []
+}

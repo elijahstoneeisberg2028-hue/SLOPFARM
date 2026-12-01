@@ -1,0 +1,41 @@
+{
+  "syncedAt": "2026-12-01T06:57:22.439Z",
+  "period": {
+    "start": "2005-02-14",
+    "end": "2026-12-01",
+    "days": null
+  },
+  "checked": 8,
+  "snapshotsAdded": 0,
+  "snapshotsUpdated": 0,
+  "retentionCurves": 0,
+  "discovered": [
+    "TunNYKQ00a0",
+    "AdRxcHB-wkM",
+    "JGejhrBnq14",
+    "mfUg6od3LiQ",
+    "8CTpjhDQCBc",
+    "l43K5tkfF00",
+    "kwmQVwVJAqw"
+  ],
+  "linked": [],
+  "noData": [],
+  "warnings": [
+    "8CTpjhDQCBc: Could not read analytics for 8CTpjhDQCBc: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "8CTpjhDQCBc retention: Could not read retention for 8CTpjhDQCBc: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "AdRxcHB-wkM: Could not read analytics for AdRxcHB-wkM: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "AdRxcHB-wkM retention: Could not read retention for AdRxcHB-wkM: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "E7OpZ1AqrnE: Could not read analytics for E7OpZ1AqrnE: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "E7OpZ1AqrnE retention: Could not read retention for E7OpZ1AqrnE: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "JGejhrBnq14: Could not read analytics for JGejhrBnq14: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "JGejhrBnq14 retention: Could not read retention for JGejhrBnq14: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "TunNYKQ00a0: Could not read analytics for TunNYKQ00a0: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "TunNYKQ00a0 retention: Could not read retention for TunNYKQ00a0: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "kwmQVwVJAqw: Could not read analytics for kwmQVwVJAqw: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "kwmQVwVJAqw retention: Could not read retention for kwmQVwVJAqw: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "l43K5tkfF00: Could not read analytics for l43K5tkfF00: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "l43K5tkfF00 retention: Could not read retention for l43K5tkfF00: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "mfUg6od3LiQ: Could not read analytics for mfUg6od3LiQ: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again.",
+    "mfUg6od3LiQ retention: Could not read retention for mfUg6od3LiQ: an API is not switched on in your Google Cloud project. Open Google Cloud → APIs & Services → Library, enable \"YouTube Data API v3\" and \"YouTube Analytics API\", wait a minute and try again."
+  ]
+}
