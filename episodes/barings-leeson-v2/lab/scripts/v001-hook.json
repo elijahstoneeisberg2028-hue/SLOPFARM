@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "id": "v001-hook",
+  "episodeId": "barings-leeson-v2",
+  "label": "Hook: question",
+  "createdAt": "2026-12-01T05:16:33.865Z",
+  "createdBy": "editor",
+  "origin": "hook",
+  "parentId": null,
+  "status": "draft",
+  "hookId": "hk-165fe8ba",
+  "scenes": [
+    {
+      "sceneId": "cold-open",
+      "role": "hook",
+      "narration": "How does one trader lose £827 million without anyone noticing?",
+      "claims": [
+        "C01",
+        "C20",
+        "C21",
+        "C12"
+      ],
+      "visualType": "title"
+    },
+    {
+      "sceneId": "the-bank",
+      "role": "context",
+      "narration": "Barings was one of Britain's oldest banks.",
+      "claims": [
+        "C33",
+        "C02",
+        "C03",
+        "C24"
+      ],
+      "visualType": "company"
+    },
+    {
+      "sceneId": "the-trader",
+      "role": "context",
+      "narration": "In 1992, Barings sent *Nick Leeson* to trade in Singapore.",
+      "claims": [
+        "C04",
+        "C32"
+      ],
+      "visualType": "person"
+    },
+    {
+      "sceneId": "two-jobs",
+      "role": "escalation",
+      "narration": "He ran the trades — and the back office that checked them. Auditors flagged it in 1994. Nothing changed.",
+      "claims": [
+        "C05",
+        "C06"
+      ],
+      "visualType": "split"
+    },
+    {
+      "sceneId": "account-88888",
+      "role": "escalation",
+      "narration": "His losses were buried in error account **88888**. London saw only profits.",
+      "claims": [
+        "C07",
+        "C12",
+        "C30"
+      ],
+      "visualType": "document"
+    },
+    {
+      "sceneId": "losses-grow",
+      "role": "escalation",
+      "narration": "By the end of 1994, the hidden hole was **£200 million**.",
+      "claims": [
+        "C09",
+        "C10",
+        "C21"
+      ],
+      "visualType": "barChart"
+    },
+    {
+      "sceneId": "kobe",
+      "role": "escalation",
+      "narration": "Then came the *Kobe* earthquake. The market fell — and Leeson kept betting on a rebound.",
+      "claims": [
+        "C15",
+        "C16",
+        "C17",
+        "C14"
+      ],
+      "visualType": "lineChart"
+    },
+    {
+      "sceneId": "flight",
+      "role": "turn",
+      "narration": "It never came. On *23 February*, he fled.",
+      "claims": [
+        "C18"
+      ],
+      "visualType": "map"
+    },
+    {
+      "sceneId": "collapse",
+      "role": "turn",
+      "narration": "Three days later, Barings collapsed: **£827 million** lost — more than twice its capital.",
+      "claims": [
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "visualType": "counter"
+    },
+    {
+      "sceneId": "one-pound",
+      "role": "consequence",
+      "narration": "ING bought what was left for *£1*.",
+      "claims": [
+        "C26",
+        "C23",
+        "C24"
+      ],
+      "visualType": "consequences"
+    },
+    {
+      "sceneId": "verdict",
+      "role": "consequence",
+      "narration": "Leeson was sentenced to *6½ years*.",
+      "claims": [
+        "C25",
+        "C27",
+        "C28",
+        "C29"
+      ],
+      "visualType": "verdict"
+    },
+    {
+      "sceneId": "final-line",
+      "role": "payoff",
+      "narration": "Two centuries — undone by one trader nobody was checking.",
+      "claims": [
+        "C01",
+        "C31",
+        "C30"
+      ],
+      "visualType": "kinetic"
+    },
+    {
+      "sceneId": "end-card",
+      "role": "endcard",
+      "narration": "",
+      "claims": [],
+      "visualType": "endCard"
+    }
+  ],
+  "notes": "Selected: Open question pays off in the existing final line (nobody was checking) - natural loop",
+  "metrics": {
+    "words": 126,
+    "estSeconds": 59.57
+  },
+  "factCheck": {
+    "ok": true,
+    "added": [],
+    "removed": [],
+    "unsupported": [],
+    "droppedClaims": [],
+    "notes": [
+      "No parent version: checked against the research dossier only."
+    ]
+  },
+  "changes": [
+    "Opening line replaced with the question hook \"How does one trader lose £827 million without anyone noticing?\"."
+  ]
+}

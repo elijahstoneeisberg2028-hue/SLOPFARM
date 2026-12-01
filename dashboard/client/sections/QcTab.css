@@ -1,0 +1,35 @@
+/* QC — styles for QcTab. Prefix every class with "qc-". */
+.qc-verdict { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.qc-stamp { font: 700 15px var(--sans); font-stretch: 75%; letter-spacing: .22em; padding: 7px 14px; border: 2px solid var(--gold); color: var(--gold); }
+.qc-stamp.ok { border-color: var(--green); color: var(--green); }
+.qc-stamp.fail { border-color: var(--red); color: var(--red); }
+.qc-verdict-meta { display: grid; gap: 3px; font-size: 13px; }
+.qc-verdict-meta .mono { color: var(--text); }
+.qc-cards { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+@media (max-width: 1200px) { .qc-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .qc-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.qc-card { display: grid; gap: 6px; text-align: left; background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--line); padding: 10px 12px; color: var(--text); cursor: pointer; min-width: 0; }
+.qc-card:hover, .qc-card.active { border-color: var(--gold); }
+.qc-card.st-pass { border-top-color: var(--green); }
+.qc-card.st-warn { border-top-color: var(--amber); }
+.qc-card.st-fail { border-top-color: var(--red); }
+.qc-card-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.qc-card-name { font: 500 18px var(--serif); }
+.qc-card-blurb { font: 600 10px var(--sans); font-stretch: 75%; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.qc-card-counts { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 12px; align-items: baseline; }
+.qc-card-counts .mono { font-size: 14px; }
+.qc-card-counts i { font-style: normal; color: var(--muted); padding: 0 1px; }
+.qc-crit { color: var(--red); font-weight: 600; }
+.qc-player { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; }
+.qc-player video { height: 300px; max-width: 100%; background: #000; border: 1px solid var(--line); }
+.qc-player-note { font-size: 12px; }
+.qc-critical { border-left: 3px solid var(--red); }
+.qc-notes { margin: 0; padding-left: 18px; font-size: 13px; color: var(--muted); }
+.qc-checks td { vertical-align: top; }
+.qc-checks tr.st-fail td:first-child { box-shadow: inset 3px 0 0 var(--red); }
+.qc-checks tr.st-warn td:first-child { box-shadow: inset 3px 0 0 var(--amber); }
+.qc-detail { font-size: 12px; word-break: break-word; }
+.qc-frames { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+.qc-frame { margin: 0; display: grid; gap: 4px; }
+.qc-frame img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--line); background: var(--bg); display: block; }
+.qc-frame figcaption { display: flex; justify-content: space-between; gap: 6px; font-size: 11px; color: var(--muted); }

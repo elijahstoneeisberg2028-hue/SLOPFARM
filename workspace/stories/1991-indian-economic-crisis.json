@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "id": "1991-indian-economic-crisis",
+  "title": "1991 Indian economic crisis",
+  "subject": "1991 Indian economic crisis",
+  "date": "1991",
+  "year": 1991,
+  "category": "economic-crisis",
+  "secondaryCategories": [
+    "market-panic"
+  ],
+  "summary": "“The 1991 Indian economic crisis was a balance-of-payments crisis in which India's foreign-exchange reserves fell to a level barely sufficient to pay three weeks of imports. It followed a decade of large fiscal deficits and rising external borrowing and came to a head in 1990-91 because of rising oil prices during the Gulf War, political instability that prevented the government from passing the budget, and a loss of investor confidence.” — Wikipedia, “1991 Indian economic crisis” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: 1991 Indian economic crisis",
+      "url": "https://en.wikipedia.org/wiki/1991_Indian_economic_crisis",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "macro charts (index, unemployment)",
+    "period photos",
+    "headline collage"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:21803677",
+    "url": "https://en.wikipedia.org/wiki/1991_Indian_economic_crisis",
+    "query": "Category:Stock market crashes",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 9788,
+      "months": 12,
+      "article": "1991 Indian economic crisis",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 29,
+      "query": "\"Indian economic\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "simplicity": {
+      "score": 1,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 2",
+        "capitalised names: 5"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "visual": {
+      "score": 4.4,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 29 page hit(s) for \"Indian economic\"",
+        "year 1991"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~9788 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "sourceQuality": {
+      "score": 1.6,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "29 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    },
+    "relevance": {
+      "score": 3,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1991",
+        "Wikipedia ~9788 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.028Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Stock market crashes"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.028Z"
+}

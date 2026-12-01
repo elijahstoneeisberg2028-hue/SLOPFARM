@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "id": "adarsh-credit-cooperative-society",
+  "title": "Adarsh Credit Cooperative Society",
+  "subject": "Adarsh Credit Cooperative Society",
+  "date": "1986",
+  "year": 1986,
+  "category": "ponzi",
+  "secondaryCategories": [],
+  "summary": "“The Adarsh Credit Co-operative Society (ACCS) is a Ponzi scheme fraudulently registered under the MSCS Act w.e.f. 1986. It opened in 1999, primarily to bluff the public in Rajasthan, and all money has been siphoned off by the family members of the owners to buy properties and dupe investors of funds worth Rs. 8,000 Crore. Founded by Mukesh Modi, Adarsh Credit Ponzi Scheme was led by Rahul Modi (Managing Director & CEO).” — Wikipedia, “Adarsh Credit Cooperative Society” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: Adarsh Credit Cooperative Society",
+      "url": "https://en.wikipedia.org/wiki/Adarsh_Credit_Cooperative_Society",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "flow-of-money diagram",
+    "promotional material of the scheme (archival)",
+    "court documents"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:55002183",
+    "url": "https://en.wikipedia.org/wiki/Adarsh_Credit_Cooperative_Society",
+    "query": "Category:Pyramid and Ponzi schemes",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 383,
+      "months": 12,
+      "article": "Adarsh Credit Cooperative Society",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"Adarsh Credit Cooperative Society\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "stakes": {
+      "score": 1.3,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "affected: investors"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "simplicity": {
+      "score": 1.3,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 22",
+        "capitalised names: 13"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "visual": {
+      "score": 3.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"Adarsh Credit Cooperative Society\"",
+        "year 1986"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "people: investors"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "uniqueness": {
+      "score": 3,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~383 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "sourceQuality": {
+      "score": 1,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    },
+    "relevance": {
+      "score": 1.6,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1986",
+        "Wikipedia ~383 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.046Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Pyramid and Ponzi schemes"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.046Z"
+}

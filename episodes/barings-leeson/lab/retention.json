@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "episodeId": "barings-leeson",
+  "generatedAt": "2026-12-01T03:55:40.848Z",
+  "basis": "narration",
+  "profile": "investigative",
+  "duration": 59.9,
+  "words": 129,
+  "wps": 2.65,
+  "hook": {
+    "text": "In 1995, one trader brought down a bank that had stood since 1762.",
+    "seconds": 4.9,
+    "firstVisual": "title: The Trader Who Broke Barings",
+    "strategy": null,
+    "score": 52
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 5.7667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-bank",
+        "role": "context",
+        "start": 5.1667,
+        "end": 8.5667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-trader",
+        "role": "context",
+        "start": 8.0667,
+        "end": 13.1333,
+        "inferred": false
+      },
+      {
+        "sceneId": "two-jobs",
+        "role": "escalation",
+        "start": 12.6333,
+        "end": 20.2333,
+        "inferred": false
+      },
+      {
+        "sceneId": "account-88888",
+        "role": "escalation",
+        "start": 19.7333,
+        "end": 26.6,
+        "inferred": false
+      },
+      {
+        "sceneId": "losses-grow",
+        "role": "escalation",
+        "start": 26,
+        "end": 31.6667,
+        "inferred": false
+      },
+      {
+        "sceneId": "kobe",
+        "role": "escalation",
+        "start": 31.0667,
+        "end": 37.6333,
+        "inferred": false
+      },
+      {
+        "sceneId": "flight",
+        "role": "turn",
+        "start": 37.0333,
+        "end": 41.4,
+        "inferred": false
+      },
+      {
+        "sceneId": "collapse",
+        "role": "turn",
+        "start": 41,
+        "end": 48.8667,
+        "inferred": false
+      },
+      {
+        "sceneId": "one-pound",
+        "role": "consequence",
+        "start": 48.3667,
+        "end": 51.8667,
+        "inferred": false
+      },
+      {
+        "sceneId": "verdict",
+        "role": "consequence",
+        "start": 51.3667,
+        "end": 55,
+        "inferred": false
+      },
+      {
+        "sceneId": "final-line",
+        "role": "payoff",
+        "start": 54.4,
+        "end": 58.5,
+        "inferred": false
+      },
+      {
+        "sceneId": "end-card",
+        "role": "endcard",
+        "start": 57.7,
+        "end": 59.9,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 100% of transitions."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "In 1995, one trader brought down a bank that had stood since 1762.",
+      "start": 0.26,
+      "end": 4.898,
+      "words": 13,
+      "syllables": 25,
+      "wps": 2.8,
+      "numbers": [],
+      "dates": [
+        "1995",
+        "1762"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-bank",
+      "index": 1,
+      "text": "Barings was one of Britain's oldest banks.",
+      "start": 5.46,
+      "end": 7.798,
+      "words": 7,
+      "syllables": 10,
+      "wps": 2.99,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Britain"
+      ],
+      "orgs": [
+        "Barings"
+      ],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.4
+    },
+    {
+      "sceneId": "the-trader",
+      "index": 2,
+      "text": "In 1992, Barings sent Nick Leeson to trade in Singapore.",
+      "start": 8.36,
+      "end": 12.379,
+      "words": 10,
+      "syllables": 20,
+      "wps": 2.49,
+      "numbers": [],
+      "dates": [
+        "1992"
+      ],
+      "names": [
+        "Nick Leeson",
+        "Singapore"
+      ],
+      "orgs": [
+        "Barings"
+      ],
+      "passive": false,
+      "newInfo": 4,
+      "repetition": 0.14
+    },
+    {
+      "sceneId": "two-jobs",
+      "index": 3,
+      "text": "He ran the trades — and the back office that checked them.",
+      "start": 12.927,
+      "end": 15.344,
+      "words": 11,
+      "syllables": 12,
+      "wps": 4.55,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.2
+    },
+    {
+      "sceneId": "two-jobs",
+      "index": 4,
+      "text": "Auditors flagged it in 1994.",
+      "start": 15.804,
+      "end": 18.201,
+      "words": 5,
+      "syllables": 13,
+      "wps": 2.09,
+      "numbers": [],
+      "dates": [
+        "1994"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "two-jobs",
+      "index": 5,
+      "text": "Nothing changed.",
+      "start": 18.661,
+      "end": 19.454,
+      "words": 2,
+      "syllables": 3,
+      "wps": 2.52,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "account-88888",
+      "index": 6,
+      "text": "His losses were buried in error account 88888.",
+      "start": 20.027,
+      "end": 23.744,
+      "words": 8,
+      "syllables": 15,
+      "wps": 2.15,
+      "numbers": [
+        "88888"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": true,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "account-88888",
+      "index": 7,
+      "text": "London saw only profits.",
+      "start": 24.204,
+      "end": 25.74,
+      "words": 4,
+      "syllables": 7,
+      "wps": 2.6,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "London"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "losses-grow",
+      "index": 8,
+      "text": "By the end of 1994, the hidden hole was £200 million.",
+      "start": 26.293,
+      "end": 30.792,
+      "words": 11,
+      "syllables": 22,
+      "wps": 2.44,
+      "numbers": [
+        "£200 million"
+      ],
+      "dates": [
+        "1994"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.17
+    },
+    {
+      "sceneId": "kobe",
+      "index": 9,
+      "text": "Then came the Kobe earthquake.",
+      "start": 31.36,
+      "end": 33.456,
+      "words": 5,
+      "syllables": 7,
+      "wps": 2.39,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Kobe"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "kobe",
+      "index": 10,
+      "text": "The market fell — and Leeson kept betting on a rebound.",
+      "start": 33.916,
+      "end": 36.754,
+      "words": 10,
+      "syllables": 14,
+      "wps": 3.52,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Leeson"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.17
+    },
+    {
+      "sceneId": "flight",
+      "index": 11,
+      "text": "It never came.",
+      "start": 37.327,
+      "end": 38.162,
+      "words": 3,
+      "syllables": 4,
+      "wps": 3.59,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.5
+    },
+    {
+      "sceneId": "flight",
+      "index": 12,
+      "text": "On 23 February, he fled.",
+      "start": 38.622,
+      "end": 40.699,
+      "words": 5,
+      "syllables": 10,
+      "wps": 2.41,
+      "numbers": [],
+      "dates": [
+        "23 February"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "collapse",
+      "index": 13,
+      "text": "Three days later, Barings collapsed: £827 million lost — more than twice its capital.",
+      "start": 41.26,
+      "end": 48.099,
+      "words": 13,
+      "syllables": 26,
+      "wps": 1.9,
+      "numbers": [
+        "£827 million",
+        "twice"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [
+        "Barings"
+      ],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.2
+    },
+    {
+      "sceneId": "one-pound",
+      "index": 14,
+      "text": "ING bought what was left for £1.",
+      "start": 48.66,
+      "end": 51.116,
+      "words": 7,
+      "syllables": 10,
+      "wps": 2.85,
+      "numbers": [
+        "£1"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [
+        "ING"
+      ],
+      "passive": true,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "verdict",
+      "index": 15,
+      "text": "Leeson was sentenced to 6½ years.",
+      "start": 51.66,
+      "end": 54.117,
+      "words": 6,
+      "syllables": 11,
+      "wps": 2.44,
+      "numbers": [
+        "6½"
+      ],
+      "dates": [],
+      "names": [
+        "Leeson"
+      ],
+      "orgs": [],
+      "passive": true,
+      "newInfo": 2,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "final-line",
+      "index": 16,
+      "text": "Two centuries — undone by one trader nobody was checking.",
+      "start": 54.693,
+      "end": 57.431,
+      "words": 9,
+      "syllables": 16,
+      "wps": 3.29,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.43
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did it come to this — \"In 1995, one trader brought down a bank that had stood…\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.26,
+          "text": "In 1995, one trader brought down a bank that had stood since 1762."
+        },
+        "resolved": {
+          "sceneId": "collapse",
+          "t": 41.26,
+          "text": "Three days later, Barings collapsed: £827 million lost — more than twice its capital."
+        },
+        "evidence": [
+          "outcome-first hook (brought down) leaves \"how?\" open",
+          "resolved by the outcome that follows + cue \"collapsed\""
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "What happens after \"Nothing changed\"?",
+        "kind": "withheld-outcome",
+        "opened": {
+          "sceneId": "two-jobs",
+          "t": 18.661,
+          "text": "Nothing changed."
+        },
+        "resolved": {
+          "sceneId": "collapse",
+          "t": 41.26,
+          "text": "Three days later, Barings collapsed: £827 million lost — more than twice its capital."
+        },
+        "evidence": [
+          "short negated beat: \"Nothing changed.\"",
+          "resolved by the outcome that follows + cue \"collapsed\""
+        ]
+      },
+      {
+        "id": "L3",
+        "question": "What was buried in error account 88888?",
+        "kind": "mystery",
+        "opened": {
+          "sceneId": "account-88888",
+          "t": 20.027,
+          "text": "His losses were buried in error account 88888."
+        },
+        "resolved": {
+          "sceneId": "collapse",
+          "t": 41.26,
+          "text": "Three days later, Barings collapsed: £827 million lost — more than twice its capital."
+        },
+        "evidence": [
+          "mystery marker: buried, error account",
+          "resolved by the outcome that follows + cue \"collapsed\""
+        ]
+      },
+      {
+        "id": "L4",
+        "question": "How can both be true — \"London saw only profits\"?",
+        "kind": "contradiction",
+        "opened": {
+          "sceneId": "account-88888",
+          "t": 24.204,
+          "text": "London saw only profits."
+        },
+        "resolved": {
+          "sceneId": "collapse",
+          "t": 41.26,
+          "text": "Three days later, Barings collapsed: £827 million lost — more than twice its capital."
+        },
+        "evidence": [
+          "contrast marker: only",
+          "resolved by the outcome that follows + cue \"collapsed\""
+        ]
+      },
+      {
+        "id": "L5",
+        "question": "Will it pay off — \"The market fell — and Leeson kept betting on a rebound\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "kobe",
+          "t": 33.916,
+          "text": "The market fell — and Leeson kept betting on a rebound."
+        },
+        "resolved": {
+          "sceneId": "flight",
+          "t": 37.327,
+          "text": "It never came."
+        },
+        "evidence": [
+          "tension cue: \"kept\"",
+          "resolved by the outcome that follows"
+        ]
+      },
+      {
+        "id": "L6",
+        "question": "What happens after \"It never came\"?",
+        "kind": "withheld-outcome",
+        "opened": {
+          "sceneId": "flight",
+          "t": 37.327,
+          "text": "It never came."
+        },
+        "resolved": {
+          "sceneId": "collapse",
+          "t": 41.26,
+          "text": "Three days later, Barings collapsed: £827 million lost — more than twice its capital."
+        },
+        "evidence": [
+          "short negated beat: \"It never came.\"",
+          "resolved by the outcome that follows + cue \"collapsed\""
+        ]
+      }
+    ],
+    "openAtEnd": 0
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 7,
+      "numbers": 0,
+      "names": 5
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 2,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 35,
+      "t1": 40,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 40,
+      "t1": 45,
+      "newInfo": 3,
+      "numbers": 2,
+      "names": 1
+    },
+    {
+      "t0": 45,
+      "t1": 50,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 50,
+      "t1": 55,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 55,
+      "t1": 59.9,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 59.9,
+    "estimatedSeconds": 62.6,
+    "essentialBeats": 11,
+    "rationale": [
+      "12 narrated scene(s) introduce new verified claims → 9.8 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "7 distinct names exceed the comfortable 5 → +1 beat(s) of orientation.",
+      "11 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+      "Actual length 59.9 s sits inside 55–60 s.",
+      "Word-rate estimate 62.6 s vs narration 59.9 s (-2.7 s)."
+    ]
+  },
+  "scores": {
+    "overall": 80,
+    "opening": 49,
+    "momentum": 85,
+    "clarity": 82,
+    "curiosity": 100,
+    "payoff": 100,
+    "pacing": 85
+  },
+  "findings": [
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "major",
+      "message": "The hook sentence ends at 4.9 s — after the Investigative hook window of 3 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        4.898
+      ],
+      "evidence": [
+        "In 1995, one trader brought down a bank that had stood since 1762."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 3 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "hook.date-first",
+      "category": "story",
+      "severity": "major",
+      "message": "Date-first opener (\"In 1995, …\") delays the hook — lead with the consequence, place the date later.",
+      "sceneId": "cold-open",
+      "at": [
+        0.26,
+        4.898
+      ],
+      "evidence": [
+        "In 1995, one trader brought down a bank that had stood since 1762."
+      ],
+      "suggestion": "Open on the consequence or the money; move the year into the context beat.",
+      "subjective": true
+    },
+    {
+      "rule": "hook.first-visual",
+      "category": "story",
+      "severity": "minor",
+      "message": "The opening visual (title: The Trader Who Broke Barings) does not show the hook's key fact \"1762\".",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        4.898
+      ],
+      "evidence": [
+        "In 1995, one trader brought down a bank that had stood since 1762."
+      ],
+      "suggestion": "Put \"1762\" on screen in the first frame (counter, headline or document).",
+      "subjective": true
+    },
+    {
+      "rule": "context.exposition",
+      "category": "story",
+      "severity": "minor",
+      "message": "7.5 s of context before the first escalation (about 5 s is the share).",
+      "sceneId": "two-jobs",
+      "at": [
+        5.1,
+        12.6333
+      ],
+      "evidence": [
+        "Barings was one of Britain's oldest banks.",
+        "In 1992, Barings sent Nick Leeson to trade in Singapore."
+      ],
+      "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.55 words/s.",
+      "sceneId": "two-jobs",
+      "at": [
+        12.927,
+        15.344
+      ],
+      "evidence": [
+        "He ran the trades — and the back office that checked them."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "account-88888",
+      "at": [
+        20.027,
+        23.744
+      ],
+      "evidence": [
+        "His losses were buried in error account 88888."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "sentence.long",
+      "category": "retention",
+      "severity": "minor",
+      "message": "13 words / 6.8 s in one sentence — split it (limit 20 words or 6 s).",
+      "sceneId": "collapse",
+      "at": [
+        41.26,
+        48.099
+      ],
+      "evidence": [
+        "Three days later, Barings collapsed: £827 million lost — more than twice its capital."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "one-pound",
+      "at": [
+        48.66,
+        51.116
+      ],
+      "evidence": [
+        "ING bought what was left for £1."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "verdict",
+      "at": [
+        51.66,
+        54.117
+      ],
+      "evidence": [
+        "Leeson was sentenced to 6½ years."
+      ],
+      "subjective": true
+    }
+  ]
+}

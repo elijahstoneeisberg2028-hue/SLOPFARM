@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "episodeId": "barings-leeson-v2",
+  "activeId": "v001-hook",
+  "versions": [
+    {
+      "id": "v001-hook",
+      "label": "Hook: question",
+      "origin": "hook",
+      "status": "draft",
+      "createdAt": "2026-12-01T05:16:33.865Z",
+      "parentId": null,
+      "estSeconds": 59.57
+    },
+    {
+      "id": "v002-snapshot",
+      "label": "Backup before applying v001-hook",
+      "origin": "snapshot",
+      "status": "draft",
+      "createdAt": "2026-12-01T05:16:42.439Z",
+      "parentId": null,
+      "estSeconds": 59.9
+    }
+  ]
+}

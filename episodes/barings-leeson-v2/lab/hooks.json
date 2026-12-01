@@ -1,0 +1,2352 @@
+{
+  "version": 1,
+  "episodeId": "barings-leeson",
+  "updatedAt": "2026-12-01T03:23:46.990Z",
+  "hooks": [
+    {
+      "id": "hk-8162899a",
+      "text": "One trader brought down a bank that had stood for 233 years.",
+      "strategy": "consequence",
+      "claims": [
+        "C01",
+        "C20",
+        "C21",
+        "C33"
+      ],
+      "visual": "company: Barings · 1762",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-42fd4b5f",
+      "text": "One account, number 88888, hid the losses that sank Barings.",
+      "strategy": "mystery",
+      "claims": [
+        "C07",
+        "C20"
+      ],
+      "visual": "document: account 88888",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-d39e5501",
+      "text": "On paper, Barings made a £102 million profit. Underneath, it was hiding more than £200 million.",
+      "strategy": "contradiction",
+      "claims": [
+        "C11",
+        "C10"
+      ],
+      "visual": "split: profit £102M | hidden £200M",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-23d91be4",
+      "text": "£827 million in losses, run up by a single trader in Singapore.",
+      "strategy": "money",
+      "claims": [
+        "C21",
+        "C18"
+      ],
+      "visual": "counter £827M",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-278b3e5f",
+      "text": "A 28-year-old trader in Singapore brought down Barings.",
+      "strategy": "character",
+      "claims": [
+        "C32",
+        "C20",
+        "C18"
+      ],
+      "visual": "person: Nick Leeson",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-7ee0f524",
+      "text": "An internal audit warned Barings about Leeson. Nothing changed.",
+      "strategy": "institutional",
+      "claims": [
+        "C06"
+      ],
+      "visual": "document: internal audit",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-165fe8ba",
+      "text": "How does one trader lose £827 million without anyone noticing?",
+      "strategy": "question",
+      "claims": [
+        "C21",
+        "C12"
+      ],
+      "visual": "counter £827M",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-71acd20b",
+      "text": "Leeson's losses sat in an error account numbered 88888.",
+      "strategy": "reveal",
+      "claims": [
+        "C07"
+      ],
+      "visual": "document: account 88888",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-76fc0038",
+      "text": "Leeson left Singapore. Three days later, the bank collapsed.",
+      "strategy": "countdown",
+      "claims": [
+        "C18",
+        "C20"
+      ],
+      "visual": "calendar: 1995-02-23 → 1995-02-26",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-89a61ce1",
+      "text": "The losses had reached £827 million, and Leeson had already left Singapore.",
+      "strategy": "in-medias-res",
+      "claims": [
+        "C21",
+        "C18"
+      ],
+      "visual": "map: Singapore",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-94584d10",
+      "text": "One trader brought down a bank founded in 1762.",
+      "strategy": "consequence",
+      "claims": [
+        "C01",
+        "C20",
+        "C21"
+      ],
+      "visual": "company: Barings · founded 1762",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-f5e6748e",
+      "text": "Nobody looked closely at account 88888. Leeson was counting on that.",
+      "strategy": "mystery",
+      "claims": [
+        "C07",
+        "C12"
+      ],
+      "visual": "document: account 88888",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-b8963e44",
+      "text": "London saw only profits. The real figure was a £827 million loss.",
+      "strategy": "contradiction",
+      "claims": [
+        "C12",
+        "C21"
+      ],
+      "visual": "split: profits | counter £827M",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-f0d9cead",
+      "text": "Barings lost £827 million. Then ING bought it for £1.",
+      "strategy": "money",
+      "claims": [
+        "C21",
+        "C26"
+      ],
+      "visual": "counter £827M → £1",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-743b8c4d",
+      "text": "Nick Leeson ran the trading desk, and the back office that settled his trades.",
+      "strategy": "character",
+      "claims": [
+        "C05"
+      ],
+      "visual": "split: front office | back office",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-628b30af",
+      "text": "Barings survived 233 years, but nobody was checking one trader.",
+      "strategy": "institutional",
+      "claims": [
+        "C01",
+        "C20",
+        "C12",
+        "C33"
+      ],
+      "visual": "company: Barings",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-a8b3d059",
+      "text": "How does a bank that survived 233 years end up sold for £1?",
+      "strategy": "question",
+      "claims": [
+        "C01",
+        "C20",
+        "C26",
+        "C33"
+      ],
+      "visual": "counter £1",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-0e4e758b",
+      "text": "ING bought Barings, a bank founded in 1762, for £1.",
+      "strategy": "reveal",
+      "claims": [
+        "C26",
+        "C01"
+      ],
+      "visual": "counter £1",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-2bacb041",
+      "text": "The Bank of England found out. Two days later, the bank was gone.",
+      "strategy": "countdown",
+      "claims": [
+        "C19",
+        "C20"
+      ],
+      "visual": "calendar: 1995-02-24 → 1995-02-26",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-15f8009d",
+      "text": "The market was falling, and Leeson kept adding to his bets.",
+      "strategy": "in-medias-res",
+      "claims": [
+        "C17"
+      ],
+      "visual": "lineChart: market falling",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-8938714e",
+      "text": "One trader lost £827 million, and Barings did not survive it.",
+      "strategy": "consequence",
+      "claims": [
+        "C21",
+        "C20"
+      ],
+      "visual": "counter £827M",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-7361a2dd",
+      "text": "£827 million. That is the number this whole story turns on.",
+      "strategy": "money",
+      "claims": [
+        "C21"
+      ],
+      "visual": "counter £827M",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-df755286",
+      "text": "What was hiding inside Barings' account 88888?",
+      "strategy": "question",
+      "claims": [
+        "C07"
+      ],
+      "visual": "document: account 88888",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    },
+    {
+      "id": "hk-6764fe91",
+      "text": "The losses reached £827 million: more than twice the bank's entire capital.",
+      "strategy": "consequence",
+      "claims": [
+        "C21",
+        "C22"
+      ],
+      "visual": "counter £827M vs capital",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T03:23:46.882Z"
+    }
+  ],
+  "evaluations": [
+    {
+      "hookId": "hk-42fd4b5f",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.57,
+          "weight": 0.12,
+          "reason": "Reading ease 52.9; longest sentence 10 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.57,
+          "weight": 0.14,
+          "reason": "Tension cues: mystery."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.85,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.15,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"document: account 88888\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "10 words, ~5.2 s; first fact lands at ~3.0 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Speaks cleanly in one breath."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C07, C20)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "1 subject word(s), names a central figure, points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.9,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 76,
+      "rank": 1,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C07, C20).",
+        "length: 10 words, ~5.2 s; first fact lands at ~3.0 s (window 3 s).",
+        "specificity: 1 documented number(s), 0 date(s), 1 name(s).",
+        "visual: Opening visual \"document: account 88888\" shows the hook's key fact.",
+        "delivery: Speaks cleanly in one breath.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers.",
+        "relevance: 1 subject word(s), names a central figure, points at the payoff."
+      ],
+      "weaknesses": [
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "Mystery hook, 10 words (~5.2 s), scoring 76/100. Strongest on credibility and length. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 10,
+      "estSeconds": 5.185,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-628b30af",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.3,
+          "weight": 0.12,
+          "reason": "Reading ease 19; longest sentence 10 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.47,
+          "weight": 0.14,
+          "reason": "Tension cues: contrast."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.75,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.55,
+          "weight": 0.1,
+          "reason": "centuries of history at stake; one person against an institution"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"company: Barings\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "10 words, ~4.8 s; first fact lands at ~0.4 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.10 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C01, C20, C12, C33)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "2 subject word(s), names a central figure, points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 75,
+      "rank": 2,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C01, C20, C12, C33).",
+        "length: 10 words, ~4.8 s; first fact lands at ~0.4 s (window 3 s).",
+        "visual: Opening visual \"company: Barings\" shows the hook's key fact.",
+        "relevance: 2 subject word(s), names a central figure, points at the payoff.",
+        "specificity: 1 documented number(s), 0 date(s), 1 name(s).",
+        "delivery: Harder to say: 2.10 syllables/word.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 19; longest sentence 10 words; 1 proper noun(s)."
+      ],
+      "explanation": "Institutional hook, 10 words (~4.8 s), scoring 75/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 19; longest sentence 10 words; 1 proper noun(s).",
+      "words": 10,
+      "estSeconds": 4.815,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-165fe8ba",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.3,
+          "weight": 0.12,
+          "reason": "Reading ease -6.4; longest sentence 10 words; 0 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.72,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes; ends on a question."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 0 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.55,
+          "weight": 0.1,
+          "reason": "money at scale (£827 million); one person against an institution"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter £827M\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 0.82,
+          "weight": 0.1,
+          "reason": "10 words, ~5.2 s; first fact lands at ~4.1 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.40 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C21, C12)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Asks a question that the rest of the video answers."
+        }
+      ],
+      "total": 73,
+      "rank": 3,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C21, C12).",
+        "length: 10 words, ~5.2 s; first fact lands at ~4.1 s (window 3 s).",
+        "visual: Opening visual \"counter £827M\" shows the hook's key fact.",
+        "openLoop: Asks a question that the rest of the video answers.",
+        "delivery: Harder to say: 2.40 syllables/word."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease -6.4; longest sentence 10 words; 0 proper noun(s)."
+      ],
+      "explanation": "Question hook, 10 words (~5.2 s), scoring 73/100. Strongest on credibility and length. Weakest on comprehension — Reading ease -6.4; longest sentence 10 words; 0 proper noun(s).",
+      "words": 10,
+      "estSeconds": 5.185,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-0e4e758b",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.37,
+          "weight": 0.12,
+          "reason": "Reading ease 35.9; longest sentence 10 words; 2 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.35,
+          "weight": 0.14,
+          "reason": "Few tension cues — states rather than teases."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.9,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 1 date(s), 2 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.55,
+          "weight": 0.1,
+          "reason": "money at scale (£1); a tiny price against a huge loss; centuries of history at stake"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter £1\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "10 words, ~4.4 s; first fact lands at ~0.4 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 1.90 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C26, C01)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "2 subject word(s), names a central figure, points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 73,
+      "rank": 4,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C26, C01).",
+        "length: 10 words, ~4.4 s; first fact lands at ~0.4 s (window 3 s).",
+        "specificity: 1 documented number(s), 1 date(s), 2 name(s).",
+        "visual: Opening visual \"counter £1\" shows the hook's key fact.",
+        "relevance: 2 subject word(s), names a central figure, points at the payoff.",
+        "delivery: Harder to say: 1.90 syllables/word."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 35.9; longest sentence 10 words; 2 proper noun(s).",
+        "intrigue: Few tension cues — states rather than teases."
+      ],
+      "explanation": "Reveal hook, 10 words (~4.4 s), scoring 73/100. Strongest on credibility and length. Weakest on intrigue — Few tension cues — states rather than teases.",
+      "words": 10,
+      "estSeconds": 4.444,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-8938714e",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.3,
+          "weight": 0.12,
+          "reason": "Reading ease 26.5; longest sentence 11 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.47,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.75,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.55,
+          "weight": 0.1,
+          "reason": "money at scale (£827 million); one person against an institution"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter £827M\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 0.94,
+          "weight": 0.1,
+          "reason": "11 words, ~5.6 s; first fact lands at ~3.3 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.00 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C21, C20)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "2 subject word(s), names a central figure, points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.75,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 73,
+      "rank": 5,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C21, C20).",
+        "length: 11 words, ~5.6 s; first fact lands at ~3.3 s (window 3 s).",
+        "visual: Opening visual \"counter £827M\" shows the hook's key fact.",
+        "relevance: 2 subject word(s), names a central figure, points at the payoff.",
+        "specificity: 1 documented number(s), 0 date(s), 1 name(s).",
+        "delivery: Harder to say: 2.00 syllables/word.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 26.5; longest sentence 11 words; 1 proper noun(s)."
+      ],
+      "explanation": "Consequence hook, 11 words (~5.6 s), scoring 73/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 26.5; longest sentence 11 words; 1 proper noun(s).",
+      "words": 11,
+      "estSeconds": 5.556,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-8162899a",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.74,
+          "weight": 0.12,
+          "reason": "Reading ease 67.8; longest sentence 12 words; 0 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.47,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 0 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.4,
+          "weight": 0.1,
+          "reason": "centuries of history at stake; one person against an institution"
+        },
+        {
+          "criterion": "visual",
+          "value": 0.7,
+          "weight": 0.08,
+          "reason": "Opening visual \"company: Barings · 1762\" does not echo the hook's fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "12 words, ~5.6 s; first fact lands at ~1.5 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Speaks cleanly in one breath."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C01, C20, C21, C33)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "2 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.75,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 73,
+      "rank": 6,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C01, C20, C21, C33).",
+        "length: 12 words, ~5.6 s; first fact lands at ~1.5 s (window 3 s).",
+        "delivery: Speaks cleanly in one breath.",
+        "relevance: 2 subject word(s), points at the payoff.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "surprise: centuries of history at stake; one person against an institution"
+      ],
+      "explanation": "Consequence hook, 12 words (~5.6 s), scoring 73/100. Strongest on credibility and length. Weakest on surprise — centuries of history at stake; one person against an institution.",
+      "words": 12,
+      "estSeconds": 5.556,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-a8b3d059",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.69,
+          "weight": 0.12,
+          "reason": "Reading ease 63.5; longest sentence 13 words; 0 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.5,
+          "weight": 0.14,
+          "reason": "Ends on a question."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "2 documented number(s), 0 date(s), 0 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.55,
+          "weight": 0.1,
+          "reason": "money at scale (£1); a tiny price against a huge loss; centuries of history at stake"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter £1\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 0.88,
+          "weight": 0.1,
+          "reason": "13 words, ~6.3 s; first fact lands at ~3.7 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Speaks cleanly in one breath."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C01, C20, C26, C33)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Asks a question that the rest of the video answers."
+        }
+      ],
+      "total": 73,
+      "rank": 7,
+      "flags": [
+        {
+          "rule": "hook.too-long",
+          "severity": "minor",
+          "message": "About 6.3 s to say — more than twice the Investigative hook window (3 s)."
+        }
+      ],
+      "strengths": [
+        "credibility: Every fact is documented (C01, C20, C26, C33).",
+        "length: 13 words, ~6.3 s; first fact lands at ~3.7 s (window 3 s).",
+        "visual: Opening visual \"counter £1\" shows the hook's key fact.",
+        "delivery: Speaks cleanly in one breath.",
+        "openLoop: Asks a question that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "About 6.3 s to say — more than twice the Investigative hook window (3 s)."
+      ],
+      "explanation": "Question hook, 13 words (~6.3 s), scoring 73/100. Strongest on credibility and length. Weakest on intrigue — Ends on a question.",
+      "words": 13,
+      "estSeconds": 6.296,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-d39e5501",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.42,
+          "weight": 0.12,
+          "reason": "Reading ease 40.1; longest sentence 8 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.59,
+          "weight": 0.14,
+          "reason": "Tension cues: contrast, stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.75,
+          "weight": 0.1,
+          "reason": "2 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "money at scale (£200 million)"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"split: profit £102M | hidden £200M\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "16 words, ~8.4 s; first fact lands at ~1.1 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 1.88 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C11, C10)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), names a central figure."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 72,
+      "rank": 8,
+      "flags": [
+        {
+          "rule": "hook.too-long",
+          "severity": "minor",
+          "message": "About 8.4 s to say — more than twice the Investigative hook window (3 s)."
+        }
+      ],
+      "strengths": [
+        "credibility: Every fact is documented (C11, C10).",
+        "length: 16 words, ~8.4 s; first fact lands at ~1.1 s (window 3 s).",
+        "visual: Opening visual \"split: profit £102M | hidden £200M\" shows the hook's key fact.",
+        "specificity: 2 documented number(s), 0 date(s), 1 name(s).",
+        "delivery: Harder to say: 1.88 syllables/word.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "About 8.4 s to say — more than twice the Investigative hook window (3 s).",
+        "comprehension: Reading ease 40.1; longest sentence 8 words; 1 proper noun(s)."
+      ],
+      "explanation": "Contradiction hook, 16 words (~8.4 s), scoring 72/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 40.1; longest sentence 8 words; 1 proper noun(s).",
+      "words": 16,
+      "estSeconds": 8.398,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-b8963e44",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.32,
+          "weight": 0.12,
+          "reason": "Reading ease 31.5; longest sentence 8 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.71,
+          "weight": 0.14,
+          "reason": "Tension cues: contrast, twist, stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.75,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "money at scale (£827 million)"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"split: profits | counter £827M\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "12 words, ~6.2 s; first fact lands at ~0.4 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.00 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C12, C21)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.4,
+          "weight": 0.08,
+          "reason": "0 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 71,
+      "rank": 9,
+      "flags": [
+        {
+          "rule": "hook.too-long",
+          "severity": "minor",
+          "message": "About 6.2 s to say — more than twice the Investigative hook window (3 s)."
+        }
+      ],
+      "strengths": [
+        "credibility: Every fact is documented (C12, C21).",
+        "length: 12 words, ~6.2 s; first fact lands at ~0.4 s (window 3 s).",
+        "visual: Opening visual \"split: profits | counter £827M\" shows the hook's key fact.",
+        "specificity: 1 documented number(s), 0 date(s), 1 name(s).",
+        "delivery: Harder to say: 2.00 syllables/word.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "About 6.2 s to say — more than twice the Investigative hook window (3 s).",
+        "comprehension: Reading ease 31.5; longest sentence 8 words; 1 proper noun(s).",
+        "relevance: 0 subject word(s), points at the payoff."
+      ],
+      "explanation": "Contradiction hook, 12 words (~6.2 s), scoring 71/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 31.5; longest sentence 8 words; 1 proper noun(s).",
+      "words": 12,
+      "estSeconds": 6.176,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-71acd20b",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.39,
+          "weight": 0.12,
+          "reason": "Reading ease 37.9; longest sentence 9 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.47,
+          "weight": 0.14,
+          "reason": "Tension cues: mystery."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.85,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.15,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"document: account 88888\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "9 words, ~4.8 s; first fact lands at ~2.6 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 1.89 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C07)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), names a central figure."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.9,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 70,
+      "rank": 10,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C07).",
+        "length: 9 words, ~4.8 s; first fact lands at ~2.6 s (window 3 s).",
+        "specificity: 1 documented number(s), 0 date(s), 1 name(s).",
+        "visual: Opening visual \"document: account 88888\" shows the hook's key fact.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers.",
+        "delivery: Harder to say: 1.89 syllables/word."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 37.9; longest sentence 9 words; 1 proper noun(s).",
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "Reveal hook, 9 words (~4.8 s), scoring 70/100. Strongest on credibility and length. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 9,
+      "estSeconds": 4.815,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-94584d10",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.61,
+          "weight": 0.12,
+          "reason": "Reading ease 56.7; longest sentence 9 words; 0 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.47,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.35,
+          "weight": 0.1,
+          "reason": "0 documented number(s), 1 date(s), 0 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.4,
+          "weight": 0.1,
+          "reason": "centuries of history at stake; one person against an institution"
+        },
+        {
+          "criterion": "visual",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "Opening visual \"company: Barings · founded 1762\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "9 words, ~3.7 s; first fact lands at ~1.5 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Speaks cleanly in one breath."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C01, C20, C21)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "2 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.75,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 70,
+      "rank": 11,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C01, C20, C21).",
+        "length: 9 words, ~3.7 s; first fact lands at ~1.5 s (window 3 s).",
+        "delivery: Speaks cleanly in one breath.",
+        "visual: Opening visual \"company: Barings · founded 1762\" shows the hook's key fact.",
+        "relevance: 2 subject word(s), points at the payoff.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "specificity: 0 documented number(s), 1 date(s), 0 name(s).",
+        "surprise: centuries of history at stake; one person against an institution"
+      ],
+      "explanation": "Consequence hook, 9 words (~3.7 s), scoring 70/100. Strongest on credibility and length. Weakest on specificity — 0 documented number(s), 1 date(s), 0 name(s).",
+      "words": 9,
+      "estSeconds": 3.704,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-f0d9cead",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.3,
+          "weight": 0.12,
+          "reason": "Reading ease 15.6; longest sentence 6 words; 2 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.75,
+          "weight": 0.1,
+          "reason": "2 documented number(s), 0 date(s), 2 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.7,
+          "weight": 0.1,
+          "reason": "money at scale (£827 million); a tiny price against a huge loss"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter £827M → £1\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "10 words, ~5.8 s; first fact lands at ~0.4 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.20 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C21, C26)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "1 subject word(s), names a central figure, points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 70,
+      "rank": 12,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C21, C26).",
+        "length: 10 words, ~5.8 s; first fact lands at ~0.4 s (window 3 s).",
+        "visual: Opening visual \"counter £827M → £1\" shows the hook's key fact.",
+        "specificity: 2 documented number(s), 0 date(s), 2 name(s).",
+        "delivery: Harder to say: 2.20 syllables/word.",
+        "relevance: 1 subject word(s), names a central figure, points at the payoff."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 15.6; longest sentence 6 words; 2 proper noun(s).",
+        "intrigue: Tension cues: stakes."
+      ],
+      "explanation": "Money hook, 10 words (~5.8 s), scoring 70/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 15.6; longest sentence 6 words; 2 proper noun(s).",
+      "words": 10,
+      "estSeconds": 5.806,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-df755286",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.3,
+          "weight": 0.12,
+          "reason": "Reading ease 18.4; longest sentence 7 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.5,
+          "weight": 0.14,
+          "reason": "Ends on a question."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.85,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.15,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"document: account 88888\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "7 words, ~4.1 s; first fact lands at ~1.9 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.7,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.14 syllables/word, numbers expand when spoken."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C07)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), names a central figure."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Asks a question that the rest of the video answers."
+        }
+      ],
+      "total": 69,
+      "rank": 13,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C07).",
+        "length: 7 words, ~4.1 s; first fact lands at ~1.9 s (window 3 s).",
+        "specificity: 1 documented number(s), 0 date(s), 1 name(s).",
+        "visual: Opening visual \"document: account 88888\" shows the hook's key fact.",
+        "openLoop: Asks a question that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 18.4; longest sentence 7 words; 1 proper noun(s).",
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "Question hook, 7 words (~4.1 s), scoring 69/100. Strongest on credibility and length. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 7,
+      "estSeconds": 4.074,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-f5e6748e",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.32,
+          "weight": 0.12,
+          "reason": "Reading ease 32.1; longest sentence 6 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.47,
+          "weight": 0.14,
+          "reason": "Tension cues: contrast."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.85,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.3,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"document: account 88888\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 0.88,
+          "weight": 0.1,
+          "reason": "11 words, ~5.8 s; first fact lands at ~3.7 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.00 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C07, C12)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), names a central figure."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 69,
+      "rank": 14,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C07, C12).",
+        "length: 11 words, ~5.8 s; first fact lands at ~3.7 s (window 3 s).",
+        "specificity: 1 documented number(s), 0 date(s), 1 name(s).",
+        "visual: Opening visual \"document: account 88888\" shows the hook's key fact.",
+        "delivery: Harder to say: 2.00 syllables/word.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 32.1; longest sentence 6 words; 1 proper noun(s).",
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "Mystery hook, 11 words (~5.8 s), scoring 69/100. Strongest on credibility and length. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 11,
+      "estSeconds": 5.806,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-23d91be4",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.3,
+          "weight": 0.12,
+          "reason": "Reading ease 25.5; longest sentence 12 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.75,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.55,
+          "weight": 0.1,
+          "reason": "money at scale (£827 million); one person against an institution"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter £827M\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "12 words, ~5.9 s; first fact lands at ~2.2 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.00 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C21, C18)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 67,
+      "rank": 15,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C21, C18).",
+        "length: 12 words, ~5.9 s; first fact lands at ~2.2 s (window 3 s).",
+        "visual: Opening visual \"counter £827M\" shows the hook's key fact.",
+        "specificity: 1 documented number(s), 0 date(s), 1 name(s).",
+        "delivery: Harder to say: 2.00 syllables/word."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 25.5; longest sentence 12 words; 1 proper noun(s).",
+        "intrigue: Tension cues: stakes."
+      ],
+      "explanation": "Money hook, 12 words (~5.9 s), scoring 67/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 25.5; longest sentence 12 words; 1 proper noun(s).",
+      "words": 12,
+      "estSeconds": 5.926,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-89a61ce1",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.3,
+          "weight": 0.12,
+          "reason": "Reading ease 18.4; longest sentence 12 words; 2 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.75,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 2 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.45,
+          "weight": 0.1,
+          "reason": "money at scale (£827 million)"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"map: Singapore\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 0.88,
+          "weight": 0.1,
+          "reason": "12 words, ~5.9 s; first fact lands at ~3.7 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.08 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C21, C18)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "1 subject word(s), names a central figure, points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 67,
+      "rank": 16,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C21, C18).",
+        "length: 12 words, ~5.9 s; first fact lands at ~3.7 s (window 3 s).",
+        "visual: Opening visual \"map: Singapore\" shows the hook's key fact.",
+        "specificity: 1 documented number(s), 0 date(s), 2 name(s).",
+        "delivery: Harder to say: 2.08 syllables/word.",
+        "relevance: 1 subject word(s), names a central figure, points at the payoff."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 18.4; longest sentence 12 words; 2 proper noun(s).",
+        "intrigue: Tension cues: stakes.",
+        "surprise: money at scale (£827 million)"
+      ],
+      "explanation": "In medias res hook, 12 words (~5.9 s), scoring 67/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 18.4; longest sentence 12 words; 2 proper noun(s).",
+      "words": 12,
+      "estSeconds": 5.926,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-76fc0038",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.77,
+          "weight": 0.12,
+          "reason": "Reading ease 70.7; longest sentence 6 words; 2 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.35,
+          "weight": 0.1,
+          "reason": "0 documented number(s), 0 date(s), 2 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.15,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 0.7,
+          "weight": 0.08,
+          "reason": "Opening visual \"calendar: 1995-02-23 → 1995-02-26\" does not echo the hook's fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "9 words, ~3.6 s; first fact lands at ~1.1 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Speaks cleanly in one breath."
+        },
+        {
+          "criterion": "credibility",
+          "value": 0.7,
+          "weight": 0.12,
+          "reason": "States no checkable fact."
+        },
+        {
+          "criterion": "relevance",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "2 subject word(s), names a central figure, points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 66,
+      "rank": 17,
+      "flags": [],
+      "strengths": [
+        "length: 9 words, ~3.6 s; first fact lands at ~1.1 s (window 3 s).",
+        "comprehension: Reading ease 70.7; longest sentence 6 words; 2 proper noun(s).",
+        "delivery: Speaks cleanly in one breath.",
+        "relevance: 2 subject word(s), names a central figure, points at the payoff.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "intrigue: Tension cues: stakes.",
+        "specificity: 0 documented number(s), 0 date(s), 2 name(s).",
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "Countdown hook, 9 words (~3.6 s), scoring 66/100. Strongest on length and comprehension. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 9,
+      "estSeconds": 3.583,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-278b3e5f",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.3,
+          "weight": 0.12,
+          "reason": "Reading ease 29.5; longest sentence 8 words; 2 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.75,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 2 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.25,
+          "weight": 0.1,
+          "reason": "one person against an institution"
+        },
+        {
+          "criterion": "visual",
+          "value": 0.7,
+          "weight": 0.08,
+          "reason": "Opening visual \"person: Nick Leeson\" does not echo the hook's fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "8 words, ~3.0 s; first fact lands at ~0.7 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.00 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C32, C20, C18)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "2 subject word(s), names a central figure, points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 65,
+      "rank": 18,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C32, C20, C18).",
+        "length: 8 words, ~3.0 s; first fact lands at ~0.7 s (window 3 s).",
+        "relevance: 2 subject word(s), names a central figure, points at the payoff.",
+        "specificity: 1 documented number(s), 0 date(s), 2 name(s).",
+        "delivery: Harder to say: 2.00 syllables/word."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 29.5; longest sentence 8 words; 2 proper noun(s).",
+        "intrigue: Tension cues: stakes.",
+        "surprise: one person against an institution"
+      ],
+      "explanation": "Character hook, 8 words (~3.0 s), scoring 65/100. Strongest on credibility and length. Weakest on surprise — one person against an institution.",
+      "words": 8,
+      "estSeconds": 2.963,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-6764fe91",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.33,
+          "weight": 0.12,
+          "reason": "Reading ease 32.5; longest sentence 12 words; 0 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "2 documented number(s), 0 date(s), 0 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.45,
+          "weight": 0.1,
+          "reason": "money at scale (£827 million)"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter £827M vs capital\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 0.94,
+          "weight": 0.1,
+          "reason": "12 words, ~5.9 s; first fact lands at ~3.3 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 1.92 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C21, C22)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 65,
+      "rank": 19,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C21, C22).",
+        "length: 12 words, ~5.9 s; first fact lands at ~3.3 s (window 3 s).",
+        "visual: Opening visual \"counter £827M vs capital\" shows the hook's key fact.",
+        "delivery: Harder to say: 1.92 syllables/word."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 32.5; longest sentence 12 words; 0 proper noun(s).",
+        "intrigue: Tension cues: stakes.",
+        "surprise: money at scale (£827 million)"
+      ],
+      "explanation": "Consequence hook, 12 words (~5.9 s), scoring 65/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 32.5; longest sentence 12 words; 0 proper noun(s).",
+      "words": 12,
+      "estSeconds": 5.926,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-7361a2dd",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.32,
+          "weight": 0.12,
+          "reason": "Reading ease 32.1; longest sentence 9 words; 0 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 0 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.45,
+          "weight": 0.1,
+          "reason": "money at scale (£827 million)"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter £827M\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "11 words, ~5.8 s; first fact lands at ~2.2 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 2.00 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C21)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.4,
+          "weight": 0.08,
+          "reason": "0 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 64,
+      "rank": 20,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C21).",
+        "length: 11 words, ~5.8 s; first fact lands at ~2.2 s (window 3 s).",
+        "visual: Opening visual \"counter £827M\" shows the hook's key fact.",
+        "delivery: Harder to say: 2.00 syllables/word."
+      ],
+      "weaknesses": [
+        "comprehension: Reading ease 32.1; longest sentence 9 words; 0 proper noun(s).",
+        "intrigue: Tension cues: stakes.",
+        "surprise: money at scale (£827 million)",
+        "relevance: 0 subject word(s), points at the payoff."
+      ],
+      "explanation": "Money hook, 11 words (~5.8 s), scoring 64/100. Strongest on credibility and length. Weakest on comprehension — Reading ease 32.1; longest sentence 9 words; 0 proper noun(s).",
+      "words": 11,
+      "estSeconds": 5.806,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-2bacb041",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Reading ease 102.6; longest sentence 7 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.25,
+          "weight": 0.14,
+          "reason": "Few tension cues — states rather than teases."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.35,
+          "weight": 0.1,
+          "reason": "0 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.15,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 0.7,
+          "weight": 0.08,
+          "reason": "Opening visual \"calendar: 1995-02-24 → 1995-02-26\" does not echo the hook's fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "13 words, ~5.1 s; first fact lands at ~1.5 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Speaks cleanly in one breath."
+        },
+        {
+          "criterion": "credibility",
+          "value": 0.7,
+          "weight": 0.12,
+          "reason": "States no checkable fact."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "Leaves a \"how?\" open that the rest of the video answers."
+        }
+      ],
+      "total": 64,
+      "rank": 21,
+      "flags": [],
+      "strengths": [
+        "comprehension: Reading ease 102.6; longest sentence 7 words; 1 proper noun(s).",
+        "length: 13 words, ~5.1 s; first fact lands at ~1.5 s (window 3 s).",
+        "delivery: Speaks cleanly in one breath.",
+        "openLoop: Leaves a \"how?\" open that the rest of the video answers."
+      ],
+      "weaknesses": [
+        "intrigue: Few tension cues — states rather than teases.",
+        "specificity: 0 documented number(s), 0 date(s), 1 name(s).",
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "Countdown hook, 13 words (~5.1 s), scoring 64/100. Strongest on comprehension and length. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 13,
+      "estSeconds": 5.065,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-743b8c4d",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.93,
+          "weight": 0.12,
+          "reason": "Reading ease 83.9; longest sentence 14 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.25,
+          "weight": 0.14,
+          "reason": "Few tension cues — states rather than teases."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.35,
+          "weight": 0.1,
+          "reason": "0 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.15,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"split: front office | back office\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "14 words, ~5.2 s; first fact lands at ~0.7 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Speaks cleanly in one breath."
+        },
+        {
+          "criterion": "credibility",
+          "value": 0.7,
+          "weight": 0.12,
+          "reason": "States no checkable fact."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "2 subject word(s), names a central figure."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 64,
+      "rank": 22,
+      "flags": [],
+      "strengths": [
+        "comprehension: Reading ease 83.9; longest sentence 14 words; 1 proper noun(s).",
+        "length: 14 words, ~5.2 s; first fact lands at ~0.7 s (window 3 s).",
+        "visual: Opening visual \"split: front office | back office\" shows the hook's key fact.",
+        "delivery: Speaks cleanly in one breath.",
+        "relevance: 2 subject word(s), names a central figure."
+      ],
+      "weaknesses": [
+        "intrigue: Few tension cues — states rather than teases.",
+        "specificity: 0 documented number(s), 0 date(s), 1 name(s).",
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "Character hook, 14 words (~5.2 s), scoring 64/100. Strongest on comprehension and length. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 14,
+      "estSeconds": 5.185,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-15f8009d",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.89,
+          "weight": 0.12,
+          "reason": "Reading ease 80.3; longest sentence 11 words; 1 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.25,
+          "weight": 0.14,
+          "reason": "Few tension cues — states rather than teases."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.35,
+          "weight": 0.1,
+          "reason": "0 documented number(s), 0 date(s), 1 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.15,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"lineChart: market falling\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "11 words, ~4.1 s; first fact lands at ~2.2 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Speaks cleanly in one breath."
+        },
+        {
+          "criterion": "credibility",
+          "value": 0.7,
+          "weight": 0.12,
+          "reason": "States no checkable fact."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.6,
+          "weight": 0.08,
+          "reason": "1 subject word(s), names a central figure."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 62,
+      "rank": 23,
+      "flags": [],
+      "strengths": [
+        "comprehension: Reading ease 80.3; longest sentence 11 words; 1 proper noun(s).",
+        "length: 11 words, ~4.1 s; first fact lands at ~2.2 s (window 3 s).",
+        "visual: Opening visual \"lineChart: market falling\" shows the hook's key fact.",
+        "delivery: Speaks cleanly in one breath."
+      ],
+      "weaknesses": [
+        "intrigue: Few tension cues — states rather than teases.",
+        "specificity: 0 documented number(s), 0 date(s), 1 name(s).",
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "In medias res hook, 11 words (~4.1 s), scoring 62/100. Strongest on comprehension and length. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 11,
+      "estSeconds": 4.074,
+      "eligible": true
+    },
+    {
+      "hookId": "hk-7ee0f524",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.56,
+          "weight": 0.12,
+          "reason": "Reading ease 51.9; longest sentence 7 words; 2 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.25,
+          "weight": 0.14,
+          "reason": "Few tension cues — states rather than teases."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.35,
+          "weight": 0.1,
+          "reason": "0 documented number(s), 0 date(s), 2 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.15,
+          "weight": 0.1,
+          "reason": "no unexpected contrast or magnitude."
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"document: internal audit\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "9 words, ~3.6 s; first fact lands at ~1.9 s (window 3 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 1.78 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 0.7,
+          "weight": 0.12,
+          "reason": "States no checkable fact."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.8,
+          "weight": 0.08,
+          "reason": "2 subject word(s), names a central figure."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 59,
+      "rank": 24,
+      "flags": [],
+      "strengths": [
+        "length: 9 words, ~3.6 s; first fact lands at ~1.9 s (window 3 s).",
+        "visual: Opening visual \"document: internal audit\" shows the hook's key fact.",
+        "delivery: Harder to say: 1.78 syllables/word.",
+        "relevance: 2 subject word(s), names a central figure."
+      ],
+      "weaknesses": [
+        "intrigue: Few tension cues — states rather than teases.",
+        "specificity: 0 documented number(s), 0 date(s), 2 name(s).",
+        "surprise: no unexpected contrast or magnitude."
+      ],
+      "explanation": "Institutional hook, 9 words (~3.6 s), scoring 59/100. Strongest on length and visual. Weakest on surprise — no unexpected contrast or magnitude.",
+      "words": 9,
+      "estSeconds": 3.583,
+      "eligible": true
+    }
+  ],
+  "recommendation": {
+    "hookId": "hk-42fd4b5f",
+    "reason": "Best eligible hook (76/100, mystery): strong credibility, length, specificity; every fact is backed by C07, C20."
+  },
+  "selection": null
+}

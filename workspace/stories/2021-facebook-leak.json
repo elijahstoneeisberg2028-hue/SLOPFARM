@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "id": "2021-facebook-leak",
+  "title": "2021 Facebook leak",
+  "subject": "2021 Facebook leak",
+  "date": "2021",
+  "year": 2021,
+  "category": "corporate-fraud",
+  "secondaryCategories": [
+    "corporate-deception"
+  ],
+  "summary": "“In 2021, an internal document leak from Facebook (now Meta Platforms, or Meta) showed it was aware of harmful societal effects from its platforms, yet persisted in prioritizing profit over addressing these harms. The leak, released by whistleblower Frances Haugen, resulted in reporting from The Wall Street Journal in September, as The Facebook Files series by journalist Jeff Horwitz, as well as the Facebook Papers, by a consortium of news outlets over the following months.” — Wikipedia, “2021 Facebook leak” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: 2021 Facebook leak",
+      "url": "https://en.wikipedia.org/wiki/2021_Facebook_leak",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "company logo/archival products",
+    "court filings",
+    "timeline of disclosures"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:68887875",
+    "url": "https://en.wikipedia.org/wiki/2021_Facebook_leak",
+    "query": "Category:Corporate scandals",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 26600,
+      "months": 12,
+      "article": "2021 Facebook leak",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"Facebook leak\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "pull markers: yet"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "curiosity": {
+      "score": 1.8,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "contrast: yet"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "simplicity": {
+      "score": 1.5,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 21",
+        "capitalised names: 11"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "visual": {
+      "score": 3.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"Facebook leak\"",
+        "year 2021"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~26600 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "sourceQuality": {
+      "score": 1,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    },
+    "relevance": {
+      "score": 3.5,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2021",
+        "Wikipedia ~26600 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.044Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Corporate scandals"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.045Z"
+}

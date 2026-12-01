@@ -1,0 +1,1320 @@
+{
+  "version": 1,
+  "episodeId": "barings-leeson",
+  "generatedAt": "2026-12-01T03:25:36.904Z",
+  "basis": "both",
+  "profile": "investigative",
+  "duration": 60,
+  "events": [
+    {
+      "t": 0,
+      "kind": "scene",
+      "source": "plan",
+      "magnitude": 1,
+      "sceneId": "cold-open",
+      "label": "open · title"
+    },
+    {
+      "t": 0.26,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "cold-open",
+      "label": "In 1995,"
+    },
+    {
+      "t": 0.45,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.32,
+      "label": "stage Δ 0.018"
+    },
+    {
+      "t": 0.561,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "cold-open",
+      "label": "punch-in \"1995\""
+    },
+    {
+      "t": 0.633,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.55,
+      "sceneId": "cold-open",
+      "label": "title"
+    },
+    {
+      "t": 0.967,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.2,
+      "sceneId": "cold-open",
+      "label": "subtitle"
+    },
+    {
+      "t": 1,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.2,
+      "sceneId": "cold-open",
+      "label": "illustration bankFacade"
+    },
+    {
+      "t": 1.445,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "cold-open",
+      "label": "one trader brought down"
+    },
+    {
+      "t": 2.429,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "cold-open",
+      "label": "a bank that had"
+    },
+    {
+      "t": 3.111,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "cold-open",
+      "label": "stood since 1762."
+    },
+    {
+      "t": 3.854,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "cold-open",
+      "label": "punch-in \"1762\""
+    },
+    {
+      "t": 5.167,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.9,
+      "sceneId": "the-bank",
+      "label": "ledger → company"
+    },
+    {
+      "t": 5.45,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.595,
+      "label": "stage Δ 0.043"
+    },
+    {
+      "t": 5.46,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "the-bank",
+      "label": "Barings was one of"
+    },
+    {
+      "t": 5.634,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.45,
+      "sceneId": "the-bank",
+      "label": "facade"
+    },
+    {
+      "t": 6,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "the-bank",
+      "label": "name"
+    },
+    {
+      "t": 6.2,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "the-bank",
+      "label": "tagline"
+    },
+    {
+      "t": 6.334,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "the-bank",
+      "label": "fact 1"
+    },
+    {
+      "t": 6.488,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "the-bank",
+      "label": "Britain's oldest banks."
+    },
+    {
+      "t": 6.5,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "the-bank",
+      "label": "fact 2"
+    },
+    {
+      "t": 6.667,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "the-bank",
+      "label": "fact 3"
+    },
+    {
+      "t": 8.067,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.9,
+      "sceneId": "the-trader",
+      "label": "slideUp → person"
+    },
+    {
+      "t": 8.25,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.652,
+      "label": "stage Δ 0.048"
+    },
+    {
+      "t": 8.36,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "the-trader",
+      "label": "In 1992,"
+    },
+    {
+      "t": 8.434,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.45,
+      "sceneId": "the-trader",
+      "label": "subject file"
+    },
+    {
+      "t": 8.7,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "the-trader",
+      "label": "name"
+    },
+    {
+      "t": 8.9,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "the-trader",
+      "label": "role"
+    },
+    {
+      "t": 9.034,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "the-trader",
+      "label": "detail"
+    },
+    {
+      "t": 9.167,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "the-trader",
+      "label": "fact 1"
+    },
+    {
+      "t": 9.334,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "the-trader",
+      "label": "fact 2"
+    },
+    {
+      "t": 9.807,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "the-trader",
+      "label": "Barings sent Nick Leeson"
+    },
+    {
+      "t": 10.67,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "the-trader",
+      "label": "punch-in \"Nick\""
+    },
+    {
+      "t": 11.213,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "the-trader",
+      "label": "to trade in Singapore."
+    },
+    {
+      "t": 12.633,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.9,
+      "sceneId": "two-jobs",
+      "label": "wipe → split"
+    },
+    {
+      "t": 12.927,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "two-jobs",
+      "label": "He ran the trades"
+    },
+    {
+      "t": 13,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "two-jobs",
+      "label": "title"
+    },
+    {
+      "t": 13.05,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.411,
+      "label": "stage Δ 0.027"
+    },
+    {
+      "t": 13.2,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "two-jobs",
+      "label": "left Front office"
+    },
+    {
+      "t": 13.466,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "two-jobs",
+      "label": "right Back office"
+    },
+    {
+      "t": 13.8,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "two-jobs",
+      "label": "centre Nick Leeson"
+    },
+    {
+      "t": 13.873,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "two-jobs",
+      "label": "and the back office"
+    },
+    {
+      "t": 13.966,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.2,
+      "sceneId": "two-jobs",
+      "label": "links"
+    },
+    {
+      "t": 14.295,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "two-jobs",
+      "label": "punch-in \"back\""
+    },
+    {
+      "t": 14.333,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.4,
+      "sceneId": "two-jobs",
+      "label": "stamp Audit warning not acted on"
+    },
+    {
+      "t": 14.74,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "two-jobs",
+      "label": "that checked them."
+    },
+    {
+      "t": 15.804,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "two-jobs",
+      "label": "Auditors flagged it"
+    },
+    {
+      "t": 17.013,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "two-jobs",
+      "label": "in 1994."
+    },
+    {
+      "t": 17.333,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "two-jobs",
+      "label": "punch-in \"1994\""
+    },
+    {
+      "t": 18.661,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "two-jobs",
+      "label": "Nothing changed."
+    },
+    {
+      "t": 19.733,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.8,
+      "sceneId": "account-88888",
+      "label": "fade → document"
+    },
+    {
+      "t": 20.027,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "account-88888",
+      "label": "His losses were buried"
+    },
+    {
+      "t": 20.066,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.55,
+      "sceneId": "account-88888",
+      "label": "document"
+    },
+    {
+      "t": 20.15,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 1,
+      "label": "stage Δ 0.128"
+    },
+    {
+      "t": 20.2,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "account-88888",
+      "label": "line 1"
+    },
+    {
+      "t": 20.8,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "account-88888",
+      "label": "highlight line 2"
+    },
+    {
+      "t": 20.8,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.25,
+      "sceneId": "account-88888",
+      "label": "line 3"
+    },
+    {
+      "t": 21.1,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "account-88888",
+      "label": "line 4"
+    },
+    {
+      "t": 21.112,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "account-88888",
+      "label": "in error account 88888."
+    },
+    {
+      "t": 21.433,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.25,
+      "sceneId": "account-88888",
+      "label": "redaction 5"
+    },
+    {
+      "t": 21.933,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.4,
+      "sceneId": "account-88888",
+      "label": "stamp Concealed"
+    },
+    {
+      "t": 22.256,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "account-88888",
+      "label": "punch-in \"88888\""
+    },
+    {
+      "t": 24.204,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "account-88888",
+      "label": "London saw only profits."
+    },
+    {
+      "t": 26,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.9,
+      "sceneId": "losses-grow",
+      "label": "ledger → barChart"
+    },
+    {
+      "t": 26.25,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 1,
+      "label": "stage Δ 0.205"
+    },
+    {
+      "t": 26.293,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "losses-grow",
+      "label": "By the end of 1994,"
+    },
+    {
+      "t": 26.367,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "losses-grow",
+      "label": "chart title"
+    },
+    {
+      "t": 26.933,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "losses-grow",
+      "label": "bar End 1993"
+    },
+    {
+      "t": 27.036,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "losses-grow",
+      "label": "punch-in \"1994\""
+    },
+    {
+      "t": 27.8,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "losses-grow",
+      "label": "bar End 1994"
+    },
+    {
+      "t": 28.362,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "losses-grow",
+      "label": "the hidden hole"
+    },
+    {
+      "t": 28.667,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.45,
+      "sceneId": "losses-grow",
+      "label": "bar Feb 1995"
+    },
+    {
+      "t": 29.165,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "losses-grow",
+      "label": "was £200 million."
+    },
+    {
+      "t": 29.586,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "losses-grow",
+      "label": "punch-in \"£200\""
+    },
+    {
+      "t": 31.067,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.9,
+      "sceneId": "kobe",
+      "label": "iris → lineChart"
+    },
+    {
+      "t": 31.36,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "kobe",
+      "label": "Then came"
+    },
+    {
+      "t": 31.4,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.4,
+      "sceneId": "kobe",
+      "label": "chart frame"
+    },
+    {
+      "t": 31.45,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.436,
+      "label": "stage Δ 0.029"
+    },
+    {
+      "t": 32.005,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "kobe",
+      "label": "the Kobe earthquake."
+    },
+    {
+      "t": 32.367,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "kobe",
+      "label": "punch-in \"Kobe\""
+    },
+    {
+      "t": 33.467,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "kobe",
+      "label": "annotation Kobe earthquake"
+    },
+    {
+      "t": 33.916,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "kobe",
+      "label": "The market fell"
+    },
+    {
+      "t": 34.467,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "kobe",
+      "label": "line draws"
+    },
+    {
+      "t": 35.003,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "kobe",
+      "label": "and Leeson kept"
+    },
+    {
+      "t": 35.467,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "kobe",
+      "label": "annotation Leeson flees"
+    },
+    {
+      "t": 35.788,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "kobe",
+      "label": "betting on a rebound."
+    },
+    {
+      "t": 37.033,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.85,
+      "sceneId": "flight",
+      "label": "dip → map"
+    },
+    {
+      "t": 37.25,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.353,
+      "label": "stage Δ 0.021"
+    },
+    {
+      "t": 37.327,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "flight",
+      "label": "It never came."
+    },
+    {
+      "t": 37.433,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.5,
+      "sceneId": "flight",
+      "label": "map"
+    },
+    {
+      "t": 37.6,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.25,
+      "sceneId": "flight",
+      "label": "marker Singapore"
+    },
+    {
+      "t": 37.7,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.25,
+      "sceneId": "flight",
+      "label": "highlight Malaysia"
+    },
+    {
+      "t": 37.75,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.29,
+      "label": "stage Δ 0.016"
+    },
+    {
+      "t": 37.966,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.25,
+      "sceneId": "flight",
+      "label": "highlight Singapore"
+    },
+    {
+      "t": 38.333,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.35,
+      "sceneId": "flight",
+      "label": "route 23 FEB 1995"
+    },
+    {
+      "t": 38.622,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "flight",
+      "label": "On 23 February,"
+    },
+    {
+      "t": 38.9,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.25,
+      "sceneId": "flight",
+      "label": "marker Kuala Lumpur"
+    },
+    {
+      "t": 38.902,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "flight",
+      "label": "punch-in \"23\""
+    },
+    {
+      "t": 39.216,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.24090909090909082,
+      "sceneId": "flight",
+      "label": "map zoom"
+    },
+    {
+      "t": 39.3,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.12,
+      "sceneId": "flight",
+      "label": "route label 23 FEB 1995"
+    },
+    {
+      "t": 40.094,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "flight",
+      "label": "he fled."
+    },
+    {
+      "t": 41,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 1,
+      "sceneId": "collapse",
+      "label": "flash → counter"
+    },
+    {
+      "t": 41.25,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 1,
+      "label": "stage Δ 0.365"
+    },
+    {
+      "t": 41.26,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "collapse",
+      "label": "Three days later,"
+    },
+    {
+      "t": 41.333,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.35,
+      "sceneId": "collapse",
+      "label": "counter"
+    },
+    {
+      "t": 42.584,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "collapse",
+      "label": "Barings collapsed:"
+    },
+    {
+      "t": 42.933,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "collapse",
+      "label": "digits roll"
+    },
+    {
+      "t": 43.887,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.15,
+      "sceneId": "collapse",
+      "label": "sublabel"
+    },
+    {
+      "t": 44.008,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "collapse",
+      "label": "£827 million lost"
+    },
+    {
+      "t": 44.188,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "collapse",
+      "label": "punch-in \"£827\""
+    },
+    {
+      "t": 44.533,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.5,
+      "sceneId": "collapse",
+      "label": "counter lands"
+    },
+    {
+      "t": 46.535,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "collapse",
+      "label": "more than twice"
+    },
+    {
+      "t": 47.497,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "collapse",
+      "label": "its capital."
+    },
+    {
+      "t": 48.367,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.95,
+      "sceneId": "one-pound",
+      "label": "shutter → consequences"
+    },
+    {
+      "t": 48.66,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "one-pound",
+      "label": "ING bought"
+    },
+    {
+      "t": 48.85,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.436,
+      "label": "stage Δ 0.029"
+    },
+    {
+      "t": 48.934,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "one-pound",
+      "label": "item ING takes control"
+    },
+    {
+      "t": 49.486,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "one-pound",
+      "label": "what was left for £1."
+    },
+    {
+      "t": 49.656,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.35,
+      "sceneId": "one-pound",
+      "label": "item No public bailout"
+    },
+    {
+      "t": 50.378,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.3,
+      "sceneId": "one-pound",
+      "label": "item Jobs in limbo"
+    },
+    {
+      "t": 50.753,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "one-pound",
+      "label": "punch-in \"£1\""
+    },
+    {
+      "t": 51.367,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.9,
+      "sceneId": "verdict",
+      "label": "wipe → verdict"
+    },
+    {
+      "t": 51.66,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "verdict",
+      "label": "Leeson was sentenced"
+    },
+    {
+      "t": 51.734,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.35,
+      "sceneId": "verdict",
+      "label": "court header"
+    },
+    {
+      "t": 51.75,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.429,
+      "label": "stage Δ 0.028"
+    },
+    {
+      "t": 52.367,
+      "kind": "highlight",
+      "source": "plan",
+      "magnitude": 0.65,
+      "sceneId": "verdict",
+      "label": "outcome 6½ YEARS"
+    },
+    {
+      "t": 52.768,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "verdict",
+      "label": "to 6½ years."
+    },
+    {
+      "t": 52.867,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.15,
+      "sceneId": "verdict",
+      "label": "charge 1"
+    },
+    {
+      "t": 53.067,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.15,
+      "sceneId": "verdict",
+      "label": "charge 2"
+    },
+    {
+      "t": 53.129,
+      "kind": "camera",
+      "source": "plan",
+      "magnitude": 0.27,
+      "sceneId": "verdict",
+      "label": "punch-in \"6½\""
+    },
+    {
+      "t": 53.267,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "verdict",
+      "label": "note"
+    },
+    {
+      "t": 54.4,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.85,
+      "sceneId": "final-line",
+      "label": "dip → kinetic"
+    },
+    {
+      "t": 54.55,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.331,
+      "label": "stage Δ 0.019"
+    },
+    {
+      "t": 54.693,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "final-line",
+      "label": "Two centuries"
+    },
+    {
+      "t": 54.7,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.45,
+      "sceneId": "final-line",
+      "label": "line 1"
+    },
+    {
+      "t": 55.05,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.334,
+      "label": "stage Δ 0.020"
+    },
+    {
+      "t": 55.458,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "final-line",
+      "label": "undone by one trader"
+    },
+    {
+      "t": 55.699,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.45,
+      "sceneId": "final-line",
+      "label": "line 2"
+    },
+    {
+      "t": 56.666,
+      "kind": "caption-page",
+      "source": "plan",
+      "magnitude": 0.1,
+      "sceneId": "final-line",
+      "label": "nobody was checking."
+    },
+    {
+      "t": 56.698,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.45,
+      "sceneId": "final-line",
+      "label": "line 3"
+    },
+    {
+      "t": 57.7,
+      "kind": "transition",
+      "source": "plan",
+      "magnitude": 0.8,
+      "sceneId": "end-card",
+      "label": "fade → endCard"
+    },
+    {
+      "t": 58.2,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.45,
+      "sceneId": "end-card",
+      "label": "logo draws"
+    },
+    {
+      "t": 58.25,
+      "kind": "frame-change",
+      "source": "render",
+      "magnitude": 0.328,
+      "label": "stage Δ 0.019"
+    },
+    {
+      "t": 58.667,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.2,
+      "sceneId": "end-card",
+      "label": "wordmark"
+    },
+    {
+      "t": 58.933,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.2,
+      "sceneId": "end-card",
+      "label": "headline"
+    },
+    {
+      "t": 59.267,
+      "kind": "reveal",
+      "source": "plan",
+      "magnitude": 0.15,
+      "sceneId": "end-card",
+      "label": "cta"
+    }
+  ],
+  "staticSpans": [
+    {
+      "start": 0.9,
+      "end": 5.3,
+      "seconds": 4.4,
+      "sceneId": "cold-open"
+    },
+    {
+      "start": 14.4,
+      "end": 19.9,
+      "seconds": 5.5,
+      "sceneId": "two-jobs"
+    },
+    {
+      "start": 22,
+      "end": 26.1,
+      "seconds": 4.1,
+      "sceneId": "account-88888"
+    }
+  ],
+  "metrics": {
+    "meaningfulChangesPer10s": 2.5,
+    "longestStaticSeconds": 5.5,
+    "avgSceneSeconds": 4.61,
+    "distinctVisualTypes": 12,
+    "maxAdjacentRepeat": 1,
+    "transitions": 12,
+    "textHeavyScenes": 3
+  },
+  "findings": [
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "4.4 s without a meaningful visual change (Investigative allows 4 s).",
+      "sceneId": "cold-open",
+      "at": [
+        0.9,
+        5.3
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "5.5 s without a meaningful visual change (Investigative allows 4 s).",
+      "sceneId": "two-jobs",
+      "at": [
+        14.4,
+        19.9
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "4.1 s without a meaningful visual change (Investigative allows 4 s).",
+      "sceneId": "account-88888",
+      "at": [
+        22,
+        26.1
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"two-jobs\" holds for 7.1 s (Investigative max 6.5 s); its own animation settles after 1.7 s.",
+      "sceneId": "two-jobs",
+      "at": [
+        12.6333,
+        19.7333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.narration-mismatch",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Narration in \"two-jobs\" states document \"Auditors\" that the split visual cannot show.",
+      "sceneId": "two-jobs",
+      "at": [
+        12.8667,
+        19.654
+      ],
+      "evidence": [
+        "He ran the trades — and the back office that checked them. Auditors flagged it in 1994. Nothing changed."
+      ],
+      "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"losses-grow\" shows 31 words of on-screen text in 5.1 s, on top of the captions.",
+      "sceneId": "losses-grow",
+      "at": [
+        26,
+        31.0667
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"collapse\" holds for 7.4 s (Investigative max 6.5 s); its own animation settles after 3.5 s.",
+      "sceneId": "collapse",
+      "at": [
+        41,
+        48.3667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"one-pound\" shows 29 words of on-screen text in 3.0 s, on top of the captions.",
+      "sceneId": "one-pound",
+      "at": [
+        48.3667,
+        51.3667
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"verdict\" shows 27 words of on-screen text in 3.0 s, on top of the captions.",
+      "sceneId": "verdict",
+      "at": [
+        51.3667,
+        54.4
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    }
+  ]
+}

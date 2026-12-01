@@ -2,12 +2,13 @@
  * Local production dashboard server.
  * Serves the React client, the public assets and episode files, and exposes
  * the pipeline as a small JSON API with live job progress via Server-Sent Events.
+ * Jobs live in ./jobs.ts (registry), shared route helpers in ./context.ts and
+ * feature APIs in ./routes/* (registered before the SPA fallback).
  */
-import {spawn} from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import express, {type Request, type Response} from 'express';
+import express from 'express';
 import {Episode} from '../src/schema/episode';
 import {Research} from '../src/schema/research';
 import {computeTimeline} from '../src/lib/timeline';
@@ -22,132 +23,55 @@ import {runQc} from '../pipeline/qc';
 import {produce} from '../pipeline/produce';
 import {writeReports} from '../pipeline/reports';
 import {loadEpisodeData} from '../pipeline/data';
-import {PipelineError, log, setLogSink} from '../pipeline/log';
+import {PipelineError, log} from '../pipeline/log';
 import {buildClient} from './build';
-
-type JobType = 'produce' | 'preview' | 'narrate' | 'subtitles' | 'render' | 'thumbnail' | 'qc' | 'docs';
-interface JobEvent {
-	type: 'log' | 'progress' | 'step' | 'done' | 'error';
-	data: unknown;
-	t: number;
-}
-interface Job {
-	id: string;
-	episodeId: string;
-	type: JobType;
-	status: 'running' | 'done' | 'error';
-	startedAt: number;
-	finishedAt?: number;
-	events: JobEvent[];
-	listeners: Set<Response>;
-	error?: {message: string; details: string[]};
-}
-
-const jobs = new Map<string, Job>();
-let running: Job | null = null;
-
-const emit = (job: Job, type: JobEvent['type'], data: unknown) => {
-	const ev = {type, data, t: Date.now()};
-	if (type !== 'progress') job.events.push(ev);
-	else {
-		const last = job.events[job.events.length - 1];
-		if (last?.type === 'progress') job.events[job.events.length - 1] = ev;
-		else job.events.push(ev);
-	}
-	for (const res of job.listeners) res.write(`data: ${JSON.stringify(ev)}\n\n`);
-};
-
-const startJob = (episodeId: string, type: JobType, opts: {force?: boolean}) => {
-	if (running) throw new PipelineError(`Another job is running (${running.type} on ${running.episodeId}). Wait for it to finish.`);
-	const job: Job = {id: crypto.randomUUID().slice(0, 8), episodeId, type, status: 'running', startedAt: Date.now(), events: [], listeners: new Set()};
-	jobs.set(job.id, job);
-	running = job;
-	setLogSink((line) => emit(job, 'log', line));
-	const onRenderProgress = (p: unknown) => emit(job, 'progress', p);
-	(async () => {
-		const ep = () => loadEpisode(episodeId);
-		switch (type) {
-			case 'produce':
-				await produce(episodeId, {force: opts.force, onStep: (s, st) => emit(job, 'step', {step: s, state: st}), onRenderProgress, onNarrationProgress: (p) => emit(job, 'progress', {narration: p})});
-				break;
-			case 'preview':
-				await produce(episodeId, {preview: true, skip: ['thumbnail', 'qc'], onStep: (s, st) => emit(job, 'step', {step: s, state: st}), onRenderProgress});
-				break;
-			case 'narrate': {
-				const e = ep();
-				const m = await narrate(e, {force: opts.force, onProgress: (p) => emit(job, 'progress', {narration: p})});
-				buildSubtitles(e, m);
-				break;
-			}
-			case 'subtitles': {
-				const e = ep();
-				const m = loadManifest(episodeId);
-				if (!m) throw new PipelineError('Narrate first.');
-				buildSubtitles(e, m);
-				break;
-			}
-			case 'render':
-				await renderEpisode(ep(), {onProgress: onRenderProgress});
-				break;
-			case 'thumbnail':
-				await renderThumbnails(ep());
-				break;
-			case 'qc':
-				await runQc(ep());
-				break;
-			case 'docs': {
-				const e = ep();
-				writeReports(e, loadResearch(episodeId, e.research.file));
-				break;
-			}
-		}
-	})()
-		.then(() => {
-			job.status = 'done';
-			emit(job, 'done', {seconds: (Date.now() - job.startedAt) / 1000});
-		})
-		.catch((e: unknown) => {
-			job.status = 'error';
-			job.error = e instanceof PipelineError ? {message: e.message, details: e.details} : {message: (e as Error).message, details: ((e as Error).stack ?? '').split('\n').slice(1, 8)};
-			emit(job, 'error', job.error);
-			log.error(job.error.message);
-		})
-		.finally(() => {
-			job.finishedAt = Date.now();
-			running = null;
-			setLogSink(null);
-			for (const res of job.listeners) res.end();
-			job.listeners.clear();
-		});
-	return job;
-};
+import {getJob, jobsSnapshot, registerJob, startJob, streamJobEvents, type JobContext} from './jobs';
+import {handler, openPath, type RouteContext} from './context';
+import {registerFeatureRoutes} from './routes';
 
 const fileInfo = (p: string) => (fs.existsSync(p) ? {exists: true, mtime: fs.statSync(p).mtimeMs, size: fs.statSync(p).size} : {exists: false});
 
-const handler =
-	(fn: (req: Request, res: Response) => unknown | Promise<unknown>) =>
-	async (req: Request, res: Response) => {
-		try {
-			const out = await fn(req, res);
-			if (!res.headersSent) res.json(out ?? {ok: true});
-		} catch (e) {
-			const err = e instanceof PipelineError ? {error: e.message, details: e.details} : {error: (e as Error).message, details: []};
-			if (!res.headersSent) res.status(400).json(err);
-		}
-	};
+const paramsOf = (body: any): Record<string, unknown> => (body?.params && typeof body.params === 'object' && !Array.isArray(body.params) ? body.params : {});
 
-const openPath = (p: string) => {
-	const cmd = process.platform === 'darwin' ? 'open' : process.platform === 'win32' ? 'explorer' : 'xdg-open';
-	try {
-		spawn(cmd, [p], {detached: true, stdio: 'ignore'}).on('error', () => undefined).unref();
-		return true;
-	} catch {
-		return false;
-	}
+/** The core production jobs (behaviour identical to the original hard-coded switch). */
+const registerCoreJobs = () => {
+	const step = (ctx: JobContext) => (s: string, st: string) => ctx.emit('step', {step: s, state: st});
+	const renderProgress = (ctx: JobContext) => (p: unknown) => ctx.emit('progress', p);
+	const ep = (ctx: JobContext) => loadEpisode(ctx.episodeId!);
+	registerJob('produce', {scope: 'episode', run: async (ctx) => void (await produce(ctx.episodeId!, {force: ctx.force, onStep: step(ctx), onRenderProgress: renderProgress(ctx), onNarrationProgress: (p) => ctx.emit('progress', {narration: p})}))});
+	registerJob('preview', {scope: 'episode', run: async (ctx) => void (await produce(ctx.episodeId!, {preview: true, skip: ['thumbnail', 'qc'], onStep: step(ctx), onRenderProgress: renderProgress(ctx)}))});
+	registerJob('narrate', {
+		scope: 'episode',
+		run: async (ctx) => {
+			const e = ep(ctx);
+			const m = await narrate(e, {force: ctx.force, onProgress: (p) => ctx.emit('progress', {narration: p})});
+			buildSubtitles(e, m);
+		},
+	});
+	registerJob('subtitles', {
+		scope: 'episode',
+		run: async (ctx) => {
+			const e = ep(ctx);
+			const m = loadManifest(ctx.episodeId!);
+			if (!m) throw new PipelineError('Narrate first.');
+			buildSubtitles(e, m);
+		},
+	});
+	registerJob('render', {scope: 'episode', run: async (ctx) => void (await renderEpisode(ep(ctx), {onProgress: renderProgress(ctx)}))});
+	registerJob('thumbnail', {scope: 'episode', run: async (ctx) => void (await renderThumbnails(ep(ctx)))});
+	registerJob('qc', {scope: 'episode', run: async (ctx) => void (await runQc(ep(ctx)))});
+	registerJob('docs', {
+		scope: 'episode',
+		run: async (ctx) => {
+			const e = ep(ctx);
+			writeReports(e, loadResearch(ctx.episodeId!, e.research.file));
+		},
+	});
 };
 
 export const startDashboard = async (port = 4400) => {
 	await buildClient();
+	registerCoreJobs();
 	const app = express();
 	app.use(express.json({limit: '20mb'}));
 	const dist = path.join(ROOT, 'dashboard', 'dist');
@@ -284,22 +208,28 @@ export const startDashboard = async (port = 4400) => {
 	app.post(
 		'/api/episodes/:id/jobs',
 		handler((req) => {
-			const job = startJob(String(req.params.id), req.body.type as JobType, {force: !!req.body.force});
+			const job = startJob(String(req.body.type), {episodeId: String(req.params.id), params: paramsOf(req.body), force: !!req.body.force});
+			return {jobId: job.id};
+		}),
+	);
+	app.post(
+		'/api/jobs',
+		handler((req) => {
+			const job = startJob(String(req.body.type), {episodeId: req.body.episodeId ? String(req.body.episodeId) : null, params: paramsOf(req.body), force: !!req.body.force});
 			return {jobId: job.id};
 		}),
 	);
 
-	app.get('/api/jobs', handler(() => ({running: running && {id: running.id, type: running.type, episodeId: running.episodeId}, recent: [...jobs.values()].slice(-10).map((j) => ({id: j.id, type: j.type, episodeId: j.episodeId, status: j.status, startedAt: j.startedAt, finishedAt: j.finishedAt, error: j.error}))})));
-
-	app.get('/api/jobs/:id/events', (req, res) => {
-		const job = jobs.get(String(req.params.id));
-		if (!job) return void res.status(404).end();
-		res.writeHead(200, {'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive'});
-		for (const ev of job.events) res.write(`data: ${JSON.stringify(ev)}\n\n`);
-		if (job.status !== 'running') return void res.end();
-		job.listeners.add(res);
-		req.on('close', () => job.listeners.delete(res));
-	});
+	app.get('/api/jobs', handler(() => jobsSnapshot()));
+	app.get(
+		'/api/jobs/:id',
+		handler((req) => {
+			const j = getJob(String(req.params.id));
+			if (!j) throw new PipelineError(`Unknown job "${req.params.id}".`);
+			return j;
+		}),
+	);
+	app.get('/api/jobs/:id/events', streamJobEvents);
 
 	app.get('/api/voices', handler(() => ({voices: listVoices(), studio: listStudioVoices(), studioReady: studioReady()})));
 	app.post(
@@ -329,6 +259,9 @@ export const startDashboard = async (port = 4400) => {
 		}),
 	);
 	app.get('/api/library', handler(() => ({episode: SHOWCASE, manifest: null, data: {}})));
+
+	const ctx: RouteContext = {handler, registerJob, startJob, openPath};
+	registerFeatureRoutes(app, ctx);
 
 	app.use((_req, res) => res.sendFile(path.join(dist, 'index.html')));
 

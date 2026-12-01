@@ -1,0 +1,1301 @@
+{
+  "version": 1,
+  "episodeId": "barings-leeson-v2",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1,
+  "generatedAt": "2026-12-01T05:23:48.108Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 4.9585,
+      "hash": "1a745b4d170fa7f5",
+      "source": "chatterbox",
+      "text": "How does one trader lose £827 million without anyone noticing?",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "How",
+          "start": 0.06,
+          "end": 0.1403,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "does",
+          "start": 0.2006,
+          "end": 0.301,
+          "charStart": 4,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 0.4014,
+          "end": 0.5018,
+          "charStart": 9,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "trader",
+          "start": 0.562,
+          "end": 0.823,
+          "charStart": 13,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "lose",
+          "start": 0.9234,
+          "end": 1.1644,
+          "charStart": 20,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "£827",
+          "start": 1.2848,
+          "end": 2.5097,
+          "charStart": 25,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "million",
+          "start": 2.6301,
+          "end": 3.4333,
+          "charStart": 30,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "without",
+          "start": 3.4935,
+          "end": 3.7546,
+          "charStart": 38,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "anyone",
+          "start": 3.8951,
+          "end": 4.1963,
+          "charStart": 46,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "noticing?",
+          "start": 4.2766,
+          "end": 4.7585,
+          "charStart": 53,
+          "charEnd": 62,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "How does one trader lose eight hundred and twenty-seven million pounds without anyone noticing?",
+          "cer": 0.138,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-bank",
+      "file": "audio/narration/the-bank.wav",
+      "duration": 2.5975,
+      "hash": "2656253dc56167df",
+      "source": "chatterbox",
+      "text": "Barings was one of Britain's oldest banks.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Barings",
+          "start": 0.06,
+          "end": 0.5033,
+          "charStart": 0,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 0.6242,
+          "end": 0.7451,
+          "charStart": 8,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 0.8459,
+          "end": 0.9064,
+          "charStart": 12,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 0.9467,
+          "end": 0.987,
+          "charStart": 16,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "Britain's",
+          "start": 1.0877,
+          "end": 1.4706,
+          "charStart": 19,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "oldest",
+          "start": 1.6721,
+          "end": 1.9542,
+          "charStart": 29,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "banks.",
+          "start": 2.0549,
+          "end": 2.3975,
+          "charStart": 36,
+          "charEnd": 42,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Bairings was one of Britain's oldest banks.",
+          "cer": 0.143,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-trader",
+      "file": "audio/narration/the-trader.wav",
+      "duration": 4.2593,
+      "hash": "f5ab0edfa5864549",
+      "source": "chatterbox",
+      "text": "In 1992, Barings sent Nick Leeson to trade in Singapore.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.06,
+          "end": 0.1002,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "1992,",
+          "start": 0.1605,
+          "end": 0.9843,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "Barings",
+          "start": 1.5067,
+          "end": 1.8482,
+          "charStart": 9,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "sent",
+          "start": 1.9286,
+          "end": 2.1295,
+          "charStart": 17,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "Nick",
+          "start": 2.1898,
+          "end": 2.3304,
+          "charStart": 22,
+          "charEnd": 26,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Leeson",
+          "start": 2.4108,
+          "end": 2.7926,
+          "charStart": 27,
+          "charEnd": 33,
+          "emphasis": "gold"
+        },
+        {
+          "text": "to",
+          "start": 2.9131,
+          "end": 2.9935,
+          "charStart": 34,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "trade",
+          "start": 3.0538,
+          "end": 3.315,
+          "charStart": 37,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 3.3752,
+          "end": 3.4154,
+          "charStart": 43,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "Singapore.",
+          "start": 3.5159,
+          "end": 4.0785,
+          "charStart": 46,
+          "charEnd": 56,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "In nineteen ninety-two, Bairings sent Nick Leeson to trade in Singapore.",
+          "cer": 0.085,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "two-jobs",
+      "file": "audio/narration/two-jobs.wav",
+      "duration": 6.7873,
+      "hash": "cf378c79ed45adbf",
+      "source": "chatterbox",
+      "text": "He ran the trades — and the back office that checked them. Auditors flagged it in 1994. Nothing changed.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.06,
+          "end": 0.1204,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "ran",
+          "start": 0.201,
+          "end": 0.342,
+          "charStart": 3,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.4226,
+          "end": 0.483,
+          "charStart": 7,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "trades",
+          "start": 0.5435,
+          "end": 0.9463,
+          "charStart": 11,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 0.9463,
+          "end": 0.9463,
+          "charStart": 18,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "and",
+          "start": 1.0068,
+          "end": 1.0874,
+          "charStart": 20,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 1.1075,
+          "end": 1.1881,
+          "charStart": 24,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "back",
+          "start": 1.2485,
+          "end": 1.4499,
+          "charStart": 28,
+          "charEnd": 32,
+          "emphasis": "gold"
+        },
+        {
+          "text": "office",
+          "start": 1.5708,
+          "end": 1.8327,
+          "charStart": 33,
+          "charEnd": 39,
+          "emphasis": "gold"
+        },
+        {
+          "text": "that",
+          "start": 1.873,
+          "end": 1.9737,
+          "charStart": 40,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "checked",
+          "start": 2.0543,
+          "end": 2.2758,
+          "charStart": 45,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "them.",
+          "start": 2.3161,
+          "end": 2.4773,
+          "charStart": 53,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "Auditors",
+          "start": 2.9373,
+          "end": 3.3201,
+          "charStart": 59,
+          "charEnd": 67,
+          "emphasis": null
+        },
+        {
+          "text": "flagged",
+          "start": 3.4007,
+          "end": 3.7229,
+          "charStart": 68,
+          "charEnd": 75,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 3.7633,
+          "end": 3.8439,
+          "charStart": 76,
+          "charEnd": 78,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 4.146,
+          "end": 4.1864,
+          "charStart": 79,
+          "charEnd": 81,
+          "emphasis": null
+        },
+        {
+          "text": "1994.",
+          "start": 4.287,
+          "end": 5.3346,
+          "charStart": 82,
+          "charEnd": 87,
+          "emphasis": null
+        },
+        {
+          "text": "Nothing",
+          "start": 5.7946,
+          "end": 6.0589,
+          "charStart": 88,
+          "charEnd": 95,
+          "emphasis": null
+        },
+        {
+          "text": "changed.",
+          "start": 6.1402,
+          "end": 6.5874,
+          "charStart": 96,
+          "charEnd": 104,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "He ran the trades and the back office that checked them.",
+          "cer": 0.067,
+          "attempts": 1
+        },
+        {
+          "text": "Auditors flagged it in nineteen ninety-four.",
+          "cer": 0.108,
+          "attempts": 1
+        },
+        {
+          "text": "Nothing changed.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "account-88888",
+      "file": "audio/narration/account-88888.wav",
+      "duration": 5.9727,
+      "hash": "ce481fca3ff925d8",
+      "source": "chatterbox",
+      "text": "His losses were buried in error account 88888. London saw only profits.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "His",
+          "start": 0.06,
+          "end": 0.1806,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "losses",
+          "start": 0.2409,
+          "end": 0.5423,
+          "charStart": 4,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "were",
+          "start": 0.5825,
+          "end": 0.7232,
+          "charStart": 11,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "buried",
+          "start": 0.7634,
+          "end": 1.0849,
+          "charStart": 16,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 1.1452,
+          "end": 1.1854,
+          "charStart": 23,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "error",
+          "start": 1.3662,
+          "end": 1.5672,
+          "charStart": 26,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "account",
+          "start": 1.6878,
+          "end": 1.949,
+          "charStart": 32,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "88888.",
+          "start": 2.1098,
+          "end": 3.7777,
+          "charStart": 40,
+          "charEnd": 46,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "London",
+          "start": 4.2377,
+          "end": 4.5811,
+          "charStart": 47,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "saw",
+          "start": 4.6821,
+          "end": 4.8235,
+          "charStart": 54,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "only",
+          "start": 5.0658,
+          "end": 5.2678,
+          "charStart": 58,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "profits.",
+          "start": 5.3688,
+          "end": 5.7728,
+          "charStart": 63,
+          "charEnd": 71,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "His losses were buried in error account eight eight eight eight eight.",
+          "cer": 0.034,
+          "attempts": 1
+        },
+        {
+          "text": "London saw only profits.",
+          "cer": 0.2,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "losses-grow",
+      "file": "audio/narration/losses-grow.wav",
+      "duration": 4.7583,
+      "hash": "08db131f973dfc62",
+      "source": "chatterbox",
+      "text": "By the end of 1994, the hidden hole was £200 million.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "By",
+          "start": 0.06,
+          "end": 0.1404,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.2006,
+          "end": 0.301,
+          "charStart": 3,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "end",
+          "start": 0.3613,
+          "end": 0.4416,
+          "charStart": 7,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 0.5018,
+          "end": 0.542,
+          "charStart": 11,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "1994,",
+          "start": 0.6223,
+          "end": 1.6666,
+          "charStart": 14,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 2.1284,
+          "end": 2.2088,
+          "charStart": 20,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "hidden",
+          "start": 2.269,
+          "end": 2.5301,
+          "charStart": 24,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "hole",
+          "start": 2.5702,
+          "end": 2.8112,
+          "charStart": 31,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 2.9317,
+          "end": 3.0723,
+          "charStart": 36,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "£200",
+          "start": 3.1727,
+          "end": 3.7149,
+          "charStart": 40,
+          "charEnd": 44,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 3.7751,
+          "end": 4.5583,
+          "charStart": 45,
+          "charEnd": 53,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "By the end of nineteen ninety-four, the hidden hole was two hundred million pounds.",
+          "cer": 0.03,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "kobe",
+      "file": "audio/narration/kobe.wav",
+      "duration": 5.6541,
+      "hash": "30298f1cd934496f",
+      "source": "chatterbox",
+      "text": "Then came the Kobe earthquake. The market fell — and Leeson kept betting on a rebound.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.06,
+          "end": 0.2414,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "came",
+          "start": 0.4229,
+          "end": 0.6446,
+          "charStart": 5,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.7051,
+          "end": 0.7857,
+          "charStart": 10,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "Kobe",
+          "start": 0.8865,
+          "end": 1.4711,
+          "charStart": 14,
+          "charEnd": 18,
+          "emphasis": "gold"
+        },
+        {
+          "text": "earthquake.",
+          "start": 1.6928,
+          "end": 2.1564,
+          "charStart": 19,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "The",
+          "start": 2.6164,
+          "end": 2.6969,
+          "charStart": 31,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "market",
+          "start": 2.7372,
+          "end": 3.039,
+          "charStart": 35,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "fell",
+          "start": 3.1195,
+          "end": 3.3611,
+          "charStart": 42,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 3.3611,
+          "end": 3.3611,
+          "charStart": 47,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "and",
+          "start": 3.7032,
+          "end": 3.7837,
+          "charStart": 49,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "Leeson",
+          "start": 3.8441,
+          "end": 4.1661,
+          "charStart": 53,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "kept",
+          "start": 4.2667,
+          "end": 4.4479,
+          "charStart": 60,
+          "charEnd": 64,
+          "emphasis": null
+        },
+        {
+          "text": "betting",
+          "start": 4.4881,
+          "end": 4.7497,
+          "charStart": 65,
+          "charEnd": 72,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 4.8101,
+          "end": 4.8504,
+          "charStart": 73,
+          "charEnd": 75,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 4.9107,
+          "end": 4.9309,
+          "charStart": 76,
+          "charEnd": 77,
+          "emphasis": null
+        },
+        {
+          "text": "rebound.",
+          "start": 5.0114,
+          "end": 5.4541,
+          "charStart": 78,
+          "charEnd": 86,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then came the Koh-bay earthquake.",
+          "cer": 0.074,
+          "attempts": 1
+        },
+        {
+          "text": "The market fell and Leeson kept betting on a rebound.",
+          "cer": 0.047,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "file": "audio/narration/flight.wav",
+      "duration": 3.6322,
+      "hash": "3ea99f15d9a31403",
+      "source": "chatterbox",
+      "text": "It never came. On 23 February, he fled.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "It",
+          "start": 0.06,
+          "end": 0.1211,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "never",
+          "start": 0.2026,
+          "end": 0.4266,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "came.",
+          "start": 0.4877,
+          "end": 0.8949,
+          "charStart": 9,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "On",
+          "start": 1.3549,
+          "end": 1.3952,
+          "charStart": 15,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "23",
+          "start": 1.4557,
+          "end": 2.081,
+          "charStart": 18,
+          "charEnd": 20,
+          "emphasis": "gold"
+        },
+        {
+          "text": "February,",
+          "start": 2.1213,
+          "end": 2.5448,
+          "charStart": 21,
+          "charEnd": 30,
+          "emphasis": "gold"
+        },
+        {
+          "text": "he",
+          "start": 2.8272,
+          "end": 2.9078,
+          "charStart": 31,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "fled.",
+          "start": 3.049,
+          "end": 3.4322,
+          "charStart": 34,
+          "charEnd": 39,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "It never came.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "On the twenty-third of February, he fled.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "collapse",
+      "file": "audio/narration/collapse.wav",
+      "duration": 7.099,
+      "hash": "d29137008828a578",
+      "source": "chatterbox",
+      "text": "Three days later, Barings collapsed: £827 million lost — more than twice its capital.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Three",
+          "start": 0.06,
+          "end": 0.2606,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 0.3007,
+          "end": 0.5013,
+          "charStart": 6,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 0.6015,
+          "end": 0.9024,
+          "charStart": 11,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "Barings",
+          "start": 1.3837,
+          "end": 1.8049,
+          "charStart": 18,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "collapsed:",
+          "start": 1.9052,
+          "end": 2.3464,
+          "charStart": 26,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "£827",
+          "start": 2.8077,
+          "end": 3.8506,
+          "charStart": 37,
+          "charEnd": 41,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 3.9308,
+          "end": 4.5926,
+          "charStart": 42,
+          "charEnd": 49,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "lost",
+          "start": 4.6929,
+          "end": 4.9536,
+          "charStart": 50,
+          "charEnd": 54,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 4.9536,
+          "end": 4.9536,
+          "charStart": 55,
+          "charEnd": 56,
+          "emphasis": null
+        },
+        {
+          "text": "more",
+          "start": 5.3347,
+          "end": 5.4751,
+          "charStart": 57,
+          "charEnd": 61,
+          "emphasis": null
+        },
+        {
+          "text": "than",
+          "start": 5.4951,
+          "end": 5.6155,
+          "charStart": 62,
+          "charEnd": 66,
+          "emphasis": null
+        },
+        {
+          "text": "twice",
+          "start": 5.6957,
+          "end": 6.0567,
+          "charStart": 67,
+          "charEnd": 72,
+          "emphasis": null
+        },
+        {
+          "text": "its",
+          "start": 6.2974,
+          "end": 6.4177,
+          "charStart": 73,
+          "charEnd": 76,
+          "emphasis": null
+        },
+        {
+          "text": "capital.",
+          "start": 6.4779,
+          "end": 6.899,
+          "charStart": 77,
+          "charEnd": 85,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Three days later, Bairings collapsed, eight hundred and twenty-seven million pounds lost more than twice its capital.",
+          "cer": 0.052,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "one-pound",
+      "file": "audio/narration/one-pound.wav",
+      "duration": 2.7162,
+      "hash": "82c85a89a6159367",
+      "source": "chatterbox",
+      "text": "ING bought what was left for £1.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "ING",
+          "start": 0.06,
+          "end": 0.362,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "bought",
+          "start": 0.5835,
+          "end": 0.8251,
+          "charStart": 4,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "what",
+          "start": 0.8855,
+          "end": 1.0063,
+          "charStart": 11,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 1.0868,
+          "end": 1.1875,
+          "charStart": 16,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "left",
+          "start": 1.268,
+          "end": 1.429,
+          "charStart": 20,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "for",
+          "start": 1.5498,
+          "end": 1.731,
+          "charStart": 25,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "£1.",
+          "start": 1.9726,
+          "end": 2.5162,
+          "charStart": 29,
+          "charEnd": 32,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "I N G bought what was left for one pound.",
+          "cer": 0.065,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "verdict",
+      "file": "audio/narration/verdict.wav",
+      "duration": 2.7168,
+      "hash": "591a611ba5681f1a",
+      "source": "chatterbox",
+      "text": "Leeson was sentenced to 6½ years.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Leeson",
+          "start": 0.06,
+          "end": 0.3822,
+          "charStart": 0,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 0.4829,
+          "end": 0.5836,
+          "charStart": 7,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "sentenced",
+          "start": 0.6843,
+          "end": 1.1072,
+          "charStart": 11,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 1.1676,
+          "end": 1.2481,
+          "charStart": 21,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "6½",
+          "start": 1.3488,
+          "end": 2.0134,
+          "charStart": 24,
+          "charEnd": 26,
+          "emphasis": "gold"
+        },
+        {
+          "text": "years.",
+          "start": 2.1141,
+          "end": 2.5168,
+          "charStart": 27,
+          "charEnd": 33,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Leeson was sentenced to six and a half years.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "final-line",
+      "file": "audio/narration/final-line.wav",
+      "duration": 2.9976,
+      "hash": "1a0f4c0b769e3009",
+      "source": "chatterbox",
+      "text": "Two centuries — undone by one trader nobody was checking.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Two",
+          "start": 0.06,
+          "end": 0.1808,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "centuries",
+          "start": 0.2815,
+          "end": 0.7243,
+          "charStart": 4,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 0.7243,
+          "end": 0.7243,
+          "charStart": 14,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "undone",
+          "start": 0.8249,
+          "end": 1.147,
+          "charStart": 16,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "by",
+          "start": 1.2275,
+          "end": 1.308,
+          "charStart": 23,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 1.4691,
+          "end": 1.5496,
+          "charStart": 26,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "trader",
+          "start": 1.6502,
+          "end": 1.9723,
+          "charStart": 30,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "nobody",
+          "start": 2.0327,
+          "end": 2.2541,
+          "charStart": 37,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 2.3145,
+          "end": 2.395,
+          "charStart": 44,
+          "charEnd": 47,
+          "emphasis": null
+        },
+        {
+          "text": "checking.",
+          "start": 2.4554,
+          "end": 2.7976,
+          "charStart": 48,
+          "charEnd": 57,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Two centuries undone by one trader nobody was checking.",
+          "cer": 0.065,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "end-card",
+      "file": null,
+      "duration": 0,
+      "hash": "e3c541a3278fb264",
+      "source": "silent",
+      "text": "",
+      "timing": "none",
+      "words": []
+    }
+  ]
+}

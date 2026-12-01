@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "id": "2015-fifa-corruption-case",
+  "title": "2015 FIFA corruption case",
+  "subject": "2015 FIFA corruption case",
+  "date": "2015",
+  "year": 2015,
+  "category": "corporate-fraud",
+  "secondaryCategories": [
+    "corporate-deception"
+  ],
+  "summary": "“In 2015, United States federal prosecutors disclosed cases of corruption by officials and associates connected with the Fédération Internationale de Football Association (FIFA), the governing body of association football, futsal and beach soccer. Near the end of May 2015, fourteen people were indicted in connection with an investigation by the United States Federal Bureau of Investigation (FBI) and the Internal Revenue Service Criminal Investigation (IRS-CI) division into wire fraud, racketeering, and money laundering.” — Wikipedia, “2015 FIFA corruption case” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 150000000,
+    "currency": "USD",
+    "display": "US$150 million",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: 2015 FIFA corruption case",
+      "url": "https://en.wikipedia.org/wiki/2015_FIFA_corruption_case",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "company logo/archival products",
+    "court filings",
+    "timeline of disclosures"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:46812210",
+    "url": "https://en.wikipedia.org/wiki/2015_FIFA_corruption_case",
+    "query": "Category:Corporate scandals",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 22832,
+      "months": 12,
+      "article": "2015 FIFA corruption case",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"FIFA corruption\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "simplicity": {
+      "score": 0.4,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease -11",
+        "capitalised names: 9"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "visual": {
+      "score": 3.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"FIFA corruption\"",
+        "year 2015"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "legal: indicted, investigation"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "magnitude": {
+      "score": 3.2,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: US$150 million (USD)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~22832 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "sourceQuality": {
+      "score": 1.3,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)",
+        "legal record terms: indicted, investigation"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    },
+    "relevance": {
+      "score": 3.5,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2015",
+        "Wikipedia ~22832 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.015Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Corporate scandals"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.016Z"
+}

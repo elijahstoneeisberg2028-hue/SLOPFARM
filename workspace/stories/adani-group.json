@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "id": "adani-group",
+  "title": "Adani Group",
+  "subject": "Adani Group",
+  "date": "1988",
+  "year": 1988,
+  "category": "accounting-fraud",
+  "secondaryCategories": [
+    "market-manipulation",
+    "corporate-deception"
+  ],
+  "summary": "“Adani Group (Hindi: [əd̪aːniː], Gujarati: [əd̪aɳiː]) is an Indian multinational conglomerate, headquartered in Ahmedabad. Founded by Gautam Adani in 1988 as a commodity trading business, the Group's businesses include sea and airport management, electricity generation and transmission, mining, natural gas, food, weapons, and infrastructure. It is particularly active in metal commodity exchange. More than 60% of its revenue is derived from coal-related businesses.” — Wikipedia, “Adani Group” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 206000000000,
+    "currency": "USD",
+    "display": "US$206 billion",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Adani Group",
+      "url": "https://en.wikipedia.org/wiki/Adani_Group",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "annual-report pages",
+    "reported vs real figures graphic",
+    "auditor/regulator documents"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:5139505",
+    "url": "https://en.wikipedia.org/wiki/Adani_Group",
+    "query": "Category:Corporate scandals",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 26695,
+      "months": 12,
+      "article": "Adani Group",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"Adani Group\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "simplicity": {
+      "score": 0.7,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease -1",
+        "capitalised names: 10"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "visual": {
+      "score": 3.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"Adani Group\"",
+        "year 1988"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "magnitude": {
+      "score": 5,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: US$206 billion (USD)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~26695 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "sourceQuality": {
+      "score": 1,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    },
+    "relevance": {
+      "score": 3,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1988",
+        "Wikipedia ~26695 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.059Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Corporate scandals"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.059Z"
+}

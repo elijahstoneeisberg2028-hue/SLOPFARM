@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "id": "2008-financial-crisis",
+  "title": "2008 financial crisis",
+  "subject": "2008 financial crisis",
+  "date": "2008",
+  "year": 2008,
+  "category": "economic-crisis",
+  "secondaryCategories": [
+    "bank-collapse",
+    "market-panic",
+    "bankruptcy"
+  ],
+  "summary": "“The 2008 financial crisis was a major worldwide financial crisis which started in the United States. The first phase was the subprime mortgage crisis, which began in early 2007 as mortgage-backed securities (MBS) tied to U.S. real estate, and a vast web of derivatives linked to those MBS, collapsed in value. A liquidity crisis spread to global institutions by mid-2007 and climaxed with the bankruptcy of Lehman Brothers in September 2008, which triggered a stock market crash and bank runs in several countries.” — Wikipedia, “2008 financial crisis” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 700000000000,
+    "currency": "USD",
+    "display": "$700 billion",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: 2008 financial crisis",
+      "url": "https://en.wikipedia.org/wiki/2008_financial_crisis",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "macro charts (index, unemployment)",
+    "period photos",
+    "headline collage"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:32005855",
+    "url": "https://en.wikipedia.org/wiki/2008_financial_crisis",
+    "query": "Category:Economic bubbles",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 76664,
+      "months": 12,
+      "article": "2008 financial crisis",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 1636093,
+      "query": "\"financial\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "consequence: collapsed"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "stakes": {
+      "score": 1.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: collapsed, bankruptcy"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "simplicity": {
+      "score": 0.6,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 18",
+        "jargon: derivatives, liquidity",
+        "capitalised names: 5"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "visual": {
+      "score": 5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 1636093 page hit(s) for \"financial\"",
+        "year 2008"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "magnitude": {
+      "score": 5,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: $700 billion (USD)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: first",
+        "Wikipedia ~76664 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "sourceQuality": {
+      "score": 2,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "1636093 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    },
+    "relevance": {
+      "score": 4.3,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "modern echoes: mortgage",
+        "year 2008",
+        "Wikipedia ~76664 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T05:07:58.817Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Economic bubbles"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T05:07:58.853Z"
+}

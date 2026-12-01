@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "id": "2012-jpmorgan-chase-trading-loss",
+  "title": "2012 JPMorgan Chase trading loss",
+  "subject": "2012 JPMorgan Chase trading loss",
+  "date": "2012",
+  "year": 2012,
+  "category": "rogue-trader",
+  "secondaryCategories": [],
+  "summary": "“In April and May 2012, large trading losses occurred at JPMorgan's Chief Investment Office, based on transactions booked through its London branch. The unit was run by Chief Investment Officer Ina Drew, who later stepped down. A series of derivative transactions involving credit default swaps (CDS) were entered, reportedly as part of the bank's \"hedging\" strategy. Trader Bruno Iksil, nicknamed the London Whale, accumulated outsized CDS positions in the market.” — Wikipedia, “2012 JPMorgan Chase trading loss” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 6000000000,
+    "currency": "USD",
+    "display": "US$6 billion",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: 2012 JPMorgan Chase trading loss",
+      "url": "https://en.wikipedia.org/wiki/2012_JPMorgan_Chase_trading_loss",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "trading-floor archival photos",
+    "position/loss chart from documented figures",
+    "map of the offices involved"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:35845624",
+    "url": "https://en.wikipedia.org/wiki/2012_JPMorgan_Chase_trading_loss",
+    "query": "Category:Rogue traders",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 3728,
+      "months": 12,
+      "article": "2012 JPMorgan Chase trading loss",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"JPMorgan Chase trading loss\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "stakes": {
+      "score": 1,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: default"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "simplicity": {
+      "score": 0.6,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 36",
+        "jargon: derivative, swaps, credit default",
+        "capitalised names: 10"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "visual": {
+      "score": 3.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"JPMorgan Chase trading loss\"",
+        "year 2012"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "magnitude": {
+      "score": 4.8,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: US$6 billion (USD)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "uniqueness": {
+      "score": 2.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~3728 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "sourceQuality": {
+      "score": 1,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    },
+    "relevance": {
+      "score": 3.1,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2012",
+        "Wikipedia ~3728 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.009Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Rogue traders"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.011Z"
+}

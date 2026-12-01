@@ -86,11 +86,14 @@ export function buildCaptionPages(episode: Episode, timeline: Timeline, manifest
 		if (!narr || !narr.words.length) return;
 		const base = t.narrationFrom / fps + cfg.offsetSeconds;
 		const isWord = (x: string) => x.replace(/[^\p{L}\p{N}£$€¥%]/gu, '').length > 0;
+		const auto = cfg.autoEmphasis ? autoEmphasisMask(narr.words.map((w) => w.text)) : null;
 		const words: Array<CaptionWord & {breakAfter?: boolean}> = [];
-		for (const w of narr.words) {
-			if (isWord(w.text)) words.push({text: w.text, start: base + w.start, end: base + w.end, emphasis: w.emphasis ?? null});
+		narr.words.forEach((w, i) => {
+			// Markup emphasis wins; auto-emphasis only fills unmarked figures.
+			const emphasis = w.emphasis ?? (auto?.[i] ? 'gold' : null);
+			if (isWord(w.text)) words.push({text: w.text, start: base + w.start, end: base + w.end, emphasis});
 			else if (words.length) words[words.length - 1].breakAfter = true; // a standalone dash or ellipsis
-		}
+		});
 
 		// 1) Split into phrases at sentence ends, commas, dashes and audible pauses.
 		const phrases: Array<typeof words> = [];
@@ -128,6 +131,155 @@ export function buildCaptionPages(episode: Episode, timeline: Timeline, manifest
 		p.end = Math.max(hold, Math.min(limit, p.start + cfg.minPageSeconds));
 	}
 	return pages;
+}
+
+/* ---------------------------------------------------------------- auto-emphasis */
+
+const CURRENCY_FIGURE = /^[£$€¥]\s?\d/;
+const PERCENT = /^\d[\d.,½]*%$/;
+const YEAR = /^(?:1[5-9]\d\d|20\d\d)s?$/;
+const LARGE = /^\d{1,3}(?:,\d{3})+(?:\.\d+)?$|^\d{4,}(?:\.\d+)?$/;
+const SCALE_WORD = /^(?:million|billion|trillion|thousand|bn|m|k)$/i;
+const PERCENT_WORD = /^(?:per|percent)$/i;
+
+/** Word text without surrounding punctuation ("1995," → "1995", "(£1)" → "£1"). */
+const core = (w: string) => w.replace(/^[^\p{L}\p{N}£$€¥]+|[^\p{L}\p{N}%½]+$/gu, '');
+
+/**
+ * Which words auto-emphasis marks: money ("£827", "$1.3bn"), percentages ("12%",
+ * "12 per cent"), years ("1762", "1990s"), large numbers ("4,000", "17473") and
+ * identifier-like numbers ("88888"), plus the scale word that follows a money
+ * figure ("£827 million"). Small spelled or one-to-three digit counts are left alone.
+ */
+export function autoEmphasisMask(words: string[]): boolean[] {
+	const out = words.map(() => false);
+	words.forEach((raw, i) => {
+		const w = core(raw);
+		if (!w) return;
+		if (CURRENCY_FIGURE.test(w) || PERCENT.test(w) || YEAR.test(w) || LARGE.test(w)) out[i] = true;
+		else if (/^\d[\d.,½]*$/.test(w) && i + 1 < words.length && PERCENT_WORD.test(core(words[i + 1]))) out[i] = true;
+		if (!out[i] && i > 0 && out[i - 1]) {
+			const prev = core(words[i - 1]);
+			if (SCALE_WORD.test(w) && /\d/.test(prev)) out[i] = true;
+			else if (PERCENT_WORD.test(w)) out[i] = true;
+			else if (/^cent$/i.test(w) && /^per$/i.test(prev)) out[i] = true;
+		}
+	});
+	return out;
+}
+
+/* ---------------------------------------------------------------- caption safe zone */
+
+/** Caption block limits inside the YouTube Shorts UI-safe area (x 84–960, bottom ≤ 1480). */
+export const CAPTION_SAFE = {left: 84, right: 960, bottom: 1480} as const;
+
+/** Rough rendered width of a caption word in px (condensed sans ≈ 0.5 em per char, serif italics a little wider). */
+const wordWidth = (text: string, size: number, serif: boolean) => text.length * size * (serif ? 0.5 : 0.48) + size * 0.26;
+
+/**
+ * Estimated block height (px) and line count of a caption page set in `maxWidth`.
+ * Mirrors Captions.tsx: lineHeight 1.14, emphasised words at 1.08× size.
+ */
+export function estimateCaptionBlock(words: Array<{text: string; emphasis: CaptionWord['emphasis']}>, size: number, maxWidth: number, opts: {uppercase?: boolean; padding?: number} = {}): {lines: number; height: number} {
+	let lines = 1;
+	let x = 0;
+	for (const w of words) {
+		const serif = w.emphasis === 'gold' || w.emphasis === 'crimson';
+		const text = opts.uppercase ? w.text.toUpperCase() : w.text;
+		const ww = wordWidth(text, serif ? size * 1.08 : size, serif) * (opts.uppercase ? 1.12 : 1);
+		if (x > 0 && x + ww > maxWidth) {
+			lines++;
+			x = ww;
+		} else x += ww;
+	}
+	return {lines, height: lines * size * 1.14 * 1.08 + (opts.padding ?? 0)};
+}
+
+/**
+ * Vertical centre for a caption block so that its bottom stays at or above
+ * CAPTION_SAFE.bottom (safeZone "shorts"). safeZone "none" returns `y` unchanged.
+ */
+export function safeCaptionY(y: number, blockHeight: number, safeZone: 'shorts' | 'none'): number {
+	if (safeZone === 'none') return y;
+	const bottom = y + blockHeight / 2;
+	return bottom > CAPTION_SAFE.bottom ? y - (bottom - CAPTION_SAFE.bottom) : y;
+}
+
+/* ---------------------------------------------------------------- emphasis punch-ins */
+
+/**
+ * Punch-in timing constants. The pacing intensities mirror intel/profiles.ts
+ * (`camera.intensity`; cinematic has punch-ins off) — keep both in sync.
+ * src/ must not import intel/, so the values are duplicated here.
+ */
+export const PUNCH = {
+	/** Max extra scale at intensity 1 (+4.5 %). */
+	amount: 0.045,
+	/** Ease-in seconds. */
+	rise: 0.18,
+	/** Decay seconds after the peak. */
+	decay: 0.9,
+	/** Minimum seconds between punches. */
+	gap: 0.9,
+	/** Cap on drift × punch scale. */
+	maxScale: 1.08,
+	profile: {cinematic: 0, documentary: 0.4, investigative: 0.6, 'high-energy': 0.85} as Record<string, number>,
+	level: {off: 0, subtle: 0.35, strong: 0.9} as Record<string, number>,
+} as const;
+
+/** Punch-in intensity (0..1) of one scene from episode.pacing and scene.camera. */
+export function punchIntensity(episode: Episode, sceneIndex: number): number {
+	const pacing = episode.pacing ?? {profile: 'investigative', punchIns: 'auto'};
+	const mode = pacing.punchIns ?? 'auto';
+	let k = mode === 'auto' ? (PUNCH.profile[pacing.profile ?? 'investigative'] ?? PUNCH.profile.investigative) : (PUNCH.level[mode] ?? 0);
+	const punch = episode.scenes[sceneIndex]?.camera?.punch ?? 'auto';
+	if (punch === 'off') k = 0;
+	else if (punch === 'on') k = Math.max(0.5, k);
+	return k;
+}
+
+/**
+ * Punch-in times of one scene, in seconds from the scene start: the start of
+ * every gold/crimson emphasised word (plus figures marked by auto-emphasis when
+ * captions.autoEmphasis is on), at least PUNCH.gap apart, never starting inside
+ * the incoming transition and peaking before the outgoing one begins.
+ */
+export function scenePunches(episode: Episode, timeline: Timeline, manifest: NarrationManifest | null, sceneIndex: number): number[] {
+	if (punchIntensity(episode, sceneIndex) <= 0) return [];
+	const t = timeline.scenes[sceneIndex];
+	const narr = t ? narrationFor(manifest, t.id) : undefined;
+	if (!t || !narr || !narr.words.length || !t.narrationFile) return [];
+	const fps = timeline.fps;
+	const offset = (t.narrationFrom - t.from) / fps;
+	const inEnd = t.transitionIn.frames / fps;
+	const outStart = (t.durationInFrames - t.transitionOut.frames) / fps;
+	const auto = episode.captions.autoEmphasis ? autoEmphasisMask(narr.words.map((w) => w.text)) : null;
+	const out: number[] = [];
+	let prevEmph = false;
+	narr.words.forEach((w, i) => {
+		const emph = !!w.emphasis || !!auto?.[i];
+		// One punch per emphasised phrase: only its first word.
+		if (emph && !prevEmph) {
+			const at = offset + w.start;
+			const last = out[out.length - 1];
+			if (at >= inEnd && at + PUNCH.rise <= outStart && (last === undefined || at - last >= PUNCH.gap)) out.push(Math.round(at * 1000) / 1000);
+		}
+		prevEmph = emph;
+	});
+	return out;
+}
+
+/** Extra scale (≥ 0) of the punch envelope at time `t` (seconds from scene start). */
+export function punchAmount(t: number, punches: number[], intensity: number): number {
+	if (intensity <= 0) return 0;
+	let k = 0;
+	for (const p of punches) {
+		const dt = t - p;
+		if (dt < 0 || dt > PUNCH.rise + PUNCH.decay) continue;
+		const v = dt < PUNCH.rise ? 1 - (1 - dt / PUNCH.rise) ** 3 : 0.5 + 0.5 * Math.cos((Math.PI * (dt - PUNCH.rise)) / PUNCH.decay);
+		k = Math.max(k, v);
+	}
+	return PUNCH.amount * Math.min(1, intensity) * k;
 }
 
 const ts = (s: number, sep: ',' | '.') => {

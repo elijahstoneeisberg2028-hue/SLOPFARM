@@ -1,6 +1,10 @@
 /**
  * The full episode workflow, one step after another:
- * validate → documents → narration → subtitles → render → thumbnails → QC.
+ * validate → documents → story → narrate → subtitles → retention → render → thumbnail → package → QC.
+ *
+ * story / retention / package are the retention-engine steps (pipeline/intel/steps.ts).
+ * A step whose feature is still a stub ("not implemented yet") logs a warning and
+ * the run continues; any other error fails the run.
  */
 import type {Episode} from '../src/schema/episode';
 import {loadEpisode, loadResearch} from './episodes';
@@ -11,9 +15,13 @@ import {buildSubtitles} from './subtitles';
 import {renderEpisode, renderThumbnails, type RenderProgress} from './render';
 import {runQc, type QcReport} from './qc';
 import {PipelineError, log} from './log';
+import {isNotImplemented, packageStep, retentionStep, storyStep} from './intel/steps';
 
-export const STEPS = ['validate', 'documents', 'narrate', 'subtitles', 'render', 'thumbnail', 'qc'] as const;
+export const STEPS = ['validate', 'documents', 'story', 'narrate', 'subtitles', 'retention', 'render', 'thumbnail', 'package', 'qc'] as const;
 export type Step = (typeof STEPS)[number];
+
+/** Steps a preview run never performs. */
+export const PREVIEW_SKIPS: readonly Step[] = ['package', 'qc'];
 
 export interface ProduceEvents {
 	onStep?: (step: Step, state: 'start' | 'done' | 'skip', detail?: string) => void;
@@ -31,9 +39,16 @@ export const produce = async (id: string, opts: {preview?: boolean; skip?: Step[
 		}
 		log.step(`${STEPS.indexOf(name) + 1}/${STEPS.length} ${name}`);
 		opts.onStep?.(name, 'start');
-		const r = await fn();
-		opts.onStep?.(name, 'done');
-		return r;
+		try {
+			const r = await fn();
+			opts.onStep?.(name, 'done');
+			return r;
+		} catch (e) {
+			if (!isNotImplemented(e)) throw e;
+			log.warn(`${name}: ${e.message} — continuing`);
+			opts.onStep?.(name, 'skip', e.message);
+			return undefined;
+		}
 	};
 
 	await step('validate', () => {
@@ -45,14 +60,17 @@ export const produce = async (id: string, opts: {preview?: boolean; skip?: Step[
 	});
 	const ep = loadEpisode(id);
 	await step('documents', () => writeReports(ep, loadResearch(id, ep.research.file)));
+	await step('story', () => storyStep(id));
 	const manifest = await step('narrate', () => narrate(ep, {force: opts.force, onProgress: opts.onNarrationProgress}));
 	await step('subtitles', () => {
 		if (!manifest) throw new PipelineError('Subtitles need narration.');
 		buildSubtitles(ep, manifest);
 	});
 	if (!skip.has('documents')) writeReports(ep, loadResearch(id, ep.research.file)); // refresh timings in script.md
+	await step('retention', () => retentionStep(id));
 	await step('render', () => renderEpisode(ep, {preview: opts.preview, onProgress: opts.onRenderProgress}));
 	await step('thumbnail', () => renderThumbnails(ep));
+	if (!opts.preview) await step('package', () => packageStep(id));
 	const qc = opts.preview ? undefined : await step('qc', () => runQc(ep));
 	log.ok(`Finished "${ep.meta.title}" in ${((Date.now() - t0) / 1000).toFixed(0)} s`);
 	return {episode: ep, qc};

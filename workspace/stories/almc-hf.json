@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "id": "almc-hf",
+  "title": "ALMC hf",
+  "subject": "ALMC hf",
+  "date": "2008",
+  "year": 2008,
+  "category": "economic-crisis",
+  "secondaryCategories": [
+    "bank-collapse"
+  ],
+  "summary": "“ALMC hf., formerly Straumur Investment Bank hf. (Icelandic: Straumur Fjárfestingabanki), is a regional investment bank headquartered in Reykjavík, Iceland. Founded in 1986 as Hlutabréfasjóðurinn and rebranded as Straumur in 2004, the bank initially survived the financial turmoil in late 2008 but was nationalised by The Financial Supervisory Authority of Iceland (FME) on 9 March 2009. Straumur was the last of Iceland's four biggest banks to remain independent during the 2008–2011 Icelandic financial crisis.” — Wikipedia, “ALMC hf” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: ALMC hf",
+      "url": "https://en.wikipedia.org/wiki/ALMC_hf",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "macro charts (index, unemployment)",
+    "period photos",
+    "headline collage"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:15252575",
+    "url": "https://en.wikipedia.org/wiki/ALMC_hf",
+    "query": "Category:Bank failures",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 78,
+      "months": 12,
+      "article": "ALMC hf",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"ALMC hf\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "pull markers: but",
+        "consequence: nationalised"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "curiosity": {
+      "score": 1.8,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "contrast: but"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "simplicity": {
+      "score": 0.4,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease -5",
+        "capitalised names: 11"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "visual": {
+      "score": 3.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"ALMC hf\"",
+        "year 2008"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "uniqueness": {
+      "score": 3.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: biggest",
+        "Wikipedia ~78 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "sourceQuality": {
+      "score": 1,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2008",
+        "Wikipedia ~78 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.003Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Bank failures"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.004Z"
+}

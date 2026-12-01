@@ -1,0 +1,21 @@
+/* Insights — styles for InsightsPage. Prefix every class with "ins-". */
+.ins-layout { grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); align-items: start; }
+@media (max-width: 1100px) { .ins-layout { grid-template-columns: 1fr; } }
+.ins-item { padding: 12px 0 14px; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+.ins-item:last-child { border-bottom: none; }
+.ins-meta { gap: 8px; }
+.ins-n { color: var(--gold-2); }
+.ins-feature { font: 600 10px var(--sans); font-stretch: 75%; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.ins-statement { margin: 0; font-family: var(--serif); font-size: 16px; line-height: 1.5; color: var(--text); }
+.ins-low .ins-statement { color: #cfc6b2; }
+.ins-rec { font-family: var(--serif); font-style: italic; color: var(--gold-2); font-size: 14px; }
+.ins-toggle { justify-self: start; font-size: 12px; }
+.ins-caveats { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.ins-trend { gap: 12px; }
+.ins-corr td.r, .ins-corr th.r { text-align: right; }
+.ins-neg { color: var(--amber); }
+.ins-recs { display: grid; gap: 12px; }
+.ins-recitem { border-left: 2px solid var(--gold); padding: 4px 0 4px 10px; display: grid; gap: 6px; }
+.ins-recitem p { margin: 0; font-size: 13px; }
+.ins-recitem .btn { justify-self: start; }
+.ins-supp { margin: 0; padding-left: 18px; font-size: 13px; display: grid; gap: 3px; }

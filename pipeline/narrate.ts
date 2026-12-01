@@ -49,6 +49,12 @@ export const resolveStudioVoice = (ep: Episode, voice: string): string => {
 	return hit;
 };
 
+/** Read a text file with line endings normalised, so hashes do not depend on git's CRLF checkout on Windows. */
+const readText = (f: string) => fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n');
+
+/** Python subprocess env: UTF-8 stdio so IPA phonemes and currency symbols survive Windows code pages. */
+export const PY_ENV = {PYTHONIOENCODING: 'utf-8', PYTHONUTF8: '1'} as const;
+
 const fileHash = (f: string) => (fs.existsSync(f) ? crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 12) : 'none');
 
 /** Bump when the narration engine's output format changes, to invalidate manifests. */
@@ -77,8 +83,8 @@ const sceneHash = (ep: Episode, text: string, audioFile?: string) => {
 				ep.voice.sentencePause,
 				ep.voice.pronunciation,
 				audioFile ?? '',
-				fs.existsSync(episodePaths(ep.id).pronunciation) ? fs.readFileSync(episodePaths(ep.id).pronunciation, 'utf8') : '',
-				fs.readFileSync(path.join(PRONUNCIATION, 'global.json'), 'utf8'),
+				fs.existsSync(episodePaths(ep.id).pronunciation) ? readText(episodePaths(ep.id).pronunciation) : '',
+				readText(path.join(PRONUNCIATION, 'global.json')),
 			]),
 		)
 		.digest('hex')
@@ -92,7 +98,7 @@ export interface NarrateOptions {
 
 const runPython = (python: string, args: string[], onEvent?: (e: Record<string, unknown>) => void): Promise<void> =>
 	new Promise((resolve, reject) => {
-		const child = spawn(python, ['-m', 'it_tts', ...args], {cwd: path.join(ROOT, 'tts'), env: {...process.env, PYTHONUNBUFFERED: '1', TQDM_DISABLE: '1', TRANSFORMERS_VERBOSITY: 'error'}});
+		const child = spawn(python, ['-m', 'it_tts', ...args], {cwd: path.join(ROOT, 'tts'), env: {...process.env, ...PY_ENV, PYTHONUNBUFFERED: '1', TQDM_DISABLE: '1', TRANSFORMERS_VERBOSITY: 'error'}});
 		let err = '';
 		let buf = '';
 		child.stdout.on('data', (d: Buffer) => {
@@ -246,7 +252,7 @@ export const voiceTest = async (o: {text: string; voice: string; speed: number; 
 /** Show how text will be normalised and pronounced. */
 export const explainPronunciation = (text: string, dicts: string[], lang = 'en-gb'): Array<{display: string; spoken: string; phonemes: string}> => {
 	const args = ['-m', 'it_tts', 'explain', '--text', text, '--lang', lang, ...dicts.flatMap((d) => ['--dict', d])];
-	const r = spawnSync(pythonBin(), args, {cwd: path.join(ROOT, 'tts'), encoding: 'utf8'});
+	const r = spawnSync(pythonBin(), args, {cwd: path.join(ROOT, 'tts'), encoding: 'utf8', env: {...process.env, ...PY_ENV}});
 	if (r.status !== 0) throw new PipelineError('Pronunciation check failed', [r.stderr.slice(-800)]);
 	return JSON.parse(r.stdout);
 };

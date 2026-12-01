@@ -1,0 +1,119 @@
+{
+  "episodeId": "barings-leeson-v2",
+  "renderedAt": "2026-12-01T05:29:00.583Z",
+  "kind": "master",
+  "output": "barings-leeson-v2.mp4",
+  "renderSeconds": 312,
+  "bundleRenderSeconds": 310,
+  "frames": 1799,
+  "fps": 30,
+  "durationSeconds": 60,
+  "sizeMB": 20.46,
+  "captionPages": 40,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 5.83,
+      "narration": 4.97,
+      "transition": "ledger"
+    },
+    {
+      "id": "the-bank",
+      "start": 5.23,
+      "duration": 3.4,
+      "narration": 2.6,
+      "transition": "slideUp"
+    },
+    {
+      "id": "the-trader",
+      "start": 8.13,
+      "duration": 5.07,
+      "narration": 4.27,
+      "transition": "wipe"
+    },
+    {
+      "id": "two-jobs",
+      "start": 12.7,
+      "duration": 7.6,
+      "narration": 6.8,
+      "transition": "fade"
+    },
+    {
+      "id": "account-88888",
+      "start": 19.8,
+      "duration": 6.87,
+      "narration": 6,
+      "transition": "ledger"
+    },
+    {
+      "id": "losses-grow",
+      "start": 26.07,
+      "duration": 5.67,
+      "narration": 4.77,
+      "transition": "iris"
+    },
+    {
+      "id": "kobe",
+      "start": 31.13,
+      "duration": 6.57,
+      "narration": 5.67,
+      "transition": "dip"
+    },
+    {
+      "id": "flight",
+      "start": 37.1,
+      "duration": 4.37,
+      "narration": 3.63,
+      "transition": "flash"
+    },
+    {
+      "id": "collapse",
+      "start": 41.07,
+      "duration": 7.87,
+      "narration": 7.1,
+      "transition": "shutter"
+    },
+    {
+      "id": "one-pound",
+      "start": 48.43,
+      "duration": 3.5,
+      "narration": 2.73,
+      "transition": "wipe"
+    },
+    {
+      "id": "verdict",
+      "start": 51.43,
+      "duration": 3.63,
+      "narration": 2.73,
+      "transition": "dip"
+    },
+    {
+      "id": "final-line",
+      "start": 54.47,
+      "duration": 4.1,
+      "narration": 3,
+      "transition": "fade"
+    },
+    {
+      "id": "end-card",
+      "start": 57.77,
+      "duration": 2.2,
+      "narration": 0,
+      "transition": "fade"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.78,
+      "truePeak": -5.98,
+      "lra": 2.8
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 2.2
+    }
+  }
+}

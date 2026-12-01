@@ -9,28 +9,40 @@ import type {CalculateMetadataFunction} from 'remotion';
 import type {Episode} from '../schema/episode';
 import type {EpisodeProps} from '../lib/types';
 import {computeTimeline, type SceneTiming, type Timeline} from '../lib/timeline';
-import {buildCaptionPages, resolveCaptionPosition} from '../lib/captions';
+import {buildCaptionPages, PUNCH, punchAmount, punchIntensity, resolveCaptionPosition, scenePunches} from '../lib/captions';
 import {useFontsReady} from '../design/fonts';
 import {asset, episodeAsset} from '../design/assets';
-import {color, stageFor} from '../design/tokens';
+import {CAMERA_ORIGIN, color, stageFor} from '../design/tokens';
 import {easeInOut} from '../design/motion';
 import {SceneBackground, Grain, Vignette} from '../components/Background';
 import {Captions} from '../components/Captions';
-import {CaseFile, ChannelBug, ProgressRuler} from '../components/Brand';
+import {brandReveal, CaseFile, ChannelBug, ProgressRuler} from '../components/Brand';
 import {VisualRenderer, autoSfx} from '../visuals';
 import {enterState, exitState, TransitionOverlay, transitionSfx} from '../transitions';
 import {SceneProvider} from './SceneContext';
 
-const CameraDrift: React.FC<{mode: Episode['scenes'][number]['background']['drift']; children: React.ReactNode}> = ({mode, children}) => {
+/**
+ * Slow camera drift over the scene, composed with emphasis punch-ins: a brief
+ * push (up to +4.5 % × intensity, eased in over 0.18 s, decaying over 0.9 s) at
+ * each punch time (seconds from scene start). Total scale is capped at 1.08.
+ */
+const CameraDrift: React.FC<{
+	mode: Episode['scenes'][number]['background']['drift'];
+	punches?: number[];
+	intensity?: number;
+	origin?: string;
+	children: React.ReactNode;
+}> = ({mode, punches = [], intensity = 0, origin = CAMERA_ORIGIN, children}) => {
 	const frame = useCurrentFrame();
-	const {durationInFrames} = useVideoConfig();
+	const {durationInFrames, fps} = useVideoConfig();
 	const t = interpolate(frame, [0, durationInFrames], [0, 1], {extrapolateRight: 'clamp', easing: easeInOut});
-	const scale = mode === 'push' ? 1 + 0.07 * t : mode === 'pull' ? 1.07 - 0.07 * t : mode === 'slow' ? 1 + 0.025 * t : 1;
+	const drift = mode === 'push' ? 1 + 0.07 * t : mode === 'pull' ? 1.07 - 0.07 * t : mode === 'slow' ? 1 + 0.025 * t : 1;
+	const scale = Math.min(PUNCH.maxScale, Math.max(drift, drift * (1 + punchAmount(frame / fps, punches, intensity))));
 	const y = mode === 'none' ? 0 : -8 * t;
-	return <AbsoluteFill style={{transform: `scale(${scale}) translateY(${y}px)`, transformOrigin: '50% 42%'}}>{children}</AbsoluteFill>;
+	return <AbsoluteFill style={{transform: `scale(${scale}) translateY(${y}px)`, transformOrigin: origin}}>{children}</AbsoluteFill>;
 };
 
-const SceneLayer: React.FC<{episode: Episode; t: SceneTiming; data: EpisodeProps['data']}> = ({episode, t, data}) => {
+const SceneLayer: React.FC<{episode: Episode; t: SceneTiming; data: EpisodeProps['data']; punches: number[]}> = ({episode, t, data, punches}) => {
 	const frame = useCurrentFrame();
 	const scene = episode.scenes[t.index];
 	const captionPosition = resolveCaptionPosition(episode, t.index);
@@ -61,7 +73,12 @@ const SceneLayer: React.FC<{episode: Episode; t: SceneTiming; data: EpisodeProps
 		>
 			<AbsoluteFill style={{...style, overflow: 'hidden'}}>
 				<SceneBackground cfg={scene.background} seed={scene.id} />
-				<CameraDrift mode={scene.background.drift}>
+				<CameraDrift
+					mode={scene.background.drift}
+					punches={punches}
+					intensity={punchIntensity(episode, t.index)}
+					origin={scene.camera?.focus ? `${scene.camera.focus[0] * 100}% ${scene.camera.focus[1] * 100}%` : CAMERA_ORIGIN}
+				>
 					<VisualRenderer visual={scene.visual} />
 				</CameraDrift>
 				<Vignette strength={scene.background.vignette} />
@@ -109,12 +126,16 @@ const EpisodeInner: React.FC<EpisodeProps> = (props) => {
 	const manifest = props.manifest;
 	const timeline = useMemo(() => computeTimeline(episode, manifest), [episode, manifest]);
 	const pages = useMemo(() => buildCaptionPages(episode, timeline, manifest), [episode, timeline, manifest]);
+	const punches = useMemo(() => timeline.scenes.map((t) => scenePunches(episode, timeline, manifest, t.index)), [episode, timeline, manifest]);
 	const musicVolume = useMusicVolume(episode, timeline);
 	const {fps} = timeline;
 
 	const lastScene = timeline.scenes[timeline.scenes.length - 1];
 	const isEnd = episode.scenes[lastScene.index].visual.type === 'endCard' && frame >= lastScene.from;
-	const brandO = interpolate(frame, [fps * 0.4, fps * 1.0], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) * (isEnd ? interpolate(frame - lastScene.from, [0, 10], [1, 0], {extrapolateRight: 'clamp'}) : 1);
+	// With revealAfterHook the branding waits until the first narrated scene has been spoken.
+	const hook = timeline.scenes.find((s) => s.narrationFrames > 0);
+	const revealAfter = episode.branding.revealAfterHook && hook ? (hook.narrationFrom + hook.narrationFrames) / fps : null;
+	const brandO = brandReveal(frame, fps, revealAfter) * (isEnd ? interpolate(frame - lastScene.from, [0, 10], [1, 0], {extrapolateRight: 'clamp'}) : 1);
 	const sfxVol = episode.audio.sfx.volume;
 
 	// Active overlays for flash/shutter/dip transitions.
@@ -127,7 +148,7 @@ const EpisodeInner: React.FC<EpisodeProps> = (props) => {
 		<AbsoluteFill style={{background: color.ink}}>
 			{timeline.scenes.map((t) => (
 				<Sequence key={t.id} from={t.from} durationInFrames={t.durationInFrames} name={`${t.index + 1}. ${t.id}`}>
-					<SceneLayer episode={episode} t={t} data={props.data} />
+					<SceneLayer episode={episode} t={t} data={props.data} punches={punches[t.index]} />
 				</Sequence>
 			))}
 			{overlays}

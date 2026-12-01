@@ -10,8 +10,9 @@ import {SHOWCASE} from '../src/library/showcase';
 import {CACHE, ROOT, ensureDir, pythonBin} from './paths';
 import {loadCsv} from './data';
 import {spawnSync} from 'node:child_process';
-import {explainPronunciation, studioReady} from './narrate';
+import {explainPronunciation, PY_ENV, studioReady} from './narrate';
 import {log} from './log';
+import {runSuites} from './intel/tests/index';
 
 let failures = 0;
 const check = (name: string, cond: boolean, detail = '') => {
@@ -88,13 +89,17 @@ export const selftest = async () => {
 	log.step('Studio voice text forms');
 	{
 		const code = `import json\nfrom it_tts.text import split_sentences, display_tokens, build_units\nfrom it_tts.pronounce import Dictionary\nd = Dictionary.load([${JSON.stringify(path.join(ROOT, 'pronunciation', 'global.json'))}])\nprint(json.dumps([w for s in split_sentences(display_tokens("ING paid £1 in 1995. Barings fell.")) for u in build_units(s, d) for w in u.text_words()]))`;
-		const r = spawnSync(pythonBin(), ['-c', code], {cwd: path.join(ROOT, 'tts'), encoding: 'utf8'});
+		const r = spawnSync(pythonBin(), ['-c', code], {cwd: path.join(ROOT, 'tts'), encoding: 'utf8', env: {...process.env, ...PY_ENV}});
 		const words: string[] = r.status === 0 ? JSON.parse(r.stdout) : [];
 		check('acronyms as spaced capitals', words.slice(0, 3).join(' ') === 'I N G', words.join(' '));
 		check('numbers spelled for the studio voice', words.join(' ').includes('one pound') && words.join(' ').includes('nineteen ninety-five'), words.join(' '));
 		check('respellings applied', words.includes('Bairings'), words.join(' '));
 	}
 	check('studio voice installed', studioReady() || !fs.existsSync(path.join(ROOT, '.venv-studio')), 'run npm run setup');
+
+	// Retention-engine suites (pipeline/intel/tests/<suite>.ts); suites not written yet are listed, not failed.
+	const suites = await runSuites(check);
+	if (suites.missing.length) log.info(`Intel suites not yet implemented: ${suites.missing.join(', ')}`);
 
 	if (failures) throw new Error(`${failures} self-test(s) failed`);
 	log.ok('All self-tests passed');

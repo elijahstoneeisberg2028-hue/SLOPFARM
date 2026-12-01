@@ -1,0 +1,17 @@
+/* Retention report — styles for RetentionPanel. Prefix every class with "slab-". */
+select.slab-profile { width: auto; padding: 6px 8px; font-size: 12px; }
+.slab-ret-top { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(280px, 1fr); gap: 20px; }
+.slab-scores { display: grid; gap: 6px; }
+.slab-hookbox { border: 1px solid var(--line); padding: 12px; background: var(--panel-2); display: grid; gap: 8px; align-content: start; }
+.slab-bad { color: var(--red); }
+.slab-tl { margin-top: 16px; }
+.slab-tl-legend { font: 600 10px var(--sans); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 6px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.slab-key { display: inline-block; width: 12px; height: 8px; margin-left: 8px; }
+.slab-key.info { background: var(--gold); opacity: .5; }
+.slab-key.loop { background: var(--gold); }
+.slab-key.dead { background: var(--red); }
+.slab-key.mark { width: 2px; height: 12px; background: var(--amber); }
+.slab-loops { margin: 0; padding-left: 18px; display: grid; gap: 10px; }
+.slab-loops li.open .slab-loop-q { color: var(--amber); }
+.slab-loop-q { font-family: var(--serif); font-size: 16px; margin: 3px 0; }
+@media (max-width: 760px) { .slab-ret-top { grid-template-columns: 1fr; } }

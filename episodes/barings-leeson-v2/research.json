@@ -1,0 +1,671 @@
+{
+  "$schema": "../../schema/research.schema.json",
+  "episodeId": "barings-leeson-v2",
+  "title": "Nick Leeson and the Collapse of Barings Bank",
+  "preparedBy": "Jarvis (AI research assistant) — requires human review before publication",
+  "preparedOn": "2026-11-30",
+  "summary": "Barings, a London merchant bank founded in 1762, was placed into administration on 26 February 1995 after concealed, unauthorised trading by Nick Leeson, general manager and head trader of Barings Futures Singapore. The Bank of England's Board of Banking Supervision found that cumulative losses exceeded £20 million by the end of 1993, £200 million by the end of 1994, and reached £827 million after the collapse — more than twice the group's recorded capital of roughly £350 million. Losses were hidden in an error account (widely reported as account 88888) while London believed Singapore was producing extraordinary arbitrage profits. Leeson controlled both trading and the back office; a 1994 internal audit recommendation to separate the roles was not implemented. After the Kobe earthquake of 17 January 1995 the Nikkei fell and Leeson's positions (long Nikkei futures, short JGB futures, short volatility) lost heavily. He left Singapore on 23 February 1995, was arrested at Frankfurt airport on 2 March, extradited to Singapore in November, and sentenced on 2 December 1995 to six and a half years after pleading guilty to two charges. ING took control of Barings for a symbolic £1 on 6 March 1995.",
+  "method": "Primary weight was given to the UK Parliamentary record (Hansard: the Chancellor's statements of 27 February and 18 July 1995 and a written answer of 9 March 1995) and to the Reserve Bank of Australia's November 1995 bulletin, which summarises the Board of Banking Supervision report. Contemporaneous Associated Press wire copy (via the Spokesman-Review archive and CBS News) was used for dates of flight, arrest, extradition, acquisition and release. ING's own published history confirms the £1 acquisition. Wikipedia was used only as a lead to sources and as a reference for uncontested background. Market data are the Nikkei 225 daily closes published by Nikkei Inc. via FRED. BBC and New York Times archive pages could not be retrieved from the research environment; claims that rely on them were not used. Where sources disagree, the discrepancy is recorded on the claim.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Barings — HC Deb 27 February 1995 vol 255 cc693-705 (Chancellor's statement)",
+      "publisher": "UK Parliament, Hansard",
+      "author": "Kenneth Clarke, Chancellor of the Exchequer",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1995/feb/27/barings",
+      "published": "1995-02-27",
+      "accessed": "2026-11-30",
+      "type": "primary",
+      "reliability": "high"
+    },
+    {
+      "id": "S02",
+      "title": "Barings — HC Deb 18 July 1995 vol 263 cc1454-73 (statement on the Board of Banking Supervision report)",
+      "publisher": "UK Parliament, Hansard",
+      "author": "Kenneth Clarke, Chancellor of the Exchequer",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings",
+      "published": "1995-07-18",
+      "accessed": "2026-11-30",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Summarises the findings of the Board of Banking Supervision inquiry, published the same day."
+    },
+    {
+      "id": "S03",
+      "title": "Barings — Written Answers, 9 March 1995",
+      "publisher": "UK Parliament, Hansard",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1995/mar/09/barings",
+      "published": "1995-03-09",
+      "accessed": "2026-11-30",
+      "type": "primary",
+      "reliability": "high"
+    },
+    {
+      "id": "S04",
+      "title": "Implications of the Barings Collapse for Bank Supervisors (Bulletin, November 1995)",
+      "publisher": "Reserve Bank of Australia",
+      "url": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+      "published": "1995-11",
+      "accessed": "2026-11-30",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Central-bank summary of the Board of Banking Supervision report; source of the £350m capital, £185m 1994 loss, £102m draft profit and £927m close-out figures."
+    },
+    {
+      "id": "S05",
+      "title": "History of the firm",
+      "publisher": "The Baring Archive",
+      "url": "https://www.baringarchive.org.uk/history/",
+      "accessed": "2026-11-30",
+      "type": "reference",
+      "reliability": "high"
+    },
+    {
+      "id": "S06",
+      "title": "ING's £1 deal: 30 years of UK growth",
+      "publisher": "ING Group (newsroom)",
+      "url": "https://www.ing.com/news/2025/03/ings-1-deal-30-years-of-uk-growth.html",
+      "published": "2025-03",
+      "accessed": "2026-11-30",
+      "type": "official",
+      "reliability": "high",
+      "notes": "The acquirer's own account; also mentions the Louisiana Purchase bonds."
+    },
+    {
+      "id": "S07",
+      "title": "Barings Trader Fights Extradition To Singapore",
+      "publisher": "Associated Press, via The Spokesman-Review archive",
+      "url": "https://www.spokesman.com/stories/1995/mar/04/barings-trader-fights-extradition-to-singapore",
+      "published": "1995-03-04",
+      "accessed": "2026-11-30",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S08",
+      "title": "Dutch Rival Takes Formal Control Of Barings",
+      "publisher": "Associated Press, via The Spokesman-Review archive",
+      "url": "https://www.spokesman.com/stories/1995/mar/07/dutch-rival-takes-formal-control-of-barings-loss",
+      "published": "1995-03-07",
+      "accessed": "2026-11-30",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S09",
+      "title": "Brit Trader Returned To Singapore — Leeson Placed Under Arrest On 11 Counts Of Forgery, Fraud",
+      "publisher": "Associated Press, via The Spokesman-Review archive",
+      "url": "https://www.spokesman.com/stories/1995/nov/24/brit-trader-returned-to-singapore-leeson-placed/",
+      "published": "1995-11-24",
+      "accessed": "2026-11-30",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S10",
+      "title": "Today in History: December 2, 1995 — Whiz-kid trader Nick Leeson jailed",
+      "publisher": "Gulf News",
+      "url": "https://gulfnews.com/today-history/december-2-1995-whiz-kid-trader-nick-leeson-jailed-1.1630065",
+      "accessed": "2026-11-30",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Retrospective item drawn from wire reports; misprints the judge's first name."
+    },
+    {
+      "id": "S11",
+      "title": "Rogue Trader Walks Free",
+      "publisher": "CBS News / Associated Press",
+      "url": "https://www.cbsnews.com/news/rogue-trader-walks-free",
+      "published": "1999-07-03",
+      "accessed": "2026-11-30",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S12",
+      "title": "The man who broke the queen's bank (review of Nick Leeson's 'Rogue Trader')",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/the-man-who-broke-the-queen-s-bank-1.31807",
+      "published": "1996-02-24",
+      "accessed": "2026-11-30",
+      "type": "memoir",
+      "reliability": "low",
+      "notes": "Book review relaying Leeson's own, self-serving account. Contains at least two factual slips (founding year 1763; error dated 1994)."
+    },
+    {
+      "id": "S13",
+      "title": "Nick Leeson",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nick_Leeson",
+      "accessed": "2026-11-30",
+      "type": "reference",
+      "reliability": "medium"
+    },
+    {
+      "id": "S14",
+      "title": "Barings Bank",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Barings_Bank",
+      "accessed": "2026-11-30",
+      "type": "reference",
+      "reliability": "medium"
+    },
+    {
+      "id": "S15",
+      "title": "Great Hanshin earthquake",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Great_Hanshin_earthquake",
+      "accessed": "2026-11-30",
+      "type": "reference",
+      "reliability": "medium"
+    },
+    {
+      "id": "S16",
+      "title": "Nikkei Stock Average, Nikkei 225 (NIKKEI225), daily close",
+      "publisher": "Nikkei Inc. via FRED, Federal Reserve Bank of St. Louis",
+      "url": "https://fred.stlouisfed.org/series/NIKKEI225",
+      "accessed": "2026-11-30",
+      "type": "data",
+      "reliability": "high",
+      "notes": "FRED states: 'Copyright, 2016, Nikkei Inc. Reprinted with permission.' Review Nikkei/FRED terms before commercial use."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "Barings was founded in London in 1762.",
+      "category": "date",
+      "historicalDate": "1762",
+      "evidence": "Baring Archive: \"In 1762, his three sons established the London merchant house of John & Francis Baring & Co, later known as Baring Brothers.\" ING: \"dating back to the establishment of Barings Bank in 1762\".",
+      "sourceIds": [
+        "S05",
+        "S06",
+        "S14"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "A 1996 Irish Times book review (S12) gives 1763; the Baring Archive and ING both give 1762."
+    },
+    {
+      "id": "C02",
+      "claim": "Barings helped finance the Louisiana Purchase (1803).",
+      "category": "fact",
+      "historicalDate": "1803",
+      "evidence": "ING: the Baring Archive \"holds stories of huge significance, such as the Louisiana Purchase that doubled the size of the United States overnight through the issue of US government bonds in Amsterdam and London.\"",
+      "sourceIds": [
+        "S06",
+        "S14"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "context": "Barings worked with Hope & Co. of Amsterdam on the bond issue."
+    },
+    {
+      "id": "C03",
+      "claim": "Barings survived a near-collapse in 1890, rescued by a consortium organised by the Bank of England.",
+      "category": "fact",
+      "historicalDate": "1890",
+      "evidence": "Wikipedia (Barings Bank): \"Through the organisational skills of the governor of the Bank of England, William Lidderdale, a consortium of banks was arranged… to bail Barings out\".",
+      "sourceIds": [
+        "S14"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "caveats": "Secondary reference only; widely documented episode (the 'Baring crisis')."
+    },
+    {
+      "id": "C04",
+      "claim": "Nick Leeson joined Barings Futures Singapore as general manager and head trader in 1992.",
+      "category": "fact",
+      "historicalDate": "1992",
+      "evidence": "Hansard, 18 July 1995: \"…almost as soon as Nick Leeson joined Barings Futures Singapore as general manager and head trader in 1992.\"",
+      "sourceIds": [
+        "S02"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C05",
+      "claim": "Leeson ran both the trading and the back office that processed and settled the trades.",
+      "category": "fact",
+      "evidence": "Hansard, 18 July 1995: \"His deception was made easier as he was not only a trader but was in charge of the so-called back office, which processed the paperwork associated with trading.\" RBA: \"there was a lack of separation between the front and back offices within BFS… Leeson effectively controlled both sides of the trading operation.\"",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C06",
+      "claim": "A 1994 internal audit recommended that Leeson should not also run the back office; Barings did not implement it.",
+      "category": "fact",
+      "historicalDate": "1994-08",
+      "evidence": "Hansard, 18 July 1995: \"In 1994, Barings' internal auditors recommended that, as a trader, he should not have this responsibility for the back office. Barings failed to implement that recommendation.\" RBA: the recommendations of an internal audit review of August 1994 \"were not acted upon quickly enough, or not at all\".",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C07",
+      "claim": "Leeson hid his losses in an error account numbered 88888.",
+      "category": "fact",
+      "evidence": "Hansard, 18 July 1995 refers to \"the account that he used to hide his losses\". Wikipedia (Barings Bank): \"the branch's error account, subsequently known by its account number 88888 as the 'five-eights account'\". Irish Times (1996): \"The account was numbered 88888\".",
+      "sourceIds": [
+        "S02",
+        "S14",
+        "S12"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "caveats": "The account number is consistent across secondary sources; the primary Board of Banking Supervision report itself was not retrieved in this session. Confirm against the report before publication."
+    },
+    {
+      "id": "C08",
+      "claim": "The error account was first used to hide a junior colleague's £20,000 trading mistake.",
+      "category": "fact",
+      "evidence": "Wikipedia (Nick Leeson): \"He later stated that this account was first used to hide an error made by a subordinate… costing Barings £20,000.\"",
+      "sourceIds": [
+        "S13",
+        "S12"
+      ],
+      "status": "unverified",
+      "confidence": "low",
+      "discrepancy": "This is Leeson's own account. Versions differ on the number of contracts (20 vs 40), and the Irish Times review dates it 17 July 1994 — a Sunday — although the account dates from 1992.",
+      "caveats": "Not used in the episode."
+    },
+    {
+      "id": "C09",
+      "claim": "By the end of 1993, cumulative hidden losses exceeded £20 million.",
+      "category": "figure",
+      "historicalDate": "1993-12-31",
+      "value": 20,
+      "unit": "GBP million (lower bound)",
+      "evidence": "Hansard, 18 July 1995: \"By the end of 1993, the cumulative loss was more than £20 million\".",
+      "sourceIds": [
+        "S02"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "'More than' — the chart shows the lower bound and labels it £20M+."
+    },
+    {
+      "id": "C10",
+      "claim": "By the end of 1994, cumulative hidden losses exceeded £200 million.",
+      "category": "figure",
+      "historicalDate": "1994-12-31",
+      "value": 200,
+      "unit": "GBP million (lower bound)",
+      "evidence": "Hansard, 18 July 1995: \"…and, by the end of 1994, it was more than £200 million.\" RBA: \"at end December 1994, cumulative losses of over £200 million had not been recognised in Barings' accounts, with unrecognised losses in 1994 amounting to £185 million.\"",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Wikipedia gives £208 million; the official summaries say 'more than £200 million'."
+    },
+    {
+      "id": "C11",
+      "claim": "Barings' draft 1994 accounts showed a pre-tax profit of £102 million.",
+      "category": "figure",
+      "value": 102,
+      "unit": "GBP million",
+      "evidence": "RBA: \"the draft financial accounts for 1994, where pre-tax profit of £102 million was shown (this result was after allowing for transfers to a Group bonus pool of the same amount).\"",
+      "sourceIds": [
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C12",
+      "claim": "London accepted extraordinary apparent profits from Singapore without challenge.",
+      "category": "fact",
+      "evidence": "Hansard, 18 July 1995: \"The management of Barings did not question the extraordinarily high levels of apparent profitability of supposed arbitrage dealings in Singapore, which were regarded as being without risk.\" RBA: \"over 60 per cent of the revenues of its worldwide derivatives operations was generated out of Leeson's arbitrage operations\".",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C13",
+      "claim": "London advanced more than £300 million for supposed client trading against only about £31 million of client collateral.",
+      "category": "figure",
+      "evidence": "Hansard, 18 July 1995: \"Barings management did not question why they were apparently lending more than £300 million to clients to trade when they had collateral of only about £31 million from clients for those trades.\"",
+      "sourceIds": [
+        "S02"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C14",
+      "claim": "By early 1995 Leeson held long Nikkei futures, short Japanese government bond futures and a short-volatility options position.",
+      "category": "fact",
+      "historicalDate": "1995-01",
+      "evidence": "RBA: \"By early 1995, Leeson had adopted a trading strategy which saw him taking: long (or bought) positions in Nikkei futures; short (or sold) positions in JGB futures; and a 'short volatility' position in Nikkei exchange traded options.\"",
+      "sourceIds": [
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C15",
+      "claim": "The Great Hanshin (Kobe) earthquake struck on 17 January 1995.",
+      "category": "date",
+      "historicalDate": "1995-01-17",
+      "evidence": "Wikipedia: \"occurred on January 17, 1995, at 05:46:53 JST in the southern part of Hyōgo Prefecture\".",
+      "sourceIds": [
+        "S15"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C16",
+      "claim": "The Nikkei 225 fell from 19,684 (4 January 1995) to 17,473 (24 February 1995).",
+      "category": "figure",
+      "historicalDate": "1995-01-04/1995-02-24",
+      "evidence": "FRED NIKKEI225 daily closes: 1995-01-04 19684.04; 1995-01-17 19241.32; 1995-01-23 17785.49; 1995-02-23 17830.02; 1995-02-24 17472.94; 1995-02-27 16808.70.",
+      "sourceIds": [
+        "S16",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "context": "RBA: \"from around mid January, the Nikkei fell, at times sharply.\""
+    },
+    {
+      "id": "C17",
+      "claim": "As the market fell, Leeson kept adding to his bets in the hope of a recovery.",
+      "category": "fact",
+      "evidence": "AP (24 Nov 1995): \"when the market fell unexpectedly, he kept doubling his bets in hopes of covering his losses\". Wikipedia: \"betting that the Nikkei Stock Average would make a rapid recovery. The recovery failed to materialise.\"",
+      "sourceIds": [
+        "S09",
+        "S13"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "caveats": "Characterisation of strategy; the RBA notes that gains and losses alternated through January and February, with the bulk of net losses in the final two weeks of February."
+    },
+    {
+      "id": "C18",
+      "claim": "Leeson left Singapore on 23 February 1995.",
+      "category": "date",
+      "historicalDate": "1995-02-23",
+      "evidence": "AP (24 Nov 1995): \"Leeson fled Singapore on Feb. 23\". Wikipedia (Barings): \"On Thursday 23 February 1995, Leeson left Singapore to fly to Kuala Lumpur.\"",
+      "sourceIds": [
+        "S09",
+        "S14"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C19",
+      "claim": "The Bank of England, the Treasury, the Chancellor and the Prime Minister learned of the positions on Friday 24 February 1995.",
+      "category": "date",
+      "historicalDate": "1995-02-24",
+      "evidence": "Hansard written answer, 9 March 1995: \"For (e) to (i) the date in each case was Friday 24 February.\"",
+      "sourceIds": [
+        "S03"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C20",
+      "claim": "Barings was unable to continue trading and applied for administration; the Bank of England announced this late on Sunday 26 February 1995.",
+      "category": "date",
+      "historicalDate": "1995-02-26",
+      "evidence": "Hansard, 27 Feb 1995: \"The Bank of England announced late last night… that Barings was unable to continue trading and was applying for administration.\" RBA: \"On 26 February 1995, administrators were appointed\".",
+      "sourceIds": [
+        "S01",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "AP (S09) writes that the bank was 'declared bankrupt' on 27 February — the London announcement came late on the 26th, reported on the 27th."
+    },
+    {
+      "id": "C21",
+      "claim": "Leeson's unauthorised trading caused cumulative losses of £827 million.",
+      "category": "figure",
+      "historicalDate": "1995-02-27",
+      "value": 827,
+      "unit": "GBP million",
+      "evidence": "Hansard, 18 July 1995: \"after the collapse on 26 February, the cumulative loss was a staggering £827 million.\" RBA: \"cumulative unreported losses… reaching £827 million by 27 February 1995. Adding in the costs of closing out all positions, cumulative losses incurred on BFS's unauthorised trading totalled £927 million.\"",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Contemporaneous estimates differed: 'in excess of £600 million' (Chancellor, 27 Feb), £625m and £860m (AP, March and November 1995). £927m includes close-out costs. US-dollar conversions vary ($1bn–$1.4bn) with the exchange rate used; the episode quotes sterling only."
+    },
+    {
+      "id": "C22",
+      "claim": "The losses were more than twice Barings' capital (group capital was about £350 million at the end of 1994).",
+      "category": "figure",
+      "value": 2.4,
+      "unit": "times capital (827 / ~350)",
+      "evidence": "RBA: \"At that point [end 1994], recorded Group capital was in the order of £350 million.\" and \"Immediately prior to the collapse, funding to BFS represented twice Barings Group capital\".",
+      "sourceIds": [
+        "S04",
+        "S14"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "Derived ratio (£827m ÷ ~£350m ≈ 2.4). Wikipedia phrases it as 'twice the bank's available trading capital'."
+    },
+    {
+      "id": "C23",
+      "claim": "A private-sector rescue failed because the outstanding contracts' liability could not be capped, and no public money was used.",
+      "category": "fact",
+      "historicalDate": "1995-02-26",
+      "evidence": "Hansard, 27 Feb 1995: \"the British banks were prepared to supply all the capital needed to recapitalise Barings, but only if it were possible to cap the potential liability of the outstanding contracts. In the event, that did not prove possible… The Governor did not recommend, and in any event, I would not have agreed, that public funds should take on those liabilities.\"",
+      "sourceIds": [
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C24",
+      "claim": "Barings had about 4,000 employees when it failed.",
+      "category": "figure",
+      "value": 4000,
+      "unit": "employees (approx.)",
+      "evidence": "Hansard, 27 Feb 1995: \"the 4,000 or so employees\".",
+      "sourceIds": [
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C25",
+      "claim": "Leeson was arrested at Frankfurt airport on 2 March 1995.",
+      "category": "legal",
+      "historicalDate": "1995-03-02",
+      "legalStage": "accusation",
+      "evidence": "AP (24 Nov 1995): \"German officials arrested him March 2 at the Frankfurt airport, where his plane had made a stopover en route to London.\" AP (4 Mar 1995): arrested \"Thursday morning at Frankfurt's airport following a flight from Malaysia\".",
+      "sourceIds": [
+        "S07",
+        "S09"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C26",
+      "claim": "ING took control of Barings on 6 March 1995 for a symbolic £1, injecting £660 million.",
+      "category": "fact",
+      "historicalDate": "1995-03-06",
+      "evidence": "AP (7 Mar 1995): \"ING Group took control of Barings PLC Monday… ING Group will pay a symbolic 1 pound for Barings, then inject 660 million pounds into the bank\". ING: \"In 1995, ING bought Barings Bank for a symbolic £1\".",
+      "sourceIds": [
+        "S08",
+        "S06"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C27",
+      "claim": "Leeson was extradited from Germany to Singapore on 23 November 1995.",
+      "category": "legal",
+      "historicalDate": "1995-11-23",
+      "legalStage": "charge",
+      "evidence": "AP (24 Nov 1995): \"was returned to Singapore on Thursday to face forgery and fraud charges… placed under arrest… on 11 counts of forgery and cheating\".",
+      "sourceIds": [
+        "S09",
+        "S14"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Wikipedia's Nick Leeson article gives 20 November; AP's dated report (Thursday = 23 November) and Wikipedia's Barings article give 23 November."
+    },
+    {
+      "id": "C28",
+      "claim": "On 2 December 1995 a Singapore court sentenced Leeson to six and a half years after he pleaded guilty to two charges — deceiving Barings' auditors and cheating the Singapore exchange — with other charges taken into consideration.",
+      "category": "legal",
+      "historicalDate": "1995-12-02",
+      "legalStage": "sentence",
+      "evidence": "Gulf News: \"was sentenced by a Singapore court to six-and-a-half years in prison… Leeson pleaded guilty to the two charges after prosecutors said they would not proceed with nine other fraud and forgery counts… the court took them into consideration… He sentenced Leeson to six months for deceiving Barings auditors.\" Wikipedia: pleaded guilty to \"deceiving the bank's auditors and of cheating the Singapore exchange\".",
+      "sourceIds": [
+        "S10",
+        "S13"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Some sources date the plea/sentence to 1 December. Counts are described as 11 charges in total (AP) of which two were proceeded with."
+    },
+    {
+      "id": "C29",
+      "claim": "Leeson was released on 3 July 1999 after his sentence was reduced for good behaviour; he had colon-cancer surgery while in prison.",
+      "category": "legal",
+      "historicalDate": "1999-07-03",
+      "legalStage": "sentence",
+      "evidence": "CBS/AP: \"walked out of a Singapore prison Saturday… underwent colon cancer surgery during his prison term, which was reduced by three years because of good behavior.\"",
+      "sourceIds": [
+        "S11",
+        "S13"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "CBS/AP names Tanah Merah prison; Wikipedia says Changi Prison. The episode does not name the prison."
+    },
+    {
+      "id": "C30",
+      "claim": "The Bank of England inquiry found unauthorised, concealed trading; serious failures of control and managerial confusion; and that auditors and regulators had not detected the true position.",
+      "category": "fact",
+      "historicalDate": "1995-07-18",
+      "evidence": "Hansard, 18 July 1995: \"the losses were incurred by unauthorised and concealed trading activities within Barings Futures Singapore; the true position was not noticed earlier because of serious failures of controls and managerial confusion within the Barings group; and the true position had not been detected prior to the collapse by the external auditors, supervisors or regulators of Barings.\"",
+      "sourceIds": [
+        "S02"
+      ],
+      "status": "verified",
+      "confidence": "high"
+    },
+    {
+      "id": "C31",
+      "claim": "Interpretation: nobody was effectively checking Leeson.",
+      "category": "interpretation",
+      "evidence": "Hansard, 18 July 1995: \"No one in Barings accepted responsibility for Leeson's activities for the whole of 1994.\" RBA: \"With hindsight, it appeared that no-one carried ultimate responsibility for monitoring Leeson's activities in Singapore\".",
+      "sourceIds": [
+        "S02",
+        "S04"
+      ],
+      "status": "interpretation",
+      "confidence": "high"
+    },
+    {
+      "id": "C32",
+      "claim": "Nick Leeson was born in 1967 and grew up in Watford, England.",
+      "category": "fact",
+      "historicalDate": "1967",
+      "evidence": "Wikipedia: \"(born 25 February 1967)… Watford, Hertfordshire, England\". AP: \"the son of a plasterer from Watford, England\"; AP (4 Mar 1995): \"Nicholas Leeson, 28\".",
+      "sourceIds": [
+        "S13",
+        "S09",
+        "S07"
+      ],
+      "status": "verified",
+      "confidence": "medium"
+    },
+    {
+      "id": "C33",
+      "claim": "Barings had been in merchant banking for more than 230 years — one of the oldest names in British banking.",
+      "category": "fact",
+      "evidence": "RBA: \"Barings had a long history in London, with a presence in merchant banking of over 230 years.\" AP: \"the 232-year-old investment house\".",
+      "sourceIds": [
+        "S04",
+        "S08"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "context": "Often called 'Britain's oldest merchant bank'; Germany's Berenberg is older, so the episode says 'one of the oldest names in British banking'."
+    }
+  ],
+  "excluded": [
+    {
+      "claim": "The Queen kept £40 million on deposit at Barings.",
+      "reason": "Appears only in a book review relaying anecdote (S12); not corroborated by a primary source.",
+      "sourceIds": [
+        "S12"
+      ]
+    },
+    {
+      "claim": "Leeson left a note reading \"I'm sorry\".",
+      "reason": "Found only in a secondary reference; no primary or contemporaneous source retrieved. Quotations are never used without verification.",
+      "sourceIds": [
+        "S13"
+      ]
+    },
+    {
+      "claim": "The judge said Leeson had \"spun a web of deceit\".",
+      "reason": "Single retrospective source with a misprinted judge's name; not verified against court reporting.",
+      "sourceIds": [
+        "S10"
+      ]
+    },
+    {
+      "claim": "Account 88888 was chosen because eight is a lucky number.",
+      "reason": "Leeson's own explanation, relayed in a review; plausible but unverifiable.",
+      "sourceIds": [
+        "S12"
+      ]
+    },
+    {
+      "claim": "US-dollar loss figures ($1.3bn / $1.4bn).",
+      "reason": "Conversions vary by date and source; sterling figures from the official inquiry are used instead.",
+      "sourceIds": [
+        "S09",
+        "S14"
+      ]
+    },
+    {
+      "claim": "Exact contract counts of Leeson's final positions.",
+      "reason": "Not retrieved from the primary report during this research session.",
+      "sourceIds": []
+    }
+  ],
+  "data": [
+    {
+      "id": "D01",
+      "file": "data/nikkei225-fred.csv",
+      "description": "Nikkei 225 daily closing level, 3 Oct 1994 – 28 Apr 1995",
+      "sourceId": "S16",
+      "license": "© Nikkei Inc., reprinted with permission via FRED — check terms before commercial use",
+      "retrieved": "2026-11-30"
+    }
+  ]
+}

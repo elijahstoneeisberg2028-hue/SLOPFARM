@@ -88,3 +88,6 @@ export const ease = {
 	inOut: [0.65, 0, 0.35, 1] as const,
 	in: [0.55, 0, 1, 0.45] as const,
 };
+
+/** Default camera origin for drift and emphasis punch-ins (scene.camera.focus overrides it). */
+export const CAMERA_ORIGIN = '50% 42%';

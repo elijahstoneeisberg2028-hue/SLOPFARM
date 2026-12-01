@@ -98,21 +98,61 @@
             "engine": {
               "type": "string",
               "enum": [
+                "chatterbox",
                 "kokoro",
                 "import"
               ],
-              "default": "kokoro"
+              "default": "chatterbox",
+              "description": "chatterbox = studio-quality natural voice (default); kokoro = fast draft voice; import = recorded narration in audio/import/."
             },
             "voice": {
               "type": "string",
-              "default": "bm_george",
-              "description": "Kokoro voice id, or a blend such as \"bm_george:0.7,bm_lewis:0.3\"."
+              "description": "chatterbox: a house voice in voices/ (gb-male, gb-female, us-male, us-female) or a .wav reference path. kokoro: a voice id such as \"bm_george\" or a blend \"bm_george:0.7,bm_fable:0.3\"."
+            },
+            "model": {
+              "type": "string",
+              "enum": [
+                "turbo",
+                "standard"
+              ],
+              "default": "turbo",
+              "description": "Chatterbox model: turbo (faster, very natural) or standard (supports exaggeration)."
+            },
+            "exaggeration": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 0.5,
+              "description": "Chatterbox standard only: emotional intensity (0.3 calm … 0.8 dramatic)."
+            },
+            "cfgWeight": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0.5,
+              "description": "Chatterbox standard only: lower = faster, looser pacing."
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 1.5,
+              "default": 0.8
+            },
+            "seed": {
+              "type": "integer",
+              "default": 7,
+              "description": "Change to get a different read of the same lines."
+            },
+            "verify": {
+              "type": "boolean",
+              "default": true,
+              "description": "Transcribe every generated sentence and regenerate it if words were skipped or repeated."
             },
             "speed": {
               "type": "number",
               "minimum": 0.5,
               "maximum": 1.6,
-              "default": 0.94
+              "description": "Tempo. Defaults: chatterbox 1.0, kokoro 1.1. Chatterbox uses pitch-preserving time-stretch."
             },
             "pronunciation": {
               "type": "array",
@@ -257,13 +297,29 @@
               "enum": [
                 "editorial",
                 "boxed",
-                "minimal"
+                "minimal",
+                "punch",
+                "clean"
               ],
               "default": "editorial"
             },
             "uppercase": {
               "type": "boolean",
               "default": false
+            },
+            "autoEmphasis": {
+              "type": "boolean",
+              "default": true,
+              "description": "Highlight money, percentages and key figures that are not already marked."
+            },
+            "safeZone": {
+              "type": "string",
+              "enum": [
+                "shorts",
+                "none"
+              ],
+              "default": "shorts",
+              "description": "Keep captions inside the YouTube Shorts UI-safe area."
             }
           },
           "additionalProperties": false,
@@ -303,10 +359,70 @@
             "showProgress": {
               "type": "boolean",
               "default": true
+            },
+            "revealAfterHook": {
+              "type": "boolean",
+              "default": true,
+              "description": "Hold the channel bug and case file until the hook has been spoken, keeping the opening seconds clean."
             }
           },
           "additionalProperties": false,
           "default": {}
+        },
+        "pacing": {
+          "type": "object",
+          "properties": {
+            "profile": {
+              "type": "string",
+              "enum": [
+                "cinematic",
+                "documentary",
+                "investigative",
+                "high-energy"
+              ],
+              "default": "investigative",
+              "description": "Pacing profile used by the shot planner, visual-pacing analysis and camera punch-ins (see intel/profiles.ts)."
+            },
+            "punchIns": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "off",
+                "subtle",
+                "strong"
+              ],
+              "default": "auto",
+              "description": "Emphasis punch-in intensity for the whole episode. auto = as the pacing profile prescribes."
+            }
+          },
+          "additionalProperties": false,
+          "default": {}
+        },
+        "story": {
+          "type": "object",
+          "properties": {
+            "storyId": {
+              "type": "string"
+            },
+            "structure": {
+              "type": "string"
+            },
+            "format": {
+              "type": "string"
+            },
+            "hookStrategy": {
+              "type": "string"
+            },
+            "hookId": {
+              "type": "string"
+            },
+            "scriptVersion": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "default": {},
+          "description": "Story-intelligence metadata written by the Story Lab (informational)."
         },
         "scenes": {
           "type": "array",
@@ -329,7 +445,11 @@
                   "consequences",
                   "final_line",
                   "end_card",
-                  "other"
+                  "other",
+                  "hook",
+                  "turn",
+                  "payoff",
+                  "cta"
                 ],
                 "default": "other"
               },
@@ -2158,6 +2278,42 @@
                 "additionalProperties": false,
                 "default": {},
                 "description": "Transition from this scene into the next."
+              },
+              "camera": {
+                "type": "object",
+                "properties": {
+                  "punch": {
+                    "type": "string",
+                    "enum": [
+                      "auto",
+                      "off",
+                      "on"
+                    ],
+                    "default": "auto",
+                    "description": "Emphasis punch-ins: a brief camera push on emphasised words. auto = follow the episode pacing profile."
+                  },
+                  "focus": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "items": [
+                      {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      }
+                    ],
+                    "description": "Point the camera pushes towards [x, y], 0–1."
+                  }
+                },
+                "additionalProperties": false,
+                "default": {},
+                "description": "Camera dynamics within the scene (emphasis punch-ins)."
               },
               "captions": {
                 "type": "object",

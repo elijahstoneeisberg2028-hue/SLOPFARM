@@ -23,23 +23,11 @@ import {renderVideo} from './remotion';
 import {runQc} from './qc';
 import {produce, STEPS, type Step} from './produce';
 import {doctor, setup} from './setup';
+import {run} from './intel/run';
+import {registerIntelCommands} from './intel/cli';
 
 const program = new Command();
 program.name('it').description('INTERESTING TRADES — automated financial documentary engine').version('1.0.0');
-
-const run = (fn: (...a: any[]) => Promise<unknown> | unknown) => async (...args: any[]) => {
-	try {
-		await fn(...args);
-	} catch (e) {
-		if (e instanceof PipelineError) {
-			log.error(e.message);
-			for (const d of e.details) log.raw(`      ${style.red('•')} ${d}`);
-		} else {
-			log.error((e as Error).stack ?? String(e));
-		}
-		process.exitCode = 1;
-	}
-};
 
 program
 	.command('list')
@@ -151,12 +139,14 @@ program
 program
 	.command('produce <id>')
 	.description(`Run the whole workflow: ${STEPS.join(' → ')}`)
-	.option('-p, --preview', 'render a half-resolution preview instead of the master (skips QC)')
+	.option('-p, --preview', 'render a half-resolution preview instead of the master (skips package and QC)')
 	.option('--skip <steps>', 'comma-separated steps to skip')
 	.option('-f, --force', 'regenerate narration from scratch')
 	.action(
 		run(async (id: string, o: {preview?: boolean; skip?: string; force?: boolean}) => {
-			const r = await produce(id, {preview: o.preview, force: o.force, skip: (o.skip?.split(',').filter(Boolean) ?? []) as Step[]});
+			const skip = o.skip?.split(',').map((s) => s.trim()).filter(Boolean) ?? [];
+			for (const s of skip) if (!(STEPS as readonly string[]).includes(s)) log.warn(`Unknown step "${s}" in --skip (steps: ${STEPS.join(', ')})`);
+			const r = await produce(id, {preview: o.preview, force: o.force, skip: skip as Step[]});
 			const p = episodePaths(id);
 			log.raw('');
 			log.ok(`Video      ${rel(o.preview ? p.preview : p.video)}`);
@@ -296,6 +286,8 @@ program
 	.command('selftest')
 	.description('Fast self-checks of the engine libraries (no rendering)')
 	.action(run(async () => (await import('./selftest')).selftest()));
+
+registerIntelCommands(program);
 
 if (!fs.existsSync(path.join(ROOT, 'node_modules'))) {
 	console.error('Dependencies missing — run `npm install` first.');

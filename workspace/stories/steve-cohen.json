@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "id": "steve-cohen",
+  "title": "Steve Cohen",
+  "subject": "Steve Cohen",
+  "date": "2013",
+  "year": 2013,
+  "category": "insider-trading",
+  "secondaryCategories": [
+    "corporate-fraud"
+  ],
+  "summary": "“Steven A. Cohen (born June 11, 1956) is an American hedge fund manager and owner of the New York Mets of Major League Baseball (MLB). He is the founder of Point72 Asset Management and S.A.C. Capital Advisors. In 2013, S.A.C. Capital Advisors pleaded guilty to wire and securities fraud to insider trading and paid $1.8 billion in fines. In 2020, Cohen acquired the Mets from Fred Wilpon for $2.4 billion.” — Wikipedia, “Steve Cohen (businessman)” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 2400000000,
+    "currency": "USD",
+    "display": "$2.4 billion",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Steve Cohen (businessman)",
+      "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "trade timeline vs announcement",
+    "court filings",
+    "charts around the trade dates"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:1981529",
+    "url": "https://en.wikipedia.org/wiki/Steve_Cohen_(businessman)",
+    "query": "Category:Insider trading",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 28061,
+      "months": 12,
+      "article": "Steve Cohen (businessman)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 1,
+      "query": "\"Steve Cohen\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "figure: $2.4 billion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "stakes": {
+      "score": 2.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: billion, capital",
+        "figure: $2.4 billion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "simplicity": {
+      "score": 0.9,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 24",
+        "jargon: hedge fund",
+        "capitalised names: 13"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "visual": {
+      "score": 3.7,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 1 page hit(s) for \"Steve Cohen\"",
+        "year 2013"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "legal: pleaded guilty"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "magnitude": {
+      "score": 4.4,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: $2.4 billion (USD)",
+        "2 figures found",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~28061 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "sourceQuality": {
+      "score": 1.4,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "1 newspaper page hit(s)",
+        "legal record terms: pleaded guilty"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    },
+    "relevance": {
+      "score": 3.5,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2013",
+        "Wikipedia ~28061 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.038Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Insider trading"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.039Z"
+}

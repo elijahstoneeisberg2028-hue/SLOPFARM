@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "id": "2017-bank-of-the-philippine-islands-systems",
+  "title": "2017 Bank of the Philippine Islands systems glitch",
+  "subject": "2017 Bank of the Philippine Islands systems glitch",
+  "date": "2017",
+  "year": 2017,
+  "category": "corporate-deception",
+  "secondaryCategories": [],
+  "summary": "“On June 7, 2017, the Bank of the Philippine Islands (BPI) suspended its online transaction and automatic teller machine services amidst reports of money missing from its account holders. There was speculation that BPI was compromised by hackers but the bank claimed that the problem was caused by an internal data processing error. The scope of the issue was nationwide according to the bank and also said that only a small portion of its customers were affected and that most of them were in Metro Manila.” — Wikipedia, “2017 Bank of the Philippine Islands systems glitch” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: 2017 Bank of the Philippine Islands systems glitch",
+      "url": "https://en.wikipedia.org/wiki/2017_Bank_of_the_Philippine_Islands_systems_glitch",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "company archival material",
+    "timeline of disclosures",
+    "press coverage"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:54255225",
+    "url": "https://en.wikipedia.org/wiki/2017_Bank_of_the_Philippine_Islands_systems_glitch",
+    "query": "Category:Corporate scandals",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 75,
+      "months": 12,
+      "article": "2017 Bank of the Philippine Islands systems glitch",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"Bank of the Philippine Islands systems glitch\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "pull markers: but, only, missing"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "stakes": {
+      "score": 1.3,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "affected: customers"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "curiosity": {
+      "score": 2.7,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "mystery: missing",
+        "contrast: but, only"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "simplicity": {
+      "score": 2.3,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 34",
+        "capitalised names: 7"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "visual": {
+      "score": 3.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"Bank of the Philippine Islands systems glitch\"",
+        "year 2017"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "people: customers"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "uniqueness": {
+      "score": 3.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: only",
+        "Wikipedia ~75 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "sourceQuality": {
+      "score": 1,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    },
+    "relevance": {
+      "score": 2.8,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "modern echoes: online",
+        "year 2017",
+        "Wikipedia ~75 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.030Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Corporate scandals"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.031Z"
+}

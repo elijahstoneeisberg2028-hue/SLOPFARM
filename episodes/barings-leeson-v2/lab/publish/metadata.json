@@ -1,0 +1,97 @@
+{
+  "episodeId": "barings-leeson-v2",
+  "preparedAt": "2026-12-01T05:29:04.861Z",
+  "title": "Barings lost £827 million. Then ING bought it for £1",
+  "titleSource": "recommended",
+  "description": "Barings lost £827 million. Then ING bought it for £1\n\nIn 1995 a 28-year-old trader in Singapore ran up £827 million in losses and brought down Barings, a London bank founded in 1762. How Nick Leeson's secret account, the Kobe earthquake and a total failure of oversight ended two centuries of history.\n\nSOURCES\n• Barings — HC Deb 27 February 1995 vol 255 cc693-705 (Chancellor's statement) — UK Parliament, Hansard (1995-02-27)\n  https://api.parliament.uk/historic-hansard/commons/1995/feb/27/barings\n• Barings — HC Deb 18 July 1995 vol 263 cc1454-73 (statement on the Board of Banking Supervision report) — UK Parliament, Hansard (1995-07-18)\n  https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings\n• Implications of the Barings Collapse for Bank Supervisors (Bulletin, November 1995) — Reserve Bank of Australia (1995-11)\n  https://www.rba.gov.au/publications/bulletin/1995/nov/1.html\n• History of the firm — The Baring Archive\n  https://www.baringarchive.org.uk/history/\n• ING's £1 deal: 30 years of UK growth — ING Group (newsroom) (2025-03)\n  https://www.ing.com/news/2025/03/ings-1-deal-30-years-of-uk-growth.html\n• Barings Trader Fights Extradition To Singapore — Associated Press, via The Spokesman-Review archive (1995-03-04)\n  https://www.spokesman.com/stories/1995/mar/04/barings-trader-fights-extradition-to-singapore\n• Dutch Rival Takes Formal Control Of Barings — Associated Press, via The Spokesman-Review archive (1995-03-07)\n  https://www.spokesman.com/stories/1995/mar/07/dutch-rival-takes-formal-control-of-barings-loss\n• Brit Trader Returned To Singapore — Leeson Placed Under Arrest On 11 Counts Of Forgery, Fraud — Associated Press, via The Spokesman-Review archive (1995-11-24)\n  https://www.spokesman.com/stories/1995/nov/24/brit-trader-returned-to-singapore-leeson-placed/\n• Today in History: December 2, 1995 — Whiz-kid trader Nick Leeson jailed — Gulf News\n  https://gulfnews.com/today-history/december-2-1995-whiz-kid-trader-nick-leeson-jailed-1.1630065\n• Rogue Trader Walks Free — CBS News / Associated Press (1999-07-03)\n  https://www.cbsnews.com/news/rogue-trader-walks-free\n• The man who broke the queen's bank (review of Nick Leeson's 'Rogue Trader') — The Irish Times (1996-02-24)\n  https://www.irishtimes.com/news/the-man-who-broke-the-queen-s-bank-1.31807\n• Nick Leeson — Wikipedia\n  https://en.wikipedia.org/wiki/Nick_Leeson\n• Barings Bank — Wikipedia\n  https://en.wikipedia.org/wiki/Barings_Bank\n• Great Hanshin earthquake — Wikipedia\n  https://en.wikipedia.org/wiki/Great_Hanshin_earthquake\n• Nikkei Stock Average, Nikkei 225 (NIKKEI225), daily close — Nikkei Inc. via FRED, Federal Reserve Bank of St. Louis\n  https://fred.stlouisfed.org/series/NIKKEI225\n\nHeadlines and documents shown are stylised reconstructions, not facsimiles.\nSilhouettes are not likenesses. This channel is documentary storytelling, not investment advice.\n\n#Barings #NickLeeson #roguetrader #1995 #Nikkei #SIMEX #financialhistory #bankcollapse\n",
+  "tags": [
+    "Barings",
+    "Nick Leeson",
+    "rogue trader",
+    "1995",
+    "Nikkei",
+    "SIMEX",
+    "financial history",
+    "bank collapse"
+  ],
+  "language": "en-GB",
+  "video": "render/barings-leeson-v2.mp4",
+  "captions": "subtitles/barings-leeson-v2.srt",
+  "cover": {
+    "time": 47.51,
+    "file": "lab/covers/cover-47.51.jpg",
+    "optionId": "cv-47_51",
+    "selected": false
+  },
+  "thumbnail": {
+    "file": "thumbnail/thumbnail.jpg",
+    "optionId": null,
+    "overrides": null
+  },
+  "checklist": [
+    {
+      "id": "qc",
+      "label": "QC passed",
+      "ok": true,
+      "detail": "passed · 2026-12-01T05:23:14.701Z · 0 critical",
+      "fix": "Run `npm run it -- qc barings-leeson-v2` and resolve every critical finding."
+    },
+    {
+      "id": "claims",
+      "label": "Cited claims approved by a human",
+      "ok": false,
+      "detail": "0/29 approved · pending: C01, C02, C03, C04, C05, C06, C07, C09…",
+      "fix": "Approve sources in Dashboard → Sources (research.json review.status)."
+    },
+    {
+      "id": "title",
+      "label": "Title selected",
+      "ok": false,
+      "detail": "not selected — recommended \"Barings lost £827 million. Then ING bought it for £1\"",
+      "fix": "npm run it -- package barings-leeson-v2 select title <optionId>"
+    },
+    {
+      "id": "title-accurate",
+      "label": "Title fully supported by research",
+      "ok": true,
+      "detail": "83/100 · best on channelPage (0.87): reads well next to the cover on the channel page. 1 flag(s).",
+      "fix": "Pick an eligible title; every fact must be backed by a verified claim."
+    },
+    {
+      "id": "cover",
+      "label": "Cover frame selected",
+      "ok": false,
+      "detail": "not selected — recommended 47.51 s (counter: Losses · 26 February 1995)",
+      "fix": "npm run it -- package barings-leeson-v2 select cover <optionId>"
+    },
+    {
+      "id": "thumbnail",
+      "label": "Thumbnail ready",
+      "ok": true,
+      "detail": "thumbnail/thumbnail.jpg",
+      "fix": "npm run it -- thumbnail barings-leeson-v2"
+    },
+    {
+      "id": "loop",
+      "label": "Loop ending checked",
+      "ok": true,
+      "detail": "Natural loop (86/100): the ending returns to \"trader\" and reframes it with new meaning; closure 100%.",
+      "fix": "Strengthen the final line from existing claims (see Packaging → Loop)."
+    },
+    {
+      "id": "video",
+      "label": "Master video rendered",
+      "ok": true,
+      "detail": "render/barings-leeson-v2.mp4",
+      "fix": "npm run it -- render barings-leeson-v2"
+    },
+    {
+      "id": "captions",
+      "label": "Caption file (SRT)",
+      "ok": true,
+      "detail": "subtitles/barings-leeson-v2.srt",
+      "fix": "npm run it -- subtitles barings-leeson-v2"
+    }
+  ],
+  "ready": false
+}

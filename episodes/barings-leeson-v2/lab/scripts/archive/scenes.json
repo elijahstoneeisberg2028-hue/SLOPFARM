@@ -1,0 +1,494 @@
+{
+  "cold-open": {
+    "id": "cold-open",
+    "beat": "cold_open",
+    "narration": "In 1995, one trader brought down a bank that had stood since *1762*.",
+    "visual": {
+      "type": "title",
+      "kicker": "Case 001 · London · Singapore",
+      "title": "The Trader Who Broke *Barings*",
+      "subtitle": "How £827 million was lost",
+      "illustration": "bankFacade"
+    },
+    "background": {
+      "style": "spotlight",
+      "accent": "crimson",
+      "drift": "push"
+    },
+    "transition": {
+      "type": "ledger",
+      "duration": 0.6
+    },
+    "claims": [
+      "C01",
+      "C20",
+      "C21"
+    ]
+  },
+  "the-bank": {
+    "id": "the-bank",
+    "beat": "context",
+    "narration": "Barings was one of Britain's oldest banks.",
+    "visual": {
+      "type": "company",
+      "name": "Barings",
+      "founded": "1762",
+      "location": "London",
+      "tagline": "Two centuries of *City* history",
+      "facts": [
+        {
+          "k": "Financed",
+          "v": "Louisiana Purchase, 1803"
+        },
+        {
+          "k": "Survived",
+          "v": "Crisis of 1890"
+        },
+        {
+          "k": "Staff in 1995",
+          "v": "≈ 4,000"
+        }
+      ],
+      "illustration": "bankFacade"
+    },
+    "background": {
+      "style": "vault",
+      "accent": "gold"
+    },
+    "transition": {
+      "type": "slideUp",
+      "duration": 0.5
+    },
+    "claims": [
+      "C33",
+      "C02",
+      "C03",
+      "C24"
+    ]
+  },
+  "the-trader": {
+    "id": "the-trader",
+    "beat": "context",
+    "narration": "In 1992, Barings sent *Nick Leeson* to trade in Singapore.",
+    "visual": {
+      "type": "person",
+      "name": "Nick Leeson",
+      "role": "Head trader · Barings Futures Singapore",
+      "detail": "From Watford, England · born 1967",
+      "silhouette": "male",
+      "caseNumber": "SUBJECT 001",
+      "facts": [
+        {
+          "k": "Posted",
+          "v": "1992 · Singapore"
+        },
+        {
+          "k": "Exchange",
+          "v": "SIMEX"
+        }
+      ]
+    },
+    "background": {
+      "style": "charcoal"
+    },
+    "transition": {
+      "type": "wipe",
+      "duration": 0.5
+    },
+    "claims": [
+      "C04",
+      "C32"
+    ]
+  },
+  "two-jobs": {
+    "id": "two-jobs",
+    "beat": "operation",
+    "narration": "He ran the trades — and the back office that checked them. Auditors flagged it in 1994. Nothing changed.",
+    "visual": {
+      "type": "split",
+      "title": "One man, *both sides*",
+      "center": "Nick Leeson",
+      "left": {
+        "title": "Front office",
+        "items": [
+          "Places the trades"
+        ]
+      },
+      "right": {
+        "title": "Back office",
+        "items": [
+          "Records and settles them"
+        ]
+      },
+      "verdict": "Audit warning not acted on"
+    },
+    "background": {
+      "style": "grid"
+    },
+    "transition": {
+      "type": "fade",
+      "duration": 0.5
+    },
+    "captions": {
+      "emphasis": [
+        "back office"
+      ]
+    },
+    "claims": [
+      "C05",
+      "C06"
+    ]
+  },
+  "account-88888": {
+    "id": "account-88888",
+    "beat": "operation",
+    "narration": "His losses were buried in error account **88888**. London saw only profits.",
+    "visual": {
+      "type": "document",
+      "docType": "ledger",
+      "header": "BARINGS FUTURES (SINGAPORE)",
+      "title": "Error account 88888",
+      "lines": [
+        {
+          "text": "Purpose:  trading errors"
+        },
+        {
+          "text": "Used for: unauthorised positions",
+          "highlight": true
+        },
+        {
+          "text": "Losses:   hidden from London",
+          "accent": "crimson"
+        },
+        {
+          "text": "Reported: arbitrage profits"
+        },
+        {
+          "text": "",
+          "redact": true
+        }
+      ],
+      "stamp": "Concealed",
+      "footer": "Stylised reconstruction based on the Bank of England inquiry findings",
+      "reconstruction": true
+    },
+    "background": {
+      "style": "paper"
+    },
+    "transition": {
+      "type": "ledger",
+      "duration": 0.6
+    },
+    "claims": [
+      "C07",
+      "C12",
+      "C30"
+    ]
+  },
+  "losses-grow": {
+    "id": "losses-grow",
+    "beat": "escalation",
+    "narration": "By the end of 1994, the hidden hole was **£200 million**.",
+    "visual": {
+      "type": "barChart",
+      "title": "Hidden losses, cumulative",
+      "subtitle": "Barings Futures Singapore",
+      "bars": [
+        {
+          "label": "End 1993",
+          "value": 20,
+          "display": "£20M+",
+          "accent": "gold"
+        },
+        {
+          "label": "End 1994",
+          "value": 200,
+          "display": "£200M+",
+          "accent": "gold"
+        },
+        {
+          "label": "Feb 1995",
+          "value": 827,
+          "display": "£827M",
+          "accent": "crimson"
+        }
+      ],
+      "note": "Lower bounds as stated by the Bank of England inquiry",
+      "sourceId": "S02",
+      "sourceLabel": "Board of Banking Supervision, via Hansard"
+    },
+    "background": {
+      "style": "grid"
+    },
+    "transition": {
+      "type": "iris",
+      "duration": 0.6
+    },
+    "claims": [
+      "C09",
+      "C10",
+      "C21"
+    ]
+  },
+  "kobe": {
+    "id": "kobe",
+    "beat": "escalation",
+    "narration": "Then came the *Kobe* earthquake. The market fell — and Leeson kept betting on a rebound.",
+    "visual": {
+      "type": "lineChart",
+      "title": "Nikkei 225 · January–February 1995",
+      "subtitle": "Daily close",
+      "data": {
+        "file": "data/nikkei225-fred.csv",
+        "x": "date",
+        "y": "close",
+        "from": "1995-01-04",
+        "to": "1995-02-24"
+      },
+      "annotations": [
+        {
+          "x": "1995-01-17",
+          "label": "Kobe earthquake",
+          "accent": "crimson"
+        },
+        {
+          "x": "1995-02-23",
+          "label": "Leeson flees",
+          "accent": "gold"
+        }
+      ],
+      "revealSeconds": 6,
+      "sourceId": "S16",
+      "sourceLabel": "Nikkei Inc. via FRED"
+    },
+    "background": {
+      "style": "terminal"
+    },
+    "transition": {
+      "type": "dip",
+      "duration": 0.6
+    },
+    "claims": [
+      "C15",
+      "C16",
+      "C17",
+      "C14"
+    ]
+  },
+  "flight": {
+    "id": "flight",
+    "beat": "reveal",
+    "narration": "It never came. On *23 February*, he fled.",
+    "visual": {
+      "type": "map",
+      "center": [
+        102.75,
+        2.25
+      ],
+      "zoom": 11,
+      "zoomTo": 12,
+      "highlight": [
+        "Malaysia",
+        "Singapore"
+      ],
+      "markers": [
+        {
+          "label": "Singapore",
+          "at": [
+            103.82,
+            1.35
+          ],
+          "accent": "crimson",
+          "delay": 0.1
+        },
+        {
+          "label": "Kuala Lumpur",
+          "at": [
+            101.69,
+            3.14
+          ],
+          "accent": "gold",
+          "delay": 1.4
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            103.82,
+            1.35
+          ],
+          "to": [
+            101.69,
+            3.14
+          ],
+          "label": "23 FEB 1995",
+          "accent": "crimson",
+          "delay": 0.5
+        }
+      ],
+      "title": "23 February 1995 · the flight"
+    },
+    "background": {
+      "style": "ink"
+    },
+    "transition": {
+      "type": "flash",
+      "duration": 0.4
+    },
+    "claims": [
+      "C18"
+    ]
+  },
+  "collapse": {
+    "id": "collapse",
+    "beat": "reveal",
+    "narration": "Three days later, Barings collapsed: **£827 million** lost — more than twice its capital.",
+    "visual": {
+      "type": "counter",
+      "label": "Losses · 26 February 1995",
+      "from": 0,
+      "to": 827,
+      "prefix": "£",
+      "suffix": "M",
+      "accent": "crimson",
+      "sublabel": "More than twice the bank's capital",
+      "rollSeconds": 3.2,
+      "sourceId": "S02",
+      "sourceLabel": "Bank of England inquiry, via Hansard"
+    },
+    "background": {
+      "style": "vault",
+      "accent": "crimson",
+      "drift": "push"
+    },
+    "transition": {
+      "type": "shutter",
+      "duration": 0.5
+    },
+    "claims": [
+      "C20",
+      "C21",
+      "C22"
+    ]
+  },
+  "one-pound": {
+    "id": "one-pound",
+    "beat": "consequences",
+    "narration": "ING bought what was left for *£1*.",
+    "visual": {
+      "type": "consequences",
+      "title": "Aftermath",
+      "items": [
+        {
+          "label": "ING takes control",
+          "value": "£1",
+          "detail": "6 March 1995 · plus a £660M capital injection",
+          "accent": "gold"
+        },
+        {
+          "label": "No public bailout",
+          "detail": "The losses could not be capped",
+          "accent": "crimson"
+        },
+        {
+          "label": "Jobs in limbo",
+          "value": "≈4,000",
+          "detail": "Barings staff worldwide",
+          "accent": "cream"
+        }
+      ]
+    },
+    "background": {
+      "style": "charcoal"
+    },
+    "transition": {
+      "type": "wipe",
+      "duration": 0.5
+    },
+    "claims": [
+      "C26",
+      "C23",
+      "C24"
+    ]
+  },
+  "verdict": {
+    "id": "verdict",
+    "beat": "consequences",
+    "narration": "Leeson was sentenced to *6½ years*.",
+    "visual": {
+      "type": "verdict",
+      "court": "Singapore court",
+      "date": "2 DECEMBER 1995",
+      "defendant": "Nicholas Leeson · pleaded guilty",
+      "outcome": "6½ YEARS",
+      "charges": [
+        "Deceiving Barings' auditors",
+        "Cheating the Singapore exchange"
+      ],
+      "note": "Arrested in Frankfurt, 2 March 1995 · released July 1999"
+    },
+    "background": {
+      "style": "spotlight"
+    },
+    "transition": {
+      "type": "dip",
+      "duration": 0.6
+    },
+    "claims": [
+      "C25",
+      "C27",
+      "C28",
+      "C29"
+    ]
+  },
+  "final-line": {
+    "id": "final-line",
+    "beat": "final_line",
+    "narration": "Two centuries — undone by one trader nobody was checking.",
+    "visual": {
+      "type": "kinetic",
+      "lines": [
+        "*Two centuries.*",
+        "**One trader.**",
+        "Nobody checking."
+      ],
+      "style": "impact"
+    },
+    "background": {
+      "style": "spotlight",
+      "accent": "crimson",
+      "drift": "pull"
+    },
+    "transition": {
+      "type": "fade",
+      "duration": 0.8
+    },
+    "claims": [
+      "C01",
+      "C31",
+      "C30"
+    ]
+  },
+  "end-card": {
+    "id": "end-card",
+    "beat": "end_card",
+    "narration": "",
+    "duration": {
+      "fixed": 2.2
+    },
+    "visual": {
+      "type": "endCard",
+      "headline": "Financial history, documented.",
+      "cta": "Sources in the description"
+    },
+    "background": {
+      "style": "vault",
+      "accent": "gold",
+      "drift": "none"
+    },
+    "captions": {
+      "position": "hidden"
+    },
+    "claims": []
+  }
+}

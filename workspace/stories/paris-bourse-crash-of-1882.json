@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "id": "paris-bourse-crash-of-1882",
+  "title": "Paris Bourse crash of 1882",
+  "subject": "Paris Bourse crash of 1882",
+  "date": "1882",
+  "year": 1882,
+  "category": "market-panic",
+  "secondaryCategories": [],
+  "summary": "“The Paris Bourse crash of 1882 was a stock market crash in France, and was the worst crisis in the French economy in the nineteenth century. The crash was triggered by the collapse of l'Union Générale in January. Around a quarter of the brokers on the bourse were on the brink of collapse. The closure of the exchange was prevented by a loan from the Banque de France which enabled sufficient liquidity to support settlement.” — Wikipedia, “Paris Bourse crash of 1882” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: Paris Bourse crash of 1882",
+      "url": "https://en.wikipedia.org/wiki/Paris_Bourse_crash_of_1882",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "index chart of the crash days",
+    "trading-floor photos",
+    "headline collage"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:15374659",
+    "url": "https://en.wikipedia.org/wiki/Paris_Bourse_crash_of_1882",
+    "query": "Category:Stock market crashes",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 199,
+      "months": 12,
+      "article": "Paris Bourse crash of 1882",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"Paris Bourse crash of 1882\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "stakes": {
+      "score": 1,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: collapse"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "simplicity": {
+      "score": 2.2,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 50",
+        "jargon: liquidity",
+        "capitalised names: 10"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "visual": {
+      "score": 3,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"Paris Bourse crash of 1882\"",
+        "year 1882"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "uniqueness": {
+      "score": 3,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~199 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "sourceQuality": {
+      "score": 1,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    },
+    "relevance": {
+      "score": 1,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1882",
+        "Wikipedia ~199 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.012Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Stock market crashes"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.013Z"
+}

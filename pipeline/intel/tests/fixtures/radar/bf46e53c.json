@@ -1,0 +1,5 @@
+{
+ "status": 200,
+ "text": "{\"batchcomplete\":true,\"query\":{\"pages\":[{\"ns\":14,\"title\":\"Category:Zz radar nonexistent category\",\"missing\":true},{\"pageid\":3909914,\"ns\":14,\"title\":\"Category:Pyramid and Ponzi schemes\",\"categoryinfo\":{\"size\":176,\"pages\":170,\"files\":0,\"subcats\":6,\"hidden\":false}},{\"pageid\":17806773,\"ns\":14,\"title\":\"Category:Rogue traders\",\"categoryinfo\":{\"size\":15,\"pages\":15,\"files\":0,\"subcats\":0,\"hidden\":false}}]}}",
+ "url": "https://en.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&prop=categoryinfo&titles=Category%3ARogue+traders%7CCategory%3APyramid+and+Ponzi+schemes%7CCategory%3AZz+radar+nonexistent+category"
+}

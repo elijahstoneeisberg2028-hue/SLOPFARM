@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "id": "arbuthnot-bank-crash",
+  "title": "Arbuthnot Bank crash",
+  "subject": "Arbuthnot Bank crash",
+  "date": "1906",
+  "year": 1906,
+  "category": "bankruptcy",
+  "secondaryCategories": [
+    "economic-crisis",
+    "bank-collapse"
+  ],
+  "summary": "“The Arbuthnot Bank crash led to the fall of Arbuthnot & Co, a premier British-owned financial institution in Madras Presidency, British India in October 1906. The incident is considered to be one of the key events which influenced the Indian independence movement in Tamil Nadu. In the last quarter of 1906, Madras (now Chennai) was hit by the worst financial crisis the city was ever to suffer. Of the three best-known British commercial names in 19th-century Madras, one crashed, a second had to be resurrected by a distress sale, and the third had to be bailed out by a benevolent benefactor.” — Wikipedia, “Arbuthnot Bank crash” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 1000000,
+    "currency": "GBP",
+    "display": "£1,000,000",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Arbuthnot Bank crash",
+      "url": "https://en.wikipedia.org/wiki/Arbuthnot_Bank_crash",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "archival newspaper front pages (verify in archives)",
+    "timeline graphic of documented dates",
+    "documents/filings as on-screen evidence"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:39259317",
+    "url": "https://en.wikipedia.org/wiki/Arbuthnot_Bank_crash",
+    "query": "Category:Bank failures",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 62,
+      "months": 12,
+      "article": "Arbuthnot Bank crash",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 3,
+      "query": "\"Arbuthnot Bank\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "consequence: bailed out"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "simplicity": {
+      "score": 1.5,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 29",
+        "capitalised names: 13"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "visual": {
+      "score": 3.4,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 3 page hit(s) for \"Arbuthnot Bank\"",
+        "year 1906"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "magnitude": {
+      "score": 1,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: £1,000,000 (GBP)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "uniqueness": {
+      "score": 3,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~62 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "sourceQuality": {
+      "score": 1.2,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "3 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    },
+    "relevance": {
+      "score": 1,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1906",
+        "Wikipedia ~62 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.036Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Bank failures"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.036Z"
+}

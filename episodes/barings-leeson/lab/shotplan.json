@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "episodeId": "barings-leeson",
+  "generatedAt": "2026-12-01T03:55:40.794Z",
+  "profile": "investigative",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.2,
+      "duration": 2.53,
+      "technique": "headline",
+      "visualType": "title",
+      "change": "cut",
+      "description": "Open on the title visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C01",
+        "C20",
+        "C21"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 2.329,
+      "duration": 2.64,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"bank\".",
+      "rationale": "structure — \"bank\"; 1.9 s since the last change (Investigative 1.5–4 s).",
+      "trigger": "bank",
+      "claims": [
+        "C01",
+        "C20",
+        "C21"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-bank-1",
+      "sceneId": "the-bank",
+      "start": -0.233,
+      "duration": 2.9,
+      "technique": "building",
+      "visualType": "company",
+      "change": "transition",
+      "description": "Open on the company visual (ledger).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C33",
+        "C02",
+        "C03",
+        "C24"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-trader-1",
+      "sceneId": "the-trader",
+      "start": -0.233,
+      "duration": 2.16,
+      "technique": "symbol",
+      "visualType": "person",
+      "change": "transition",
+      "description": "Open on the person visual (slideUp).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C04",
+        "C32"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-trader-2",
+      "sceneId": "the-trader",
+      "start": 1.929,
+      "duration": 2.4,
+      "technique": "geo-move",
+      "visualType": "map",
+      "change": "cut",
+      "description": "Cut to a map insert on \"sent\".",
+      "rationale": "travel — \"sent\"; 1.5 s since the last change (Investigative 1.5–4 s).",
+      "trigger": "sent",
+      "params": {
+        "highlight": [
+          "Singapore"
+        ],
+        "title": "In 1992, Barings sent Nick Leeson to trade in Singapore"
+      },
+      "claims": [
+        "C04",
+        "C32"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "two-jobs-1",
+      "sceneId": "two-jobs",
+      "start": -0.233,
+      "duration": 6.03,
+      "technique": "split",
+      "visualType": "split",
+      "change": "transition",
+      "description": "Open on the split visual (wipe).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C05",
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "two-jobs-2",
+      "sceneId": "two-jobs",
+      "start": 5.795,
+      "duration": 1.07,
+      "technique": "highlight",
+      "visualType": "split",
+      "change": "reveal",
+      "description": "Reveal \"Nothing\" in the split as it is spoken.",
+      "rationale": "contrast — \"Nothing\"; 1.5 s since the last change (Investigative 1.5–4 s).",
+      "trigger": "Nothing",
+      "claims": [
+        "C05",
+        "C06"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "account-88888-1",
+      "sceneId": "account-88888",
+      "start": -0.233,
+      "duration": 4.47,
+      "technique": "document",
+      "visualType": "document",
+      "change": "transition",
+      "description": "Open on the document visual (fade).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C07",
+        "C12",
+        "C30"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "account-88888-2",
+      "sceneId": "account-88888",
+      "start": 4.238,
+      "duration": 1.8,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"London\".",
+      "rationale": "place — \"London\"; 2.1 s since the last change (Investigative 1.5–4 s).",
+      "trigger": "London",
+      "claims": [
+        "C07",
+        "C12",
+        "C30"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "losses-grow-1",
+      "sceneId": "losses-grow",
+      "start": -0.233,
+      "duration": 5.07,
+      "technique": "chart",
+      "visualType": "barChart",
+      "change": "transition",
+      "description": "Open on the barChart visual (ledger).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C09",
+        "C10",
+        "C21"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "kobe-1",
+      "sceneId": "kobe",
+      "start": -0.233,
+      "duration": 5.97,
+      "technique": "price-move",
+      "visualType": "lineChart",
+      "change": "transition",
+      "description": "Open on the lineChart visual (iris).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C15",
+        "C16",
+        "C17",
+        "C14"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "flight-1",
+      "sceneId": "flight",
+      "start": -0.233,
+      "duration": 3.97,
+      "technique": "map",
+      "visualType": "map",
+      "change": "transition",
+      "description": "Open on the map visual (dip).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C18"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "collapse-1",
+      "sceneId": "collapse",
+      "start": -0.2,
+      "duration": 5.54,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (flash).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "collapse-2",
+      "sceneId": "collapse",
+      "start": 5.335,
+      "duration": 1.83,
+      "technique": "kinetic",
+      "visualType": "counter",
+      "change": "typography",
+      "description": "Type-punch \"more than\" on screen.",
+      "rationale": "contrast — \"more than\"; 2.0 s since the last change (Investigative 1.5–4 s).",
+      "trigger": "more",
+      "claims": [
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "one-pound-1",
+      "sceneId": "one-pound",
+      "start": -0.233,
+      "duration": 3,
+      "technique": "cause-effect",
+      "visualType": "consequences",
+      "change": "transition",
+      "description": "Open on the consequences visual (shutter).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C26",
+        "C23",
+        "C24"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "verdict-1",
+      "sceneId": "verdict",
+      "start": -0.233,
+      "duration": 3.03,
+      "technique": "court-document",
+      "visualType": "verdict",
+      "change": "transition",
+      "description": "Open on the verdict visual (wipe).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C25",
+        "C27",
+        "C28",
+        "C29"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "final-line-1",
+      "sceneId": "final-line",
+      "start": -0.233,
+      "duration": 3.3,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (dip).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C01",
+        "C31",
+        "C30"
+      ],
+      "priority": "core"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "cold-open",
+      "current": "title",
+      "suggested": "timeline",
+      "reason": "Narration states date \"1995\" that the title visual cannot show. Supported by C20, C21, C01.",
+      "params": {
+        "type": "timeline",
+        "events": [
+          {
+            "date": "1995",
+            "label": "In 1995"
+          },
+          {
+            "date": "1762",
+            "label": "one trader brought down a bank that had stood since 1762"
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "two-jobs",
+      "current": "split",
+      "suggested": "date",
+      "reason": "Narration states date \"1994\" that the split visual cannot show. Supported by C06.",
+      "params": {
+        "type": "date",
+        "date": "1994",
+        "label": "Auditors flagged it in 1994"
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 15,
+    "maxRepeat": 1,
+    "avgShotSeconds": 3.39,
+    "changesPer10s": 2.84
+  },
+  "findings": []
+}

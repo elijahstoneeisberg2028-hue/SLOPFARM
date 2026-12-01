@@ -1,0 +1,31 @@
+/* Home — styles for StudioHomePage. Prefix every class with "home-". */
+.home-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0; border: 1px solid var(--line); margin-bottom: 16px; }
+.home-stat { display: grid; gap: 2px; text-align: left; padding: 12px 14px; background: var(--panel); border: none; border-right: 1px solid var(--line); color: var(--text); cursor: pointer; }
+.home-stat:last-child { border-right: none; }
+.home-stat:disabled { cursor: default; }
+.home-stat:hover:not(:disabled) { background: var(--panel-2); }
+.home-stat-v { font-size: 24px; color: var(--gold-2); }
+.home-stat-l { font: 600 10px var(--sans); font-stretch: 75%; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.home-board { display: grid; grid-template-columns: repeat(8, minmax(130px, 1fr)); gap: 8px; overflow-x: auto; }
+.home-col { display: grid; gap: 6px; align-content: start; min-height: 80px; border-top: 2px solid var(--line); padding-top: 6px; }
+.home-col-head { display: flex; justify-content: space-between; font: 650 10px var(--sans); font-stretch: 75%; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.home-ep { display: grid; gap: 3px; text-align: left; background: var(--panel-2); border: 1px solid var(--line); border-left: 2px solid var(--gold); padding: 7px 8px; color: var(--text); cursor: pointer; }
+.home-ep:hover { border-color: var(--gold); }
+.home-ep-title { font-family: var(--serif); font-size: 14px; line-height: 1.25; }
+.home-ep-id { font-size: 10px; }
+.home-ep-meta { gap: 6px; }
+.home-ret { font-size: 11px; color: var(--gold-2); }
+.home-lower { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); align-items: start; }
+.home-next { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+.home-next li { display: grid; gap: 3px; }
+.home-next-stage { font: 600 10px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.home-next-do { font-family: var(--serif); font-style: italic; color: var(--text); }
+.home-stories { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.home-stories li { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.home-cat { font: 600 10px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.home-jobs td { padding: 6px 6px; }
+.home-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.home-link { display: grid; gap: 2px; text-align: left; background: var(--panel-2); border: 1px solid var(--line); padding: 8px 10px; cursor: pointer; color: var(--text); }
+.home-link:hover { border-color: var(--gold); }
+.home-link span:first-child { font-family: var(--serif); font-size: 15px; }
+.home-link span:last-child { font-size: 11px; }

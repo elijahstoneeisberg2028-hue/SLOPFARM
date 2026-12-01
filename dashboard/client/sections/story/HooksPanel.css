@@ -1,0 +1,37 @@
+/* Hooks — styles for HooksPanel. Prefix every class with "slab-". */
+.slab-lede { margin: 0 0 12px; max-width: 760px; }
+.slab-serif { font-family: var(--serif); }
+.slab-spacer { flex: 1; }
+.slab-grow { flex: 1; min-width: 220px; }
+.slab-hooks-bar { margin-bottom: 10px; }
+.slab-filter { padding: 4px 10px; font: 600 10px var(--sans); letter-spacing: .12em; text-transform: uppercase; }
+.slab-filter.on { border-color: var(--gold); color: var(--gold-2); }
+.slab-selection { border-left: 2px solid var(--gold); padding: 6px 10px; margin-bottom: 10px; background: var(--panel-2); }
+.slab-hook-list { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.slab-hook { display: grid; grid-template-columns: 44px 1fr auto; gap: 14px; padding: 14px 14px 12px; background: var(--panel); }
+.slab-hook.rec { box-shadow: inset 3px 0 0 var(--gold); }
+.slab-hook.sel { box-shadow: inset 3px 0 0 var(--green); }
+.slab-hook.rej { opacity: .5; }
+.slab-hook.inel .slab-hook-text { text-decoration: line-through; text-decoration-color: var(--red); }
+.slab-hook-rank { color: var(--gold-2); font-size: 15px; padding-top: 2px; }
+.slab-hook-body { min-width: 0; display: grid; gap: 8px; }
+.slab-hook-meta { gap: 6px; }
+.slab-hook-stat { margin-left: auto; font-size: 12px; }
+.slab-hook-text { margin: 0; font: 400 22px/1.3 var(--serif); color: var(--text); }
+.slab-hook-claims { gap: 6px; }
+.slab-chip { font: 500 11px var(--mono); padding: 1px 6px; border: 1px solid #6b5730; color: var(--gold-2); border-radius: 2px; cursor: help; }
+.slab-chip.bad { border-color: #5e1216; color: var(--red); }
+.slab-visual { font-size: 11px; color: var(--muted); }
+.slab-flags { gap: 4px; }
+.slab-why { margin: 0; color: var(--gold-2); font-size: 13px; }
+.slab-hook-detail { border-top: 1px dashed var(--line); padding-top: 8px; display: grid; gap: 8px; }
+.slab-hook-detail p { margin: 0; }
+.slab-crit { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 4px 18px; }
+.slab-weak { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+.slab-hook-actions { display: grid; gap: 6px; align-content: start; }
+.slab-hook-actions .btn { padding: 5px 12px; font: 600 10px var(--sans); letter-spacing: .12em; text-transform: uppercase; }
+.slab-add .row { align-items: end; }
+@media (max-width: 760px) {
+	.slab-hook { grid-template-columns: 1fr; }
+	.slab-hook-actions { grid-auto-flow: column; justify-content: start; }
+}

@@ -14,5 +14,5 @@
     "lib": ["DOM", "DOM.Iterable", "ES2022"],
     "types": ["node"]
   },
-  "include": ["src", "pipeline", "dashboard"]
+  "include": ["src", "pipeline", "dashboard", "intel"]
 }

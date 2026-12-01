@@ -1,0 +1,24 @@
+/* Structure — styles for StructurePanel. Prefix every class with "slab-". */
+.slab-alts { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 10px; }
+.slab-alt { display: grid; grid-template-columns: auto auto 1fr; gap: 4px 10px; align-items: baseline; text-align: left; background: var(--panel); border: 0; padding: 8px 10px; cursor: pointer; color: var(--text); }
+.slab-alt:hover { background: var(--panel-2); }
+.slab-alt.on { box-shadow: inset 3px 0 0 var(--gold); }
+.slab-alt-name { font: 600 11px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-2); }
+.slab-alt-reason { grid-column: 1 / -1; color: var(--muted); font-size: 13px; }
+.slab-notes { margin: 8px 0; padding-left: 18px; color: var(--muted); font-size: 13px; display: grid; gap: 3px; }
+.slab-formats { margin-bottom: 10px; gap: 6px; }
+.slab-format { display: grid; gap: 2px; background: var(--panel-2); border: 1px solid var(--line); padding: 6px 12px; cursor: pointer; color: var(--text); border-radius: var(--radius); }
+.slab-format.rec { border-color: var(--gold); }
+.slab-format.on { background: #1d1a12; }
+.slab-format-sub { font: 600 9px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.slab-beats { width: 100%; border-collapse: collapse; font-size: 13px; }
+.slab-beats th { text-align: left; font: 600 10px var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); padding: 6px 8px; }
+.slab-beats td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; }
+.slab-role { font: 600 11px var(--sans); letter-spacing: .12em; text-transform: uppercase; border-left: 3px solid var(--muted); padding-left: 6px; }
+.slab-role.tone-gold { border-color: var(--gold); }
+.slab-role.tone-amber { border-color: var(--amber); }
+.slab-role.tone-crimson { border-color: var(--red); }
+.slab-role.tone-cream { border-color: var(--text); }
+.slab-role.tone-green { border-color: var(--green); }
+.slab-order { margin-top: 10px; font-size: 13px; }
+.slab-cut { margin: 8px 0 0; padding-left: 0; list-style: none; display: grid; gap: 6px; font-size: 13px; }

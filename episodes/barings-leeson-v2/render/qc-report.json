@@ -1,0 +1,1125 @@
+{
+  "episodeId": "barings-leeson-v2",
+  "checkedAt": "2026-12-01T05:29:09.025Z",
+  "passed": true,
+  "summary": {
+    "pass": 25,
+    "warn": 2,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (0 warnings)"
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "pass",
+      "detail": "29 claims cited; all verified or labelled interpretation"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "warn",
+      "detail": "29 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C01, C10, C20, C21, C27, C28, C29 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "pass",
+      "detail": "59.97 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "126/126 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "40 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "17 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "20.46 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 2.5 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "60.00 s vs timeline 59.97 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 192 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.5 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "13 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000022d13656d80] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 3.62,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "the-bank",
+      "time": 7.34,
+      "file": "render\\frames\\02-the-bank.jpg"
+    },
+    {
+      "scene": "the-trader",
+      "time": 11.27,
+      "file": "render\\frames\\03-the-trader.jpg"
+    },
+    {
+      "scene": "two-jobs",
+      "time": 17.41,
+      "file": "render\\frames\\04-two-jobs.jpg"
+    },
+    {
+      "scene": "account-88888",
+      "time": 24.06,
+      "file": "render\\frames\\05-account-88888.jpg"
+    },
+    {
+      "scene": "losses-grow",
+      "time": 29.58,
+      "file": "render\\frames\\06-losses-grow.jpg"
+    },
+    {
+      "scene": "kobe",
+      "time": 35.2,
+      "file": "render\\frames\\07-kobe.jpg"
+    },
+    {
+      "scene": "flight",
+      "time": 39.81,
+      "file": "render\\frames\\08-flight.jpg"
+    },
+    {
+      "scene": "collapse",
+      "time": 45.94,
+      "file": "render\\frames\\09-collapse.jpg"
+    },
+    {
+      "scene": "one-pound",
+      "time": 50.6,
+      "file": "render\\frames\\10-one-pound.jpg"
+    },
+    {
+      "scene": "verdict",
+      "time": 53.69,
+      "file": "render\\frames\\11-verdict.jpg"
+    },
+    {
+      "scene": "final-line",
+      "time": 57.01,
+      "file": "render\\frames\\12-final-line.jpg"
+    },
+    {
+      "scene": "end-card",
+      "time": 59.13,
+      "file": "render\\frames\\13-end-card.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "pass",
+          "detail": "59.97 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "126/126 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "40 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "17 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "20.46 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 2.5 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "60.00 s vs timeline 59.97 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 192 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.5 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "13 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000022d13656d80] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 13 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000022d13656d80] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (0 warnings)"
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "pass",
+          "detail": "29 claims cited; all verified or labelled interpretation"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "warn",
+          "detail": "29 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C01, C10, C20, C21, C27, C28, C29 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "£827M ← C21"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.review-pending",
+          "category": "research",
+          "severity": "major",
+          "message": "29 cited claim(s) await human source review: C01, C02, C03, C04, C05, C06, C07, C09, C10, C12….",
+          "evidence": [],
+          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C01, C10, C20, C21, C27, C28, C29 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "pass",
+          "detail": "76/100 · hook ends 5 s (investigative window missed) · \"How does one trader lose £827 million without anyone noticing?\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 13 role spans · Investigation: roles follow the investigation order in 100% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "pass",
+          "detail": "100/100 · 6 loop(s), 0 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "pass",
+          "detail": "60 s vs recommended 55–60 s (55-60)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "hook.slow",
+          "category": "story",
+          "severity": "major",
+          "message": "The hook sentence ends at 5 s — after the Investigative hook window of 3 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            4.959
+          ],
+          "evidence": [
+            "How does one trader lose £827 million without anyone noticing?"
+          ],
+          "suggestion": "Cut the hook to land its key fact within 3 s (try the Hook Lab).",
+          "subjective": false
+        },
+        {
+          "rule": "context.exposition",
+          "category": "story",
+          "severity": "minor",
+          "message": "7.5 s of context before the first escalation (about 5 s is the share).",
+          "sceneId": "two-jobs",
+          "at": [
+            5.16,
+            12.7
+          ],
+          "evidence": [
+            "Barings was one of Britain's oldest banks.",
+            "In 1992, Barings sent Nick Leeson to trade in Singapore."
+          ],
+          "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "85/100 (narration basis, investigative)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "85/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "72/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "pass",
+          "detail": "85/100 · 2.58 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "pass",
+          "detail": "new information throughout"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "pacing.wps",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Rushed sentence: 4.55 words/s.",
+          "sceneId": "two-jobs",
+          "at": [
+            12.993,
+            15.411
+          ],
+          "evidence": [
+            "He ran the trades — and the back office that checked them."
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "sentence.passive",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Passive voice — say who did what.",
+          "sceneId": "account-88888",
+          "at": [
+            20.093,
+            23.811
+          ],
+          "evidence": [
+            "His losses were buried in error account 88888."
+          ],
+          "subjective": true
+        },
+        {
+          "rule": "sentence.long",
+          "category": "retention",
+          "severity": "minor",
+          "message": "13 words / 6.8 s in one sentence — split it (limit 20 words or 6 s).",
+          "sceneId": "collapse",
+          "at": [
+            41.327,
+            48.166
+          ],
+          "evidence": [
+            "Three days later, Barings collapsed: £827 million lost — more than twice its capital."
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "sentence.passive",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Passive voice — say who did what.",
+          "sceneId": "one-pound",
+          "at": [
+            48.727,
+            51.183
+          ],
+          "evidence": [
+            "ING bought what was left for £1."
+          ],
+          "subjective": true
+        },
+        {
+          "rule": "sentence.passive",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Passive voice — say who did what.",
+          "sceneId": "verdict",
+          "at": [
+            51.727,
+            54.184
+          ],
+          "evidence": [
+            "Leeson was sentenced to 6½ years."
+          ],
+          "subjective": true
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "pass",
+          "detail": "both basis · 3 changes / 10 s · longest static 3.5 s · 12 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "3/40 pages above 20 chars/s (max 22)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "pass",
+          "detail": "0 page(s) under 0.5 s · one-word pages 0%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 40 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 22 chars/s (limit 20).",
+          "sceneId": "cold-open",
+          "at": [
+            0.26,
+            1.12
+          ],
+          "evidence": [
+            "How does one trader"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"two-jobs\" holds for 7.1 s (Investigative max 6.5 s); its own animation settles after 1.7 s.",
+          "sceneId": "two-jobs",
+          "at": [
+            12.7,
+            19.8
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.narration-mismatch",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Narration in \"two-jobs\" states document \"Auditors\" that the split visual cannot show.",
+          "sceneId": "two-jobs",
+          "at": [
+            12.9333,
+            19.7206
+          ],
+          "evidence": [
+            "He ran the trades — and the back office that checked them. Auditors flagged it in 1994. Nothing changed."
+          ],
+          "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 21.9 chars/s (limit 20).",
+          "sceneId": "two-jobs",
+          "at": [
+            13.94,
+            14.81
+          ],
+          "evidence": [
+            "and the back office"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 20.3 chars/s (limit 20).",
+          "sceneId": "account-88888",
+          "at": [
+            20.09,
+            21.18
+          ],
+          "evidence": [
+            "His losses were buried"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.text-heavy",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"losses-grow\" shows 31 words of on-screen text in 5.1 s, on top of the captions.",
+          "sceneId": "losses-grow",
+          "at": [
+            26.0667,
+            31.1333
+          ],
+          "evidence": [],
+          "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"collapse\" holds for 7.4 s (Investigative max 6.5 s); its own animation settles after 1.5 s.",
+          "sceneId": "collapse",
+          "at": [
+            41.0667,
+            48.4333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.text-heavy",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"one-pound\" shows 29 words of on-screen text in 3.0 s, on top of the captions.",
+          "sceneId": "one-pound",
+          "at": [
+            48.4333,
+            51.4333
+          ],
+          "evidence": [],
+          "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.text-heavy",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"verdict\" shows 27 words of on-screen text in 3.0 s, on top of the captions.",
+          "sceneId": "verdict",
+          "at": [
+            51.4333,
+            54.4667
+          ],
+          "evidence": [],
+          "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+          "subjective": true
+        }
+      ]
+    },
+    "packaging": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "recommended: \"Barings lost £827 million. Then ING bought it for £1\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "pass",
+          "detail": "shared with hook: bar · with payoff: —"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "Natural loop (86/100): the ending returns to \"trader\" and reframes it with new meaning; closure 100%."
+        }
+      ],
+      "findings": []
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 13 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000022d13656d80] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.review-pending",
+      "category": "research",
+      "severity": "major",
+      "message": "29 cited claim(s) await human source review: C01, C02, C03, C04, C05, C06, C07, C09, C10, C12….",
+      "evidence": [],
+      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+      "subjective": false
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "major",
+      "message": "The hook sentence ends at 5 s — after the Investigative hook window of 3 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        4.959
+      ],
+      "evidence": [
+        "How does one trader lose £827 million without anyone noticing?"
+      ],
+      "suggestion": "Cut the hook to land its key fact within 3 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "context.exposition",
+      "category": "story",
+      "severity": "minor",
+      "message": "7.5 s of context before the first escalation (about 5 s is the share).",
+      "sceneId": "two-jobs",
+      "at": [
+        5.16,
+        12.7
+      ],
+      "evidence": [
+        "Barings was one of Britain's oldest banks.",
+        "In 1992, Barings sent Nick Leeson to trade in Singapore."
+      ],
+      "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.55 words/s.",
+      "sceneId": "two-jobs",
+      "at": [
+        12.993,
+        15.411
+      ],
+      "evidence": [
+        "He ran the trades — and the back office that checked them."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "account-88888",
+      "at": [
+        20.093,
+        23.811
+      ],
+      "evidence": [
+        "His losses were buried in error account 88888."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "sentence.long",
+      "category": "retention",
+      "severity": "minor",
+      "message": "13 words / 6.8 s in one sentence — split it (limit 20 words or 6 s).",
+      "sceneId": "collapse",
+      "at": [
+        41.327,
+        48.166
+      ],
+      "evidence": [
+        "Three days later, Barings collapsed: £827 million lost — more than twice its capital."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "one-pound",
+      "at": [
+        48.727,
+        51.183
+      ],
+      "evidence": [
+        "ING bought what was left for £1."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "verdict",
+      "at": [
+        51.727,
+        54.184
+      ],
+      "evidence": [
+        "Leeson was sentenced to 6½ years."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 22 chars/s (limit 20).",
+      "sceneId": "cold-open",
+      "at": [
+        0.26,
+        1.12
+      ],
+      "evidence": [
+        "How does one trader"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"two-jobs\" holds for 7.1 s (Investigative max 6.5 s); its own animation settles after 1.7 s.",
+      "sceneId": "two-jobs",
+      "at": [
+        12.7,
+        19.8
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.narration-mismatch",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Narration in \"two-jobs\" states document \"Auditors\" that the split visual cannot show.",
+      "sceneId": "two-jobs",
+      "at": [
+        12.9333,
+        19.7206
+      ],
+      "evidence": [
+        "He ran the trades — and the back office that checked them. Auditors flagged it in 1994. Nothing changed."
+      ],
+      "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 21.9 chars/s (limit 20).",
+      "sceneId": "two-jobs",
+      "at": [
+        13.94,
+        14.81
+      ],
+      "evidence": [
+        "and the back office"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 20.3 chars/s (limit 20).",
+      "sceneId": "account-88888",
+      "at": [
+        20.09,
+        21.18
+      ],
+      "evidence": [
+        "His losses were buried"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"losses-grow\" shows 31 words of on-screen text in 5.1 s, on top of the captions.",
+      "sceneId": "losses-grow",
+      "at": [
+        26.0667,
+        31.1333
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"collapse\" holds for 7.4 s (Investigative max 6.5 s); its own animation settles after 1.5 s.",
+      "sceneId": "collapse",
+      "at": [
+        41.0667,
+        48.4333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"one-pound\" shows 29 words of on-screen text in 3.0 s, on top of the captions.",
+      "sceneId": "one-pound",
+      "at": [
+        48.4333,
+        51.4333
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"verdict\" shows 27 words of on-screen text in 3.0 s, on top of the captions.",
+      "sceneId": "verdict",
+      "at": [
+        51.4333,
+        54.4667
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    }
+  ]
+}

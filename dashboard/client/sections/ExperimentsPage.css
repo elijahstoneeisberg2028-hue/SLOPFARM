@@ -1,0 +1,28 @@
+/* Experiments — styles for ExperimentsPage. Prefix every class with "exp-". */
+.exp-layout { grid-template-columns: minmax(260px, 340px) 1fr; align-items: start; }
+@media (max-width: 1000px) { .exp-layout { grid-template-columns: 1fr; } }
+.exp-list { display: grid; gap: 6px; }
+.exp-item { display: grid; gap: 5px; text-align: left; background: var(--panel-2); border: 1px solid var(--line); border-left: 2px solid var(--line); padding: 9px 11px; cursor: pointer; color: var(--text); }
+.exp-item:hover { border-left-color: var(--gold); }
+.exp-item.active { border-left-color: var(--gold); background: var(--panel); }
+.exp-item-title { font-family: var(--serif); font-size: 16px; }
+.exp-var { font: 600 10px var(--sans); letter-spacing: .14em; text-transform: uppercase; }
+.exp-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.exp-span { grid-column: 1 / -1; }
+.exp-metrics { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; }
+.exp-metric { display: inline-flex; gap: 5px; align-items: center; }
+.exp-arm { display: grid; gap: 8px; align-content: start; border-top: 1px solid var(--line); padding-top: 10px; }
+.exp-arm .row input { flex: 1; min-width: 0; }
+.exp-arm-list { display: grid; gap: 2px; max-height: 220px; overflow: auto; border: 1px solid var(--line); padding: 6px; background: #0b0b0c; }
+.exp-arm-item { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; font-size: 13px; padding: 2px 0; }
+.exp-dim { opacity: .4; }
+.exp-note { font-size: 12px; }
+.exp-hyp { font-family: var(--serif); font-style: italic; font-size: 18px; margin: 0 0 14px; color: var(--text); }
+.exp-results { display: grid; gap: 14px; margin-top: 16px; }
+.exp-result { border: 1px solid var(--line); background: var(--panel-2); padding: 12px; }
+.exp-result-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+.exp-result-head h4 { margin: 0; font-family: var(--serif); font-weight: 500; }
+.exp-diff { margin-top: 8px; color: var(--gold-2); }
+.exp-summary { margin: 8px 0 0; font-size: 13px; color: var(--muted); line-height: 1.45; }
+.exp-confounds { margin: 8px 0 0; padding-left: 18px; font-size: 12px; color: var(--amber); }
+.exp-conclude { display: grid; gap: 10px; margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); }

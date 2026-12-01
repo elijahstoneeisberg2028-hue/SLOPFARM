@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "id": "arthur-andersen",
+  "title": "Arthur Andersen",
+  "subject": "Arthur Andersen",
+  "date": "2002",
+  "year": 2002,
+  "category": "bankruptcy",
+  "secondaryCategories": [
+    "accounting-fraud"
+  ],
+  "summary": "“Arthur Andersen LLP was an American accounting firm based in Chicago that provided auditing, tax advising, consulting and other professional services to large corporations. By 2001, it had become one of the world's largest multinational corporations and was one of the \"Big Five\" accounting firms (along with Deloitte, Ernst & Young, KPMG and PricewaterhouseCoopers). The firm collapsed by mid-2002, as details of its questionable accounting practices for energy company Enron and telecommunications company WorldCom were revealed amid the two high-profile bankruptcies.” — Wikipedia, “Arthur Andersen” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: Arthur Andersen",
+      "url": "https://en.wikipedia.org/wiki/Arthur_Andersen",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "archival newspaper front pages (verify in archives)",
+    "timeline graphic of documented dates",
+    "documents/filings as on-screen evidence"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:38797",
+    "url": "https://en.wikipedia.org/wiki/Arthur_Andersen",
+    "query": "Category:Accounting scandals",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 19260,
+      "months": 12,
+      "article": "Arthur Andersen",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 169,
+      "query": "\"Arthur Andersen\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "consequence: collapsed"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "stakes": {
+      "score": 1,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: collapsed"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "simplicity": {
+      "score": 0.6,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 3",
+        "capitalised names: 12"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "twist": {
+      "score": 2.2,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "twist markers: revealed"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "visual": {
+      "score": 4.8,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 169 page hit(s) for \"Arthur Andersen\"",
+        "year 2002"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "uniqueness": {
+      "score": 2.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: largest",
+        "Wikipedia ~19260 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "sourceQuality": {
+      "score": 1.9,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "169 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    },
+    "relevance": {
+      "score": 3,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2002",
+        "Wikipedia ~19260 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.034Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Accounting scandals"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.035Z"
+}

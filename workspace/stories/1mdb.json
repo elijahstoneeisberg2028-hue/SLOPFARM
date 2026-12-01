@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "id": "1mdb",
+  "title": "1MDB",
+  "subject": "1MDB",
+  "date": "2015",
+  "year": 2015,
+  "category": "financial-crime",
+  "secondaryCategories": [],
+  "summary": "“1Malaysia Development Berhad (1MDB) is an insolvent Malaysian strategic development company, wholly owned by the Minister of Finance (Incorporated). In 2015, the company became the subject of a major international corruption scandal, with evidence pointing to money laundering, fraud, and theft. A lawsuit filed by United States Department of Justice (DOJ), alleged that at least US$3.5 billion has been stolen from Malaysia's 1MDB state-owned fund.” — Wikipedia, “1MDB” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 7800000000,
+    "currency": "USD",
+    "display": "US$7.8 billion",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: 1MDB",
+      "url": "https://en.wikipedia.org/wiki/1MDB",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "court documents",
+    "mugshot/press photos where public",
+    "flow-of-money diagram"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:25429123",
+    "url": "https://en.wikipedia.org/wiki/1MDB",
+    "query": "Category:Financial scandals",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 3879,
+      "months": 12,
+      "article": "1MDB",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 32,
+      "query": "\"1MDB\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "figure: US$3.5 billion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "stakes": {
+      "score": 2.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: billion, insolvent",
+        "figure: US$3.5 billion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "simplicity": {
+      "score": 1.2,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 11",
+        "capitalised names: 9"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "visual": {
+      "score": 4.4,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 32 page hit(s) for \"1MDB\"",
+        "year 2015"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "magnitude": {
+      "score": 4.9,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: US$7.8 billion (USD)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "uniqueness": {
+      "score": 2.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~3879 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "sourceQuality": {
+      "score": 1.6,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "32 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    },
+    "relevance": {
+      "score": 3.1,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2015",
+        "Wikipedia ~3879 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:30.963Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Financial scandals"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.000Z"
+}

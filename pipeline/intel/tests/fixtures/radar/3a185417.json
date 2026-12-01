@@ -1,0 +1,5 @@
+{
+ "status": 200,
+ "text": "{\"pagination\": {\"current\": 1, \"first\": null, \"from\": 1, \"last\": \"https://www.loc.gov/collections/chronicling-america/?c=1&dl=page&fo=json&q=%22charles+ponzi%22&sp=4\", \"next\": \"https://www.loc.gov/collections/chronicling-america/?c=1&dl=page&fo=json&q=%22charles+ponzi%22&sp=2\", \"of\": 1618, \"page_list\": [{\"number\": 1, \"url\": null}, {\"number\": 2, \"url\": \"https://www.loc.gov/collections/chronicling-america/?c=1&dl=page&fo=json&q=%22charles+ponzi%22&sp=2\"}, {\"number\": 3, \"url\": \"https://www.loc.gov/collections/chronicling-america/?c=1&dl=page&fo=json&q=%22charles+ponzi%22&sp=3\"}, {\"number\": \"...\", \"url\": \"https://www.loc.gov/collections/chronicling-america/?c=1&dl=page&fo=json&q=%22charles+ponzi%22&sp=4\"}], \"perpage\": 1, \"perpage_options\": [20, 40, 80, 160], \"previous\": null, \"results\": \"1 - 1\", \"to\": 1, \"total\": 1618}}",
+ "url": "https://www.loc.gov/collections/chronicling-america/?q=%22Charles+Ponzi%22&fo=json&c=1&at=pagination"
+}

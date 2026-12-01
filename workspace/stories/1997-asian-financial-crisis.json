@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "id": "1997-asian-financial-crisis",
+  "title": "1997 Asian financial crisis",
+  "subject": "1997 Asian financial crisis",
+  "date": "1997",
+  "year": 1997,
+  "category": "economic-crisis",
+  "secondaryCategories": [
+    "market-panic"
+  ],
+  "summary": "“A financial crisis gripped much of East and Southeast Asia during the late 1990s. It began in Thailand in July 1997 before spreading to several other countries with a ripple effect, raising fears of a worldwide economic meltdown due to financial contagion. However, the recovery in 1998–1999 was rapid, and worries of a meltdown quickly subsided. Originating in Thailand on 2 July, where it was known as the Tom Yum Kung crisis (Thai: วิกฤตต้มยำกุ้ง), it followed the financial collapse of the Thai baht after the Thai government was forced to float the baht due to lack of foreign currency to support its currency peg to the U.S. dollar.” — Wikipedia, “1997 Asian financial crisis” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 40000000000,
+    "currency": "USD",
+    "display": "$40 billion",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: 1997 Asian financial crisis",
+      "url": "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "macro charts (index, unemployment)",
+    "period photos",
+    "headline collage"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:262233",
+    "url": "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
+    "query": "Category:Stock market crashes",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 21886,
+      "months": 12,
+      "article": "1997 Asian financial crisis",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 6,
+      "query": "\"Asian financial\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "pull markers: however"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "stakes": {
+      "score": 1,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: collapse"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "curiosity": {
+      "score": 1.8,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "contrast: however"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "simplicity": {
+      "score": 1.5,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 20",
+        "capitalised names: 10"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "visual": {
+      "score": 4,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 6 page hit(s) for \"Asian financial\"",
+        "year 1997"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "magnitude": {
+      "score": 5,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: $40 billion (USD)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~21886 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "sourceQuality": {
+      "score": 1.3,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "6 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    },
+    "relevance": {
+      "score": 3,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1997",
+        "Wikipedia ~21886 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T05:07:58.709Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Stock market crashes"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T05:07:58.815Z"
+}

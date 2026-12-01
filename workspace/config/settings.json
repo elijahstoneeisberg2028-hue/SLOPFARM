@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "pacingProfile": "investigative",
+  "ai": {
+    "provider": "manual",
+    "model": "claude-opus-5-5",
+    "effort": "high"
+  },
+  "discovery": {
+    "youtubeApiKeyEnv": "YOUTUBE_API_KEY"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "id": "armin-s",
+  "title": "Armin S.",
+  "subject": "Armin S.",
+  "date": "2017",
+  "year": 2017,
+  "category": "rogue-trader",
+  "secondaryCategories": [],
+  "summary": "“Armin S. (complete name unknown, born 1976 or 1977) is a German independent securities trader. He achieved international recognition in 2017 when he filed a lawsuit against BNP Paribas for its continued refusal to deliver €163 million in securities he had purchased in December 2015, one of the largest civil cases brought by a private investor in Germany.” — Wikipedia, “Armin S.” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 163000000,
+    "currency": "EUR",
+    "display": "€163 million",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Armin S.",
+      "url": "https://en.wikipedia.org/wiki/Armin_S.",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "trading-floor archival photos",
+    "position/loss chart from documented figures",
+    "map of the offices involved"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:53555157",
+    "url": "https://en.wikipedia.org/wiki/Armin_S.",
+    "query": "Category:Rogue traders",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 194,
+      "months": 12,
+      "article": "Armin S.",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 14199,
+      "query": "\"Armin S.\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "pull markers: unknown",
+        "figure: €163 million"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "stakes": {
+      "score": 2,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: million",
+        "figure: €163 million"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "curiosity": {
+      "score": 2.1,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "mystery: unknown"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "simplicity": {
+      "score": 0.5,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease -9",
+        "capitalised names: 6"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "visual": {
+      "score": 5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 14199 page hit(s) for \"Armin S.\"",
+        "year 2017"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "magnitude": {
+      "score": 3.2,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: €163 million (EUR)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "uniqueness": {
+      "score": 3.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: largest",
+        "Wikipedia ~194 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "sourceQuality": {
+      "score": 2,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "14199 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2017",
+        "Wikipedia ~194 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.055Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Rogue traders"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.055Z"
+}

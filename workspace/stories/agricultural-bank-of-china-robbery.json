@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "id": "agricultural-bank-of-china-robbery",
+  "title": "Agricultural Bank of China robbery",
+  "subject": "Agricultural Bank of China robbery",
+  "date": "2007",
+  "year": 2007,
+  "category": "financial-crime",
+  "secondaryCategories": [],
+  "summary": "“Between 2006 and 2007, vault managers Ren Xiaofeng and Ma Xiangjing robbed and embezzled nearly 51 million yuan (c. US$6.7 million) from a branch of the Agricultural Bank of China (ABC) in Handan, Hebei, China. The embezzlement and robbery is considered to be the single-largest bank robbery in China's history. Both Ren and Ma were found guilty of embezzling and robbing a state-owned corporation and were sentenced to death in August 2007.” — Wikipedia, “Agricultural Bank of China robbery” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 6700000,
+    "currency": "USD",
+    "display": "US$6.7 million",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Agricultural Bank of China robbery",
+      "url": "https://en.wikipedia.org/wiki/Agricultural_Bank_of_China_robbery",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "court documents",
+    "mugshot/press photos where public",
+    "flow-of-money diagram"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:12740425",
+    "url": "https://en.wikipedia.org/wiki/Agricultural_Bank_of_China_robbery",
+    "query": "Category:Embezzlement",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 545,
+      "months": 12,
+      "article": "Agricultural Bank of China robbery",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"Agricultural Bank of China robbery\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "figure: US$6.7 million",
+        "consequence: sentenced"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "stakes": {
+      "score": 2,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: million",
+        "figure: US$6.7 million"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "simplicity": {
+      "score": 1.2,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 16",
+        "capitalised names: 11"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "visual": {
+      "score": 3.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"Agricultural Bank of China robbery\"",
+        "year 2007"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "legal: sentenced"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "magnitude": {
+      "score": 1.8,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: US$6.7 million (USD)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "uniqueness": {
+      "score": 4.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: largest, single, history",
+        "Wikipedia ~545 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "sourceQuality": {
+      "score": 1.3,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)",
+        "legal record terms: sentenced"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    },
+    "relevance": {
+      "score": 2.2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2007",
+        "Wikipedia ~545 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.014Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Embezzlement"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.014Z"
+}

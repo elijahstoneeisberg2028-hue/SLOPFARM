@@ -42,12 +42,25 @@
     "fontSize": 68,
     "maxWordsPerPage": 4,
     "maxCharsPerPage": 24,
-    "style": "editorial"
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
   },
   "research": {
     "file": "research.json",
     "gate": "strict"
   },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "investigative",
+    "punchIns": "auto"
+  },
+  "story": {},
   "scenes": [
     {
       "id": "cold-open",

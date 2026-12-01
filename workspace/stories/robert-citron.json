@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "id": "robert-citron",
+  "title": "Robert Citron",
+  "subject": "Robert Citron",
+  "date": "1994",
+  "year": 1994,
+  "category": "bankruptcy",
+  "secondaryCategories": [
+    "rogue-trader"
+  ],
+  "summary": "“Robert Lafee Citron (April 14, 1925 – January 16, 2013) was the longtime Treasurer-Tax Collector of Orange County, California, when it declared Chapter 9 bankruptcy on December 6, 1994. The bankruptcy was brought on by Citron's investment strategies, which seemed to be an effort to earn high incomes for the county, without raising taxes, through risky, leveraged positions in bonds. The strategy paid out at first. In 1994, a cash crunch occurred when interest rates increased and financiers for the county required increased collateral from the county.” — Wikipedia, “Robert Citron” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: Robert Citron",
+      "url": "https://en.wikipedia.org/wiki/Robert_Citron",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "archival newspaper front pages (verify in archives)",
+    "timeline graphic of documented dates",
+    "documents/filings as on-screen evidence"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:2112828",
+    "url": "https://en.wikipedia.org/wiki/Robert_Citron",
+    "query": "Category:Rogue traders",
+    "at": "2026-12-01T05:04:55.847Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 936,
+      "months": 12,
+      "article": "Robert Citron",
+      "at": "2026-12-01T05:07:02.633Z"
+    },
+    "newspaperHits": {
+      "count": 3,
+      "query": "\"Robert Citron\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T05:07:02.633Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "stakes": {
+      "score": 1,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: bankruptcy"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "simplicity": {
+      "score": 0.7,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 20",
+        "jargon: leveraged",
+        "capitalised names: 13"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "visual": {
+      "score": 3.9,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 3 page hit(s) for \"Robert Citron\"",
+        "year 1994"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "uniqueness": {
+      "score": 3.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: first",
+        "Wikipedia ~936 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "sourceQuality": {
+      "score": 1.2,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "3 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    },
+    "relevance": {
+      "score": 2.7,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "modern echoes: interest rates",
+        "year 1994",
+        "Wikipedia ~936 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T05:07:39.594Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Rogue traders"
+  ],
+  "createdAt": "2026-12-01T05:04:55.847Z",
+  "updatedAt": "2026-12-01T05:07:39.631Z"
+}

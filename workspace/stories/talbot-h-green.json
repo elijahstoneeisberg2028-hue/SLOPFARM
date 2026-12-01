@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "id": "talbot-h-green",
+  "title": "Talbot H. Green",
+  "subject": "Talbot H. Green",
+  "date": "1841",
+  "year": 1841,
+  "category": "financial-crime",
+  "secondaryCategories": [],
+  "summary": "“Talbot H. Green (born Paul Geddes; August 11, 1810 – July 2, 1889) was an American merchant and politician during the mid-19th century, who was exposed as Paul Geddes, an absconder and embezzler of funds from a Philadelphia bank. Born in Pennsylvania to an influential family of Scottish descent, Geddes initially worked in merchandising and engineering. His early career in Philadelphia ended abruptly after financial mismanagement and embezzlement led him to leave his wife and four children, flee westward, and adopt the alias Talbot H. Green.” — Wikipedia, “Talbot H. Green” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: Talbot H. Green",
+      "url": "https://en.wikipedia.org/wiki/Talbot_H._Green",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "court documents",
+    "mugshot/press photos where public",
+    "flow-of-money diagram"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:77069238",
+    "url": "https://en.wikipedia.org/wiki/Talbot_H._Green",
+    "query": "Category:Embezzlement",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 65,
+      "months": 12,
+      "article": "Talbot H. Green",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 18,
+      "query": "\"Talbot H. Green\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "consequence: ended"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "simplicity": {
+      "score": 1.1,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 17",
+        "capitalised names: 13"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "visual": {
+      "score": 3.8,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 18 page hit(s) for \"Talbot H. Green\"",
+        "year 1841"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "uniqueness": {
+      "score": 3,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~65 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "sourceQuality": {
+      "score": 1.5,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "18 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    },
+    "relevance": {
+      "score": 1,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1841",
+        "Wikipedia ~65 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.043Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Embezzlement"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.043Z"
+}

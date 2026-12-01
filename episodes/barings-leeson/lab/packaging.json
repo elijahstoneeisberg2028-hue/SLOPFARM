@@ -1,0 +1,1752 @@
+{
+  "version": 1,
+  "episodeId": "barings-leeson",
+  "updatedAt": "2026-12-01T05:29:04.856Z",
+  "titles": [
+    {
+      "id": "ti-84355f51",
+      "text": "£827M Lost by One Trader",
+      "strategy": "specific-number",
+      "claims": [
+        "C21",
+        "C04"
+      ],
+      "source": "auto",
+      "rationale": "Leads with the documented loss in compact feed form.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.57,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.4,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 60%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.88,
+            "weight": 0.15,
+            "reason": "24 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C21)."
+          }
+        ],
+        "total": 75,
+        "flags": [],
+        "explanation": "75/100 · best on channelPage (0.83): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.78,
+          "search": 0.34,
+          "browse": 0.78,
+          "channelPage": 0.83
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-00a85e4a",
+      "text": "How Barings Lost £827M",
+      "strategy": "how",
+      "claims": [
+        "C21",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Promises the mechanism behind the documented loss.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.77,
+            "weight": 0.2,
+            "reason": "no mystery marker, open question, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.65,
+            "weight": 0.15,
+            "reason": "1 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "4 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names barings."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.6,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 40%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.84,
+            "weight": 0.15,
+            "reason": "22 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C21)."
+          }
+        ],
+        "total": 80,
+        "flags": [],
+        "explanation": "80/100 · best on shortsFeed (0.89): short and curious, but in the Shorts feed the first frame sells the video, not the title.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.89,
+          "search": 0.56,
+          "browse": 0.89,
+          "channelPage": 0.89
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-926d933d",
+      "text": "A £102M Profit Hiding a £200M Hole",
+      "strategy": "contradiction",
+      "claims": [
+        "C11",
+        "C10"
+      ],
+      "source": "auto",
+      "rationale": "Two documented figures that contradict each other.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.33,
+            "weight": 0.2,
+            "reason": "no mystery marker."
+          },
+          {
+            "criterion": "specificity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "2 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "7 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.71,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 29%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "34 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C11, C10)."
+          }
+        ],
+        "total": 75,
+        "flags": [],
+        "explanation": "75/100 · best on channelPage (0.77): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.67,
+          "search": 0.4,
+          "browse": 0.67,
+          "channelPage": 0.77
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-15fd8fee",
+      "text": "Founded in 1762. Sold for £1.",
+      "strategy": "contradiction",
+      "claims": [
+        "C01",
+        "C26"
+      ],
+      "source": "auto",
+      "rationale": "Two centuries of history against a one-pound sale — both documented.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.45,
+            "weight": 0.15,
+            "reason": "1 number(s), 0 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "6 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.63,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 38%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.98,
+            "weight": 0.15,
+            "reason": "29 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C26)."
+          }
+        ],
+        "total": 68,
+        "flags": [],
+        "explanation": "68/100 · best on channelPage (0.80): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.73,
+          "search": 0.18,
+          "browse": 0.73,
+          "channelPage": 0.8
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-fa8d4fdf",
+      "text": "The 28-Year-Old Who Broke Barings",
+      "strategy": "character",
+      "claims": [
+        "C32",
+        "C20",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Puts the person first: age and outcome are both documented.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.65,
+            "weight": 0.15,
+            "reason": "1 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names barings."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.5,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 50%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "33 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C32, C01)."
+          }
+        ],
+        "total": 75,
+        "flags": [],
+        "explanation": "75/100 · best on channelPage (0.76): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.73,
+          "search": 0.56,
+          "browse": 0.68,
+          "channelPage": 0.76
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-8233ad04",
+      "text": "Nick Leeson and the Fall of Barings",
+      "strategy": "label",
+      "claims": [
+        "C04",
+        "C20",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Plain label: the search terms people actually type.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.22,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "0 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "7 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "Names barings, leeson."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.67,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 33%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "35 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C04, C01)."
+          }
+        ],
+        "total": 75,
+        "flags": [],
+        "explanation": "75/100 · best on search (0.84): carries the search terms barings, leeson.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.61,
+          "search": 0.84,
+          "browse": 0.61,
+          "channelPage": 0.73
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-e4d05a8b",
+      "text": "Sold for £1: The Fall of Barings",
+      "strategy": "consequence",
+      "claims": [
+        "C26",
+        "C20",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Leads with the documented consequence.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.57,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.65,
+            "weight": 0.15,
+            "reason": "1 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "7 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names barings."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.67,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 33%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "32 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C26, C01)."
+          }
+        ],
+        "total": 79,
+        "flags": [],
+        "explanation": "79/100 · best on channelPage (0.85): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.78,
+          "search": 0.56,
+          "browse": 0.78,
+          "channelPage": 0.85
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-3f590789",
+      "text": "The Error Account That Sank Barings",
+      "strategy": "curiosity-gap",
+      "claims": [
+        "C07",
+        "C20",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Withholds the account number — the video reveals it.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.57,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "0 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "6 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names barings."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.71,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 29%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "35 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 74,
+        "flags": [],
+        "explanation": "74/100 · best on channelPage (0.80): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.79,
+          "search": 0.46,
+          "browse": 0.74,
+          "channelPage": 0.8
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-e59747ff",
+      "text": "How Account 88888 Hid £200M",
+      "strategy": "how",
+      "claims": [
+        "C07",
+        "C10"
+      ],
+      "source": "auto",
+      "rationale": "A concrete, checkable mechanism with a number.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.73,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), open question."
+          },
+          {
+            "criterion": "specificity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "2 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.5,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 50%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.94,
+            "weight": 0.15,
+            "reason": "27 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C07, C10)."
+          }
+        ],
+        "total": 80,
+        "flags": [],
+        "explanation": "80/100 · best on channelPage (0.89): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.87,
+          "search": 0.4,
+          "browse": 0.87,
+          "channelPage": 0.89
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-edef9002",
+      "text": "How Did One Trader Sink a 233-Year-Old Bank?",
+      "strategy": "question",
+      "claims": [
+        "C01",
+        "C20",
+        "C21",
+        "C33"
+      ],
+      "source": "auto",
+      "rationale": "A question the video answers, backed by two dated claims.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.53,
+            "weight": 0.2,
+            "reason": "no mystery marker, open question."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "8 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names bank."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.63,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 38%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "44 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C33, C01)."
+          }
+        ],
+        "total": 81,
+        "flags": [],
+        "explanation": "81/100 · best on channelPage (0.79): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.72,
+          "search": 0.64,
+          "browse": 0.72,
+          "channelPage": 0.79
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-a3b86332",
+      "text": "£827M in Losses. One Trader.",
+      "strategy": "specific-number",
+      "claims": [
+        "C21"
+      ],
+      "source": "auto",
+      "rationale": "Number first, then the human scale.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.33,
+            "weight": 0.2,
+            "reason": "no mystery marker."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.4,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 60%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.96,
+            "weight": 0.15,
+            "reason": "28 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C21)."
+          }
+        ],
+        "total": 72,
+        "flags": [],
+        "explanation": "72/100 · best on channelPage (0.76): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.67,
+          "search": 0.34,
+          "browse": 0.67,
+          "channelPage": 0.76
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-cf6112cd",
+      "text": "The Trader Who Broke Barings",
+      "strategy": "consequence",
+      "claims": [
+        "C20",
+        "C04",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Consequence label in the channel style.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.37,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "0 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names barings."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 100%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.96,
+            "weight": 0.15,
+            "reason": "28 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 56,
+        "flags": [
+          {
+            "rule": "title.duplicate-episode",
+            "severity": "major",
+            "message": "Another episode already uses this title."
+          }
+        ],
+        "explanation": "56/100 · best on channelPage (0.77): reads well next to the cover on the channel page. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.69,
+          "search": 0.46,
+          "browse": 0.69,
+          "channelPage": 0.77
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-a09ffa81",
+      "text": "Why Was Nobody Checking Leeson?",
+      "strategy": "question",
+      "claims": [
+        "C31",
+        "C04"
+      ],
+      "source": "auto",
+      "rationale": "Question built on a documented interpretation claim.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.65,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), open question."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "0 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names leeson."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.83,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 17%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "31 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C04)."
+          }
+        ],
+        "total": 79,
+        "flags": [],
+        "explanation": "79/100 · best on channelPage (0.88): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.83,
+          "search": 0.46,
+          "browse": 0.83,
+          "channelPage": 0.88
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-9d4d813b",
+      "text": "Nick Leeson: Six and a Half Years in Prison",
+      "strategy": "character",
+      "claims": [
+        "C28",
+        "C04"
+      ],
+      "source": "auto",
+      "rationale": "Character outcome; the sentence is a documented court outcome.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 3 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "9 words, 3 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names leeson."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.75,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 25%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "43 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C04, C28)."
+          }
+        ],
+        "total": 80,
+        "flags": [],
+        "explanation": "80/100 · best on channelPage (0.74): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.69,
+          "search": 0.64,
+          "browse": 0.65,
+          "channelPage": 0.74
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-cf726962",
+      "text": "A 28-year-old trader in Singapore brought down Barings",
+      "strategy": "character",
+      "claims": [
+        "C32",
+        "C20",
+        "C18",
+        "C04",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-278b3e5f (character).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "8 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names barings."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.67,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 33%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.88,
+            "weight": 0.15,
+            "reason": "54 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C32, C04, C01)."
+          }
+        ],
+        "total": 76,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "54 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "76/100 · best on channelPage (0.78): reads well next to the cover on the channel page. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.55,
+          "search": 0.64,
+          "browse": 0.73,
+          "channelPage": 0.78
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-b20cfb14",
+      "text": "Leeson's losses sat in an error account numbered 88888",
+      "strategy": "curiosity-gap",
+      "claims": [
+        "C07"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-71acd20b (reveal).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.53,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s)."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.65,
+            "weight": 0.15,
+            "reason": "1 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "9 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names leeson."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.78,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 22%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.88,
+            "weight": 0.15,
+            "reason": "54 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C07)."
+          }
+        ],
+        "total": 75,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "54 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "75/100 · best on channelPage (0.81): reads well next to the cover on the channel page. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.59,
+          "search": 0.56,
+          "browse": 0.77,
+          "channelPage": 0.81
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-025a9ccb",
+      "text": "One trader brought down a bank founded in 1762",
+      "strategy": "consequence",
+      "claims": [
+        "C01",
+        "C20",
+        "C21"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-94584d10 (consequence).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.37,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.2,
+            "weight": 0.15,
+            "reason": "0 number(s), 0 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "9 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names bank."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.63,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 38%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "46 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 69,
+        "flags": [],
+        "explanation": "69/100 · best on channelPage (0.78): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.61,
+          "search": 0.38,
+          "browse": 0.69,
+          "channelPage": 0.78
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-bcfc0d69",
+      "text": "Barings lost £827 million. Then ING bought it for £1",
+      "strategy": "specific-number",
+      "claims": [
+        "C21",
+        "C26",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-f0d9cead (money).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.77,
+            "weight": 0.2,
+            "reason": "no mystery marker, two figures in tension, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "2 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.92,
+            "weight": 0.15,
+            "reason": "10 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names barings."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.6,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 40%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.94,
+            "weight": 0.15,
+            "reason": "52 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C21, C26)."
+          }
+        ],
+        "total": 84,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "52 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "84/100 · best on channelPage (0.87): reads well next to the cover on the channel page. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.73,
+          "search": 0.7,
+          "browse": 0.85,
+          "channelPage": 0.87
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-ff75f7a8",
+      "text": "ING bought Barings, a bank founded in 1762, for £1",
+      "strategy": "curiosity-gap",
+      "claims": [
+        "C26",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-0e4e758b (reveal).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.92,
+            "weight": 0.15,
+            "reason": "10 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "Names barings, bank."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.6,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 40%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "50 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C26)."
+          }
+        ],
+        "total": 82,
+        "flags": [],
+        "explanation": "82/100 · best on search (0.94): carries the search terms barings, bank.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.6,
+          "search": 0.94,
+          "browse": 0.69,
+          "channelPage": 0.77
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    },
+    {
+      "id": "ti-18f35f58",
+      "text": "What was hiding inside Barings' account 88888?",
+      "strategy": "question",
+      "claims": [
+        "C07",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "From hook hk-df755286 (question).",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.53,
+            "weight": 0.2,
+            "reason": "no mystery marker, open question."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.65,
+            "weight": 0.15,
+            "reason": "1 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "7 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names barings."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.5,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 50%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "46 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C07)."
+          }
+        ],
+        "total": 77,
+        "flags": [],
+        "explanation": "77/100 · best on channelPage (0.84): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.69,
+          "search": 0.56,
+          "browse": 0.77,
+          "channelPage": 0.84
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T04:29:34.148Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-3_38",
+      "kind": "frame",
+      "time": 3.38,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-3.38.jpg",
+      "centralVisual": "counter: Hidden losses · one trader",
+      "text": "£827M",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (counter lands) has settled, clear of transitions, 3-word caption on screen, shows the key figure £827M.",
+      "claims": [
+        "C21",
+        "C12",
+        "C20"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.35,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 17 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) £827M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "3 word(s) shared with the hook."
+          }
+        ],
+        "total": 81,
+        "flags": [],
+        "explanation": "81/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.74,
+          "search": 0.68,
+          "browse": 0.68
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T05:29:01.918Z"
+    },
+    {
+      "id": "cv-17_15",
+      "kind": "frame",
+      "time": 17.15,
+      "sceneId": "two-jobs",
+      "file": "lab/covers/cover-17.15.jpg",
+      "centralVisual": "split: One man, both sides",
+      "text": "One man, both sides",
+      "strategy": "scene",
+      "rationale": "After the last reveal (stamp Audit warning not acted on) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C05",
+        "C06"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.36,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 22 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 48,
+        "flags": [],
+        "explanation": "48/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.44,
+          "search": 0.48,
+          "browse": 0.43
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T05:29:01.918Z"
+    },
+    {
+      "id": "cv-29_18",
+      "kind": "frame",
+      "time": 29.18,
+      "sceneId": "losses-grow",
+      "file": "lab/covers/cover-29.18.jpg",
+      "centralVisual": "barChart: Hidden losses, cumulative",
+      "text": "Hidden losses, cumulative",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (bar Feb 1995) has settled, clear of transitions, 3-word caption on screen, shows the key figure £827M.",
+      "claims": [
+        "C09",
+        "C10",
+        "C21"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.2,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 31 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.65,
+            "weight": 0.25,
+            "reason": "Single focal point 65%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) £20M+, £200M+, £827M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 67,
+        "flags": [],
+        "explanation": "67/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.57,
+          "search": 0.6,
+          "browse": 0.43
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T05:29:01.918Z"
+    },
+    {
+      "id": "cv-43_02",
+      "kind": "frame",
+      "time": 43.02,
+      "sceneId": "collapse",
+      "file": "lab/covers/cover-43.02.jpg",
+      "centralVisual": "comparison: Losses vs. capital",
+      "text": "Losses vs. capital",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (bar Losses) has settled, clear of transitions, 2-word caption on screen, shows the key figure £827M.",
+      "claims": [
+        "C20",
+        "C21",
+        "C22"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.38,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 21 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 14,
+        "flags": [
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: 2.4."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: 2.4.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.6,
+          "search": 0.19,
+          "browse": 0.44
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T05:29:01.918Z"
+    },
+    {
+      "id": "cv-53_78",
+      "kind": "frame",
+      "time": 53.78,
+      "sceneId": "verdict",
+      "file": "lab/covers/cover-53.78.jpg",
+      "centralVisual": "verdict: Nicholas Leeson · pleaded guilty",
+      "text": "Singapore court",
+      "strategy": "consequence",
+      "rationale": "After the last reveal (note) has settled, clear of transitions, 3-word caption on screen.",
+      "claims": [
+        "C25",
+        "C27",
+        "C28",
+        "C29"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.2,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 29 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 54,
+        "flags": [],
+        "explanation": "54/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.5,
+          "search": 0.4,
+          "browse": 0.55
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T05:29:01.918Z"
+    }
+  ],
+  "selection": {
+    "title": null,
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 91,
+    "closure": 1,
+    "recontextualization": 0.85,
+    "transition": 0.9,
+    "irritationRisk": "low",
+    "natural": true,
+    "strategies": [
+      {
+        "kind": "echo",
+        "description": "The ending already repeats \"trader\" from the opening — keep that word in the final line so the replay lands on it.",
+        "example": "\"…by one trader nobody was checking.\" → \"How does one trader lose £827…\""
+      },
+      {
+        "kind": "callback",
+        "description": "The ending does not restate \"£827 million\"; the opening's documented fact can be called back visually (on-screen figure), without adding a spoken fact.",
+        "example": "C21: Leeson's unauthorised trading caused cumulative losses of £827 million."
+      },
+      {
+        "kind": "question-return",
+        "description": "One end holds a question; the replay answers or re-asks it.",
+        "example": "\"Two centuries — undone by one trader nobody was checking.\" → \"How does one trader lose £827 million without anyone noticing?\""
+      },
+      {
+        "kind": "visual-match",
+        "description": "End on a frame that echoes the opening visual (counter: Hidden losses · one trader) instead of kinetic.",
+        "example": "kinetic → counter: Hidden losses · one trader"
+      },
+      {
+        "kind": "cut-to-open",
+        "description": "A silent end card sits between the last line and the replay; a loop cut drops it (or shortens it) so the final line runs straight into the first frame.",
+        "example": "\"…by one trader nobody was checking.\" | \"How does one trader lose £827…\""
+      }
+    ],
+    "verdict": "Natural loop (91/100): the ending returns to \"trader\" and reframes it with new meaning; closure 100%.",
+    "evidence": [
+      "Opening (cold-open): \"How does one trader lose £827 million without anyone noticing?\"",
+      "Ending (final-line): \"Two centuries — undone by one trader nobody was checking.\"",
+      "Shared terms: one, trader, 1.",
+      "Shared ideas: trader.",
+      "The ending adds: two, nobody."
+    ]
+  }
+}

@@ -402,7 +402,21 @@ export const SfxName = z.enum([
 ]);
 export type SfxName = z.infer<typeof SfxName>;
 
-export const Beat = z.enum(['cold_open', 'context', 'operation', 'escalation', 'reveal', 'consequences', 'final_line', 'end_card', 'other']);
+export const Beat = z.enum(['cold_open', 'context', 'operation', 'escalation', 'reveal', 'consequences', 'final_line', 'end_card', 'other', 'hook', 'turn', 'payoff', 'cta']);
+export type Beat = z.infer<typeof Beat>;
+
+/** Per-scene camera dynamics (rendering follows the episode pacing profile). */
+export const SceneCamera = z.object({
+	punch: z
+		.enum(['auto', 'off', 'on'])
+		.default('auto')
+		.describe('Emphasis punch-ins: a brief camera push on emphasised words. auto = follow the episode pacing profile.'),
+	focus: z
+		.tuple([z.number().min(0).max(1), z.number().min(0).max(1)])
+		.optional()
+		.describe('Point the camera pushes towards [x, y], 0–1.'),
+});
+export type SceneCamera = z.infer<typeof SceneCamera>;
 
 export const Scene = z.object({
 	id: Id,
@@ -423,6 +437,7 @@ export const Scene = z.object({
 	visual: Visual,
 	background: Background.default({}),
 	transition: Transition.default({}).describe('Transition from this scene into the next.'),
+	camera: SceneCamera.default({}).describe('Camera dynamics within the scene (emphasis punch-ins).'),
 	captions: z
 		.object({
 			position: CaptionPosition.default('auto'),
@@ -523,8 +538,10 @@ export const Episode = z.object({
 			maxCharsPerPage: z.number().int().min(8).max(60).default(24),
 			minPageSeconds: z.number().min(0.2).max(3).default(0.7),
 			offsetSeconds: z.number().min(-1).max(1).default(0).describe('Shift all subtitles (negative = earlier).'),
-			style: z.enum(['editorial', 'boxed', 'minimal']).default('editorial'),
+			style: z.enum(['editorial', 'boxed', 'minimal', 'punch', 'clean']).default('editorial'),
 			uppercase: z.boolean().default(false),
+			autoEmphasis: z.boolean().default(true).describe('Highlight money, percentages and key figures that are not already marked.'),
+			safeZone: z.enum(['shorts', 'none']).default('shorts').describe('Keep captions inside the YouTube Shorts UI-safe area.'),
 		})
 		.default({}),
 	research: z
@@ -538,8 +555,35 @@ export const Episode = z.object({
 			showBug: z.boolean().default(true),
 			showCaseFile: z.boolean().default(true),
 			showProgress: z.boolean().default(true),
+			revealAfterHook: z
+				.boolean()
+				.default(true)
+				.describe('Hold the channel bug and case file until the hook has been spoken, keeping the opening seconds clean.'),
 		})
 		.default({}),
+	pacing: z
+		.object({
+			profile: z
+				.enum(['cinematic', 'documentary', 'investigative', 'high-energy'])
+				.default('investigative')
+				.describe('Pacing profile used by the shot planner, visual-pacing analysis and camera punch-ins (see intel/profiles.ts).'),
+			punchIns: z
+				.enum(['auto', 'off', 'subtle', 'strong'])
+				.default('auto')
+				.describe('Emphasis punch-in intensity for the whole episode. auto = as the pacing profile prescribes.'),
+		})
+		.default({}),
+	story: z
+		.object({
+			storyId: z.string().optional(),
+			structure: z.string().optional(),
+			format: z.string().optional(),
+			hookStrategy: z.string().optional(),
+			hookId: z.string().optional(),
+			scriptVersion: z.string().optional(),
+		})
+		.default({})
+		.describe('Story-intelligence metadata written by the Story Lab (informational).'),
 	scenes: z.array(Scene).min(1),
 	thumbnail: Thumbnail,
 });

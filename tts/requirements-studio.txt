@@ -1,5 +1,22 @@
 # Studio voice environment (.venv-studio). PyTorch is installed separately by `npm run setup`
-# (CPU build on Linux/Windows without an NVIDIA GPU; default build on macOS or with CUDA).
-chatterbox-tts==0.1.7
+# (CUDA 12.8 build with an NVIDIA GPU — needed for RTX 50-series/Blackwell; CPU build otherwise;
+# default build on macOS).
+#
+# chatterbox-tts 0.1.7 hard-pins torch==2.6.0, which has no Blackwell (sm_120) kernels, so setup
+# installs it with --no-deps and its remaining dependencies are listed here instead
+# (gradio is omitted: it is only used by Chatterbox's demo app).
+numpy>=1.24.0,<2.0.0; python_version < "3.13"
+numpy>=2.0.0; python_version >= "3.13"
+librosa==0.11.0
+s3tokenizer
+transformers==5.2.0
+diffusers==0.29.0
+resemble-perth>=1.0.0
+conformer==0.3.2
+safetensors==0.5.3
+spacy-pkuseg
+pykakasi==2.3.0
+pyloudnorm
+omegaconf
 num2words>=0.5.13
 soundfile>=0.12

@@ -1,0 +1,8 @@
+{
+  "name": "episode",
+  "description": "Episode-specific pronunciations (override the global dictionary). 'ipa' entries are passed to the voice model verbatim.",
+  "entries": [
+    {"match": "Leeson", "ipa": "lˈiːsən"},
+    {"match": "Kuala Lumpur", "say": "Kwahla Loompoor"}
+  ]
+}

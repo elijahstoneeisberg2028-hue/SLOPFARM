@@ -40,7 +40,7 @@ Headlines auto-fit their box (`fitWrapped`), measured after fonts load; overflow
 - Entrance: rise 36 px + fade + focus pull (blur 8 → 0) over 22 frames with the documentary ease `cubic-bezier(0.16, 1, 0.3, 1)`; staggered 4–6 frames.
 - Rules and lines draw on (scaleX / stroke-dashoffset). Stamps slam in with overshoot and −6° rotation.
 - Numbers roll on an odometer, digit by digit. Charts reveal left to right with a glowing head and annotations that appear as the line reaches them.
-- Camera: every scene drifts (`slow` 2.5% push, `push` 7%, `pull`), never static.
+- Camera: every scene drifts (`slow` 2.5% push, `push` 7%, `pull`), never static. Emphasis punch-ins add a brief push on key words (≤ +4.5 % × profile intensity, total scale ≤ 1.08; see ANIMATION_LIBRARY.md).
 - Ambient life: film grain at 12 fps, drifting dust, a slow light sweep, flickering windows.
 
 ## Transitions
@@ -49,7 +49,10 @@ Headlines auto-fit their box (`fitWrapped`), measured after fonts load; overflow
 
 ## Subtitles
 
-Editorial style: Archivo 780 cream with a hard drop shadow. Emphasised phrases switch to **Newsreader italic** in gold (`*…*`) or crimson (`**…**`); the spoken word gets a gold underline that draws on in sync; unspoken words wait at 50% opacity. Pages are 1–5 words, balanced across phrases, broken at punctuation and pauses, never across scenes. `boxed` and `minimal` styles are available.
+Editorial style: Archivo 780 cream with a hard drop shadow. Emphasised phrases switch to **Newsreader italic** in gold (`*…*`) or crimson (`**…**`); the spoken word gets a gold underline that draws on in sync; unspoken words wait at 50% opacity. Pages are 1–5 words, balanced across phrases, broken at punctuation and pauses, never across scenes. `boxed` and `minimal` styles are available, plus `punch` (uppercase condensed sans at 1.1× size, the spoken word on a gold block in ink, no underline) and `clean` (no underline, no dimming, a subtle shadow).
+
+- **Auto-emphasis** (`captions.autoEmphasis`, default on): money (`£827 million`), percentages, years, large numbers and identifier-like numbers (`88888`) turn gold when the markup has not already emphasised them — markup always wins.
+- **Safe zone** (`captions.safeZone: "shorts"`, default): the caption block stays inside x 84–960 and its bottom at or above y 1480; the line count is estimated from font size and text length and the block moves up when needed. `none` disables the clamp.
 
 ## Backgrounds
 
@@ -60,4 +63,5 @@ Editorial style: Archivo 780 cream with a hard drop shadow. Emphasised phrases s
 - Mark: a gold ledger square holding a serif **IT**, cut by a falling crimson price line.
 - Wordmark: INTERESTING **TRADES** (Archivo, stretch 72%, tracking 0.26em, TRADES in gold).
 - Every video: corner bug, "CASE 00X · period" label, a ruler-style progress bar with one tick per scene, end card "Financial history, documented."
+- With `branding.revealAfterHook` (default) the bug, case file and progress ruler stay off the hook frame and fade in from 0.2 s after the first narrated scene's narration ends (otherwise 0.4–1.0 s).
 - Thumbnails: gold frame, case kicker, a crimson mono figure, a big Newsreader headline and the subject silhouette or illustration.

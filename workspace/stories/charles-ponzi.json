@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "id": "charles-ponzi",
+  "title": "Charles Ponzi",
+  "subject": "Charles Ponzi",
+  "date": "1920",
+  "year": 1920,
+  "category": "ponzi",
+  "secondaryCategories": [],
+  "summary": "“Charles Ponzi (; Italian: [ˈpontsi]; born Carlo Pietro Giovanni Guglielmo Tebaldo Ponzi; 3 March 1882 – 18 January 1949) was an Italian charlatan and con artist who operated in the United States and Canada. His aliases included Charles Ponci, Carlo, Benny Broncko and Charles P. Bianchi. Born in Lugo, Italy, he became known in the early 1920s as a swindler in North America for his money-making scheme. He promised clients a 50% profit within 45 days or 100% profit within 90 days, by buying discounted postal reply coupons in other countries and redeeming them at face value in the U.S. as a form of arbitrage.” — Wikipedia, “Charles Ponzi” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 20000000,
+    "currency": "USD",
+    "display": "$20 million",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify; the source restates it as $243 million in 2025 terms"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Charles Ponzi",
+      "url": "https://en.wikipedia.org/wiki/Charles_Ponzi",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "flow-of-money diagram",
+    "promotional material of the scheme (archival)",
+    "court documents"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:45852",
+    "url": "https://en.wikipedia.org/wiki/Charles_Ponzi",
+    "query": "Category:Pyramid and Ponzi schemes",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 20495,
+      "months": 12,
+      "article": "Charles Ponzi",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 827,
+      "query": "\"Charles Ponzi\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "stakes": {
+      "score": 1.3,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "affected: clients"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "simplicity": {
+      "score": 0.1,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 17",
+        "jargon: arbitrage",
+        "capitalised names: 18"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "visual": {
+      "score": 4.5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 827 page hit(s) for \"Charles Ponzi\"",
+        "year 1920"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "people: clients"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "magnitude": {
+      "score": 2.3,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: $20 million (USD)",
+        "from Wikipedia summary — verify; the source restates it as $243 million in 2025 terms"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~20495 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "sourceQuality": {
+      "score": 2,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "827 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    },
+    "relevance": {
+      "score": 2.5,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1920",
+        "Wikipedia ~20495 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.017Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Pyramid and Ponzi schemes"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.017Z"
+}

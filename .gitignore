@@ -16,3 +16,11 @@ out/
 public/audio/music/
 *.part
 models/kokoro/model.onnx
+.cache/probe/
+workspace/analytics/imports/*.tmp
+
+# local / generated
+__pycache__/
+.claude/
+episodes/*/render/*-preview.mp4
+episodes/*/render/preview-report.json

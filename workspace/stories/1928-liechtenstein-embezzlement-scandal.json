@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "id": "1928-liechtenstein-embezzlement-scandal",
+  "title": "1928 Liechtenstein embezzlement scandal",
+  "subject": "1928 Liechtenstein embezzlement scandal",
+  "date": "1928",
+  "year": 1928,
+  "category": "financial-crime",
+  "secondaryCategories": [],
+  "summary": "“The 1928 Liechtenstein embezzlement scandal was a scandal involving leading members of the Christian-Social People's Party (VP), where it was revealed that they had embezzled funds from the National Bank of Liechtenstein for various speculative transactions. The scandal forced the government of prime minister Gustav Schädler to resign and early elections to be called, which saw a shift in power from the VP to the opposition Progressive Citizens' Party (FBP).” — Wikipedia, “1928 Liechtenstein embezzlement scandal” (intro, quoted for discovery; unverified)",
+  "sources": [
+    {
+      "title": "Wikipedia: 1928 Liechtenstein embezzlement scandal",
+      "url": "https://en.wikipedia.org/wiki/1928_Liechtenstein_embezzlement_scandal",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "court documents",
+    "mugshot/press photos where public",
+    "flow-of-money diagram"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:76119438",
+    "url": "https://en.wikipedia.org/wiki/1928_Liechtenstein_embezzlement_scandal",
+    "query": "Category:Financial scandals",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 96,
+      "months": 12,
+      "article": "1928 Liechtenstein embezzlement scandal",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 0,
+      "query": "\"Liechtenstein embezzlement\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "simplicity": {
+      "score": 1,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 5",
+        "capitalised names: 9"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "twist": {
+      "score": 2.2,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "twist markers: revealed"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "visual": {
+      "score": 3,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 0 page hit(s) for \"Liechtenstein embezzlement\"",
+        "year 1928"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "uniqueness": {
+      "score": 3,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "Wikipedia ~96 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "sourceQuality": {
+      "score": 1,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "0 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    },
+    "relevance": {
+      "score": 1,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1928",
+        "Wikipedia ~96 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.019Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Financial scandals"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.019Z"
+}

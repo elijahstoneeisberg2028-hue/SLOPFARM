@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "id": "ai-bubble",
+  "title": "AI bubble",
+  "subject": "AI bubble",
+  "date": "2025",
+  "year": 2025,
+  "category": "bubble",
+  "secondaryCategories": [],
+  "summary": "“The AI bubble is an alleged stock market bubble growing since 2025 amid the AI boom, a period of rapid increase in investment in artificial intelligence (AI) that The Wall Street Journal reported as \"the biggest economic bet in U.S. history\". Early AI investment was funded primarily with operating cash flow, but by 2026 the bond market came to dominate the AI build-out financing, as well as $3 trillion in off-balance-sheet commitments.” — Wikipedia, “AI bubble” (intro, quoted for discovery; unverified)",
+  "magnitude": {
+    "amount": 3000000000000,
+    "currency": "USD",
+    "display": "$3 trillion",
+    "basis": "nominal",
+    "note": "from Wikipedia summary — verify"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: AI bubble",
+      "url": "https://en.wikipedia.org/wiki/AI_bubble",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "reliability": "medium",
+      "note": "Discovery source only — the summary is quoted from the article intro; verify every fact in primary sources before use."
+    }
+  ],
+  "visualMaterial": [
+    "price chart of the asset",
+    "period cartoons and adverts",
+    "newspaper headlines"
+  ],
+  "discovery": {
+    "source": "wikipedia",
+    "ref": "enwiki:80865550",
+    "url": "https://en.wikipedia.org/wiki/AI_bubble",
+    "query": "Category:Economic bubbles",
+    "at": "2026-12-01T04:45:51.470Z"
+  },
+  "signals": {
+    "wikipediaPageviews": {
+      "monthlyAvg": 62649,
+      "months": 12,
+      "article": "AI bubble",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "newspaperHits": {
+      "count": 7923141,
+      "query": "\"AI\"",
+      "archive": "Library of Congress — Chronicling America (loc.gov)",
+      "at": "2026-12-01T04:47:25.494Z"
+    },
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "pull markers: but",
+        "figure: $3 trillion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "stakes": {
+      "score": 1.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "figure: $3 trillion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "curiosity": {
+      "score": 1.8,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "contrast: but"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "simplicity": {
+      "score": 0.9,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 14",
+        "jargon: off-balance",
+        "capitalised names: 4"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "visual": {
+      "score": 5,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 3",
+        "Library of Congress — Chronicling America (loc.gov): 7923141 page hit(s) for \"AI\"",
+        "year 2025"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "magnitude": {
+      "score": 5,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: $3 trillion (USD)",
+        "from Wikipedia summary — verify"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "uniqueness": {
+      "score": 2.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: biggest, history",
+        "Wikipedia ~62649 views/month"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "sourceQuality": {
+      "score": 2,
+      "rationale": "Only a reference (discovery) source so far — needs primary/press documentation.",
+      "evidence": [
+        "sources: 1 (reference×1)",
+        "7923141 newspaper page hit(s)"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    },
+    "relevance": {
+      "score": 5,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "modern echoes: ai, artificial intelligence",
+        "year 2025",
+        "Wikipedia ~62649 views/month over 12 months"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-01T04:56:31.052Z"
+    }
+  },
+  "status": "candidate",
+  "tags": [
+    "wikipedia",
+    "wiki-category:Economic bubbles"
+  ],
+  "createdAt": "2026-12-01T04:45:51.470Z",
+  "updatedAt": "2026-12-01T04:56:31.052Z"
+}

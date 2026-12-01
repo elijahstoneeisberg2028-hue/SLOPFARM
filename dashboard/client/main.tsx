@@ -1,151 +1,26 @@
-import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
+/**
+ * Dashboard client entry: navigation, routing and the core episode tabs.
+ * Shared pieces live in ./lib.tsx; feature tabs and pages in ./sections/*.
+ */
+import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {Player, type PlayerRef} from '@remotion/player';
-import {EpisodeComposition} from '../../src/compositions/Episode';
+import type {PlayerRef} from '@remotion/player';
 import {computeTimeline} from '../../src/lib/timeline';
-import type {Episode} from '../../src/schema/episode';
-import type {NarrationManifest, DataTable} from '../../src/lib/types';
-
-/* ------------------------------------------------------------------ api */
-class ApiError extends Error {
-	constructor(
-		msg: string,
-		public details: string[] = [],
-	) {
-		super(msg);
-	}
-}
-const api = async <T = any,>(method: string, url: string, body?: unknown): Promise<T> => {
-	const res = await fetch(url, {method, headers: body ? {'Content-Type': 'application/json'} : undefined, body: body ? JSON.stringify(body) : undefined});
-	const json = await res.json().catch(() => ({}));
-	if (!res.ok) throw new ApiError(json.error ?? res.statusText, json.details ?? []);
-	return json as T;
-};
-
-type Toast = {msg: string; err?: boolean; details?: string[]} | null;
-const ToastCtx = React.createContext<(t: Toast) => void>(() => undefined);
-const useToast = () => React.useContext(ToastCtx);
-
-/* ------------------------------------------------------------------ jobs */
-interface JobState {
-	id: string | null;
-	status: 'idle' | 'running' | 'done' | 'error';
-	logs: string[];
-	progress: any;
-	steps: Record<string, string>;
-	error?: {message: string; details: string[]};
-}
-const useJob = (onFinish?: () => void) => {
-	const [job, setJob] = useState<JobState>({id: null, status: 'idle', logs: [], progress: null, steps: {}});
-	const esRef = useRef<EventSource | null>(null);
-	const follow = useCallback(
-		(id: string) => {
-			esRef.current?.close();
-			setJob({id, status: 'running', logs: [], progress: null, steps: {}});
-			const es = new EventSource(`/api/jobs/${id}/events`);
-			esRef.current = es;
-			es.onmessage = (m) => {
-				const ev = JSON.parse(m.data);
-				setJob((j) => {
-					const n = {...j};
-					if (ev.type === 'log') n.logs = [...j.logs, ev.data].slice(-400);
-					if (ev.type === 'progress') n.progress = ev.data;
-					if (ev.type === 'step') n.steps = {...j.steps, [ev.data.step]: ev.data.state};
-					if (ev.type === 'done') n.status = 'done';
-					if (ev.type === 'error') {
-						n.status = 'error';
-						n.error = ev.data;
-					}
-					return n;
-				});
-				if (ev.type === 'done' || ev.type === 'error') {
-					es.close();
-					onFinish?.();
-				}
-			};
-			es.onerror = () => es.close();
-		},
-		[onFinish],
-	);
-	useEffect(() => () => esRef.current?.close(), []);
-	return {job, follow};
-};
-
-const JobPanel: React.FC<{job: JobState}> = ({job}) => {
-	const ref = useRef<HTMLDivElement>(null);
-	useEffect(() => {
-		if (ref.current) ref.current.scrollTop = ref.current.scrollHeight;
-	}, [job.logs.length]);
-	if (job.status === 'idle') return null;
-	const p = job.progress;
-	const pct = p?.progress !== undefined ? p.progress * 100 : p?.narration ? ((p.narration.index + 1) / p.narration.total) * 100 : null;
-	return (
-		<div className="card">
-			<h3>Job {job.status === 'running' ? '· running' : job.status === 'done' ? '· finished' : '· failed'}</h3>
-			<div className="row" style={{marginBottom: 10}}>
-				{Object.entries(job.steps).map(([s, st]) => (
-					<span key={s} className={`badge ${st === 'done' ? 'ok' : st === 'start' ? 'gold' : ''}`}>
-						{s} {st === 'start' ? '…' : st === 'done' ? '✓' : '–'}
-					</span>
-				))}
-			</div>
-			{pct !== null && job.status === 'running' ? (
-				<div style={{marginBottom: 10}}>
-					<div className="progress">
-						<div style={{width: `${pct}%`}} />
-					</div>
-					<div className="muted mono" style={{marginTop: 6}}>
-						{p?.renderedFrames !== undefined ? `${p.renderedFrames}/${p.totalFrames} frames · ${Math.round(pct)}%${p.etaSeconds ? ` · ETA ${Math.round(p.etaSeconds)} s` : ''}` : p?.narration ? `voice · ${p.narration.scene}${p.narration.sentences ? ` · sentence ${p.narration.sentence + 1}/${p.narration.sentences}` : ''}` : ''}
-					</div>
-				</div>
-			) : null}
-			{job.error ? (
-				<div className="disc" style={{color: 'var(--red)', marginBottom: 8}}>
-					<b>{job.error.message}</b>
-					<ul className="issues">{job.error.details.map((d, i) => <li key={i} className="e">{d}</li>)}</ul>
-				</div>
-			) : null}
-			<div className="console" ref={ref}>
-				{job.logs.join('\n')}
-			</div>
-		</div>
-	);
-};
-
-/* ------------------------------------------------------------------ player */
-const EpisodePlayer: React.FC<{props: {episode: Episode; manifest: NarrationManifest | null; data: DataTable}; playerRef?: React.RefObject<PlayerRef | null>}> = ({props, playerRef}) => {
-	const tl = useMemo(() => computeTimeline(props.episode, props.manifest), [props]);
-	return (
-		<div className="player-box">
-			<Player
-				ref={playerRef as React.RefObject<PlayerRef>}
-				component={EpisodeComposition as any}
-				inputProps={props as any}
-				durationInFrames={tl.totalFrames}
-				fps={tl.fps}
-				compositionWidth={props.episode.format.width}
-				compositionHeight={props.episode.format.height}
-				style={{width: '100%', height: '100%'}}
-				controls
-				clickToPlay
-				acknowledgeRemotionLicense
-			/>
-		</div>
-	);
-};
+import {EpisodePlayer, Issues, JobPanel, ToastCtx, api, fmtS, useJob, useToast, type EpisodeTabProps, type JobState, type Toast} from './lib';
+import {StoryLabTab} from './sections/StoryLabTab';
+import {ShotsTab} from './sections/ShotsTab';
+import {PackagingTab} from './sections/PackagingTab';
+import {CompareTab} from './sections/CompareTab';
+import {QcTab} from './sections/QcTab';
+import {StudioHomePage} from './sections/StudioHome';
+import {StoryRadarPage} from './sections/StoryRadar';
+import {PerformancePage} from './sections/PerformancePage';
+import {ExperimentsPage} from './sections/ExperimentsPage';
+import {InsightsPage} from './sections/InsightsPage';
+import {SettingsPage} from './sections/SettingsPage';
+import {LibraryPage} from './sections/LibraryPage';
 
 /* ------------------------------------------------------------------ episode tabs */
-const Issues: React.FC<{v?: {errors?: string[]; warnings?: string[]; info?: string[]} | null}> = ({v}) =>
-	v ? (
-		<ul className="issues">
-			{v.errors?.map((e, i) => <li key={`e${i}`} className="e">{e}</li>)}
-			{v.warnings?.map((e, i) => <li key={`w${i}`} className="w">{e}</li>)}
-			{v.info?.map((e, i) => <li key={`i${i}`} className="i">{e}</li>)}
-		</ul>
-	) : null;
-
-const fmtS = (s: number) => `${Math.floor(s / 60)}:${(s % 60).toFixed(1).padStart(4, '0')}`;
-
 const Overview: React.FC<{d: any; run: (type: string, force?: boolean) => void; busy: boolean; job: JobState}> = ({d, run, busy, job}) => {
 	const tl = d.timeline;
 	const qc = d.qc;
@@ -537,28 +412,6 @@ const VoiceTab: React.FC<{d: any | null; run?: (type: string, force?: boolean) =
 	);
 };
 
-const QcTab: React.FC<{d: any}> = ({d}) => {
-	const qc = d.qc;
-	if (!qc) return <div className="empty">QC has not run yet. Render the master, then run QC.</div>;
-	const cls: Record<string, string> = {pass: 'ok', warn: 'warn', fail: 'fail', info: ''};
-	return (
-		<div className="grid">
-			<div className="row">
-				<span className={`badge ${qc.passed ? 'ok' : 'fail'}`} style={{fontSize: 13}}>{qc.passed ? 'QC PASSED' : 'QC FAILED'}</span>
-				<span className="muted">{qc.summary.pass} pass · {qc.summary.warn} warn · {qc.summary.fail} fail · {new Date(qc.checkedAt).toLocaleString()}</span>
-			</div>
-			<table className="t">
-				<thead><tr><th>Group</th><th>Check</th><th>Result</th><th>Detail</th></tr></thead>
-				<tbody>{qc.checks.map((c: any, i: number) => <tr key={i}><td className="muted">{c.group}</td><td>{c.name}</td><td><span className={`badge ${cls[c.status]}`}>{c.status}</span></td><td className="mono" style={{fontSize: 12}}>{c.detail}</td></tr>)}</tbody>
-			</table>
-			<div className="card">
-				<h3>Inspection frames</h3>
-				<div className="frames">{qc.frames.map((f: any) => <a key={f.file} href={`/files/${d.id}/${f.file}`} target="_blank"><img src={`/files/${d.id}/${f.file}?t=${qc.checkedAt}`} title={`${f.scene} @ ${f.time}s`} /></a>)}</div>
-			</div>
-		</div>
-	);
-};
-
 const FilesTab: React.FC<{d: any}> = ({d}) => {
 	const toast = useToast();
 	const f = d.files;
@@ -594,8 +447,10 @@ const FilesTab: React.FC<{d: any}> = ({d}) => {
 	);
 };
 
-const TABS = ['overview', 'preview', 'scenes', 'json', 'sources', 'voice', 'qc', 'files'] as const;
-const TAB_LABEL: Record<string, string> = {overview: 'Overview', preview: 'Preview', scenes: 'Scenes', json: 'Script JSON', sources: 'Sources', voice: 'Voice', qc: 'QC', files: 'Files'};
+const TABS = ['overview', 'preview', 'story', 'scenes', 'shots', 'package', 'compare', 'json', 'sources', 'voice', 'qc', 'files'] as const;
+const TAB_LABEL: Record<string, string> = {overview: 'Overview', preview: 'Preview', story: 'Story Lab', scenes: 'Scenes', shots: 'Shots', package: 'Packaging', compare: 'Compare', json: 'Script JSON', sources: 'Sources', voice: 'Voice', qc: 'QC', files: 'Files'};
+/** Feature tabs (sections/*): they keep focus when a job starts and show the job panel beneath them. */
+const SECTION_TABS: Record<string, React.FC<EpisodeTabProps>> = {story: StoryLabTab, shots: ShotsTab, package: PackagingTab, compare: CompareTab};
 
 const EpisodeView: React.FC<{id: string; tab: string; setTab: (t: string) => void; onChanged: () => void}> = ({id, tab, setTab, onChanged}) => {
 	const [d, setD] = useState<any>(null);
@@ -614,7 +469,7 @@ const EpisodeView: React.FC<{id: string; tab: string; setTab: (t: string) => voi
 		try {
 			const r = await api('POST', `/api/episodes/${id}/jobs`, {type, force});
 			follow(r.jobId);
-			if (tab !== 'overview' && tab !== 'voice') setTab('overview');
+			if (tab !== 'overview' && tab !== 'voice' && !SECTION_TABS[tab]) setTab('overview');
 		} catch (e: any) {
 			toast({msg: e.message, err: true, details: e.details});
 		}
@@ -622,6 +477,7 @@ const EpisodeView: React.FC<{id: string; tab: string; setTab: (t: string) => voi
 	if (err) return <div className="empty">{err}</div>;
 	if (!d) return <div className="empty">Loading…</div>;
 	const busy = job.status === 'running';
+	const SectionTab = SECTION_TABS[tab];
 	return (
 		<>
 			<div className="head">
@@ -642,7 +498,15 @@ const EpisodeView: React.FC<{id: string; tab: string; setTab: (t: string) => voi
 			{tab === 'json' ? <JsonTab d={d} reload={load} /> : null}
 			{tab === 'sources' ? <SourcesTab d={d} reload={load} /> : null}
 			{tab === 'voice' ? <><VoiceTab d={d} run={run} busy={busy} reload={load} /><div style={{marginTop: 16}}><JobPanel job={job} /></div></> : null}
-			{tab === 'qc' ? <QcTab d={d} /> : null}
+			{tab === 'qc' ? <QcTab d={d} reload={load} run={run} busy={busy} /> : null}
+			{SectionTab ? (
+				<>
+					<SectionTab d={d} reload={load} run={run} busy={busy} />
+					<div style={{marginTop: 16}}>
+						<JobPanel job={job} />
+					</div>
+				</>
+			) : null}
 			{tab === 'files' ? <FilesTab d={d} /> : null}
 		</>
 	);
@@ -685,26 +549,22 @@ const NewEpisode: React.FC<{onDone: (id: string) => void}> = ({onDone}) => {
 	);
 };
 
-const LibraryPage: React.FC = () => {
-	const [props, setProps] = useState<any>(null);
-	useEffect(() => { api('GET', '/api/library').then(setProps); }, []);
-	if (!props) return <div className="empty">Loading…</div>;
-	return (
-		<>
-			<div className="head"><div><div className="kicker">Design system</div><h1>Animation library</h1><div className="muted">Every visual type with illustrative demo content. Scene ids match the visual type names used in episode.json.</div></div></div>
-			<div className="player-wrap" style={{marginTop: 20}}>
-				<EpisodePlayer props={props} />
-				<div className="scene-list">{props.episode.scenes.map((s: any) => <div key={s.id} className="scene-item"><b className="mono">{s.visual.type}</b> <span className="muted">· {s.id}</span></div>)}</div>
-			</div>
-		</>
-	);
+/* ------------------------------------------------------------------ app */
+/**
+ * Hash routes: #/home (default) · #/radar[/<storyId>] · #/library · #/voice · #/performance ·
+ * #/experiments · #/insights · #/settings · #/new · #/episode/<id>/<tab>[/<sub>].
+ */
+const parseHash = () => {
+	const [page = '', a = '', b = '', sub = ''] = location.hash.replace(/^#\/?/, '').split('/').map(decodeURIComponent);
+	return page === 'episode' ? {page, id: a, tab: b || 'overview', sub} : {page, id: page === 'radar' ? a : '', tab: 'overview', sub: ''};
 };
 
-/* ------------------------------------------------------------------ app */
-const parseHash = () => {
-	const [page = '', id = '', tab = 'overview'] = location.hash.replace(/^#\/?/, '').split('/');
-	return {page, id, tab};
-};
+const NAV: Array<[string, Array<[string, string]>]> = [
+	['Studio', [['home', 'Home'], ['radar', 'Story Radar'], ['library', 'Animation library'], ['voice', 'Voice lab']]],
+	['Channel', [['performance', 'Performance'], ['experiments', 'Experiments'], ['insights', 'Insights']]],
+];
+
+const PAGES: Record<string, React.FC> = {home: StudioHomePage, radar: StoryRadarPage, library: LibraryPage, performance: PerformancePage, experiments: ExperimentsPage, insights: InsightsPage, settings: SettingsPage};
 
 const App: React.FC = () => {
 	const [route, setRoute] = useState(parseHash());
@@ -718,14 +578,23 @@ const App: React.FC = () => {
 		return () => removeEventListener('hashchange', h);
 	}, []);
 	useEffect(() => {
-		if (!route.page && episodes.length) location.hash = `#/episode/${episodes[0].id}/overview`;
-	}, [episodes, route.page]);
+		if (route.page) return;
+		history.replaceState(null, '', '#/home');
+		setRoute(parseHash());
+	}, [route.page]);
 	useEffect(() => {
 		if (!toast) return;
 		const t = setTimeout(() => setToast(null), toast.err ? 9000 : 4000);
 		return () => clearTimeout(t);
 	}, [toast]);
 	const go = (h: string) => (location.hash = h);
+	const isEpisode = route.page === 'episode';
+	const Page = PAGES[route.page];
+	const navLink = (page: string, label: string) => (
+		<div key={page} className={`nav-link ${route.page === page ? 'active' : ''}`} onClick={() => go(`#/${page}`)}>
+			{label}
+		</div>
+	);
 	return (
 		<ToastCtx.Provider value={setToast}>
 			<div className="app">
@@ -735,9 +604,15 @@ const App: React.FC = () => {
 						<div><b>INTERESTING <span>TRADES</span></b><small>Production studio</small></div>
 					</div>
 					<button className="btn primary" style={{width: '100%'}} onClick={() => go('#/new')}>+ New / import episode</button>
+					{NAV.map(([group, links]) => (
+						<React.Fragment key={group}>
+							<h4>{group}</h4>
+							{links.map(([page, label]) => navLink(page, label))}
+						</React.Fragment>
+					))}
 					<h4>Episodes</h4>
 					{episodes.map((e) => (
-						<div key={e.id} className={`ep-link ${route.id === e.id ? 'active' : ''}`} onClick={() => go(`#/episode/${e.id}/${route.tab || 'overview'}`)}>
+						<div key={e.id} className={`ep-link ${isEpisode && route.id === e.id ? 'active' : ''}`} onClick={() => go(`#/episode/${e.id}/${isEpisode ? route.tab : 'overview'}`)}>
 							<div className="case">CASE {e.caseNumber}</div>
 							<div className="t">{e.title}</div>
 							<div className="badges">
@@ -748,16 +623,15 @@ const App: React.FC = () => {
 							</div>
 						</div>
 					))}
-					<h4>Studio</h4>
-					<div className={`nav-link ${route.page === 'library' ? 'active' : ''}`} onClick={() => go('#/library')}>Animation library</div>
-					<div className={`nav-link ${route.page === 'voice' ? 'active' : ''}`} onClick={() => go('#/voice')}>Voice lab</div>
+					{!episodes.length ? <div className="muted" style={{padding: '4px 10px'}}>No episodes yet — create one.</div> : null}
+					<div className="side-foot">{navLink('settings', 'Settings')}</div>
 				</aside>
 				<main className="main">
-					{route.page === 'episode' && route.id ? <EpisodeView id={route.id} tab={route.tab} setTab={(t) => go(`#/episode/${route.id}/${t}`)} onChanged={refresh} /> : null}
+					{isEpisode && route.id ? <EpisodeView id={route.id} tab={route.tab} setTab={(t) => go(`#/episode/${route.id}/${t}`)} onChanged={refresh} /> : null}
 					{route.page === 'new' ? <><div className="head"><div><div className="kicker">Library</div><h1>New episode</h1></div></div><div style={{marginTop: 20}}><NewEpisode onDone={(id) => { refresh(); go(`#/episode/${id}/overview`); }} /></div></> : null}
-					{route.page === 'library' ? <LibraryPage /> : null}
+					{Page ? <Page key={route.page} /> : null}
 					{route.page === 'voice' ? <><div className="head"><div><div className="kicker">Narration</div><h1>Voice lab</h1></div></div><div style={{marginTop: 20}}><VoiceTab d={null} /></div></> : null}
-					{!route.page && !episodes.length ? <div className="empty">No episodes yet — create one.</div> : null}
+					{route.page && !Page && !isEpisode && route.page !== 'new' && route.page !== 'voice' ? <div className="empty">Unknown page “{route.page}”. <a href="#/home">Go home</a></div> : null}
 				</main>
 			</div>
 			{toast ? (

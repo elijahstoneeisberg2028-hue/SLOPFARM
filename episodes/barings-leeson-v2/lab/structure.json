@@ -1,0 +1,421 @@
+{
+  "episodeId": "barings-leeson",
+  "generatedAt": "2026-12-01T03:24:06.590Z",
+  "basis": "narration",
+  "duration": 59.9,
+  "recommendation": {
+    "structure": "countdown",
+    "reason": "A visible clock: Leeson left Singapore (C18, 1995-02-23), and 3 days later Barings collapsed (C20).",
+    "alternatives": [
+      {
+        "structure": "two-truths",
+        "reason": "Two documented truths collide: a £102 million reported profit (C11) against more than £200 million of hidden losses (C10)."
+      },
+      {
+        "structure": "in-medias-res",
+        "reason": "A climactic, precisely dated event to open on: the collapse on 1995-02-26 (C20)."
+      },
+      {
+        "structure": "mystery",
+        "reason": "A hidden object to investigate: account 88888 (C07)."
+      },
+      {
+        "structure": "rise-and-fall",
+        "reason": "Documented success (£102 million profit, C11) before the collapse (C20)."
+      },
+      {
+        "structure": "investigation",
+        "reason": "The dependable default: a clear mechanism told in order, each beat raising the next question."
+      }
+    ]
+  },
+  "classification": {
+    "template": "investigation",
+    "confidence": "high",
+    "notes": [
+      "Investigation: roles follow the investigation order in 100% of transitions."
+    ]
+  },
+  "roles": [
+    {
+      "sceneId": "cold-open",
+      "role": "hook",
+      "start": 0,
+      "end": 5.7667,
+      "inferred": false
+    },
+    {
+      "sceneId": "the-bank",
+      "role": "context",
+      "start": 5.1667,
+      "end": 8.5667,
+      "inferred": false
+    },
+    {
+      "sceneId": "the-trader",
+      "role": "context",
+      "start": 8.0667,
+      "end": 13.1333,
+      "inferred": false
+    },
+    {
+      "sceneId": "two-jobs",
+      "role": "escalation",
+      "start": 12.6333,
+      "end": 20.2333,
+      "inferred": false
+    },
+    {
+      "sceneId": "account-88888",
+      "role": "escalation",
+      "start": 19.7333,
+      "end": 26.6,
+      "inferred": false
+    },
+    {
+      "sceneId": "losses-grow",
+      "role": "escalation",
+      "start": 26,
+      "end": 31.6667,
+      "inferred": false
+    },
+    {
+      "sceneId": "kobe",
+      "role": "escalation",
+      "start": 31.0667,
+      "end": 37.6333,
+      "inferred": false
+    },
+    {
+      "sceneId": "flight",
+      "role": "turn",
+      "start": 37.0333,
+      "end": 41.4,
+      "inferred": false
+    },
+    {
+      "sceneId": "collapse",
+      "role": "turn",
+      "start": 41,
+      "end": 48.8667,
+      "inferred": false
+    },
+    {
+      "sceneId": "one-pound",
+      "role": "consequence",
+      "start": 48.3667,
+      "end": 51.8667,
+      "inferred": false
+    },
+    {
+      "sceneId": "verdict",
+      "role": "consequence",
+      "start": 51.3667,
+      "end": 55,
+      "inferred": false
+    },
+    {
+      "sceneId": "final-line",
+      "role": "payoff",
+      "start": 54.4,
+      "end": 58.5,
+      "inferred": false
+    },
+    {
+      "sceneId": "end-card",
+      "role": "endcard",
+      "start": 57.7,
+      "end": 59.9,
+      "inferred": false
+    }
+  ],
+  "beatSheet": {
+    "structure": "countdown",
+    "format": "55-60",
+    "targetSeconds": 57.5,
+    "beats": [
+      {
+        "role": "hook",
+        "start": 0,
+        "end": 2.9,
+        "seconds": 2.9,
+        "claims": [
+          {
+            "id": "C21",
+            "text": "Leeson's unauthorised trading caused cumulative losses of £827 million.",
+            "status": "verified"
+          }
+        ],
+        "scenes": [
+          "cold-open"
+        ],
+        "note": "1 scene(s) now; aim for ~2.9 s. Teases C21, told in full later."
+      },
+      {
+        "role": "context",
+        "start": 2.9,
+        "end": 6.9,
+        "seconds": 4,
+        "claims": [
+          {
+            "id": "C02",
+            "text": "Barings helped finance the Louisiana Purchase (1803).",
+            "status": "verified"
+          }
+        ],
+        "scenes": [
+          "the-bank",
+          "the-trader"
+        ],
+        "note": "2 scene(s) now; aim for ~4 s."
+      },
+      {
+        "role": "escalation",
+        "start": 6.9,
+        "end": 25.9,
+        "seconds": 19,
+        "claims": [
+          {
+            "id": "C09",
+            "text": "By the end of 1993, cumulative hidden losses exceeded £20 million.",
+            "status": "verified"
+          },
+          {
+            "id": "C10",
+            "text": "By the end of 1994, cumulative hidden losses exceeded £200 million.",
+            "status": "verified"
+          },
+          {
+            "id": "C05",
+            "text": "Leeson ran both the trading and the back office that processed and settled the trades.",
+            "status": "verified"
+          },
+          {
+            "id": "C06",
+            "text": "A 1994 internal audit recommended that Leeson should not also run the back office; Barings did not implement it.",
+            "status": "verified"
+          },
+          {
+            "id": "C07",
+            "text": "Leeson hid his losses in an error account numbered 88888.",
+            "status": "verified"
+          }
+        ],
+        "scenes": [
+          "two-jobs",
+          "account-88888",
+          "losses-grow",
+          "kobe"
+        ],
+        "note": "4 scene(s) now; aim for ~19 s."
+      },
+      {
+        "role": "turn",
+        "start": 25.9,
+        "end": 35.7,
+        "seconds": 9.8,
+        "claims": [
+          {
+            "id": "C18",
+            "text": "Leeson left Singapore on 23 February 1995.",
+            "status": "verified"
+          },
+          {
+            "id": "C20",
+            "text": "Barings was unable to continue trading and applied for administration; the Bank of England announced this late on Sunday 26 February 1995.",
+            "status": "verified"
+          }
+        ],
+        "scenes": [
+          "flight",
+          "collapse"
+        ],
+        "note": "2 scene(s) now; aim for ~9.8 s."
+      },
+      {
+        "role": "consequence",
+        "start": 35.7,
+        "end": 48.9,
+        "seconds": 13.2,
+        "claims": [
+          {
+            "id": "C26",
+            "text": "ING took control of Barings on 6 March 1995 for a symbolic £1, injecting £660 million.",
+            "status": "verified"
+          },
+          {
+            "id": "C25",
+            "text": "Leeson was arrested at Frankfurt airport on 2 March 1995.",
+            "status": "verified"
+          },
+          {
+            "id": "C27",
+            "text": "Leeson was extradited from Germany to Singapore on 23 November 1995.",
+            "status": "verified"
+          }
+        ],
+        "scenes": [
+          "one-pound",
+          "verdict"
+        ],
+        "note": "2 scene(s) now; aim for ~13.2 s."
+      },
+      {
+        "role": "payoff",
+        "start": 48.9,
+        "end": 57.5,
+        "seconds": 8.6,
+        "claims": [
+          {
+            "id": "C01",
+            "text": "Barings was founded in London in 1762.",
+            "status": "verified"
+          },
+          {
+            "id": "C31",
+            "text": "Interpretation: nobody was effectively checking Leeson.",
+            "status": "interpretation"
+          }
+        ],
+        "scenes": [
+          "final-line"
+        ],
+        "note": "1 scene(s) now; aim for ~8.6 s."
+      }
+    ],
+    "sceneOrder": [
+      "cold-open",
+      "the-bank",
+      "the-trader",
+      "two-jobs",
+      "account-88888",
+      "losses-grow",
+      "kobe",
+      "flight",
+      "collapse",
+      "one-pound",
+      "verdict",
+      "final-line",
+      "end-card"
+    ],
+    "cut": [
+      {
+        "id": "C19",
+        "text": "The Bank of England, the Treasury, the Chancellor and the Prime Minister learned of the positions on Friday 24 February 1995.",
+        "reason": "Consequence window holds 3 claims at 55–60 s; lower priority."
+      },
+      {
+        "id": "C11",
+        "text": "Barings' draft 1994 accounts showed a pre-tax profit of £102 million.",
+        "reason": "Consequence window holds 3 claims at 55–60 s; lower priority."
+      },
+      {
+        "id": "C13",
+        "text": "London advanced more than £300 million for supposed client trading against only about £31 million of client collateral.",
+        "reason": "Consequence window holds 3 claims at 55–60 s; lower priority."
+      },
+      {
+        "id": "C03",
+        "text": "Barings survived a near-collapse in 1890, rescued by a consortium organised by the Bank of England.",
+        "reason": "Context window holds 1 claim at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C04",
+        "text": "Nick Leeson joined Barings Futures Singapore as general manager and head trader in 1992.",
+        "reason": "Context window holds 1 claim at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C24",
+        "text": "Barings had about 4,000 employees when it failed.",
+        "reason": "Context window holds 1 claim at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C32",
+        "text": "Nick Leeson was born in 1967 and grew up in Watford, England.",
+        "reason": "Context window holds 1 claim at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C33",
+        "text": "Barings had been in merchant banking for more than 230 years — one of the oldest names in British banking.",
+        "reason": "Context window holds 1 claim at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C12",
+        "text": "London accepted extraordinary apparent profits from Singapore without challenge.",
+        "reason": "Escalation window holds 5 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C14",
+        "text": "By early 1995 Leeson held long Nikkei futures, short Japanese government bond futures and a short-volatility options position.",
+        "reason": "Escalation window holds 5 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C15",
+        "text": "The Great Hanshin (Kobe) earthquake struck on 17 January 1995.",
+        "reason": "Escalation window holds 5 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C16",
+        "text": "The Nikkei 225 fell from 19,684 (4 January 1995) to 17,473 (24 February 1995).",
+        "reason": "Escalation window holds 5 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C17",
+        "text": "As the market fell, Leeson kept adding to his bets in the hope of a recovery.",
+        "reason": "Escalation window holds 5 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C30",
+        "text": "The Bank of England inquiry found unauthorised, concealed trading; serious failures of control and managerial confusion; and that auditors and regulators had not detected the true position.",
+        "reason": "Escalation window holds 5 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C23",
+        "text": "A private-sector rescue failed because the outstanding contracts' liability could not be capped, and no public money was used.",
+        "reason": "Consequence window holds 3 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C28",
+        "text": "On 2 December 1995 a Singapore court sentenced Leeson to six and a half years after he pleaded guilty to two charges — deceiving Barings' auditors and cheating the Singapore exchange — with other charges taken into consideration.",
+        "reason": "Consequence window holds 3 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C29",
+        "text": "Leeson was released on 3 July 1999 after his sentence was reduced for good behaviour; he had colon-cancer surgery while in prison.",
+        "reason": "Consequence window holds 3 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C21",
+        "text": "Leeson's unauthorised trading caused cumulative losses of £827 million.",
+        "reason": "Turn window holds 2 claims at 55–60 s; lower priority (currently narrated)."
+      },
+      {
+        "id": "C22",
+        "text": "The losses were more than twice Barings' capital (group capital was about £350 million at the end of 1994).",
+        "reason": "Turn window holds 2 claims at 55–60 s; lower priority (currently narrated)."
+      }
+    ],
+    "notes": [
+      "Countdown at 55–60 s (target 57.5 s). Structures are guidance, not a forced template.",
+      "14 claim(s) fit; 19 would be cut or merged.",
+      "Keep the clock visible: date stamps or a day counter on each escalation scene."
+    ]
+  },
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 59.9,
+    "estimatedSeconds": 62.6,
+    "essentialBeats": 11,
+    "rationale": [
+      "12 narrated scene(s) introduce new verified claims → 9.8 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "7 distinct names exceed the comfortable 5 → +1 beat(s) of orientation.",
+      "11 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+      "Actual length 59.9 s sits inside 55–60 s.",
+      "Word-rate estimate 62.6 s vs narration 59.9 s (-2.7 s)."
+    ]
+  }
+}

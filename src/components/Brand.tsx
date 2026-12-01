@@ -132,3 +132,13 @@ export const SourceCredit: React.FC<{text: string; delay?: number}> = ({text, de
 		</div>
 	);
 };
+
+/**
+ * Branding fade-in (0..1). By default the bug, case file and progress ruler fade
+ * in over 0.4–1.0 s; with `revealAfter` (seconds — the end of the hook's narration)
+ * they fade in from 0.2 s after it, over 0.6 s, keeping the hook frame clean.
+ */
+export const brandReveal = (frame: number, fps: number, revealAfter?: number | null): number => {
+	const [a, b] = revealAfter != null ? [revealAfter + 0.2, revealAfter + 0.8] : [0.4, 1.0];
+	return interpolate(frame, [fps * a, fps * b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+};

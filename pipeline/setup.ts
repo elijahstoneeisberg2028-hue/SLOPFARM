@@ -38,7 +38,10 @@ const STUDIO_HF = {
 	aligner: {repo: 'https://huggingface.co/facebook/wav2vec2-base-960h/resolve/main', dir: 'aligner', files: ['config.json', 'preprocessor_config.json', 'vocab.json', 'tokenizer_config.json', 'special_tokens_map.json', 'model.safetensors']},
 };
 
-/** Find a Python between 3.10 and 3.13 for the PyTorch-based studio environment. */
+const TORCH_VERSION = '2.7.1';
+const CHATTERBOX = 'chatterbox-tts==0.1.7';
+
+/** Find a Python between 3.10 and 3.13 (PyTorch, onnxruntime and kokoro-onnx have wheels for these). */
 const findStudioPython = (): string | null => {
 	const names = process.platform === 'win32' ? ['py -3.11', 'py -3.12', 'py -3.10', 'python'] : ['python3.11', 'python3.12', 'python3.10', 'python3.13', 'python3'];
 	for (const n of names) {
@@ -63,14 +66,31 @@ const setupStudio = async (withStandard: boolean) => {
 		log.info(`Creating .venv-studio with ${base}…`);
 		if (spawnSync(cmd, [...args, '-m', 'venv', venv], {stdio: 'inherit'}).status !== 0) throw new PipelineError('Could not create .venv-studio.');
 	}
-	const hasTorch = spawnSync(py, ['-c', 'import torch'], {encoding: 'utf8'}).status === 0;
-	if (!hasTorch) {
-		const gpu = process.platform !== 'darwin' && spawnSync('nvidia-smi', [], {encoding: 'utf8'}).status === 0;
-		const torchArgs = ['-m', 'pip', 'install', '-q', 'torch==2.6.0', 'torchaudio==2.6.0', ...(process.platform === 'darwin' || gpu ? [] : ['--index-url', 'https://download.pytorch.org/whl/cpu'])];
-		log.info(`Installing PyTorch (${process.platform === 'darwin' ? 'Apple' : gpu ? 'CUDA' : 'CPU'} build)…`);
-		if (spawnSync(py, torchArgs, {stdio: 'inherit'}).status !== 0) throw new PipelineError('PyTorch installation failed (see output above).');
+	// PyTorch 2.7.1 built against CUDA 12.8: the first release line with Blackwell (RTX 50-series, sm_120) kernels.
+	const gpu = process.platform !== 'darwin' && spawnSync('nvidia-smi', [], {encoding: 'utf8'}).status === 0;
+	const torchCheck = spawnSync(py, ['-c', 'import torch; print(torch.__version__)'], {encoding: 'utf8'});
+	const torchV = torchCheck.status === 0 ? torchCheck.stdout.trim() : '';
+	const torchOk = !!torchV && torchV.startsWith(TORCH_VERSION) && (!gpu || torchV.includes('+cu128'));
+	if (!torchOk) {
+		// The CUDA wheel is ~3 GB: use a current pip (resumable downloads), a long read timeout and an outer retry loop,
+		// because a stalled stream mid-download is not retried by pip itself.
+		spawnSync(py, ['-m', 'pip', 'install', '-q', '--upgrade', 'pip'], {stdio: 'inherit'});
+		const canResume = (spawnSync(py, ['-m', 'pip', 'install', '--help'], {encoding: 'utf8'}).stdout ?? '').includes('--resume-retries');
+		// A same-version CPU build would satisfy "torch==X", so remove a wrong build first instead of --force-reinstall (which re-downloads every dependency).
+		if (torchV) spawnSync(py, ['-m', 'pip', 'uninstall', '-y', 'torch', 'torchaudio'], {stdio: 'inherit'});
+		const index = process.platform === 'darwin' ? [] : ['--index-url', `https://download.pytorch.org/whl/${gpu ? 'cu128' : 'cpu'}`];
+		const torchArgs = ['-m', 'pip', 'install', '--timeout', '300', '--retries', '10', ...(canResume ? ['--resume-retries', '20'] : []), `torch==${TORCH_VERSION}`, `torchaudio==${TORCH_VERSION}`, ...index];
+		log.info(`Installing PyTorch ${TORCH_VERSION} (${process.platform === 'darwin' ? 'Apple' : gpu ? 'CUDA 12.8, ~3 GB download' : 'CPU'} build)${torchV ? `, replacing ${torchV}` : ''}…`);
+		let ok = false;
+		for (let attempt = 1; attempt <= 3 && !ok; attempt++) {
+			if (attempt > 1) log.warn(`PyTorch download failed — retrying (attempt ${attempt}/3)…`);
+			ok = spawnSync(py, torchArgs, {stdio: 'inherit'}).status === 0;
+		}
+		if (!ok) throw new PipelineError('PyTorch installation failed (see output above). Re-run `npm run setup` — finished steps are skipped.');
 	}
 	if (spawnSync(py, ['-m', 'pip', 'install', '-q', '-r', path.join(ROOT, 'tts', 'requirements-studio.txt')], {stdio: 'inherit'}).status !== 0) throw new PipelineError('Studio voice packages failed to install.');
+	// chatterbox-tts pins torch==2.6.0 (no Blackwell support); its other deps are in requirements-studio.txt.
+	if (spawnSync(py, ['-m', 'pip', 'install', '-q', '--no-deps', CHATTERBOX], {stdio: 'inherit'}).status !== 0) throw new PipelineError('chatterbox-tts failed to install.');
 	log.ok('Studio Python packages installed');
 	for (const key of ['turbo', 'aligner', ...(withStandard ? ['standard'] : [])] as Array<keyof typeof STUDIO_HF>) {
 		const m = STUDIO_HF[key];
@@ -105,9 +125,11 @@ export const setup = async (opts: {voices?: string[]; studio?: boolean; studioSt
 	log.step('Python environment for narration');
 	const venvPy = process.platform === 'win32' ? path.join(ROOT, '.venv', 'Scripts', 'python.exe') : path.join(ROOT, '.venv', 'bin', 'python');
 	if (!fs.existsSync(venvPy)) {
-		const sysPy = process.platform === 'win32' ? 'python' : 'python3';
-		log.info(`Creating virtual environment with ${sysPy}…`);
-		const r = spawnSync(sysPy, ['-m', 'venv', path.join(ROOT, '.venv')], {stdio: 'inherit'});
+		const base = findStudioPython();
+		if (!base) throw new PipelineError('Narration needs Python 3.10–3.13 (3.11 recommended). Install it and retry.');
+		const [cmd, ...args] = base.split(' ');
+		log.info(`Creating virtual environment with ${base}…`);
+		const r = spawnSync(cmd, [...args, '-m', 'venv', path.join(ROOT, '.venv')], {stdio: 'inherit'});
 		if (r.status !== 0) throw new PipelineError('Could not create a Python virtual environment. Install Python 3.10+ and retry.');
 	}
 	const pip = spawnSync(venvPy, ['-m', 'pip', 'install', '-q', '-r', path.join(ROOT, 'tts', 'requirements.txt')], {stdio: 'inherit'});
