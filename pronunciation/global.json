@@ -1,0 +1,27 @@
+{
+  "name": "global",
+  "description": "Studio-wide pronunciation fixes for finance terms, institutions and names. 'say' is a respelling; 'ipa' is passed to the voice model verbatim. Test any entry with: npm run it -- pronounce \"text\"",
+  "entries": [
+    {"match": "Barings", "say": "Bairings", "note": "Barings rhymes with 'bearings'"},
+    {"match": "Baring", "say": "Bairing"},
+    {"match": "SIMEX", "say": "Simmex", "caseSensitive": true, "note": "Singapore International Monetary Exchange"},
+    {"match": "Nikkei", "say": "Nikkay"},
+    {"match": "Kobe", "say": "Koh-bay", "note": "the Japanese city, not the athlete"},
+    {"match": "Changi", "say": "Chang-ee"},
+    {"match": "Hanshin", "say": "Han-shin"},
+    {"match": "Osaka", "say": "Oh-sahka"},
+    {"match": "FTSE", "say": "Footsie", "caseSensitive": true},
+    {"match": "NASDAQ", "say": "Nazdack"},
+    {"match": "LIBOR", "say": "Lie-bore"},
+    {"match": "Ponzi", "say": "Ponzee"},
+    {"match": "Madoff", "say": "Maydoff"},
+    {"match": "Lehman", "say": "Leeman"},
+    {"match": "Credit Suisse", "say": "Credit Swiss"},
+    {"match": "Société Générale", "say": "Sossy-etay Zhenner-al"},
+    {"match": "Kerviel", "say": "Kair-vee-el"},
+    {"match": "Archegos", "say": "Ar-kay-gos"},
+    {"match": "Lybrand", "say": "Lie-brand"},
+    {"match": "Euroyen", "say": "Euro-yen"},
+    {"match": "Frankfurt", "say": "Frank-furt"}
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "$ref": "#/definitions/Research",
+  "definitions": {
+    "Research": {
+      "type": "object",
+      "properties": {
+        "episodeId": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "preparedBy": {
+          "type": "string"
+        },
+        "preparedOn": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^S\\d{2,3}$"
+              },
+              "title": {
+                "type": "string"
+              },
+              "publisher": {
+                "type": "string"
+              },
+              "author": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "published": {
+                "type": "string",
+                "description": "Publication date (YYYY or YYYY-MM-DD)."
+              },
+              "accessed": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "primary",
+                  "official",
+                  "contemporaneous",
+                  "secondary",
+                  "reference",
+                  "data",
+                  "memoir"
+                ]
+              },
+              "reliability": {
+                "type": "string",
+                "enum": [
+                  "high",
+                  "medium",
+                  "low"
+                ]
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "publisher",
+              "type",
+              "reliability"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Z]\\d{2,3}$"
+              },
+              "claim": {
+                "type": "string"
+              },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "fact",
+                  "figure",
+                  "date",
+                  "quote",
+                  "interpretation",
+                  "legal"
+                ]
+              },
+              "evidence": {
+                "type": "string",
+                "description": "Verbatim excerpt(s) from the source(s), in quotation marks."
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^S\\d{2,3}$"
+                },
+                "minItems": 1
+              },
+              "historicalDate": {
+                "type": "string"
+              },
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "type": "string"
+              },
+              "context": {
+                "type": "string"
+              },
+              "caveats": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "verified",
+                  "disputed",
+                  "unverified",
+                  "interpretation",
+                  "allegation"
+                ]
+              },
+              "confidence": {
+                "type": "string",
+                "enum": [
+                  "high",
+                  "medium",
+                  "low"
+                ],
+                "default": "high"
+              },
+              "discrepancy": {
+                "type": "string",
+                "description": "How sources disagree, if they do."
+              },
+              "legalStage": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "accusation",
+                  "charge",
+                  "finding",
+                  "settlement",
+                  "conviction",
+                  "appeal",
+                  "sentence"
+                ],
+                "default": "none",
+                "description": "For legal matters, the exact procedural stage the claim describes."
+              },
+              "review": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "approved",
+                      "rejected"
+                    ],
+                    "default": "pending"
+                  },
+                  "reviewer": {
+                    "type": "string"
+                  },
+                  "date": {
+                    "type": "string"
+                  },
+                  "notes": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false,
+                "default": {}
+              }
+            },
+            "required": [
+              "id",
+              "claim",
+              "category",
+              "evidence",
+              "sourceIds",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "excluded": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "default": []
+              }
+            },
+            "required": [
+              "claim",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          "default": [],
+          "description": "Popular details deliberately NOT used, and why."
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "file": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "sourceId": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              },
+              "retrieved": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "file",
+              "description",
+              "sourceId"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "episodeId",
+        "title",
+        "preparedBy",
+        "preparedOn",
+        "summary",
+        "sources",
+        "claims"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

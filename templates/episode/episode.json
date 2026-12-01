@@ -1,0 +1,231 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "template",
+  "caseNumber": "000",
+  "meta": {
+    "title": "Working Title",
+    "description": "One or two sentences for the YouTube description: what happened, who, when, and why it matters.",
+    "subject": "Person / company / event",
+    "period": "YYYY–YYYY",
+    "location": "City · City",
+    "hook": "The single most surprising verified fact.",
+    "tags": [],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.2,
+    "leadIn": 0.2
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "cold_open",
+      "narration": "Replace with a provocative, factual opening line.",
+      "visual": {
+        "type": "title",
+        "kicker": "Case 000 · Place",
+        "title": "Working *Title*",
+        "subtitle": "One-line framing"
+      },
+      "background": {
+        "style": "spotlight",
+        "accent": "crimson",
+        "drift": "push"
+      },
+      "transition": {
+        "type": "ledger",
+        "duration": 0.6
+      },
+      "claims": [
+        "C01"
+      ]
+    },
+    {
+      "id": "context",
+      "beat": "context",
+      "narration": "Introduce the company, person and era.",
+      "visual": {
+        "type": "company",
+        "name": "Company Name",
+        "founded": "YYYY",
+        "location": "City",
+        "tagline": "What it was *known for*",
+        "facts": [
+          {
+            "k": "Fact",
+            "v": "Value"
+          }
+        ]
+      },
+      "background": {
+        "style": "vault",
+        "accent": "gold"
+      },
+      "transition": {
+        "type": "slideUp",
+        "duration": 0.5
+      },
+      "claims": [
+        "C01"
+      ]
+    },
+    {
+      "id": "operation",
+      "beat": "operation",
+      "narration": "Explain what happened, plainly.",
+      "visual": {
+        "type": "kinetic",
+        "lines": [
+          "What was *supposed* to happen",
+          "What **actually** happened"
+        ],
+        "style": "stack"
+      },
+      "background": {
+        "style": "grid"
+      },
+      "transition": {
+        "type": "fade",
+        "duration": 0.5
+      },
+      "claims": [
+        "C01"
+      ]
+    },
+    {
+      "id": "reveal",
+      "beat": "reveal",
+      "narration": "The turning point.",
+      "visual": {
+        "type": "counter",
+        "label": "Replace with a sourced figure",
+        "to": 100,
+        "prefix": "£",
+        "suffix": "M",
+        "illustrative": true
+      },
+      "background": {
+        "style": "vault",
+        "accent": "crimson",
+        "drift": "push"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.4
+      },
+      "claims": [
+        "C01"
+      ]
+    },
+    {
+      "id": "consequences",
+      "beat": "consequences",
+      "narration": "What happened afterwards.",
+      "visual": {
+        "type": "consequences",
+        "title": "Aftermath",
+        "items": [
+          {
+            "label": "Outcome one",
+            "value": "",
+            "detail": "Date · detail"
+          }
+        ]
+      },
+      "background": {
+        "style": "charcoal"
+      },
+      "transition": {
+        "type": "dip",
+        "duration": 0.6
+      },
+      "claims": [
+        "C01"
+      ]
+    },
+    {
+      "id": "final-line",
+      "beat": "final_line",
+      "narration": "A memorable, accurate closing observation.",
+      "visual": {
+        "type": "kinetic",
+        "lines": [
+          "*Closing*",
+          "**line.**"
+        ],
+        "style": "impact"
+      },
+      "background": {
+        "style": "spotlight",
+        "accent": "crimson",
+        "drift": "pull"
+      },
+      "transition": {
+        "type": "fade",
+        "duration": 0.8
+      },
+      "claims": [
+        "C01"
+      ]
+    },
+    {
+      "id": "end-card",
+      "beat": "end_card",
+      "narration": "",
+      "duration": {
+        "fixed": 2.2
+      },
+      "visual": {
+        "type": "endCard"
+      },
+      "background": {
+        "style": "vault",
+        "accent": "gold",
+        "drift": "none"
+      },
+      "captions": {
+        "position": "hidden"
+      },
+      "claims": []
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 000",
+    "headline": "Working Title",
+    "illustration": "bankFacade",
+    "accent": "crimson"
+  }
+}

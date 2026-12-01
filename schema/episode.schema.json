@@ -1,0 +1,2339 @@
+{
+  "$ref": "#/definitions/Episode",
+  "definitions": {
+    "Episode": {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string"
+        },
+        "schemaVersion": {
+          "type": "number",
+          "const": 1,
+          "default": 1
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "caseNumber": {
+          "type": "string",
+          "default": "000",
+          "description": "Episode number shown as \"CASE 001\"."
+        },
+        "meta": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 3
+            },
+            "description": {
+              "type": "string",
+              "minLength": 10
+            },
+            "subject": {
+              "type": "string"
+            },
+            "period": {
+              "type": "string"
+            },
+            "location": {
+              "type": "string"
+            },
+            "hook": {
+              "type": "string"
+            },
+            "tags": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "default": []
+            },
+            "language": {
+              "type": "string",
+              "default": "en-GB"
+            }
+          },
+          "required": [
+            "title",
+            "description",
+            "subject",
+            "period",
+            "location",
+            "hook"
+          ],
+          "additionalProperties": false
+        },
+        "format": {
+          "type": "object",
+          "properties": {
+            "width": {
+              "type": "integer",
+              "minimum": 320,
+              "maximum": 3840,
+              "default": 1080
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 320,
+              "maximum": 3840,
+              "default": 1920
+            },
+            "fps": {
+              "type": "integer",
+              "minimum": 12,
+              "maximum": 60,
+              "default": 30
+            }
+          },
+          "additionalProperties": false,
+          "default": {}
+        },
+        "voice": {
+          "type": "object",
+          "properties": {
+            "engine": {
+              "type": "string",
+              "enum": [
+                "kokoro",
+                "import"
+              ],
+              "default": "kokoro"
+            },
+            "voice": {
+              "type": "string",
+              "default": "bm_george",
+              "description": "Kokoro voice id, or a blend such as \"bm_george:0.7,bm_lewis:0.3\"."
+            },
+            "speed": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 1.6,
+              "default": 0.94
+            },
+            "pronunciation": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "default": [
+                "global"
+              ],
+              "description": "Pronunciation dictionaries to apply, in order. \"episode\" loads the episode-local file."
+            },
+            "sentencePause": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 0.3
+            },
+            "leadIn": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3,
+              "default": 0.35,
+              "description": "Silence before the first word of the episode."
+            }
+          },
+          "additionalProperties": false,
+          "default": {}
+        },
+        "audio": {
+          "type": "object",
+          "properties": {
+            "music": {
+              "type": "object",
+              "properties": {
+                "track": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "default": "tension"
+                },
+                "volume": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1,
+                  "default": 0.22
+                },
+                "duckTo": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1,
+                  "default": 0.09
+                }
+              },
+              "additionalProperties": false,
+              "default": {}
+            },
+            "sfx": {
+              "type": "object",
+              "properties": {
+                "enabled": {
+                  "type": "boolean",
+                  "default": true
+                },
+                "volume": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 2,
+                  "default": 0.55
+                }
+              },
+              "additionalProperties": false,
+              "default": {}
+            },
+            "narrationVolume": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1
+            },
+            "targetLufs": {
+              "type": "number",
+              "minimum": -30,
+              "maximum": -8,
+              "default": -14
+            }
+          },
+          "additionalProperties": false,
+          "default": {}
+        },
+        "captions": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean",
+              "default": true
+            },
+            "position": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "top",
+                "middle",
+                "lower",
+                "hidden"
+              ],
+              "default": "lower"
+            },
+            "fontSize": {
+              "type": "number",
+              "minimum": 32,
+              "maximum": 120,
+              "default": 68
+            },
+            "maxWordsPerPage": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10,
+              "default": 4
+            },
+            "maxCharsPerPage": {
+              "type": "integer",
+              "minimum": 8,
+              "maximum": 60,
+              "default": 24
+            },
+            "minPageSeconds": {
+              "type": "number",
+              "minimum": 0.2,
+              "maximum": 3,
+              "default": 0.7
+            },
+            "offsetSeconds": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1,
+              "default": 0,
+              "description": "Shift all subtitles (negative = earlier)."
+            },
+            "style": {
+              "type": "string",
+              "enum": [
+                "editorial",
+                "boxed",
+                "minimal"
+              ],
+              "default": "editorial"
+            },
+            "uppercase": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "additionalProperties": false,
+          "default": {}
+        },
+        "research": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "default": "research.json"
+            },
+            "gate": {
+              "type": "string",
+              "enum": [
+                "strict",
+                "warn"
+              ],
+              "default": "strict",
+              "description": "strict: unverified claims block rendering."
+            }
+          },
+          "additionalProperties": false,
+          "default": {}
+        },
+        "branding": {
+          "type": "object",
+          "properties": {
+            "showBug": {
+              "type": "boolean",
+              "default": true
+            },
+            "showCaseFile": {
+              "type": "boolean",
+              "default": true
+            },
+            "showProgress": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          "additionalProperties": false,
+          "default": {}
+        },
+        "scenes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              },
+              "beat": {
+                "type": "string",
+                "enum": [
+                  "cold_open",
+                  "context",
+                  "operation",
+                  "escalation",
+                  "reveal",
+                  "consequences",
+                  "final_line",
+                  "end_card",
+                  "other"
+                ],
+                "default": "other"
+              },
+              "narration": {
+                "type": "string",
+                "default": "",
+                "description": "Spoken text. *phrase* = gold emphasis in subtitles, **phrase** = crimson emphasis. Use real numbers (\"£827 million\"); pronunciation is handled automatically."
+              },
+              "audioFile": {
+                "type": "string",
+                "description": "Import a recorded narration for this scene (path relative to the episode folder) instead of TTS."
+              },
+              "duration": {
+                "type": "object",
+                "properties": {
+                  "min": {
+                    "type": "number",
+                    "minimum": 0.5,
+                    "maximum": 120,
+                    "description": "Minimum scene length in seconds."
+                  },
+                  "fixed": {
+                    "type": "number",
+                    "minimum": 0.5,
+                    "maximum": 120,
+                    "description": "Exact scene length (silent scenes, end cards)."
+                  },
+                  "padBefore": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 5,
+                    "description": "Silence before narration starts."
+                  },
+                  "padAfter": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 5,
+                    "description": "Hold after narration ends."
+                  }
+                },
+                "additionalProperties": false,
+                "default": {}
+              },
+              "visual": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "title"
+                      },
+                      "kicker": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "subtitle": {
+                        "type": "string"
+                      },
+                      "date": {
+                        "type": "string"
+                      },
+                      "illustration": {
+                        "type": "string",
+                        "enum": [
+                          "bankFacade",
+                          "tradingPit",
+                          "quoteBoard",
+                          "skyline",
+                          "seismograph",
+                          "ledger",
+                          "banknotes",
+                          "silhouette",
+                          "airplane",
+                          "gavel",
+                          "prisonBars",
+                          "documents"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "title"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "headlines"
+                      },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "text": {
+                              "type": "string"
+                            },
+                            "date": {
+                              "type": "string"
+                            },
+                            "label": {
+                              "type": "string",
+                              "description": "Small label above the headline, e.g. \"LONDON · 27 FEB 1995\"."
+                            }
+                          },
+                          "required": [
+                            "text"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 5
+                      },
+                      "reconstruction": {
+                        "type": "boolean",
+                        "default": true,
+                        "description": "Headlines written for the episode (not reproductions of real front pages) are marked as reconstructions."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "items"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "newspaper"
+                      },
+                      "masthead": {
+                        "type": "string",
+                        "default": "THE FINANCIAL RECORD"
+                      },
+                      "date": {
+                        "type": "string"
+                      },
+                      "headline": {
+                        "type": "string"
+                      },
+                      "subhead": {
+                        "type": "string"
+                      },
+                      "illustration": {
+                        "type": "string",
+                        "enum": [
+                          "bankFacade",
+                          "tradingPit",
+                          "quoteBoard",
+                          "skyline",
+                          "seismograph",
+                          "ledger",
+                          "banknotes",
+                          "silhouette",
+                          "airplane",
+                          "gavel",
+                          "prisonBars",
+                          "documents"
+                        ]
+                      },
+                      "stamp": {
+                        "type": "string"
+                      },
+                      "reconstruction": {
+                        "type": "boolean",
+                        "default": true
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "date",
+                      "headline"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "document"
+                      },
+                      "docType": {
+                        "type": "string",
+                        "enum": [
+                          "memo",
+                          "ledger",
+                          "report",
+                          "telex"
+                        ],
+                        "default": "report"
+                      },
+                      "header": {
+                        "type": "string"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "lines": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "text": {
+                              "type": "string"
+                            },
+                            "highlight": {
+                              "type": "boolean",
+                              "default": false
+                            },
+                            "redact": {
+                              "type": "boolean",
+                              "default": false
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "text"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 12
+                      },
+                      "stamp": {
+                        "type": "string"
+                      },
+                      "footer": {
+                        "type": "string"
+                      },
+                      "reconstruction": {
+                        "type": "boolean",
+                        "default": true,
+                        "description": "Stylised reconstruction rather than a facsimile of a real document."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "header",
+                      "title",
+                      "lines"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "evidence"
+                      },
+                      "label": {
+                        "type": "string",
+                        "default": "EXHIBIT A"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "body": {
+                        "type": "string"
+                      },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "k": {
+                              "type": "string"
+                            },
+                            "v": {
+                              "type": "string"
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "k",
+                            "v"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "maxItems": 6,
+                        "default": []
+                      },
+                      "stamp": {
+                        "type": "string"
+                      },
+                      "illustration": {
+                        "type": "string",
+                        "enum": [
+                          "bankFacade",
+                          "tradingPit",
+                          "quoteBoard",
+                          "skyline",
+                          "seismograph",
+                          "ledger",
+                          "banknotes",
+                          "silhouette",
+                          "airplane",
+                          "gavel",
+                          "prisonBars",
+                          "documents"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "title"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "person"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "role": {
+                        "type": "string"
+                      },
+                      "detail": {
+                        "type": "string"
+                      },
+                      "facts": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "k": {
+                              "type": "string"
+                            },
+                            "v": {
+                              "type": "string"
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "k",
+                            "v"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "maxItems": 4,
+                        "default": []
+                      },
+                      "silhouette": {
+                        "type": "string",
+                        "enum": [
+                          "male",
+                          "female",
+                          "generic"
+                        ],
+                        "default": "generic"
+                      },
+                      "caseNumber": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name",
+                      "role"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "company"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "founded": {
+                        "type": "string"
+                      },
+                      "location": {
+                        "type": "string"
+                      },
+                      "tagline": {
+                        "type": "string"
+                      },
+                      "facts": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "k": {
+                              "type": "string"
+                            },
+                            "v": {
+                              "type": "string"
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "k",
+                            "v"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "maxItems": 4,
+                        "default": []
+                      },
+                      "illustration": {
+                        "type": "string",
+                        "enum": [
+                          "bankFacade",
+                          "tradingPit",
+                          "quoteBoard",
+                          "skyline",
+                          "seismograph",
+                          "ledger",
+                          "banknotes",
+                          "silhouette",
+                          "airplane",
+                          "gavel",
+                          "prisonBars",
+                          "documents"
+                        ],
+                        "default": "bankFacade"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "date"
+                      },
+                      "date": {
+                        "type": "string",
+                        "description": "ISO date (YYYY-MM-DD) or free text."
+                      },
+                      "label": {
+                        "type": "string"
+                      },
+                      "sublabel": {
+                        "type": "string"
+                      },
+                      "style": {
+                        "type": "string",
+                        "enum": [
+                          "calendar",
+                          "typewriter",
+                          "stamp"
+                        ],
+                        "default": "calendar"
+                      },
+                      "accent": {
+                        "type": "string",
+                        "enum": [
+                          "cream",
+                          "gold",
+                          "crimson",
+                          "muted"
+                        ],
+                        "default": "crimson"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "date"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "map"
+                      },
+                      "center": {
+                        "type": "array",
+                        "minItems": 2,
+                        "maxItems": 2,
+                        "items": [
+                          {
+                            "type": "number",
+                            "minimum": -180,
+                            "maximum": 180
+                          },
+                          {
+                            "type": "number",
+                            "minimum": -90,
+                            "maximum": 90
+                          }
+                        ],
+                        "description": "[longitude, latitude] the camera centres on."
+                      },
+                      "zoom": {
+                        "type": "number",
+                        "minimum": 0.5,
+                        "maximum": 12,
+                        "default": 1.6
+                      },
+                      "zoomTo": {
+                        "type": "number",
+                        "minimum": 0.5,
+                        "maximum": 12,
+                        "description": "Animate the zoom to this value over the scene."
+                      },
+                      "highlight": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "default": [],
+                        "description": "Country names (Natural Earth names, e.g. \"Singapore\", \"Japan\", \"United Kingdom\")."
+                      },
+                      "markers": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "label": {
+                              "type": "string"
+                            },
+                            "at": {
+                              "type": "array",
+                              "minItems": 2,
+                              "maxItems": 2,
+                              "items": [
+                                {
+                                  "type": "number",
+                                  "minimum": -180,
+                                  "maximum": 180
+                                },
+                                {
+                                  "type": "number",
+                                  "minimum": -90,
+                                  "maximum": 90
+                                }
+                              ]
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ],
+                              "default": "gold"
+                            },
+                            "delay": {
+                              "type": "number",
+                              "default": 0
+                            }
+                          },
+                          "required": [
+                            "label",
+                            "at"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "default": []
+                      },
+                      "routes": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "from": {
+                              "type": "array",
+                              "minItems": 2,
+                              "maxItems": 2,
+                              "items": [
+                                {
+                                  "type": "number",
+                                  "minimum": -180,
+                                  "maximum": 180
+                                },
+                                {
+                                  "type": "number",
+                                  "minimum": -90,
+                                  "maximum": 90
+                                }
+                              ]
+                            },
+                            "to": {
+                              "type": "array",
+                              "minItems": 2,
+                              "maxItems": 2,
+                              "items": [
+                                {
+                                  "type": "number",
+                                  "minimum": -180,
+                                  "maximum": 180
+                                },
+                                {
+                                  "type": "number",
+                                  "minimum": -90,
+                                  "maximum": 90
+                                }
+                              ]
+                            },
+                            "label": {
+                              "type": "string"
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ],
+                              "default": "crimson"
+                            },
+                            "delay": {
+                              "type": "number",
+                              "default": 0.3
+                            }
+                          },
+                          "required": [
+                            "from",
+                            "to"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "default": []
+                      },
+                      "title": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "center"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "lineChart"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "subtitle": {
+                        "type": "string"
+                      },
+                      "data": {
+                        "type": "object",
+                        "properties": {
+                          "file": {
+                            "type": "string",
+                            "description": "CSV file path relative to the episode folder, e.g. \"data/nikkei225.csv\"."
+                          },
+                          "x": {
+                            "type": "string",
+                            "description": "Column holding the x value (ISO date or number)."
+                          },
+                          "y": {
+                            "type": "string",
+                            "description": "Column holding the numeric y value."
+                          },
+                          "from": {
+                            "type": "string",
+                            "description": "Optional inclusive lower bound on x (ISO date or number)."
+                          },
+                          "to": {
+                            "type": "string",
+                            "description": "Optional inclusive upper bound on x."
+                          }
+                        },
+                        "required": [
+                          "file",
+                          "x",
+                          "y"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "x": {
+                              "type": [
+                                "string",
+                                "number"
+                              ]
+                            },
+                            "y": {
+                              "type": "number"
+                            }
+                          },
+                          "required": [
+                            "x",
+                            "y"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "valuePrefix": {
+                        "type": "string",
+                        "default": ""
+                      },
+                      "valueSuffix": {
+                        "type": "string",
+                        "default": ""
+                      },
+                      "decimals": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 4,
+                        "default": 0
+                      },
+                      "annotations": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "x": {
+                              "type": [
+                                "string",
+                                "number"
+                              ]
+                            },
+                            "label": {
+                              "type": "string"
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ],
+                              "default": "crimson"
+                            }
+                          },
+                          "required": [
+                            "x",
+                            "label"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "default": []
+                      },
+                      "showChange": {
+                        "type": "boolean",
+                        "default": true,
+                        "description": "Show % change badge from first to last visible point."
+                      },
+                      "revealSeconds": {
+                        "type": "number",
+                        "minimum": 0.5,
+                        "maximum": 30
+                      },
+                      "illustrative": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "TRUE when values are NOT real data. Illustrative charts are stamped \"ILLUSTRATIVE\" on screen."
+                      },
+                      "sourceId": {
+                        "type": "string",
+                        "pattern": "^S\\d{2,3}$",
+                        "description": "Research source backing the data. Required unless illustrative."
+                      },
+                      "sourceLabel": {
+                        "type": "string",
+                        "description": "Short on-screen source credit, e.g. \"Nikkei Inc. via FRED\"."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "title"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "barChart"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "subtitle": {
+                        "type": "string"
+                      },
+                      "bars": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "label": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "number"
+                            },
+                            "display": {
+                              "type": "string",
+                              "description": "Text shown instead of the raw number, e.g. \"£200M+\"."
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ],
+                              "default": "gold"
+                            },
+                            "note": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "label",
+                            "value"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 8
+                      },
+                      "note": {
+                        "type": "string"
+                      },
+                      "illustrative": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "TRUE when values are NOT real data. Illustrative charts are stamped \"ILLUSTRATIVE\" on screen."
+                      },
+                      "sourceId": {
+                        "type": "string",
+                        "pattern": "^S\\d{2,3}$",
+                        "description": "Research source backing the data. Required unless illustrative."
+                      },
+                      "sourceLabel": {
+                        "type": "string",
+                        "description": "Short on-screen source credit, e.g. \"Nikkei Inc. via FRED\"."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "title",
+                      "bars"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "pie"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "slices": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "label": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "number",
+                              "exclusiveMinimum": 0
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ],
+                              "default": "gold"
+                            }
+                          },
+                          "required": [
+                            "label",
+                            "value"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 6
+                      },
+                      "centerLabel": {
+                        "type": "string"
+                      },
+                      "illustrative": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "TRUE when values are NOT real data. Illustrative charts are stamped \"ILLUSTRATIVE\" on screen."
+                      },
+                      "sourceId": {
+                        "type": "string",
+                        "pattern": "^S\\d{2,3}$",
+                        "description": "Research source backing the data. Required unless illustrative."
+                      },
+                      "sourceLabel": {
+                        "type": "string",
+                        "description": "Short on-screen source credit, e.g. \"Nikkei Inc. via FRED\"."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "title",
+                      "slices"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "counter"
+                      },
+                      "label": {
+                        "type": "string"
+                      },
+                      "from": {
+                        "type": "number",
+                        "default": 0
+                      },
+                      "to": {
+                        "type": "number"
+                      },
+                      "prefix": {
+                        "type": "string",
+                        "default": ""
+                      },
+                      "suffix": {
+                        "type": "string",
+                        "default": ""
+                      },
+                      "decimals": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 3,
+                        "default": 0
+                      },
+                      "accent": {
+                        "type": "string",
+                        "enum": [
+                          "cream",
+                          "gold",
+                          "crimson",
+                          "muted"
+                        ],
+                        "default": "crimson"
+                      },
+                      "sublabel": {
+                        "type": "string"
+                      },
+                      "rollSeconds": {
+                        "type": "number",
+                        "minimum": 0.3,
+                        "maximum": 20,
+                        "default": 2.4
+                      },
+                      "illustrative": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "TRUE when values are NOT real data. Illustrative charts are stamped \"ILLUSTRATIVE\" on screen."
+                      },
+                      "sourceId": {
+                        "type": "string",
+                        "pattern": "^S\\d{2,3}$",
+                        "description": "Research source backing the data. Required unless illustrative."
+                      },
+                      "sourceLabel": {
+                        "type": "string",
+                        "description": "Short on-screen source credit, e.g. \"Nikkei Inc. via FRED\"."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "label",
+                      "to"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "ticker"
+                      },
+                      "headline": {
+                        "type": "string"
+                      },
+                      "focus": {
+                        "type": "object",
+                        "properties": {
+                          "symbol": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "type": "string"
+                          },
+                          "change": {
+                            "type": "string"
+                          },
+                          "direction": {
+                            "type": "string",
+                            "enum": [
+                              "up",
+                              "down"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "symbol",
+                          "name",
+                          "value",
+                          "change",
+                          "direction"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "tape": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "symbol": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "string"
+                            },
+                            "direction": {
+                              "type": "string",
+                              "enum": [
+                                "up",
+                                "down"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "symbol",
+                            "value",
+                            "direction"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "default": []
+                      },
+                      "illustrative": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "TRUE when values are NOT real data. Illustrative charts are stamped \"ILLUSTRATIVE\" on screen."
+                      },
+                      "sourceId": {
+                        "type": "string",
+                        "pattern": "^S\\d{2,3}$",
+                        "description": "Research source backing the data. Required unless illustrative."
+                      },
+                      "sourceLabel": {
+                        "type": "string",
+                        "description": "Short on-screen source credit, e.g. \"Nikkei Inc. via FRED\"."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "focus"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "timeline"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "events": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "date": {
+                              "type": "string"
+                            },
+                            "label": {
+                              "type": "string"
+                            },
+                            "detail": {
+                              "type": "string"
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ],
+                              "default": "gold"
+                            }
+                          },
+                          "required": [
+                            "date",
+                            "label"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 7
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "events"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "balanceSheet"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "columns": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "minItems": 1,
+                        "maxItems": 3
+                      },
+                      "rows": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "label": {
+                              "type": "string"
+                            },
+                            "values": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "label",
+                            "values"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 8
+                      },
+                      "total": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string"
+                          },
+                          "values": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "accent": {
+                            "type": "string",
+                            "enum": [
+                              "cream",
+                              "gold",
+                              "crimson",
+                              "muted"
+                            ],
+                            "default": "crimson"
+                          }
+                        },
+                        "required": [
+                          "label",
+                          "values"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "illustrative": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "TRUE when values are NOT real data. Illustrative charts are stamped \"ILLUSTRATIVE\" on screen."
+                      },
+                      "sourceId": {
+                        "type": "string",
+                        "pattern": "^S\\d{2,3}$",
+                        "description": "Research source backing the data. Required unless illustrative."
+                      },
+                      "sourceLabel": {
+                        "type": "string",
+                        "description": "Short on-screen source credit, e.g. \"Nikkei Inc. via FRED\"."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "title",
+                      "columns",
+                      "rows"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "quote"
+                      },
+                      "text": {
+                        "type": "string"
+                      },
+                      "attribution": {
+                        "type": "string"
+                      },
+                      "context": {
+                        "type": "string"
+                      },
+                      "claimId": {
+                        "type": "string",
+                        "pattern": "^[A-Z]\\d{2,3}$",
+                        "description": "Quotes MUST reference a verified research claim of category \"quote\"."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "text",
+                      "attribution",
+                      "claimId"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "verdict"
+                      },
+                      "court": {
+                        "type": "string"
+                      },
+                      "date": {
+                        "type": "string"
+                      },
+                      "defendant": {
+                        "type": "string"
+                      },
+                      "outcome": {
+                        "type": "string",
+                        "description": "e.g. \"6½ YEARS\" — what the card leads with."
+                      },
+                      "charges": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "maxItems": 4,
+                        "default": []
+                      },
+                      "note": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "court",
+                      "date",
+                      "defendant",
+                      "outcome"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "consequences"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "label": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "type": "string"
+                            },
+                            "detail": {
+                              "type": "string"
+                            },
+                            "accent": {
+                              "type": "string",
+                              "enum": [
+                                "cream",
+                                "gold",
+                                "crimson",
+                                "muted"
+                              ],
+                              "default": "cream"
+                            }
+                          },
+                          "required": [
+                            "label"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 5
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "items"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "kinetic"
+                      },
+                      "lines": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "minItems": 1,
+                        "maxItems": 6,
+                        "description": "Lines of text. Wrap words in *asterisks* for gold, **double** for crimson."
+                      },
+                      "style": {
+                        "type": "string",
+                        "enum": [
+                          "stack",
+                          "typewriter",
+                          "impact",
+                          "reveal"
+                        ],
+                        "default": "stack"
+                      },
+                      "align": {
+                        "type": "string",
+                        "enum": [
+                          "left",
+                          "center"
+                        ],
+                        "default": "left"
+                      },
+                      "kicker": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "lines"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "illustration"
+                      },
+                      "name": {
+                        "type": "string",
+                        "enum": [
+                          "bankFacade",
+                          "tradingPit",
+                          "quoteBoard",
+                          "skyline",
+                          "seismograph",
+                          "ledger",
+                          "banknotes",
+                          "silhouette",
+                          "airplane",
+                          "gavel",
+                          "prisonBars",
+                          "documents"
+                        ]
+                      },
+                      "kicker": {
+                        "type": "string"
+                      },
+                      "caption": {
+                        "type": "string"
+                      },
+                      "headline": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "name"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "split"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "left": {
+                        "type": "object",
+                        "properties": {
+                          "title": {
+                            "type": "string"
+                          },
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            },
+                            "maxItems": 5,
+                            "default": []
+                          }
+                        },
+                        "required": [
+                          "title"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "right": {
+                        "type": "object",
+                        "properties": {
+                          "title": {
+                            "type": "string"
+                          },
+                          "items": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            },
+                            "maxItems": 5,
+                            "default": []
+                          }
+                        },
+                        "required": [
+                          "title"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "center": {
+                        "type": "string",
+                        "description": "Label for the element bridging both sides (e.g. a person who controls both)."
+                      },
+                      "verdict": {
+                        "type": "string",
+                        "description": "Line stamped beneath the diagram."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "left",
+                      "right"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "comparison"
+                      },
+                      "title": {
+                        "type": "string"
+                      },
+                      "a": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "type": "number"
+                          },
+                          "display": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "label",
+                          "value",
+                          "display"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "b": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "type": "number"
+                          },
+                          "display": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "label",
+                          "value",
+                          "display"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "ratioLabel": {
+                        "type": "string"
+                      },
+                      "illustrative": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "TRUE when values are NOT real data. Illustrative charts are stamped \"ILLUSTRATIVE\" on screen."
+                      },
+                      "sourceId": {
+                        "type": "string",
+                        "pattern": "^S\\d{2,3}$",
+                        "description": "Research source backing the data. Required unless illustrative."
+                      },
+                      "sourceLabel": {
+                        "type": "string",
+                        "description": "Short on-screen source credit, e.g. \"Nikkei Inc. via FRED\"."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "title",
+                      "a",
+                      "b"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "image"
+                      },
+                      "src": {
+                        "type": "string",
+                        "description": "Image file in the episode folder, e.g. \"assets/bishopsgate-1990.jpg\". Use only your own, licensed or public-domain images."
+                      },
+                      "credit": {
+                        "type": "string",
+                        "minLength": 2,
+                        "description": "On-screen credit / licence, e.g. \"Photo: Library of Congress (public domain)\". Required."
+                      },
+                      "caption": {
+                        "type": "string"
+                      },
+                      "kicker": {
+                        "type": "string"
+                      },
+                      "treatment": {
+                        "type": "string",
+                        "enum": [
+                          "archival",
+                          "duotone",
+                          "mono",
+                          "none"
+                        ],
+                        "default": "archival",
+                        "description": "archival = warm sepia + grain; duotone = ink/gold; mono = black & white."
+                      },
+                      "kenBurns": {
+                        "type": "string",
+                        "enum": [
+                          "in",
+                          "out",
+                          "left",
+                          "right",
+                          "none"
+                        ],
+                        "default": "in"
+                      },
+                      "focus": {
+                        "type": "array",
+                        "minItems": 2,
+                        "maxItems": 2,
+                        "items": [
+                          {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          }
+                        ],
+                        "default": [
+                          0.5,
+                          0.45
+                        ],
+                        "description": "Point of interest [x, y] (0–1) the camera moves towards."
+                      },
+                      "frame": {
+                        "type": "string",
+                        "enum": [
+                          "print",
+                          "full"
+                        ],
+                        "default": "print",
+                        "description": "print = photographic print with border; full = fills the stage."
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "src",
+                      "credit"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "const": "endCard"
+                      },
+                      "headline": {
+                        "type": "string",
+                        "default": "Financial history, documented."
+                      },
+                      "cta": {
+                        "type": "string",
+                        "default": "Sources in the description"
+                      },
+                      "next": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "type"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "background": {
+                "type": "object",
+                "properties": {
+                  "style": {
+                    "type": "string",
+                    "enum": [
+                      "charcoal",
+                      "terminal",
+                      "paper",
+                      "vault",
+                      "spotlight",
+                      "grid",
+                      "ink"
+                    ],
+                    "default": "charcoal"
+                  },
+                  "accent": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "crimson",
+                      "gold"
+                    ],
+                    "default": "none"
+                  },
+                  "grain": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "default": 0.5
+                  },
+                  "vignette": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1,
+                    "default": 0.65
+                  },
+                  "drift": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "slow",
+                      "push",
+                      "pull"
+                    ],
+                    "default": "slow",
+                    "description": "Subtle camera move over the scene."
+                  }
+                },
+                "additionalProperties": false,
+                "default": {}
+              },
+              "transition": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "cut",
+                      "fade",
+                      "dip",
+                      "slideUp",
+                      "slideLeft",
+                      "push",
+                      "wipe",
+                      "ledger",
+                      "iris",
+                      "flash",
+                      "shutter"
+                    ],
+                    "default": "fade"
+                  },
+                  "duration": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2,
+                    "default": 0.5,
+                    "description": "Seconds of overlap between this scene and the next."
+                  }
+                },
+                "additionalProperties": false,
+                "default": {},
+                "description": "Transition from this scene into the next."
+              },
+              "captions": {
+                "type": "object",
+                "properties": {
+                  "position": {
+                    "type": "string",
+                    "enum": [
+                      "auto",
+                      "top",
+                      "middle",
+                      "lower",
+                      "hidden"
+                    ],
+                    "default": "auto"
+                  },
+                  "emphasis": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "default": [],
+                    "description": "Extra words/phrases to highlight in gold."
+                  }
+                },
+                "additionalProperties": false,
+                "default": {}
+              },
+              "sfx": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "enum": [
+                        "whoosh",
+                        "whooshSoft",
+                        "impact",
+                        "impactLow",
+                        "tick",
+                        "typewriter",
+                        "paper",
+                        "riser",
+                        "bell",
+                        "pulse",
+                        "stamp",
+                        "glitch"
+                      ]
+                    },
+                    "at": {
+                      "type": "number",
+                      "minimum": 0,
+                      "default": 0
+                    },
+                    "volume": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 2,
+                      "default": 1
+                    }
+                  },
+                  "required": [
+                    "name"
+                  ],
+                  "additionalProperties": false
+                },
+                "description": "Sound effects (seconds from scene start). Omit to use automatic cues for the visual type."
+              },
+              "claims": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Z]\\d{2,3}$"
+                },
+                "default": [],
+                "description": "Research claim ids supporting everything said or shown in this scene."
+              },
+              "notes": {
+                "type": "string",
+                "description": "Production notes (not rendered)."
+              }
+            },
+            "required": [
+              "id",
+              "visual"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "thumbnail": {
+          "type": "object",
+          "properties": {
+            "layout": {
+              "type": "string",
+              "enum": [
+                "dossier",
+                "chart",
+                "portrait",
+                "headline"
+              ],
+              "default": "dossier"
+            },
+            "kicker": {
+              "type": "string"
+            },
+            "headline": {
+              "type": "string"
+            },
+            "figure": {
+              "type": "string",
+              "description": "Big number on the thumbnail. Must be backed by figureClaim."
+            },
+            "figureLabel": {
+              "type": "string"
+            },
+            "figureClaim": {
+              "type": "string",
+              "pattern": "^[A-Z]\\d{2,3}$"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "illustration": {
+              "type": "string",
+              "enum": [
+                "bankFacade",
+                "tradingPit",
+                "quoteBoard",
+                "skyline",
+                "seismograph",
+                "ledger",
+                "banknotes",
+                "silhouette",
+                "airplane",
+                "gavel",
+                "prisonBars",
+                "documents"
+              ]
+            },
+            "image": {
+              "type": "string",
+              "description": "Custom image path relative to the episode folder (PNG/JPG). Overrides illustration."
+            },
+            "accent": {
+              "type": "string",
+              "enum": [
+                "crimson",
+                "gold"
+              ],
+              "default": "crimson"
+            },
+            "headlineScale": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 1.5,
+              "default": 1
+            }
+          },
+          "required": [
+            "headline"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "meta",
+        "scenes",
+        "thumbnail"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

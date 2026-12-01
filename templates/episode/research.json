@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/research.schema.json",
+  "episodeId": "template",
+  "title": "Working Title",
+  "preparedBy": "Your name / model name",
+  "preparedOn": "YYYY-MM-DD",
+  "summary": "A paragraph summarising the verified story.",
+  "method": "Which sources were prioritised and why.",
+  "sources": [
+    {"id": "S01", "title": "Replace with a real source", "publisher": "Publisher", "url": "https://example.org/replace-me", "published": "YYYY-MM-DD", "accessed": "YYYY-MM-DD", "type": "primary", "reliability": "high"}
+  ],
+  "claims": [
+    {"id": "C01", "claim": "Placeholder claim — replace before production.", "category": "fact", "evidence": "\"Verbatim quotation from the source.\"", "sourceIds": ["S01"], "status": "unverified", "confidence": "low"}
+  ],
+  "excluded": [],
+  "data": []
+}

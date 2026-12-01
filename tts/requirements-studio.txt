@@ -1,0 +1,5 @@
+# Studio voice environment (.venv-studio). PyTorch is installed separately by `npm run setup`
+# (CPU build on Linux/Windows without an NVIDIA GPU; default build on macOS or with CUDA).
+chatterbox-tts==0.1.7
+num2words>=0.5.13
+soundfile>=0.12
