@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "videoId": "JW-E_hyoq64",
+  "title": "Bank robbery part 1",
+  "publishedAt": "2021-10-10",
+  "durationSeconds": 339,
+  "url": "https://www.youtube.com/shorts/JW-E_hyoq64",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-02T07:31:09.430Z",
+      "views": 2,
+      "engagedViews": 2,
+      "avgViewDuration": 216,
+      "avgPctViewed": 64,
+      "watchTimeHours": 0.1205,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261201T233109-61003fff2c-Table data.csv"
+    }
+  ],
+  "updatedAt": "2026-12-02T07:31:09.434Z"
+}

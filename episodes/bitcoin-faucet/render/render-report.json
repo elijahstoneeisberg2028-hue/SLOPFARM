@@ -1,0 +1,77 @@
+{
+  "episodeId": "bitcoin-faucet",
+  "renderedAt": "2026-12-02T07:57:10.105Z",
+  "kind": "master",
+  "output": "bitcoin-faucet.mp4",
+  "renderSeconds": 124,
+  "bundleRenderSeconds": 121,
+  "frames": 1226,
+  "fps": 30,
+  "durationSeconds": 40.9,
+  "sizeMB": 11.01,
+  "captionPages": 26,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 4.8,
+      "narration": 4.27,
+      "transition": "push"
+    },
+    {
+      "id": "who",
+      "start": 4.5,
+      "duration": 7.2,
+      "narration": 6.63,
+      "transition": "wipe"
+    },
+    {
+      "id": "then",
+      "start": 11.4,
+      "duration": 3.57,
+      "narration": 2.97,
+      "transition": "shutter"
+    },
+    {
+      "id": "the-cheat",
+      "start": 14.67,
+      "duration": 6.5,
+      "narration": 5.93,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "shrink",
+      "start": 20.87,
+      "duration": 7.8,
+      "narration": 7.2,
+      "transition": "push"
+    },
+    {
+      "id": "peak",
+      "start": 28.37,
+      "duration": 7.13,
+      "narration": 6.53,
+      "transition": "iris"
+    },
+    {
+      "id": "payoff",
+      "start": 35.2,
+      "duration": 5.67,
+      "narration": 4.73,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.52,
+      "truePeak": -6.47,
+      "lra": 2.5
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 2
+    }
+  }
+}

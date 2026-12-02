@@ -1,0 +1,35 @@
+This Website Gave Away 5 Free Bitcoin
+
+In June 2010, developer Gavin Andresen built a website that gave 5 free bitcoins to each visitor — worth about 2.5 cents then. What happened to it, and what those 5 coins were worth on 1 December 2026. Documentary, not investment advice.
+
+SOURCES
+• Get 5 free bitcoins from freebitcoins.appspot.com (BitcoinTalk, Economy > Marketplace, topic 183) — Bitcoin Forum (bitcointalk.org) (2010-06-11)
+  https://bitcointalk.org/index.php?topic=183.0
+• Get 5 free bitcoins from freebitcoins.appspot.com (topic 183 as archived on bitcoin.org/smf, 16 July 2010) — Internet Archive (Wayback Machine) capture of the original Bitcoin forum (2010-06-11)
+  https://web.archive.org/web/20100716204455/http://www.bitcoin.org:80/smf/index.php?topic=183.0
+• Free Bitcoins (freebitcoins.appspot.com home page, Wayback capture of 3 July 2010) — Internet Archive (Wayback Machine) capture of Gavin Andresen's Bitcoin Faucet (2010-07-03)
+  https://web.archive.org/web/20100703032414/http://freebitcoins.appspot.com/
+• Free Bitcoins (freebitcoins.appspot.com, Wayback capture of 5 August 2010) — Internet Archive (Wayback Machine) (2010-08-05)
+  https://web.archive.org/web/20100805002250/http://freebitcoins.appspot.com/
+• Free Bitcoins (freebitcoins.appspot.com, Wayback capture of 22 November 2010) — Internet Archive (Wayback Machine) (2010-11-22)
+  https://web.archive.org/web/20101122004733/http://freebitcoins.appspot.com/
+• Bitcoin Faucet (freebitcoins.appspot.com, Wayback captures of 12 January 2012 and 19 September 2012) — Internet Archive (Wayback Machine) (2012-09-19)
+  https://web.archive.org/web/20120919081919/http://freebitcoins.appspot.com/
+• Bitcoin Faucet (freebitcoins.appspot.com, Wayback captures from 5 October 2012 onward) — Internet Archive (Wayback Machine) (2012-10-05)
+  https://web.archive.org/web/20121005191343/http://freebitcoins.appspot.com/
+• Who's the Spanish jerk draining the Faucet? (BitcoinTalk, Bitcoin Discussion, topic 704) — Bitcoin Forum (bitcointalk.org) (2010-08-04)
+  https://bitcointalk.org/index.php?topic=704.0
+• The Man Who Really Built Bitcoin — MIT Technology Review (Tom Simonite) (2014-08-15)
+  https://www.technologyreview.com/2014/08/15/12784/the-man-who-really-built-bitcoin/
+• We’re all still early — but not early enough for the free bitcoin faucet — Blockworks (David Canellis, Supply Shock newsletter) (2025-06-12)
+  https://blockworks.co/news/bitcoin-faucet
+• Pizza for bitcoins? (BitcoinTalk, Economy > Marketplace, topic 137) — Bitcoin Forum (bitcointalk.org) (2010-05-18)
+  https://bitcointalk.org/index.php?topic=137.0
+• Bitcoin (BTC) price in USD — daily market chart and coin summary (CoinGecko public API v3) — CoinGecko (2026-12-02)
+  https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=5&interval=daily
+• Bitcoin (BTC) historical daily OHLCV, 29 Nov to 1 Dec 2026 and Oct 2025 to Dec 2026 (CoinMarketCap data API) — CoinMarketCap (2026-12-01)
+  https://api.coinmarketcap.com/data-api/v3/cryptocurrency/historical?id=1&convertId=2781&timeStart=1795910400&timeEnd=1796169600&interval=daily
+
+Silhouettes are not likenesses. This channel is documentary storytelling, not investment advice.
+
+#bitcoinfaucet #freebitcoin #GavinAndresen #bitcoinhistory #2010 #cryptohistory #financialhistory #truestory

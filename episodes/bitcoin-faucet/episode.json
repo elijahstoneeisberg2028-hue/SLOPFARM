@@ -1,0 +1,264 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "bitcoin-faucet",
+  "caseNumber": "007",
+  "meta": {
+    "title": "This Website Gave Away Free Bitcoin",
+    "description": "In June 2010, developer Gavin Andresen built a website that gave 5 free bitcoins to each visitor — worth about 2.5 cents then. What happened to it, and what those 5 coins were worth on 1 December 2026. Documentary, not investment advice.",
+    "subject": "Gavin Andresen’s Bitcoin Faucet",
+    "period": "2010–2012",
+    "location": "Online · BitcoinTalk",
+    "hook": "This website gave away 5 bitcoin for free.",
+    "tags": [
+      "bitcoin faucet",
+      "free bitcoin",
+      "Gavin Andresen",
+      "bitcoin history",
+      "2010",
+      "crypto history",
+      "financial history",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "bitcoin-faucet",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "This website gave away **5 bitcoin** for free. What are they worth now?",
+      "claims": [
+        "C01"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Free · per person · June 2010",
+        "from": 5,
+        "to": 5,
+        "prefix": "",
+        "suffix": " BTC",
+        "decimals": 0,
+        "accent": "gold",
+        "sublabel": "First come, first served",
+        "rollSeconds": 0.3,
+        "sourceId": "S01",
+        "sourceLabel": "BitcoinTalk forum"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "who",
+      "beat": "context",
+      "narration": "Developer Gavin Andresen built it in June 2010 — twenty days after the famous bitcoin pizza.",
+      "claims": [
+        "C01",
+        "C13"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "BITCOINTALK · 11 JUNE 2010",
+        "title": "Free bitcoins: five per person",
+        "body": "Gavin Andresen’s first Bitcoin coding project — 20 days after the pizza deal.",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "then",
+      "beat": "escalation",
+      "narration": "Back then, those 5 coins were worth about **2.5 cents**.",
+      "claims": [
+        "C05"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Value of 5 BTC · 2010",
+        "from": 2.5,
+        "to": 2.5,
+        "prefix": "",
+        "suffix": "¢",
+        "decimals": 1,
+        "accent": "cream",
+        "sublabel": "About half a US penny per coin",
+        "rollSeconds": 0.3,
+        "sourceId": "S05",
+        "sourceLabel": "Andresen, faucet page (Wayback)"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-cheat",
+      "beat": "turn",
+      "narration": "Then someone in Spain kept coming back, *over and over*. On 4 August 2010, he shut it down.",
+      "claims": [
+        "C06"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2010-08-04",
+        "label": "4 August 2010",
+        "sublabel": "Faucet shut down · one visitor kept cheating",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "shrink",
+      "beat": "escalation",
+      "narration": "It came back, but the gift shrank — to 0.002 bitcoin. By 2012, it was gone.",
+      "claims": [
+        "C07",
+        "C08"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "THE GIFT SHRANK",
+        "lines": [
+          "June 2010: **5** BTC",
+          "Aug 2010: 0.05",
+          "Sept 2012: 0.002",
+          "*Then closed*"
+        ],
+        "style": "stack",
+        "align": "left"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "peak",
+      "beat": "escalation",
+      "narration": "At bitcoin’s 2025 peak, one free gift was worth **$630,400**.",
+      "claims": [
+        "C12"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Value of 5 BTC · all-time high, 6 Oct 2025",
+        "from": 0,
+        "to": 630.4,
+        "prefix": "$",
+        "suffix": "K",
+        "decimals": 1,
+        "accent": "crimson",
+        "sublabel": "One person’s free gift",
+        "rollSeconds": 1.3,
+        "sourceId": "S16",
+        "sourceLabel": "CoinGecko"
+      },
+      "transition": {
+        "type": "iris",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "And on 1 December 2026? About **$298,000**.",
+      "claims": [
+        "C10"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Value of 5 BTC · 1 Dec 2026",
+        "from": 0,
+        "to": 298,
+        "prefix": "$",
+        "suffix": "K",
+        "decimals": 0,
+        "accent": "gold",
+        "sublabel": "At that day’s closing price",
+        "rollSeconds": 1.2,
+        "sourceId": "S16",
+        "sourceLabel": "CoinGecko; CoinMarketCap"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 007 · 2010",
+    "headline": "Free Bitcoin for Everyone",
+    "figure": "5 BTC",
+    "figureLabel": "Per person, worth about 2.5¢ then",
+    "figureClaim": "C01",
+    "subject": "The Bitcoin Faucet",
+    "date": "2010",
+    "illustration": "banknotes",
+    "accent": "gold",
+    "headlineScale": 1
+  }
+}

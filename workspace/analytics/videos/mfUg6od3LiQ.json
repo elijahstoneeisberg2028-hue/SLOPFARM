@@ -2,9 +2,18 @@
   "version": 1,
   "videoId": "mfUg6od3LiQ",
   "title": "mirage.exe",
-  "publishedAt": "2022-07-22T00:49:31Z",
+  "publishedAt": "2022-07-22",
   "durationSeconds": 37,
   "url": "https://www.youtube.com/shorts/mfUg6od3LiQ",
-  "snapshots": [],
-  "updatedAt": "2026-12-01T06:57:24.311Z"
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-02T07:31:09.430Z",
+      "views": 0,
+      "engagedViews": 0,
+      "watchTimeHours": 0,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261201T233109-61003fff2c-Table data.csv"
+    }
+  ],
+  "updatedAt": "2026-12-02T07:31:09.440Z"
 }

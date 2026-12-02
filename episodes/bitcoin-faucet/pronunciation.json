@@ -1,0 +1,14 @@
+{
+  "name": "episode",
+  "description": "Episode-specific pronunciations. {\"match\": \"Name\", \"say\": \"Respelling\"} or {\"match\": \"Name\", \"ipa\": \"ˈnɛɪm\"}.",
+  "entries": [
+    {
+      "match": "Andresen",
+      "say": "Andre-sen"
+    },
+    {
+      "match": "captcha",
+      "say": "cap-cha"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-faucet",
+  "generatedAt": "2026-12-02T07:55:05.509Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 3.24,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "cut",
+      "description": "Open on the counter visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C01"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 3.14,
+      "duration": 1.26,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"What\".",
+      "rationale": "Fills a 3.1 s gap (High energy max 3 s).",
+      "trigger": "What",
+      "claims": [
+        "C01"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-1",
+      "sceneId": "who",
+      "start": -0.167,
+      "duration": 2.59,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (push).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C01",
+        "C13"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-2",
+      "sceneId": "who",
+      "start": 2.426,
+      "duration": 2.33,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "cut",
+      "description": "Cut to a date insert on \"June\".",
+      "rationale": "date — \"June 2010\"; 2.0 s since the last change (High energy 1–3 s).",
+      "trigger": "June",
+      "params": {
+        "date": "June 2010",
+        "label": "Developer Gavin Andresen built it in June 2010 — twenty days after the famous bitcoin pizza"
+      },
+      "claims": [
+        "C01",
+        "C13"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-3",
+      "sceneId": "who",
+      "start": 4.756,
+      "duration": 1.98,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"after\".",
+      "rationale": "Fills a 4.0 s gap (High energy max 3 s).",
+      "trigger": "after",
+      "claims": [
+        "C01",
+        "C13"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "then-1",
+      "sceneId": "then",
+      "start": -0.167,
+      "duration": 2.18,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (wipe).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "then-2",
+      "sceneId": "then",
+      "start": 2.012,
+      "duration": 1.09,
+      "technique": "highlight",
+      "visualType": "counter",
+      "change": "highlight",
+      "description": "Highlight \"2.5\" in the counter as it is spoken.",
+      "rationale": "figure — \"2.5\"; 1.5 s since the last change (High energy 1–3 s).",
+      "trigger": "2.5",
+      "claims": [
+        "C05"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-cheat-1",
+      "sceneId": "the-cheat",
+      "start": -0.167,
+      "duration": 2.18,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (shutter).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-cheat-2",
+      "sceneId": "the-cheat",
+      "start": 2.013,
+      "duration": 1.13,
+      "technique": "kinetic",
+      "visualType": "date",
+      "change": "typography",
+      "description": "Type-punch \"over\" on screen.",
+      "rationale": "emphasis — \"over\"; 1.7 s since the last change (High energy 1–3 s).",
+      "trigger": "over",
+      "claims": [
+        "C06"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-cheat-3",
+      "sceneId": "the-cheat",
+      "start": 3.14,
+      "duration": 2.89,
+      "technique": "reveal",
+      "visualType": "date",
+      "change": "highlight",
+      "description": "Highlight \"4 August 2010\" in the date as it is spoken.",
+      "rationale": "date — \"4 August 2010\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "4",
+      "claims": [
+        "C06"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "shrink-1",
+      "sceneId": "shrink",
+      "start": -0.167,
+      "duration": 7.5,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C07",
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "peak-1",
+      "sceneId": "peak",
+      "start": -0.167,
+      "duration": 6.83,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (push).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 2.9,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (iris).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C10"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-2",
+      "sceneId": "payoff",
+      "start": 2.731,
+      "duration": 2.77,
+      "technique": "highlight",
+      "visualType": "counter",
+      "change": "highlight",
+      "description": "Highlight \"$298,000\" in the counter as it is spoken.",
+      "rationale": "money — \"$298,000\"; 1.4 s since the last change (High energy 1–3 s).",
+      "trigger": "$298,000",
+      "claims": [
+        "C10"
+      ],
+      "priority": "optional"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "who",
+      "current": "evidence",
+      "suggested": "date",
+      "reason": "Narration states date \"June 2010\" that the evidence visual cannot show. Supported by C01, C13.",
+      "params": {
+        "type": "date",
+        "date": "June 2010",
+        "label": "Developer Gavin Andresen built it in June 2010 — twenty days after the famous bitcoin pizza"
+      }
+    },
+    {
+      "sceneId": "shrink",
+      "current": "kinetic",
+      "suggested": "date",
+      "reason": "Narration states date \"2012\" that the kinetic visual cannot show. Supported by C07, C08.",
+      "params": {
+        "type": "date",
+        "date": "2012",
+        "label": "By 2012, it was gone"
+      }
+    },
+    {
+      "sceneId": "payoff",
+      "current": "counter",
+      "suggested": "date",
+      "reason": "Repeats the previous scene's counter visual. Supported by C10."
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 7,
+    "maxRepeat": 2,
+    "avgShotSeconds": 2.92,
+    "changesPer10s": 3.43
+  },
+  "findings": []
+}

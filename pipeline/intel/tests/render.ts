@@ -7,8 +7,10 @@ import {loadStoryContext} from '../load';
 import {analyzeRenderedVideo, detectEvents, ffBinary, frameDifferences, RASTER, THRESHOLDS} from '../render-analysis';
 import {analyzeVisualPacing} from '../shots';
 import type {Check} from './types';
+import {odometerPositions} from '../../../src/visuals/charts';
 
 const ID = 'barings-leeson';
+const eq = (a: number[], b: number[]) => a.length === b.length && a.every((x, i) => Math.abs(x - b[i]) < 1e-6);
 
 export async function run(check: Check): Promise<void> {
 	// ---- synthetic checks (no video needed)
@@ -23,6 +25,12 @@ export async function run(check: Check): Promise<void> {
 	const det = detectEvents(curve, 10);
 	check('detectEvents: one event per spike, magnitude ≥ 0.25', det.events.length === 2 && det.events.every((e) => e.magnitude >= 0.25 && e.magnitude <= 1 && e.kind === 'frame-change'), JSON.stringify(det.events));
 	check('detectEvents: a 3 s flat run is a static span', det.staticSpans.length === 1 && det.staticSpans[0].seconds >= 2.9, JSON.stringify(det.staticSpans));
+
+	// Counter odometer: every wheel must land exactly on its digit at the final value (298 once read as 398).
+	const wheels = (value: number, target: number, decimals = 0) => odometerPositions(value, target, decimals).map((p) => Math.round(p * 1000) / 1000);
+	const exact = [[298, 298, 0], [596, 596, 0], [999, 999, 0], [42.5, 42.5, 1], [630.4, 630.4, 1], [14.1, 14.1, 1], [1, 1, 0], [10000, 10000, 0]] as const;
+	check('odometer: final values show exact digits', exact.every(([v, t, d]) => wheels(v, t, d).join('') === String(Math.round(v * 10 ** d)).padStart(String(Math.round(t * 10 ** d)).length, '0')), exact.map(([v, t, d]) => wheels(v, t, d).join(',')).join(' | '));
+	check('odometer: a carry turns the next wheel only while the lower ones read 9', eq(wheels(199.5, 300), [1.5, 9.5, 9.5]) && eq(wheels(189.5, 300), [1, 8.5, 9.5]) && eq(wheels(183.5, 300), [1, 8, 3.5]), `${wheels(199.5, 300)} / ${wheels(189.5, 300)} / ${wheels(183.5, 300)}`);
 
 	// ---- the Barings master
 	const t0 = Date.now();

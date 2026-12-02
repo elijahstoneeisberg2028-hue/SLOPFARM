@@ -252,21 +252,34 @@ const Digit: React.FC<{pos: number; size: number; c: string}> = ({pos, size, c})
 	);
 };
 
-export const Odometer: React.FC<{value: number; target: number; decimals?: number; size: number; color: string}> = ({value, target, decimals = 0, size, color: c}) => {
+/**
+ * Wheel positions (most significant first) for an odometer showing `value`. A true odometer: a digit
+ * only turns while every digit below it reads 9 and the units wheel is mid-turn, so at any whole
+ * value every wheel sits exactly on its digit (the old "turn early" rule left 298 reading as 398).
+ */
+export function odometerPositions(value: number, target: number, decimals = 0): number[] {
 	const scale = Math.pow(10, decimals);
-	const v = Math.max(0, value * scale);
+	const v = Math.max(0, Math.round(value * scale * 1e6) / 1e6);
 	const t = Math.max(1, Math.round(Math.abs(target) * scale));
 	const nDigits = String(t).length;
-	const parts: React.ReactNode[] = [];
+	const iv = Math.floor(v);
+	const frac = v - iv;
+	const out: number[] = [];
 	for (let k = nDigits - 1; k >= 0; k--) {
 		const unit = Math.pow(10, k);
-		let pos: number;
-		if (k === 0) pos = v % 10;
-		else {
-			const base = Math.floor(v / unit) % 10;
-			const rem = (v % unit) / unit;
-			pos = base + (rem > 0.9 ? (rem - 0.9) * 10 : 0);
-		}
+		const base = Math.floor(iv / unit) % 10;
+		const lowerAllNine = k === 0 || iv % unit === unit - 1;
+		out.push(base + (lowerAllNine ? frac : 0));
+	}
+	return out;
+}
+
+export const Odometer: React.FC<{value: number; target: number; decimals?: number; size: number; color: string}> = ({value, target, decimals = 0, size, color: c}) => {
+	const positions = odometerPositions(value, target, decimals);
+	const nDigits = positions.length;
+	const parts: React.ReactNode[] = [];
+	for (let k = nDigits - 1; k >= 0; k--) {
+		const pos = positions[nDigits - 1 - k];
 		parts.push(<Digit key={`d${k}`} pos={pos} size={size} c={c} />);
 		if (decimals > 0 && k === decimals) parts.push(<span key="dot">.</span>);
 		else if (k - decimals > 0 && (k - decimals) % 3 === 0) parts.push(<span key={`c${k}`} style={{color: c, opacity: 0.7}}>,</span>);

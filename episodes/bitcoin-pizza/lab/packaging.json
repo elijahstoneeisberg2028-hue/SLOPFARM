@@ -1,7 +1,7 @@
 {
   "version": 1,
   "episodeId": "bitcoin-pizza",
-  "updatedAt": "2026-12-02T06:45:17.316Z",
+  "updatedAt": "2026-12-02T07:59:32.558Z",
   "titles": [
     {
       "id": "ti-933e0269",
@@ -41,9 +41,9 @@
           },
           {
             "criterion": "uniqueness",
-            "value": 1,
+            "value": 0.89,
             "weight": 0.1,
-            "reason": "Max word overlap with other titles 0%."
+            "reason": "Max word overlap with other titles 11%."
           },
           {
             "criterion": "length",
@@ -58,9 +58,9 @@
             "reason": "Every fact is supported (C01, C02)."
           }
         ],
-        "total": 73,
+        "total": 72,
         "flags": [],
-        "explanation": "73/100 · best on channelPage (0.65): reads well next to the cover on the channel page.",
+        "explanation": "72/100 · best on channelPage (0.65): reads well next to the cover on the channel page.",
         "eligible": true,
         "surfaces": {
           "shortsFeed": 0.59,

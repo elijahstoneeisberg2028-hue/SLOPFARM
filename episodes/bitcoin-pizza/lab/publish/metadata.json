@@ -1,8 +1,8 @@
 {
   "episodeId": "bitcoin-pizza",
-  "preparedAt": "2026-12-02T06:45:00.259Z",
+  "preparedAt": "2026-12-02T07:59:32.563Z",
   "title": "He Paid 10,000 Bitcoin for Two Pizzas",
-  "titleSource": "recommended",
+  "titleSource": "selected",
   "description": "He Paid 10,000 Bitcoin for Two Pizzas\n\nIn May 2010 a Florida programmer paid 10,000 bitcoin for two pizzas — widely cited as the first real-world bitcoin purchase. What those coins were worth then, what they were worth on 1 December 2026, and whether he regrets it. Documentary, not investment advice.\n\nSOURCES\n• Pizza for bitcoins? (BitcoinTalk, Economy > Marketplace, topic 137) — Bitcoin Forum (bitcointalk.org) (2010-05-18)\n  https://bitcointalk.org/index.php?topic=137.0\n• Celebrating Bitcoin Pizza Day: the Time a Bitcoin User Bought 2 Pizzas for 10,000 BTC — CoinDesk (George Kaloudis) (2023-05-22)\n  https://www.coindesk.com/consensus-magazine/2023/05/22/celebrating-bitcoin-pizza-day-the-time-a-bitcoin-user-bought-2-pizzas-for-10000-btc/\n• Bitcoin Pizza Guy: Laszlo Hanyecz on Why Bitcoin Is Still the Only Flavor of Crypto for Him — Cointelegraph (Molly Jane Zuckerman) (2018-05-27)\n  https://cointelegraph.com/news/bitcoin-pizza-guy-laszlo-hanyecz-on-why-bitcoin-is-still-the-only-flavor-of-crypto-for-him\n• 15 years ago, a software developer paid for two pizzas with 10,000 bitcoin. Those pies would be worth $1.1 billion today (AP) — Fortune (Associated Press, Alan Suderman) (2025-05-22)\n  https://fortune.com/article/pizza-bitcoin-day-story-laszlo-hanyecz-papa-johns-pizzas-value/\n• Meet the man who spent millions worth of bitcoin on pizza — CBS News (60 Minutes) (2019-05-16)\n  https://www.cbsnews.com/news/meet-the-man-who-spent-millions-worth-of-bitcoin-on-pizza-60-minutes-2019-05-16/\n• The story behind \"Bitcoin Pizza Day\" — CBS News (60 Minutes Overtime, Evie Salomon) (2019-05-22)\n  https://www.cbsnews.com/news/the-story-behind-bitcoin-pizza-day-2019-05-22/\n• The Man Behind Bitcoin Pizza Day Is More Than a Meme: He’s a Mining Pioneer — Bitcoin Magazine (Colin Harper) (2019-05-22)\n  https://bitcoinmagazine.com/culture/the-man-behind-bitcoin-pizza-day-is-more-than-a-meme-hes-a-mining-pioneer\n• Bitcoin (BTC) price in USD — daily market chart and coin summary (CoinGecko public API v3) — CoinGecko (2026-12-02)\n  https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=5&interval=daily\n• Current price of Bitcoin for December 1, 2026 — Fortune (Joseph Hostetler) (2026-12-01)\n  https://fortune.com/article/price-of-bitcoin-12-01-2026/\n• Bitcoin (BTC) historical daily OHLCV, 29 Nov to 1 Dec 2026 and Oct 2025 to Dec 2026 (CoinMarketCap data API) — CoinMarketCap (2026-12-01)\n  https://api.coinmarketcap.com/data-api/v3/cryptocurrency/historical?id=1&convertId=2781&timeStart=1795910400&timeEnd=1796169600&interval=daily\n\nSilhouettes are not likenesses. This channel is documentary storytelling, not investment advice.\n\n#bitcoinpizza #BitcoinPizzaDay #LaszloHanyecz #bitcoin #10000bitcoin #cryptohistory #financialhistory #truestory\n",
   "tags": [
     "bitcoin pizza",
@@ -32,29 +32,29 @@
     {
       "id": "qc",
       "label": "QC passed",
-      "ok": false,
-      "detail": "no QC report",
+      "ok": true,
+      "detail": "passed · 2026-12-02T06:45:21.603Z · 0 critical",
       "fix": "Run `npm run it -- qc bitcoin-pizza` and resolve every critical finding."
     },
     {
       "id": "claims",
       "label": "Cited claims approved by a human",
-      "ok": false,
-      "detail": "0/10 approved · pending: C01, C02, C03, C05, C07, C08, C09, C10…",
+      "ok": true,
+      "detail": "10/10 approved",
       "fix": "Approve sources in Dashboard → Sources (research.json review.status)."
     },
     {
       "id": "title",
       "label": "Title selected",
-      "ok": false,
-      "detail": "not selected — recommended \"He Paid 10,000 Bitcoin for Two Pizzas\"",
+      "ok": true,
+      "detail": "\"He Paid 10,000 Bitcoin for Two Pizzas\"",
       "fix": "npm run it -- package bitcoin-pizza select title <optionId>"
     },
     {
       "id": "title-accurate",
       "label": "Title fully supported by research",
       "ok": true,
-      "detail": "73/100 · best on channelPage (0.65): reads well next to the cover on the channel page.",
+      "detail": "72/100 · best on channelPage (0.65): reads well next to the cover on the channel page.",
       "fix": "Pick an eligible title; every fact must be backed by a verified claim."
     },
     {

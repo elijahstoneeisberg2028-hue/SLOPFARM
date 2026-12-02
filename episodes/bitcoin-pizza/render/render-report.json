@@ -1,14 +1,14 @@
 {
   "episodeId": "bitcoin-pizza",
-  "renderedAt": "2026-12-02T06:44:55.731Z",
+  "renderedAt": "2026-12-02T07:59:28.044Z",
   "kind": "master",
   "output": "bitcoin-pizza.mp4",
-  "renderSeconds": 135,
-  "bundleRenderSeconds": 133,
+  "renderSeconds": 130,
+  "bundleRenderSeconds": 129,
   "frames": 1253,
   "fps": 30,
   "durationSeconds": 41.8,
-  "sizeMB": 10.59,
+  "sizeMB": 10.57,
   "captionPages": 30,
   "scenes": [
     {

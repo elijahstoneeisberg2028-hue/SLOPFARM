@@ -16,18 +16,18 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 
 | ID | Status | Claim | Sources | Used in | Review |
 |---|---|---|---|---|---|
-| C01 | ✅ verified | THE OFFER. On 18 May 2010 Laszlo Hanyecz (forum name 'laszlo') posted on the BitcoinTalk forum offering 10,000 bitcoins for two large pizzas, delivered, so that he would not have to order or prepare them himself. | S01, S04 | the-offer | pending |
-| C02 | ✅ verified | THE DEAL. On 22 May 2010 Hanyecz reported on the same thread that he had 'successfully traded 10,000 bitcoins for pizza' and thanked 'jercos'. Jercos is Jeremy Sturdivant, who took the bitcoins and had two Papa John's pizzas delivered to Hanyecz's home in Florida. | S01, S03, S02, S04 | cold-open, the-deal | pending |
-| C03 | ✅ verified | WHAT 10,000 BTC WAS WORTH THEN. About $41. On the day of the offer, another forum member wrote that the coins could be sold 'for $41USD right now'; AP says the 10,000 bitcoin 'were worth about $41 at the time'. CBS says one bitcoin was then 'worth less than a penny'. | S01, S04, S05 | then | pending |
+| C01 | ✅ verified | THE OFFER. On 18 May 2010 Laszlo Hanyecz (forum name 'laszlo') posted on the BitcoinTalk forum offering 10,000 bitcoins for two large pizzas, delivered, so that he would not have to order or prepare them himself. | S01, S04 | the-offer | approved |
+| C02 | ✅ verified | THE DEAL. On 22 May 2010 Hanyecz reported on the same thread that he had 'successfully traded 10,000 bitcoins for pizza' and thanked 'jercos'. Jercos is Jeremy Sturdivant, who took the bitcoins and had two Papa John's pizzas delivered to Hanyecz's home in Florida. | S01, S03, S02, S04 | cold-open, the-deal | approved |
+| C03 | ✅ verified | WHAT 10,000 BTC WAS WORTH THEN. About $41. On the day of the offer, another forum member wrote that the coins could be sold 'for $41USD right now'; AP says the 10,000 bitcoin 'were worth about $41 at the time'. CBS says one bitcoin was then 'worth less than a penny'. | S01, S04, S05 | then | approved |
 | C04 | ⚠️ disputed | WHAT THE PIZZAS COST. By Hanyecz's own estimate, two such pizzas cost 'about 25 dollars total, maybe 30 if you give the guy a nice tip'. What Sturdivant actually paid for the 22 May order was not found in a retrieved reputable source. | S01 | — | pending |
-| C05 | ✅ verified | WHO HANYECZ IS. A computer programmer living in Florida and one of bitcoin's early contributors: he gave tech support on the forum, fixed bugs and ported the Bitcoin software to macOS. | S05, S03, S07 | the-offer | pending |
+| C05 | ✅ verified | WHO HANYECZ IS. A computer programmer living in Florida and one of bitcoin's early contributors: he gave tech support on the forum, fixed bugs and ported the Bitcoin software to macOS. | S05, S03, S07 | the-offer | approved |
 | C06 | ✅ verified | GPU MINING. Hanyecz is credited with introducing bitcoin mining on graphics cards (GPUs) to the community in May 2010; he says he 'wrote the first GPU miner'. That is how he had thousands of coins to spend. | S07, S03, S08, S01 | — | pending |
-| C07 | ✅ verified | WHY IT MATTERS. The pizza deal is widely cited as the first known real-world purchase made with bitcoin. | S05, S06, S04, S02 | first | pending |
-| C08 | ✅ verified | BITCOIN PIZZA DAY. Every 22 May, bitcoin enthusiasts around the world mark the deal as 'Bitcoin Pizza Day'. It is not an official holiday. | S05, S04 | first | pending |
-| C09 | ✅ verified | WHAT 10,000 BTC IS WORTH NOW. At CoinGecko's bitcoin price at the end of 1 December 2026 (its 00:00 UTC point on 2 December), $59,632.82, the 10,000 BTC would be worth $596,328,240, about $596 million. CoinMarketCap's close for 1 December 2026 (23:59:59 UTC), $59,621.58, gives $596,215,800, also about $596 million. Both round to 'about $600 million at 1 December 2026 prices'. | S09, S13, S10 | now, thumbnail | pending |
-| C10 | ✅ verified | AT THE PEAK. According to CoinGecko, bitcoin's all-time high was $126,080 on 6 October 2025 (CoinMarketCap: $126,198 the same day), when 10,000 BTC would have been worth about $1.26 billion. No higher price has been recorded since (checked to 1-2 December 2026). On Bitcoin Pizza Day 2025 (22 May), AP put the coins at $1.1 billion. | S09, S13, S04, S10 | peak | pending |
-| C11 | ✅ verified | HANYECZ'S VIEW. He says he does not regret it. Cointelegraph (27 May 2018): 'You know, I don’t regret it.' On 60 Minutes (CBS, May 2019), asked whether he wakes at night thinking about the lost $800 million, he said: 'I think thinking like that is… not really good for me.' | S03, S05, S07 | payoff | pending |
-| C12 | ✅ verified | HE SPENT MORE. Hanyecz kept the offer open and bought more pizzas that summer; he told 60 Minutes he spent about 100,000 bitcoin in all, much of it on pizza. In August 2010 he stopped, saying he could no longer generate thousands of coins a day. | S05, S06, S07, S01 | more | pending |
+| C07 | ✅ verified | WHY IT MATTERS. The pizza deal is widely cited as the first known real-world purchase made with bitcoin. | S05, S06, S04, S02 | first | approved |
+| C08 | ✅ verified | BITCOIN PIZZA DAY. Every 22 May, bitcoin enthusiasts around the world mark the deal as 'Bitcoin Pizza Day'. It is not an official holiday. | S05, S04 | first | approved |
+| C09 | ✅ verified | WHAT 10,000 BTC IS WORTH NOW. At CoinGecko's bitcoin price at the end of 1 December 2026 (its 00:00 UTC point on 2 December), $59,632.82, the 10,000 BTC would be worth $596,328,240, about $596 million. CoinMarketCap's close for 1 December 2026 (23:59:59 UTC), $59,621.58, gives $596,215,800, also about $596 million. Both round to 'about $600 million at 1 December 2026 prices'. | S09, S13, S10 | now, thumbnail | approved |
+| C10 | ✅ verified | AT THE PEAK. According to CoinGecko, bitcoin's all-time high was $126,080 on 6 October 2025 (CoinMarketCap: $126,198 the same day), when 10,000 BTC would have been worth about $1.26 billion. No higher price has been recorded since (checked to 1-2 December 2026). On Bitcoin Pizza Day 2025 (22 May), AP put the coins at $1.1 billion. | S09, S13, S04, S10 | peak | approved |
+| C11 | ✅ verified | HANYECZ'S VIEW. He says he does not regret it. Cointelegraph (27 May 2018): 'You know, I don’t regret it.' On 60 Minutes (CBS, May 2019), asked whether he wakes at night thinking about the lost $800 million, he said: 'I think thinking like that is… not really good for me.' | S03, S05, S07 | payoff | approved |
+| C12 | ✅ verified | HE SPENT MORE. Hanyecz kept the offer open and bought more pizzas that summer; he told 60 Minutes he spent about 100,000 bitcoin in all, much of it on pizza. In August 2010 he stopped, saying he could no longer generate thousands of coins a day. | S05, S06, S07, S01 | more | approved |
 | C13 | ✅ verified | WHY HE DID IT (closing line). Three days after the offer, with no takers, Hanyecz explained: 'I just think it would be interesting if I could say that I paid for a pizza in bitcoins'. The next day he could. He told 60 Minutes he wanted to say he had traded 'open source internet money for a real world good'. | S01, S06 | — | pending |
 | C14 | ✅ verified | THE OTHER SIDE. Jeremy Sturdivant did not keep the 10,000 BTC either: he spent them on travel (Cointelegraph 2018: 'a trip'; the Telegraph 2018, as reported by the New York Post in 2021: 'a road trip with his girlfriend'), and he told Cointelegraph he never saw bitcoin as an investment. Cointelegraph's paraphrase says the coins were then worth 'a couple of hundred dollars'; that figure is single-source and not for narration. | S03, S12 | — | pending |
 
@@ -41,7 +41,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Evidence:** BitcoinTalk post #1 by laszlo, "May 18, 2010, 12:35:20 AM": "I'll pay 10,000 bitcoins for a couple of pizzas.. like maybe 2 large ones so I have some left over for the next day." … "I like having left over pizza to nibble on later." … "You can make the pizza yourself and bring it to my house or order it for me from a delivery place, but what I'm aiming for is getting food delivered in exchange for bitcoins where I don't have to order or prepare it myself" … "I like things like onions, peppers, sausage, mushrooms, tomatoes, pepperoni, etc.. just standard stuff no weird fish topping or anything like that." AP via Fortune (2025): "On May 18, 2010, Hanyecz tried an experiment and posted a message offering 10,000 bitcoins for pizza."
 - **Sources:** S01 (Bitcoin Forum (bitcointalk.org)); S04 (Fortune (Associated Press, Alan Suderman))
 - **Caveats:** Forum times are UTC (confirmed by the fact-check: the forum's header clock matched UTC). The offer was posted at 00:35 UTC on 18 May 2010, which was still the evening of 17 May in Florida. Say '18 May 2010' (the date every source uses and the forum shows), or just 'in May 2010'; do not give a time. The 'two dots' ('pizzas.. like') are in the original. The forum user name 'laszlo' is identified as Hanyecz by AP, CBS and Cointelegraph.
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C02 — THE DEAL. On 22 May 2010 Hanyecz reported on the same thread that he had 'successfully traded 10,000 bitcoins for pizza' and thanked 'jercos'. Jercos is Jeremy Sturdivant, who took the bitcoins and had two Papa John's pizzas delivered to Hanyecz's home in Florida.
 
@@ -52,7 +52,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Sources:** S01 (Bitcoin Forum (bitcointalk.org)); S03 (Cointelegraph (Molly Jane Zuckerman)); S02 (CoinDesk (George Kaloudis)); S04 (Fortune (Associated Press, Alan Suderman))
 - **Caveats:** The forum post does not name Papa John's; the chain comes from the reporting (Cointelegraph, CoinDesk, AP). The report was posted at 19:17 UTC on 22 May 2010 (3:17 p.m. in Florida), so the date is the same in either time zone. CoinDesk quotes confirmed verbatim via a Wayback snapshot (fact-check, 2026-12-02). Screen wording: 'He thanked a user called jercos — Jeremy Sturdivant — who ordered two Papa John's pizzas to his door.'
 - **⚠️ Discrepancy:** AP (citing the book 'Digital Gold') describes the buyer only as 'Another bitcoin enthusiast from California' and does not name him; Cointelegraph and CoinDesk name Jeremy Sturdivant ('Jercos'). Sturdivant's age (often given as 19) and the claim that he paid on his credit card appear only in crypto-aggregator pages and are not used.
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C03 — WHAT 10,000 BTC WAS WORTH THEN. About $41. On the day of the offer, another forum member wrote that the coins could be sold 'for $41USD right now'; AP says the 10,000 bitcoin 'were worth about $41 at the time'. CBS says one bitcoin was then 'worth less than a penny'.
 
@@ -63,7 +63,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Sources:** S01 (Bitcoin Forum (bitcointalk.org)); S04 (Fortune (Associated Press, Alan Suderman)); S05 (CBS News (60 Minutes))
 - **Caveats:** Say 'worth about $41 at the time'. The $41 is the coins' market value, not what the pizzas cost.
 - **⚠️ Discrepancy:** There was no deep market in May 2010; the $41 figure is one forum user's reading of the bitcoinmarket.com rate on 18 May (about $0.0041 per coin). Other outlets give different values: a CNBC page seen in search results said '$30' (not retrieved), and some pages conflate the coins' value with the roughly $25 pizza cost (C04). AP's 'about $41' matches the forum. Fact-check: the method is ender_x's figure ($41 for 10,000 BTC = $0.0041 per coin at bitcoinmarket.com, 18 May 2010); AP and the New York Post/Fox Business (2021, 'reportedly valued at $41') repeat the figure without giving a method. No independent price record for 18-22 May 2010 was retrieved.
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C04 — WHAT THE PIZZAS COST. By Hanyecz's own estimate, two such pizzas cost 'about 25 dollars total, maybe 30 if you give the guy a nice tip'. What Sturdivant actually paid for the 22 May order was not found in a retrieved reputable source.
 
@@ -83,7 +83,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Evidence:** CBS News (2019): "Hanyecz, a computer programmer who lives in Florida, told Cooper he made a number of other trades after the pizza." Cointelegraph (2018), Hanyecz: "I was also kind of giving people tech support on the forums and I ported Bitcoin to MacOS, and you know, some other things - fix bugs and whatnot". Bitcoin Magazine (2019): "His “minor” contributions include building and deploying the first macOS Bitcoin Core release." … "On May 18, 2010, the Bitcoin Core contributor asked fellow enthusiasts on Bitcointalk".
 - **Sources:** S05 (CBS News (60 Minutes)); S03 (Cointelegraph (Molly Jane Zuckerman)); S07 (Bitcoin Magazine (Colin Harper))
 - **Caveats:** 'Bitcoin Core' is today's name for the software; in 2010 it was simply 'Bitcoin'. Script: 'a programmer and early bitcoin developer'.
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C06 — GPU MINING. Hanyecz is credited with introducing bitcoin mining on graphics cards (GPUs) to the community in May 2010; he says he 'wrote the first GPU miner'. That is how he had thousands of coins to spend.
 
@@ -102,7 +102,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Evidence:** CBS News (16 May 2019): "Hanyecz traded 10,000 Bitcoin for some pizza in what is widely believed to be the first real-world transaction involving Bitcoin." CBS News (22 May 2019): "That Bitcoin-for-pizza exchange is believed to be the first real-world transaction involving cryptocurrency." AP via Fortune (2025): "Thursday marks the 15th anniversary of the first known use of cryptocurrency to buy real-world goods." CoinDesk (2023): "it is viewed as the first use of bitcoin in a commercial transaction with bitcoin as the medium of exchange."
 - **Sources:** S05 (CBS News (60 Minutes)); S06 (CBS News (60 Minutes Overtime, Evie Salomon)); S04 (Fortune (Associated Press, Alan Suderman)); S02 (CoinDesk (George Kaloudis))
 - **Caveats:** All sources hedge ('widely believed', 'first known', 'viewed as'). Bitcoin had already been swapped for dollars before May 2010 (e.g. on bitcoinmarket.com, cited in the thread itself), so say 'first known purchase of real-world goods', never 'first bitcoin transaction'. Script: 'widely cited as the first real-world purchase with bitcoin'. Fact-check: all four quotes confirmed verbatim; never drop the hedge ('widely believed', 'first known').
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C08 — BITCOIN PIZZA DAY. Every 22 May, bitcoin enthusiasts around the world mark the deal as 'Bitcoin Pizza Day'. It is not an official holiday.
 
@@ -110,7 +110,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Historical date:** 2010-05-22
 - **Evidence:** CBS News (2019): "Each year, on May 22, Bitcoin enthusiasts all over the world celebrate "Bitcoin Pizza Day" to mark the event." AP via Fortune (2025): "It’s not an official holiday – yet – but for many cryptocurrency enthusiasts “Bitcoin Pizza Day” is still special."
 - **Sources:** S05 (CBS News (60 Minutes)); S04 (Fortune (Associated Press, Alan Suderman))
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C09 — WHAT 10,000 BTC IS WORTH NOW. At CoinGecko's bitcoin price at the end of 1 December 2026 (its 00:00 UTC point on 2 December), $59,632.82, the 10,000 BTC would be worth $596,328,240, about $596 million. CoinMarketCap's close for 1 December 2026 (23:59:59 UTC), $59,621.58, gives $596,215,800, also about $596 million. Both round to 'about $600 million at 1 December 2026 prices'.
 
@@ -121,7 +121,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Sources:** S09 (CoinGecko); S13 (CoinMarketCap); S10 (Fortune (Joseph Hostetler))
 - **Caveats:** NOT INVESTMENT ADVICE; a moving price. Always say the date: 'about $600 million at 1 December 2026 prices'. If the video is published later, refresh this claim. The calculation is the researcher's (price × 10,000), not a figure from the source.
 - **⚠️ Discrepancy:** End-of-day figures agree: CoinGecko $59,632.82 vs CoinMarketCap $59,621.58 (difference 0.02%; Coinbase and Bitstamp daily closes were $59,626.54 and $59,625.05). Note that CoinGecko's /history?date=01-12-2026 returns $59,551.73, the snapshot at the START of 1 Dec (≈ $595.5 million). Fortune's $61,216.47 is an intraday price at 7:15 a.m. ET (12:15 UTC), near the day's high ($61,417 per CMC), 2.7% above the close (≈ $612.2 million). Fortune's boilerplate on the same page says the coins 'would be worth more than $668 million', which does not match its own price and appears stale. 'About $600 million' is within 0.7% of both end-of-day figures and within 2% of Fortune's intraday figure, so the rounding is fair.
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C10 — AT THE PEAK. According to CoinGecko, bitcoin's all-time high was $126,080 on 6 October 2025 (CoinMarketCap: $126,198 the same day), when 10,000 BTC would have been worth about $1.26 billion. No higher price has been recorded since (checked to 1-2 December 2026). On Bitcoin Pizza Day 2025 (22 May), AP put the coins at $1.1 billion.
 
@@ -132,7 +132,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Sources:** S09 (CoinGecko); S13 (CoinMarketCap); S04 (Fortune (Associated Press, Alan Suderman)); S10 (Fortune (Joseph Hostetler))
 - **Caveats:** Intraday peak per CoinGecko, not a closing price. Not investment advice.
 - **⚠️ Discrepancy:** Index and timing differ: CoinGecko $126,080 at 10:57 UTC vs CoinMarketCap $126,198.07 at 18:59 UTC, both on 6 October 2025 (0.09% apart; both give ≈ $1.26 billion). Both are intraday peaks, not closing prices. Use 'about $1.26 billion at bitcoin's October 2025 peak' or 'more than a billion dollars'.
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C11 — HANYECZ'S VIEW. He says he does not regret it. Cointelegraph (27 May 2018): 'You know, I don’t regret it.' On 60 Minutes (CBS, May 2019), asked whether he wakes at night thinking about the lost $800 million, he said: 'I think thinking like that is… not really good for me.'
 
@@ -141,7 +141,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Evidence:** Cointelegraph (27 May 2018): "LH: You know, I don’t regret it. I think that it’s great that I got to be part of the early history of Bitcoin in that way, and people know about the pizza and it’s an interesting story". CBS News / 60 Minutes (16 May 2019): ""Are there nights you wake up," Cooper asks, "where you think, 'I could have had $800 million… if I hadn't bought those pizzas?'"" … ""I think thinking like that is… not really good for me," Hanyecz says." Bitcoin Magazine (2019): "“A trade happens because both parties think they’re getting a good deal,” he said."
 - **Sources:** S03 (Cointelegraph (Molly Jane Zuckerman)); S05 (CBS News (60 Minutes)); S07 (Bitcoin Magazine (Colin Harper))
 - **Caveats:** The $800 million in Cooper's question refers to the ~100,000 BTC he spent in total at 2019 prices, not the 10,000 pizza coins. Quote the outlet and year on screen. Fact-check: both quotes confirmed verbatim (Cointelegraph uses curly apostrophes; CBS's ellipsis is a single '…' character). The 60 Minutes report aired Sunday 19 May 2019 per S05.
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C12 — HE SPENT MORE. Hanyecz kept the offer open and bought more pizzas that summer; he told 60 Minutes he spent about 100,000 bitcoin in all, much of it on pizza. In August 2010 he stopped, saying he could no longer generate thousands of coins a day.
 
@@ -152,7 +152,7 @@ The primary source is the BitcoinTalk thread itself (topic 137, 'Pizza for bitco
 - **Sources:** S05 (CBS News (60 Minutes)); S06 (CBS News (60 Minutes Overtime, Evie Salomon)); S07 (Bitcoin Magazine (Colin Harper)); S01 (Bitcoin Forum (bitcointalk.org))
 - **Caveats:** Attribute: 'he says he spent about 100,000 bitcoin in all, much of it on pizza'. Do not say 'all of it on pizza'. Fact-check: CBS quotes confirmed verbatim; it is his own estimate, so attribute it.
 - **⚠️ Discrepancy:** The figure is Hanyecz's own estimate and the wording varies: 'on a number of items, much of it on pizza' (CBS) vs 'on pizza that year' (Bitcoin Magazine) vs 'nearly 100,000 BTC in the year that followed' (CoinDesk 2025, S08). No independent count exists. The number of later pizza deals is not documented.
-- **Review:** pending
+- **Review:** approved by Elijah (owner, approved in chat) on 2026-12-02
 
 ### C13 — WHY HE DID IT (closing line). Three days after the offer, with no takers, Hanyecz explained: 'I just think it would be interesting if I could say that I paid for a pizza in bitcoins'. The next day he could. He told 60 Minutes he wanted to say he had traded 'open source internet money for a real world good'.
 

@@ -1,9 +1,9 @@
 # QC report — He Paid 10,000 Bitcoin for Two Pizzas
 
 - Episode: `bitcoin-pizza` · Case 006
-- Checked: 2026-12-02T06:45:21.603Z
+- Checked: 2026-12-02T07:59:35.510Z
 - Runtime: 0:41.77 (41.77 s)
-- Result: **PASSED** — 0 critical (blocking) · 24 recommendations · technical checks 25 pass · 2 warn · 0 fail · 1 info
+- Result: **PASSED** — 0 critical (blocking) · 23 recommendations · technical checks 26 pass · 1 warn · 0 fail · 1 info
 - Blocking rule: only findings that are **critical and objective** block delivery; editorial judgements are recommendations.
 
 ## Summary by category
@@ -11,7 +11,7 @@
 | Category | Status | Checks (pass/warn/fail) | Critical | Recommendations |
 |---|---|---|---|---|
 | Technical | ⚠️ WARN | 23/1/0 | 0 | 1 |
-| Research | ⚠️ WARN | 5/1/0 | 0 | 1 |
+| Research | ✅ PASS | 6/0/0 | 0 | 0 |
 | Story | ⚠️ WARN | 3/2/0 | 0 | 3 |
 | Retention | ✅ PASS | 5/0/0 | 0 | 4 |
 | Visual | ⚠️ WARN | 3/2/0 | 0 | 15 |
@@ -25,12 +25,7 @@ None — nothing blocks delivery.
 
 ### Technical
 
-- **major** `technical.inspection.frames-extracted` — Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)
-
-### Research
-
-- **major** `research.review-pending` — 10 cited claim(s) await human source review: C01, C02, C03, C05, C07, C08, C09, C10, C11, C12.
-  - → Approve sources in Dashboard → Sources, then re-run QC.
+- **major** `technical.inspection.frames-extracted` — Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000021c1e1d71c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)
 
 ### Story
 
@@ -116,7 +111,7 @@ None — nothing blocks delivery.
 |---|---|---|---|
 | Inputs | Episode JSON valid | ✅ PASS | schema + editorial rules OK (0 warnings) |
 | Research | Claims used on screen | ✅ PASS | 10 claims cited; all verified or labelled interpretation |
-| Research | Human source review | ⚠️ WARN | 10 cited claim(s) not yet approved by a human reviewer (dashboard → Sources). |
+| Research | Human source review | ✅ PASS | all cited claims approved |
 | Research | Source discrepancies | ℹ️ INFO | C02, C03, C09, C10, C12 carry documented discrepancies — see research.md. |
 | Assets | Required assets present | ✅ PASS | narration, music, sound effects and fonts found |
 | Assets | Thumbnails | ✅ PASS | vertical 1080×1920 and wide 1280×720 present |
@@ -127,7 +122,7 @@ None — nothing blocks delivery.
 | Subtitles | Readability | ✅ PASS | ≤ 4 words / 24 chars per page |
 | Subtitles | Timing source | ✅ PASS | word timings from forced alignment to the final audio (exact) |
 | Audio | Narration verified by speech recognition | ✅ PASS | 12 sentences transcribed back and matched the script (no skipped or repeated words) |
-| Render | Output file integrity | ✅ PASS | 10.59 MB, container mov,mp4,m4a,3gp,3g2,mj2 |
+| Render | Output file integrity | ✅ PASS | 10.57 MB, container mov,mp4,m4a,3gp,3g2,mj2 |
 | Video | Resolution | ✅ PASS | 1080×1920 (expected 1080×1920) |
 | Video | Frame rate | ✅ PASS | 30.000 fps (expected 30) |
 | Video | Encoding | ✅ PASS | h264 High · yuv420p · 1.8 Mb/s |
@@ -141,7 +136,7 @@ None — nothing blocks delivery.
 | Audio | No dead air | ✅ PASS | no silence longer than 2.5 s |
 | Layout | Text overflow | ✅ PASS | no text box overflowed during render |
 | Render | Browser errors | ✅ PASS | none |
-| Inspection | Frames extracted | ⚠️ WARN | 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build) |
+| Inspection | Frames extracted | ⚠️ WARN | 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000021c1e1d71c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build) |
 
 ## Inspection frames
 

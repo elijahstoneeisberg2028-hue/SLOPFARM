@@ -1,10 +1,10 @@
 {
   "episodeId": "bitcoin-pizza",
-  "checkedAt": "2026-12-02T06:45:21.603Z",
+  "checkedAt": "2026-12-02T07:59:35.510Z",
   "passed": true,
   "summary": {
-    "pass": 25,
-    "warn": 2,
+    "pass": 26,
+    "warn": 1,
     "fail": 0,
     "info": 1
   },
@@ -24,8 +24,8 @@
     {
       "group": "Research",
       "name": "Human source review",
-      "status": "warn",
-      "detail": "10 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+      "status": "pass",
+      "detail": "all cited claims approved"
     },
     {
       "group": "Research",
@@ -91,7 +91,7 @@
       "group": "Render",
       "name": "Output file integrity",
       "status": "pass",
-      "detail": "10.59 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+      "detail": "10.57 MB, container mov,mp4,m4a,3gp,3g2,mj2"
     },
     {
       "group": "Video",
@@ -175,7 +175,7 @@
       "group": "Inspection",
       "name": "Frames extracted",
       "status": "warn",
-      "detail": "9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+      "detail": "9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000021c1e1d71c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
     }
   ],
   "frames": [
@@ -292,7 +292,7 @@
           "group": "Render",
           "name": "Output file integrity",
           "status": "pass",
-          "detail": "10.59 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+          "detail": "10.57 MB, container mov,mp4,m4a,3gp,3g2,mj2"
         },
         {
           "group": "Video",
@@ -376,7 +376,7 @@
           "group": "Inspection",
           "name": "Frames extracted",
           "status": "warn",
-          "detail": "9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+          "detail": "9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000021c1e1d71c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
         }
       ],
       "findings": [
@@ -384,14 +384,14 @@
           "rule": "technical.inspection.frames-extracted",
           "category": "technical",
           "severity": "major",
-          "message": "Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "message": "Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000021c1e1d71c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
           "evidence": [],
           "subjective": false
         }
       ]
     },
     "research": {
-      "status": "warn",
+      "status": "pass",
       "checks": [
         {
           "group": "Inputs",
@@ -408,8 +408,8 @@
         {
           "group": "Research",
           "name": "Human source review",
-          "status": "warn",
-          "detail": "10 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+          "status": "pass",
+          "detail": "all cited claims approved"
         },
         {
           "group": "Research",
@@ -437,15 +437,6 @@
         }
       ],
       "findings": [
-        {
-          "rule": "research.review-pending",
-          "category": "research",
-          "severity": "major",
-          "message": "10 cited claim(s) await human source review: C01, C02, C03, C05, C07, C08, C09, C10, C11, C12.",
-          "evidence": [],
-          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
-          "subjective": false
-        },
         {
           "rule": "research.discrepancy",
           "category": "research",
@@ -961,17 +952,8 @@
       "rule": "technical.inspection.frames-extracted",
       "category": "technical",
       "severity": "major",
-      "message": "Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "message": "Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000021c1e1d71c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
       "evidence": [],
-      "subjective": false
-    },
-    {
-      "rule": "research.review-pending",
-      "category": "research",
-      "severity": "major",
-      "message": "10 cited claim(s) await human source review: C01, C02, C03, C05, C07, C08, C09, C10, C11, C12.",
-      "evidence": [],
-      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
       "subjective": false
     },
     {

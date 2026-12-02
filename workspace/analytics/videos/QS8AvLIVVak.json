@@ -3,7 +3,28 @@
   "videoId": "QS8AvLIVVak",
   "episodeId": "ubs-adoboli",
   "title": "The $2.3 Billion Secret at UBS",
+  "publishedAt": "2026-12-01",
+  "durationSeconds": 61,
   "url": "https://www.youtube.com/shorts/QS8AvLIVVak",
-  "snapshots": [],
-  "updatedAt": "2026-12-01T06:57:33.208Z"
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-02T07:28:23.914Z",
+      "views": 4,
+      "watchTimeHours": 0.0395,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261201T232823-9b58015c6a-Table data.csv"
+    },
+    {
+      "capturedAt": "2026-12-02T07:31:09.430Z",
+      "views": 4,
+      "engagedViews": 3,
+      "viewedPct": 100,
+      "avgViewDuration": 47,
+      "avgPctViewed": 77.79,
+      "watchTimeHours": 0.0395,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261201T233109-61003fff2c-Table data.csv"
+    }
+  ],
+  "updatedAt": "2026-12-02T07:31:09.432Z"
 }

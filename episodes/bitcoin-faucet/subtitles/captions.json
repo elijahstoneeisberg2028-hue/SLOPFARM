@@ -1,0 +1,743 @@
+{
+  "episodeId": "bitcoin-faucet",
+  "fps": 30,
+  "totalSeconds": 40.86666666666667,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1572,
+      "end": 1.4224,
+      "position": "lower",
+      "words": [
+        {
+          "text": "This",
+          "start": 0.1572,
+          "end": 0.2914,
+          "emphasis": null
+        },
+        {
+          "text": "website",
+          "start": 0.368,
+          "end": 0.8281,
+          "emphasis": null
+        },
+        {
+          "text": "gave",
+          "start": 0.9047999999999999,
+          "end": 1.0773,
+          "emphasis": null
+        },
+        {
+          "text": "away",
+          "start": 1.1349,
+          "end": 1.2882,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.4224,
+      "end": 3.2395,
+      "position": "lower",
+      "words": [
+        {
+          "text": "5",
+          "start": 1.4224,
+          "end": 1.6908,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "bitcoin",
+          "start": 1.7867000000000002,
+          "end": 2.2084,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "for",
+          "start": 2.3234,
+          "end": 2.4193000000000002,
+          "emphasis": null
+        },
+        {
+          "text": "free.",
+          "start": 2.5151,
+          "end": 2.841,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 3.2395,
+      "end": 4.5,
+      "position": "lower",
+      "words": [
+        {
+          "text": "What",
+          "start": 3.2395,
+          "end": 3.3168,
+          "emphasis": null
+        },
+        {
+          "text": "are",
+          "start": 3.3555,
+          "end": 3.4135,
+          "emphasis": null
+        },
+        {
+          "text": "they",
+          "start": 3.4521,
+          "end": 3.5295,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 3.5874,
+          "end": 3.7808,
+          "emphasis": null
+        },
+        {
+          "text": "now?",
+          "start": 3.8581000000000003,
+          "end": 4.1480999999999995,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 4.723866666666667,
+      "end": 6.500266666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Developer",
+          "start": 4.723866666666667,
+          "end": 5.144066666666667,
+          "emphasis": null
+        },
+        {
+          "text": "Gavin",
+          "start": 5.201366666666667,
+          "end": 5.468766666666667,
+          "emphasis": null
+        },
+        {
+          "text": "Andresen",
+          "start": 5.621566666666667,
+          "end": 6.137366666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 6.500266666666667,
+      "end": 8.314966666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "built",
+          "start": 6.500266666666667,
+          "end": 6.6721666666666675,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 6.786766666666667,
+          "end": 6.824966666666667,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 6.920466666666667,
+          "end": 6.958666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "June",
+          "start": 7.092466666666667,
+          "end": 7.340766666666667,
+          "emphasis": null
+        },
+        {
+          "text": "2010",
+          "start": 7.436266666666667,
+          "end": 8.009266666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 8.314966666666667,
+      "end": 9.422866666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "twenty",
+          "start": 8.314966666666667,
+          "end": 8.582366666666667,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 8.677866666666667,
+          "end": 9.002566666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 9.422866666666668,
+      "end": 10.129566666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "after",
+          "start": 9.422866666666668,
+          "end": 9.575666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 9.613866666666667,
+          "end": 9.671166666666668,
+          "emphasis": null
+        },
+        {
+          "text": "famous",
+          "start": 9.747566666666668,
+          "end": 10.034066666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 10.129566666666667,
+      "end": 11.4,
+      "position": "lower",
+      "words": [
+        {
+          "text": "bitcoin",
+          "start": 10.129566666666667,
+          "end": 10.530666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "pizza.",
+          "start": 10.626266666666666,
+          "end": 11.084666666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "then",
+      "start": 11.623866666666666,
+      "end": 12.141266666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Back",
+          "start": 11.623866666666666,
+          "end": 11.757966666666666,
+          "emphasis": null
+        },
+        {
+          "text": "then,",
+          "start": 11.815466666666666,
+          "end": 11.968766666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "then",
+      "start": 12.141266666666667,
+      "end": 13.291166666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "those",
+          "start": 12.141266666666667,
+          "end": 12.313766666666666,
+          "emphasis": null
+        },
+        {
+          "text": "5",
+          "start": 12.390466666666667,
+          "end": 12.582066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "coins",
+          "start": 12.658766666666667,
+          "end": 12.907866666666667,
+          "emphasis": null
+        },
+        {
+          "text": "were",
+          "start": 12.927066666666667,
+          "end": 13.041966666666667,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 13.080366666666666,
+          "end": 13.233666666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "then",
+      "start": 13.291166666666665,
+      "end": 14.666666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "about",
+          "start": 13.291166666666665,
+          "end": 13.482766666666667,
+          "emphasis": null
+        },
+        {
+          "text": "2.5",
+          "start": 13.578666666666667,
+          "end": 14.038566666666666,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "cents.",
+          "start": 14.096066666666665,
+          "end": 14.326066666666666,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-cheat",
+      "start": 14.890533333333334,
+      "end": 15.945033333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 14.890533333333334,
+          "end": 14.986333333333334,
+          "emphasis": null
+        },
+        {
+          "text": "someone",
+          "start": 15.120633333333334,
+          "end": 15.369833333333334,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 15.408233333333333,
+          "end": 15.446533333333335,
+          "emphasis": null
+        },
+        {
+          "text": "Spain",
+          "start": 15.542433333333333,
+          "end": 15.830033333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-cheat",
+      "start": 15.945033333333335,
+      "end": 16.846233333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "kept",
+          "start": 15.945033333333335,
+          "end": 16.098433333333332,
+          "emphasis": null
+        },
+        {
+          "text": "coming",
+          "start": 16.136833333333335,
+          "end": 16.366933333333336,
+          "emphasis": null
+        },
+        {
+          "text": "back,",
+          "start": 16.443633333333334,
+          "end": 16.635333333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-cheat",
+      "start": 16.846233333333334,
+      "end": 17.877233333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "over",
+          "start": 16.846233333333334,
+          "end": 16.999633333333335,
+          "emphasis": "gold"
+        },
+        {
+          "text": "and",
+          "start": 17.057133333333333,
+          "end": 17.114633333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "over.",
+          "start": 17.210533333333334,
+          "end": 17.478933333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-cheat",
+      "start": 17.877233333333333,
+      "end": 19.726533333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "On",
+          "start": 17.877233333333333,
+          "end": 17.915533333333332,
+          "emphasis": null
+        },
+        {
+          "text": "4",
+          "start": 17.973033333333333,
+          "end": 18.375633333333333,
+          "emphasis": null
+        },
+        {
+          "text": "August",
+          "start": 18.471433333333334,
+          "end": 18.720633333333335,
+          "emphasis": null
+        },
+        {
+          "text": "2010,",
+          "start": 18.797333333333334,
+          "end": 19.276533333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-cheat",
+      "start": 19.755733333333332,
+      "end": 20.866666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 19.755733333333332,
+          "end": 19.813233333333333,
+          "emphasis": null
+        },
+        {
+          "text": "shut",
+          "start": 19.889933333333335,
+          "end": 20.024133333333335,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 20.119933333333336,
+          "end": 20.177433333333333,
+          "emphasis": null
+        },
+        {
+          "text": "down.",
+          "start": 20.215833333333336,
+          "end": 20.580033333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "shrink",
+      "start": 21.090433333333333,
+      "end": 22.065733333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "It",
+          "start": 21.090433333333333,
+          "end": 21.128733333333336,
+          "emphasis": null
+        },
+        {
+          "text": "came",
+          "start": 21.186133333333334,
+          "end": 21.396433333333334,
+          "emphasis": null
+        },
+        {
+          "text": "back,",
+          "start": 21.472933333333334,
+          "end": 21.683233333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "shrink",
+      "start": 22.065733333333334,
+      "end": 22.983633333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "but",
+          "start": 22.065733333333334,
+          "end": 22.180433333333333,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 22.199533333333335,
+          "end": 22.276033333333334,
+          "emphasis": null
+        },
+        {
+          "text": "gift",
+          "start": 22.333433333333335,
+          "end": 22.524633333333334,
+          "emphasis": null
+        },
+        {
+          "text": "shrank",
+          "start": 22.658533333333335,
+          "end": 22.887933333333336,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "shrink",
+      "start": 22.983633333333334,
+      "end": 25.982033333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "to",
+          "start": 22.983633333333334,
+          "end": 23.040933333333335,
+          "emphasis": null
+        },
+        {
+          "text": "0.002",
+          "start": 23.117433333333334,
+          "end": 24.972333333333335,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin.",
+          "start": 25.163533333333334,
+          "end": 25.584233333333337,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "shrink",
+      "start": 25.982033333333334,
+      "end": 27.334633333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "By",
+          "start": 25.982033333333334,
+          "end": 26.078033333333334,
+          "emphasis": null
+        },
+        {
+          "text": "2012,",
+          "start": 26.154833333333336,
+          "end": 26.884633333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "shrink",
+      "start": 27.345533333333336,
+      "end": 28.366666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "it",
+          "start": 27.345533333333336,
+          "end": 27.403233333333336,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 27.460833333333333,
+          "end": 27.576033333333335,
+          "emphasis": null
+        },
+        {
+          "text": "gone.",
+          "start": 27.672033333333335,
+          "end": 28.036933333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "peak",
+      "start": 28.590533333333337,
+      "end": 30.931633333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "At",
+          "start": 28.590533333333337,
+          "end": 28.628733333333336,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin’s",
+          "start": 28.724233333333334,
+          "end": 29.239933333333337,
+          "emphasis": null
+        },
+        {
+          "text": "2025",
+          "start": 29.335533333333334,
+          "end": 30.156833333333335,
+          "emphasis": "gold"
+        },
+        {
+          "text": "peak,",
+          "start": 30.290633333333336,
+          "end": 30.481633333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "peak",
+      "start": 31.035533333333333,
+      "end": 31.780533333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "one",
+          "start": 31.035533333333333,
+          "end": 31.131133333333334,
+          "emphasis": null
+        },
+        {
+          "text": "free",
+          "start": 31.226633333333336,
+          "end": 31.417633333333335,
+          "emphasis": null
+        },
+        {
+          "text": "gift",
+          "start": 31.474933333333336,
+          "end": 31.685033333333337,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "peak",
+      "start": 31.780533333333334,
+      "end": 35.2,
+      "position": "lower",
+      "words": [
+        {
+          "text": "was",
+          "start": 31.780533333333334,
+          "end": 31.914233333333335,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 31.971633333333337,
+          "end": 32.21993333333334,
+          "emphasis": null
+        },
+        {
+          "text": "$630,400.",
+          "start": 32.430033333333334,
+          "end": 34.856033333333336,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 35.42386666666667,
+      "end": 37.77416666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "And",
+          "start": 35.42386666666667,
+          "end": 35.48146666666667,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 35.53896666666667,
+          "end": 35.57736666666667,
+          "emphasis": null
+        },
+        {
+          "text": "1",
+          "start": 35.615766666666666,
+          "end": 36.05726666666667,
+          "emphasis": null
+        },
+        {
+          "text": "December",
+          "start": 36.114866666666664,
+          "end": 36.47956666666667,
+          "emphasis": null
+        },
+        {
+          "text": "2026?",
+          "start": 36.537166666666664,
+          "end": 37.32416666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 37.809866666666665,
+      "end": 40.35136666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "About",
+          "start": 37.809866666666665,
+          "end": 38.001666666666665,
+          "emphasis": null
+        },
+        {
+          "text": "$298,000.",
+          "start": 38.09766666666667,
+          "end": 39.90136666666667,
+          "emphasis": "crimson"
+        }
+      ]
+    }
+  ]
+}

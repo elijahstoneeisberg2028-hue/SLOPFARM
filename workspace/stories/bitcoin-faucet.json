@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "id": "bitcoin-faucet",
+  "title": "The website that gave away free bitcoin",
+  "subject": "Gavin Andresen's Bitcoin Faucet",
+  "date": "2010",
+  "year": 2010,
+  "category": "unexpected-fortune",
+  "secondaryCategories": [],
+  "summary": "In 2010 developer Gavin Andresen launched the Bitcoin Faucet, a website that gave 5 bitcoin to each visitor to help spread the currency.",
+  "sources": [
+    {
+      "title": "https://bitcointalk.org/",
+      "url": "https://bitcointalk.org/",
+      "type": "primary",
+      "reliability": "medium"
+    }
+  ],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-02T07:37:09.074Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "simplicity": {
+      "score": 2.5,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 40",
+        "capitalised names: 2"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2010"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "sourceQuality": {
+      "score": 1.8,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 1 (primary×1)"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    },
+    "relevance": {
+      "score": 2.8,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "modern echoes: bitcoin",
+        "year 2010",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T07:37:09.075Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "bitcoin-faucet",
+  "tags": [],
+  "createdAt": "2026-12-02T07:37:09.074Z",
+  "updatedAt": "2026-12-02T07:37:10.461Z"
+}

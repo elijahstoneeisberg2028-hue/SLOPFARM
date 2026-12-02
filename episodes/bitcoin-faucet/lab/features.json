@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-faucet",
+  "extractedAt": "2026-12-02T07:55:05.570Z",
+  "title": "This Website Gave Away Free Bitcoin",
+  "category": "unexpected-fortune",
+  "hookText": "This website gave away 5 bitcoin for free.",
+  "hookWords": 8,
+  "hookSeconds": 2.84,
+  "structure": "investigation",
+  "durationSeconds": 40.8667,
+  "durationFormat": "35-45",
+  "words": 88,
+  "wps": 2.53,
+  "sceneCount": 7,
+  "visualTypes": {
+    "counter": 4,
+    "evidence": 1,
+    "date": 1,
+    "kinetic": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "loopStrategy": "none",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 77,
+  "opportunityScore": 31.7,
+  "storyId": "bitcoin-faucet"
+}

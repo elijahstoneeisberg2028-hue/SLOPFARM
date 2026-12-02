@@ -1,0 +1,97 @@
+{
+  "episodeId": "bitcoin-faucet",
+  "preparedAt": "2026-12-02T08:02:54.052Z",
+  "title": "This Website Gave Away 5 Free Bitcoin",
+  "titleSource": "selected",
+  "description": "This Website Gave Away 5 Free Bitcoin\n\nIn June 2010, developer Gavin Andresen built a website that gave 5 free bitcoins to each visitor — worth about 2.5 cents then. What happened to it, and what those 5 coins were worth on 1 December 2026. Documentary, not investment advice.\n\nSOURCES\n• Get 5 free bitcoins from freebitcoins.appspot.com (BitcoinTalk, Economy > Marketplace, topic 183) — Bitcoin Forum (bitcointalk.org) (2010-06-11)\n  https://bitcointalk.org/index.php?topic=183.0\n• Get 5 free bitcoins from freebitcoins.appspot.com (topic 183 as archived on bitcoin.org/smf, 16 July 2010) — Internet Archive (Wayback Machine) capture of the original Bitcoin forum (2010-06-11)\n  https://web.archive.org/web/20100716204455/http://www.bitcoin.org:80/smf/index.php?topic=183.0\n• Free Bitcoins (freebitcoins.appspot.com home page, Wayback capture of 3 July 2010) — Internet Archive (Wayback Machine) capture of Gavin Andresen's Bitcoin Faucet (2010-07-03)\n  https://web.archive.org/web/20100703032414/http://freebitcoins.appspot.com/\n• Free Bitcoins (freebitcoins.appspot.com, Wayback capture of 5 August 2010) — Internet Archive (Wayback Machine) (2010-08-05)\n  https://web.archive.org/web/20100805002250/http://freebitcoins.appspot.com/\n• Free Bitcoins (freebitcoins.appspot.com, Wayback capture of 22 November 2010) — Internet Archive (Wayback Machine) (2010-11-22)\n  https://web.archive.org/web/20101122004733/http://freebitcoins.appspot.com/\n• Bitcoin Faucet (freebitcoins.appspot.com, Wayback captures of 12 January 2012 and 19 September 2012) — Internet Archive (Wayback Machine) (2012-09-19)\n  https://web.archive.org/web/20120919081919/http://freebitcoins.appspot.com/\n• Bitcoin Faucet (freebitcoins.appspot.com, Wayback captures from 5 October 2012 onward) — Internet Archive (Wayback Machine) (2012-10-05)\n  https://web.archive.org/web/20121005191343/http://freebitcoins.appspot.com/\n• Who's the Spanish jerk draining the Faucet? (BitcoinTalk, Bitcoin Discussion, topic 704) — Bitcoin Forum (bitcointalk.org) (2010-08-04)\n  https://bitcointalk.org/index.php?topic=704.0\n• The Man Who Really Built Bitcoin — MIT Technology Review (Tom Simonite) (2014-08-15)\n  https://www.technologyreview.com/2014/08/15/12784/the-man-who-really-built-bitcoin/\n• We’re all still early — but not early enough for the free bitcoin faucet — Blockworks (David Canellis, Supply Shock newsletter) (2025-06-12)\n  https://blockworks.co/news/bitcoin-faucet\n• Pizza for bitcoins? (BitcoinTalk, Economy > Marketplace, topic 137) — Bitcoin Forum (bitcointalk.org) (2010-05-18)\n  https://bitcointalk.org/index.php?topic=137.0\n• Bitcoin (BTC) price in USD — daily market chart and coin summary (CoinGecko public API v3) — CoinGecko (2026-12-02)\n  https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=5&interval=daily\n• Bitcoin (BTC) historical daily OHLCV, 29 Nov to 1 Dec 2026 and Oct 2025 to Dec 2026 (CoinMarketCap data API) — CoinMarketCap (2026-12-01)\n  https://api.coinmarketcap.com/data-api/v3/cryptocurrency/historical?id=1&convertId=2781&timeStart=1795910400&timeEnd=1796169600&interval=daily\n\nSilhouettes are not likenesses. This channel is documentary storytelling, not investment advice.\n\n#bitcoinfaucet #freebitcoin #GavinAndresen #bitcoinhistory #2010 #cryptohistory #financialhistory #truestory\n",
+  "tags": [
+    "bitcoin faucet",
+    "free bitcoin",
+    "Gavin Andresen",
+    "bitcoin history",
+    "2010",
+    "crypto history",
+    "financial history",
+    "true story"
+  ],
+  "language": "en-GB",
+  "video": "render/bitcoin-faucet.mp4",
+  "captions": "subtitles/bitcoin-faucet.srt",
+  "cover": {
+    "time": 30.97,
+    "file": "lab/covers/cover-30.97.jpg",
+    "optionId": "cv-30_97",
+    "selected": false
+  },
+  "thumbnail": {
+    "file": "thumbnail/thumbnail.jpg",
+    "optionId": null,
+    "overrides": null
+  },
+  "checklist": [
+    {
+      "id": "qc",
+      "label": "QC passed",
+      "ok": true,
+      "detail": "passed · 2026-12-02T08:00:00.838Z · 0 critical",
+      "fix": "Run `npm run it -- qc bitcoin-faucet` and resolve every critical finding."
+    },
+    {
+      "id": "claims",
+      "label": "Cited claims approved by a human",
+      "ok": true,
+      "detail": "8/8 approved",
+      "fix": "Approve sources in Dashboard → Sources (research.json review.status)."
+    },
+    {
+      "id": "title",
+      "label": "Title selected",
+      "ok": true,
+      "detail": "\"This Website Gave Away 5 Free Bitcoin\"",
+      "fix": "npm run it -- package bitcoin-faucet select title <optionId>"
+    },
+    {
+      "id": "title-accurate",
+      "label": "Title fully supported by research",
+      "ok": true,
+      "detail": "69/100 · best on channelPage (0.72): reads well next to the cover on the channel page.",
+      "fix": "Pick an eligible title; every fact must be backed by a verified claim."
+    },
+    {
+      "id": "cover",
+      "label": "Cover frame selected",
+      "ok": false,
+      "detail": "not selected — recommended 30.97 s (counter: Value of 5 BTC · all-time high, 6 Oct 2025)",
+      "fix": "npm run it -- package bitcoin-faucet select cover <optionId>"
+    },
+    {
+      "id": "thumbnail",
+      "label": "Thumbnail ready",
+      "ok": true,
+      "detail": "thumbnail/thumbnail.jpg",
+      "fix": "npm run it -- thumbnail bitcoin-faucet"
+    },
+    {
+      "id": "loop",
+      "label": "Loop ending checked",
+      "ok": true,
+      "detail": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+      "fix": "Strengthen the final line from existing claims (see Packaging → Loop)."
+    },
+    {
+      "id": "video",
+      "label": "Master video rendered",
+      "ok": true,
+      "detail": "render/bitcoin-faucet.mp4",
+      "fix": "npm run it -- render bitcoin-faucet"
+    },
+    {
+      "id": "captions",
+      "label": "Caption file (SRT)",
+      "ok": true,
+      "detail": "subtitles/bitcoin-faucet.srt",
+      "fix": "npm run it -- subtitles bitcoin-faucet"
+    }
+  ],
+  "ready": false
+}

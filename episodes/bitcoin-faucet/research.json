@@ -1,0 +1,610 @@
+{
+  "$schema": "../../schema/research.schema.json",
+  "episodeId": "bitcoin-faucet",
+  "title": "The website that gave away free bitcoin",
+  "preparedBy": "Claude (AI research assistant), 2026-12-02 UTC (evening of 1 Dec 2026 local time). An independent fact-check by a separate Claude reviewer (fresh eyes) was done on 2026-12-02: every cited source was re-downloaded, every evidence quote re-matched verbatim and every number, date and name re-checked; corrections are marked '[Fact-check 2026-12-02]'. HUMAN REVIEW IS STILL NEEDED before publication. Every claim's review status is pending and no claim is approved.",
+  "preparedOn": "2026-12-02",
+  "summary": "On 11 June 2010 developer Gavin Andresen posted on the BitcoinTalk forum that, for his 'first Bitcoin coding project', he had built 'a web site that gives away Bitcoins' at freebitcoins.appspot.com: 'Five ฿ per customer, first come first served', stocked with 1,100 BTC. His reason: 'I want the Bitcoin project to succeed', and people were more likely to try it with 'a handful of coins'. The site, the Bitcoin Faucet, soon asked visitors to solve a captcha and paste their address. In Andresen's own words the five coins were then worth about 2.5 US cents. By 4 August 2010 the site said it was 'running dry' and was giving less than five; that day he shut it down after someone in Spain kept changing IP and bitcoin addresses to claim coins 'Over and over and over again'. Within hours it was back paying 0.05 BTC, and the gift kept shrinking (0.002 BTC by September 2012, with Google login) until the site closed in 2012. The total given away is commonly reported as about 19,700 BTC, but that figure's origin is unclear (Blockworks: 'nearly 19,716 BTC' of total volume through the address, and 'difficult to say exactly'). Andresen went on to become bitcoin's lead developer after Satoshi Nakamoto chose him as successor in late 2010 (MIT Technology Review). At CoinGecko's price at the end of 1 December 2026 ($59,632.82), 5 BTC is worth about $298,000; at the October 2025 all-time high ($126,080), $630,400. The faucet opened three weeks after the 22 May 2010 pizza deal, and 'laszlo', the pizza buyer's account, was the first to reply: 'Awesome!' In 2013 Andresen said the hard part was preventing cheaters, and he 'was never able to come up with a really good solution'.",
+  "method": "Primary sources first: Andresen's announcement thread (BitcoinTalk topic 183, all four pages), his 4 Aug 2010 shutdown thread (topic 704) and his 19 Dec 2010 project-management post (topic 2367) were downloaded as HTML from bitcointalk.org on 2 Dec 2026 (~07:40 UTC) and converted to text. Because post #1 of topic 183 was edited in 2012, its 2010 wording was checked against a Wayback capture of the original bitcoin.org/smf forum from 16 July 2010 (identical). The faucet site itself was read from raw Wayback Machine captures (id_ URLs) from July 2010 to 2015, found through the CDX index. Reporting: MIT Technology Review (2014, Tom Simonite) was downloaded and quoted; Blockworks (2025) blocked direct download (HTTP 403) and was read from a Wayback capture; Cointelegraph (2021, 2025) and Decrypt (2025) were downloaded; CoinGeek (2022) is a BSV advocacy outlet and is used only to record discrepancies. Every evidence quote from a downloaded page was re-matched against the converted text by script (whitespace-normalised) and all matched. No Wired, Forbes, New Yorker or wire-service article on the faucet was found; no reputable primary record of the ~19,700 BTC total was found (C09 is 'disputed'). Bitcoin prices were NOT re-fetched: they are copied from episodes/bitcoin-pizza/research.json (CoinGecko and CoinMarketCap APIs, fetched and fact-checked about 06:33 UTC on 2 Dec 2026), and the multiplications are the researcher's. The ic.unicamp.br BitcoinTalk mirror returned HTTP 403 and is not used. Andresen's personal blog was not consulted (no faucet post was found in search). [Fact-check 2026-12-02] Independent fact-check: all BitcoinTalk pages (topics 183 [4 pages], 704, 2367, 137), the Wayback captures (S02-S07 plus 11 Sep 2010, 24 Sep 2012, 7 Dec 2012, 22 Jul 2014, 11 Sep 2014, 10 Aug 2015), MIT Technology Review, Blockworks (Wayback), Cointelegraph x2, Decrypt and CoinGeek were re-downloaded into a fresh folder and every evidence quote was re-matched by script against those copies only; all matched. The forum clock read 'December 02, 2026, 07:44:29 AM' when the system UTC clock read 07:45:54, confirming forum times are UTC. CoinGecko was spot-checked at ~07:46 UTC on 2 Dec 2026 (history 02-12-2026 = 59632.82396087672; ath 126080 on 2025-10-06T10:57:42Z), unchanged. Further searches for a primary source of the ~19,700 BTC total (Andresen's posts, the faucet pages, Wikipedia, major outlets) found none.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Get 5 free bitcoins from freebitcoins.appspot.com (BitcoinTalk, Economy > Marketplace, topic 183)",
+      "publisher": "Bitcoin Forum (bitcointalk.org)",
+      "url": "https://bitcointalk.org/index.php?topic=183.0",
+      "published": "2010-06-11",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Andresen's announcement thread (forum name 'Gavin Andresen', OP). All four pages downloaded (topic=183.0, .20, .40, .60) and converted to text. Post #1, 'June 11, 2010, 05:38:45 PM': the announcement. Post #2 (laszlo, 05:57:05 PM): 'Awesome!'. Post #6 (Andresen, 07:27:15 PM): 5 per IP address, not per day; no captcha yet. Post #13 (Andresen, 'June 13, 2010, 03:05:50 PM'): one-donation-per-address rule, captcha 'when (if?)' coins run low, 1,570 BTC in the faucet. Post #33 (BitcoinFX, 4 Aug 2010) quotes the site's 'running dry' notice. Posts #37-#39 (June 2011): users report payouts of .05 and 0.02 BTC and the faucet down for maintenance. Post #62 (Andresen, 'September 15, 2013, 11:36:09 PM'): his reflection. Times are as shown to a logged-out visitor; per the bitcoin-pizza fact-check the forum displays UTC (header clock read 'December 02, 2026, 07:39:55 AM' at about 07:40 UTC). Post #1 shows 'Last edit: March 01, 2012, 08:19:30 PM by Gavin Andresen', so its original 2010 wording was checked against S02. [Fact-check 2026-12-02] Re-downloaded ~07:45 UTC 2 Dec 2026; header clock 'December 02, 2026, 07:44:29 AM' vs system UTC 07:45:54, so forum times are UTC. Post #2 (laszlo) is the FIRST reply. Post #33 (BitcoinFX) was posted 'August 04, 2010, 05:20:54 PM' (edited 05:43:29 PM), i.e. the 'running dry' notice was on the site about three hours BEFORE Andresen's 20:40 UTC shutdown post (S08)."
+    },
+    {
+      "id": "S02",
+      "title": "Get 5 free bitcoins from freebitcoins.appspot.com (topic 183 as archived on bitcoin.org/smf, 16 July 2010)",
+      "publisher": "Internet Archive (Wayback Machine) capture of the original Bitcoin forum",
+      "url": "https://web.archive.org/web/20100716204455/http://www.bitcoin.org:80/smf/index.php?topic=183.0",
+      "published": "2010-06-11",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Contemporaneous capture (16 July 2010) of the same thread before the 2012 edit. Post #1 text is word-for-word the same as today's version for the paragraphs quoted in C01 and C02. This capture shows the post time as 'June 11, 2010, 05:36 pm' (forum clock/time zone of the 2010 software not stated); the date is the same."
+    },
+    {
+      "id": "S03",
+      "title": "Free Bitcoins (freebitcoins.appspot.com home page, Wayback capture of 3 July 2010)",
+      "publisher": "Internet Archive (Wayback Machine) capture of Gavin Andresen's Bitcoin Faucet",
+      "url": "https://web.archive.org/web/20100703032414/http://freebitcoins.appspot.com/",
+      "published": "2010-07-03",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Earliest capture of the faucet itself (raw page fetched via the id_ form of the URL). Shows '฿750 available', 5 bitcoins per visitor, the captcha, the donation address and the 'What's the catch?' text signed '-- gavin'. Footer: 'Created by Gavin Andresen'."
+    },
+    {
+      "id": "S04",
+      "title": "Free Bitcoins (freebitcoins.appspot.com, Wayback capture of 5 August 2010)",
+      "publisher": "Internet Archive (Wayback Machine)",
+      "url": "https://web.archive.org/web/20100805002250/http://freebitcoins.appspot.com/",
+      "published": "2010-08-05",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Captured the day after Andresen's 4 Aug 2010 shutdown post (S08). Shows '498.81 ฿TC available' and 0.05 bitcoins per visitor, with the 'running dry' notice."
+    },
+    {
+      "id": "S05",
+      "title": "Free Bitcoins (freebitcoins.appspot.com, Wayback capture of 22 November 2010)",
+      "publisher": "Internet Archive (Wayback Machine)",
+      "url": "https://web.archive.org/web/20101122004733/http://freebitcoins.appspot.com/",
+      "published": "2010-11-22",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "The page's own explanation of why the amount was cut, including Andresen's statement of what bitcoins were worth when he started. The same text appears in the captures of 19 Feb 2011 and 6 Mar 2011. [Fact-check 2026-12-02] The same 'When I started the Faucet...' text is already in the 11 Sep 2010 capture (https://web.archive.org/web/20100911135321/http://freebitcoins.appspot.com/), the first capture after 5 Aug 2010 (CDX index), and is absent from the 5 Aug 2010 capture, so it was written between 5 Aug and 11 Sep 2010."
+    },
+    {
+      "id": "S06",
+      "title": "Bitcoin Faucet (freebitcoins.appspot.com, Wayback captures of 12 January 2012 and 19 September 2012)",
+      "publisher": "Internet Archive (Wayback Machine)",
+      "url": "https://web.archive.org/web/20120919081919/http://freebitcoins.appspot.com/",
+      "published": "2012-09-19",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "19 Sep 2012 capture: '30.080 BTC available', 0.002 bitcoins per visitor, Google account plus CAPTCHA required. The 12 Jan 2012 capture (https://web.archive.org/web/20120112004517/http://freebitcoins.appspot.com/) shows 0.005 per visitor and the same Google-login text. A 1 June 2011 capture shows 'The Bitcoin Faucet is closed for maintenance.'"
+    },
+    {
+      "id": "S07",
+      "title": "Bitcoin Faucet (freebitcoins.appspot.com, Wayback captures from 5 October 2012 onward)",
+      "publisher": "Internet Archive (Wayback Machine)",
+      "url": "https://web.archive.org/web/20121005191343/http://freebitcoins.appspot.com/",
+      "published": "2012-10-05",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "medium",
+      "notes": "Every capture from 5 Oct 2012 shows a closed faucet: 'The Bitcoin Faucet is closed for maintenance. Please come back later.' (Oct 2012), then 'Faucet Closed ... The Faucet is being fixed; please come back in an hour or three.' (captures of 7 Dec 2012, 20 Jun 2013, 1 Oct 2014, 10 Aug 2015). From Oct 2015 the address returns 404. The last capture still giving coins is 24 Sep 2012 (CDX index). A capture only shows the page on that day, so the exact closing date is not known."
+    },
+    {
+      "id": "S08",
+      "title": "Who's the Spanish jerk draining the Faucet? (BitcoinTalk, Bitcoin Discussion, topic 704)",
+      "publisher": "Bitcoin Forum (bitcointalk.org)",
+      "url": "https://bitcointalk.org/index.php?topic=704.0",
+      "published": "2010-08-04",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Post #1 by Gavin Andresen, 'August 04, 2010, 08:40:55 PM' (UTC). Includes server-log lines and his four proposed countermeasures."
+    },
+    {
+      "id": "S09",
+      "title": "Development process straw-man (BitcoinTalk, Development & Technical Discussion, topic 2367)",
+      "publisher": "Bitcoin Forum (bitcointalk.org)",
+      "url": "https://bitcointalk.org/index.php?topic=2367.0",
+      "published": "2010-12-19",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Post #1 by Gavin Andresen, 'December 19, 2010, 04:41:39 PM'. Linked from S10 as the post where he 'formally stepped forward'."
+    },
+    {
+      "id": "S10",
+      "title": "The Man Who Really Built Bitcoin",
+      "publisher": "MIT Technology Review (Tom Simonite)",
+      "url": "https://www.technologyreview.com/2014/08/15/12784/the-man-who-really-built-bitcoin/",
+      "published": "2014-08-15",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "high",
+      "notes": "Profile of Andresen. Downloaded and converted to text; quotes re-matched by script. Describes the faucet, its reduction and its 2012 shutdown, and his role as Satoshi Nakamoto's chosen successor."
+    },
+    {
+      "id": "S11",
+      "title": "We’re all still early — but not early enough for the free bitcoin faucet",
+      "publisher": "Blockworks (David Canellis, Supply Shock newsletter)",
+      "url": "https://blockworks.co/news/bitcoin-faucet",
+      "published": "2025-06-12",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Direct download and WebFetch returned HTTP 403; quotes taken from the Wayback capture https://web.archive.org/web/20251112202347/https://blockworks.co/news/bitcoin-faucet (raw page), converted to text and re-matched by script. A newsletter retrospective. It is the only retrieved source that says how the ~19,700 BTC figure was arrived at ('total volume of the faucet's address') and it hedges the total. Some of its details (Linode hack, 'until March 2012', 'five cents apiece') are not supported by the primary sources (see discrepancies)."
+    },
+    {
+      "id": "S12",
+      "title": "Reddit reminisces defunct ‘Bitcoin faucet’ website that gave away 19,700 BTC for free",
+      "publisher": "Cointelegraph (Sam Bourgi)",
+      "url": "https://cointelegraph.com/news/reddit-reminisces-defunct-bitcoin-faucet-website-that-gave-away-19-700-btc-for-free",
+      "published": "2021-04-11",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Based on a Reddit thread; uses 'reportedly' for the 19,700 figure. Contains errors checked against primary sources: '5 BTC per day' (Andresen: 'Not per-day-- just 5') and 'having joined the core development team in 2012' (he was handed project management in December 2010, S09/S10)."
+    },
+    {
+      "id": "S13",
+      "title": "New Bitcoin Faucet Launches—But There Are No Free Coins Yet",
+      "publisher": "Decrypt (Jose Antonio Lanz)",
+      "url": "https://decrypt.co/317988/charlie-shrem-launches-new-bitcoin-faucet-no-free-coins-yet",
+      "published": "2025-05-06",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "News item on Charlie Shrem's faucet revival; repeats the 19,700 BTC figure without a method. Page metadata: datePublished and article:published_time 2025-05-06T09:01:02. [Fact-check 2026-12-02] Corrected: the earlier note gave 2025-05-05T06:37:56Z, which is the timestamp of Cointelegraph's article (S14)."
+    },
+    {
+      "id": "S14",
+      "title": "Bitcoin pioneer and felon says he’s ‘vibe coding’ to restart the BTC faucet",
+      "publisher": "Cointelegraph (Brayden Lindrea)",
+      "url": "https://cointelegraph.com/news/bitcoin-pioneer-felon-bringing-back-the-bitcoin-faucet",
+      "published": "2025-05-05",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Repeats 19,700 BTC and '5 Bitcoin per day' (the latter contradicts Andresen's own post)."
+    },
+    {
+      "id": "S15",
+      "title": "Pizza for bitcoins? (BitcoinTalk, Economy > Marketplace, topic 137)",
+      "publisher": "Bitcoin Forum (bitcointalk.org)",
+      "url": "https://bitcointalk.org/index.php?topic=137.0",
+      "published": "2010-05-18",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "The Bitcoin Pizza Day thread (see episodes/bitcoin-pizza). Re-downloaded for this episode: post #11 by laszlo, 'May 22, 2010, 07:17:26 PM', reports the 10,000 BTC pizza trade. Same forum account 'laszlo' that replied in S01."
+    },
+    {
+      "id": "S16",
+      "title": "Bitcoin (BTC) price in USD — daily market chart and coin summary (CoinGecko public API v3)",
+      "publisher": "CoinGecko",
+      "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=5&interval=daily",
+      "published": "2026-12-02",
+      "accessed": "2026-12-02",
+      "type": "data",
+      "reliability": "high",
+      "notes": "Copied from episodes/bitcoin-pizza/research.json (source S09 there), where it was fetched and independently re-fetched on 2 Dec 2026 UTC. Used values: $59,632.82 = the 2026-12-02 00:00 UTC point (end of 1 Dec 2026 UTC); all-time high $126,080, ath_date 2025-10-06T10:57:42Z. Not re-fetched for this file. Daily points (00:00 UTC): 2026-11-30 $59,962.54; 2026-12-01 $59,551.73; 2026-12-02 $59,632.82 (the last is the end-of-day price for 1 Dec UTC). The 1 Dec point matches /coins/bitcoin/history?date=01-12-2026. All-time high from /coins/bitcoin (market_data.ath): $126,080, ath_date 2025-10-06T10:57:42Z. Fetched on the evening of 1 Dec 2026 local time (about 06:25 UTC on 2 Dec on the API's clock); 'published' is the date of the latest data point. CoinGecko prices are aggregates across exchanges and differ slightly from other indexes. [Fact-check 2026-12-02 UTC] Re-fetched at about 06:33 UTC on 2 Dec 2026: /coins/bitcoin/history?date=01-12-2026 returns $59,551.73 (00:00 UTC snapshot at the START of 1 Dec); /history?date=02-12-2026 and the market_chart point for 2026-12-02 00:00 UTC both return $59,632.82 (end of 1 Dec UTC). /coins/bitcoin still gives ath usd 126080, ath_date 2025-10-06T10:57:42.000Z (last_updated 2026-12-02T06:32:55Z), so no higher price has been recorded since."
+    },
+    {
+      "id": "S17",
+      "title": "Bitcoin (BTC) historical daily OHLCV, 29 Nov to 1 Dec 2026 and Oct 2025 to Dec 2026 (CoinMarketCap data API)",
+      "publisher": "CoinMarketCap",
+      "url": "https://api.coinmarketcap.com/data-api/v3/cryptocurrency/historical?id=1&convertId=2781&timeStart=1795910400&timeEnd=1796169600&interval=daily",
+      "published": "2026-12-01",
+      "accessed": "2026-12-02",
+      "type": "data",
+      "reliability": "high",
+      "notes": "Copied from episodes/bitcoin-pizza/research.json (source S13 there). Not re-fetched for this file. Added by the fact-check, fetched at 06:34:57 UTC on 2 Dec 2026 (the API's status timestamp). 1 Dec 2026 (UTC day): open $59,535.66, high $61,417.13 (11:09 UTC), low $59,202.95, close $59,621.58 at 23:59:59.999 UTC. 6 Oct 2025: intraday high $126,198.07 at 18:59 UTC, close $124,752.53. The highest daily high from 7 Oct 2025 to 1 Dec 2026 was $125,184.03 (7 Oct 2025), so nothing higher since. CMC prices are a volume-weighted index and differ slightly from CoinGecko's."
+    },
+    {
+      "id": "S18",
+      "title": "How Gavin Andresen gave away 19,700 bitcoins in 2010—the Bitcoin faucet turns 12",
+      "publisher": "CoinGeek (Gavin Lucas)",
+      "url": "https://coingeek.com/how-gavin-andresen-gave-away-19700-bitcoins-in-2010-the-bitcoin-faucet-turns-12",
+      "published": "2022-06-14",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "low",
+      "notes": "CoinGeek is an advocacy outlet for Bitcoin SV (BSV) and the article is partisan (it promotes Craig Wright's claims). Used only to record discrepancies (launch date 12 June; 'That same year' for the 19,700 BTC). 'Last updated: Jan 22, 2026'."
+    },
+    {
+      "id": "S19",
+      "title": "Address 15VjRaDX9zpbA8LVnbrCAFzrVzN7ixHNsC (the faucet's donation address)",
+      "publisher": "mempool.space (block explorer API)",
+      "url": "https://mempool.space/api/address/15VjRaDX9zpbA8LVnbrCAFzrVzN7ixHNsC",
+      "published": "2026-12-02",
+      "accessed": "2026-12-02",
+      "type": "data",
+      "reliability": "medium",
+      "notes": "chain_stats on 2 Dec 2026: funded_txo_count 7917, funded_txo_sum 7,829,895,513,194 satoshis (≈ 78,299 BTC received over the address's whole life), tx_count 9545. This counts donations, refills, recycled coins and any use after the faucet closed, so it is NOT the amount given away. Used only in 'excluded'. [Fact-check 2026-12-02] Re-checked 2 Dec 2026: same figures. The Sep 2012 faucet page lists a different donation address, 15ArtCgi3wmpQAAfYx4riaFmo4prJA4VsK (mempool.space: funded_txo_sum 12,373,151,403,060 sat ≈ 123,732 BTC lifetime). Neither address's lifetime total matches Blockworks' 19,716 BTC 'total volume' (Blockworks links the 15Vj… address on bitinfocharts)."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "THE LAUNCH. On 11 June 2010 developer Gavin Andresen announced on the BitcoinTalk forum that, as his 'first Bitcoin coding project', he had built a website that gives bitcoins away, at freebitcoins.appspot.com: five bitcoins per person, first come first served, stocked with 1,100 BTC to start. It became known as the Bitcoin Faucet.",
+      "category": "quote",
+      "historicalDate": "2010-06-11",
+      "value": 5,
+      "unit": "BTC per visitor at launch",
+      "evidence": "BitcoinTalk topic 183, post #1 by Gavin Andresen, \"June 11, 2010, 05:38:45 PM\": \"For my first Bitcoin coding project, I decided to do something that sounds really dumb: I created a web site that gives away Bitcoins. It is at: https://freebitcoins.appspot.com/\" … \"Five ฿ per customer, first come first served, I've stocked it with ฿1,100 to start. I'll add more once I'm sure it is working properly.\" (Same text in the 16 July 2010 Wayback capture, S02.) Faucet page, 3 July 2010: \"Get Bitcoins from the Bitcoin Faucet\" … \"Created by Gavin Andresen\". MIT Technology Review (2014): \"Eager to see people start using Bitcoin, Andresen launched a website in 2010 called the Bitcoin Faucet that handed out five free bitcoins to every visitor.\"",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S03",
+        "S10"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Launch date: the announcement post is dated 11 June 2010 (17:38 UTC per today's forum; the July 2010 capture shows '05:36 pm'). CoinGeek (2022, low reliability, BSV advocacy) says 'On June 12, 2010, Bitcoin developer Gavin Andresen launched the Bitcoin faucet website'; Cointelegraph (2021) says the post 'appeared on June 11, 2010'. The site was live when he posted ('It is at:'), so use 11 June 2010 or 'June 2010'. Blockworks says he stocked it with '1,100 of his own bitcoin'; his post says only 'I've stocked it with ฿1,100', so do not say 'his own'. [Fact-check 2026-12-02] Forum clock confirmed as UTC (S01 notes): 11 June 2010, 17:38:45 UTC, which was already 12 June in time zones UTC+7 and east (e.g. 01:38 on 12 June at UTC+8). That may explain CoinGeek's '12 June'; in the US and Europe it was 11 June. Use 11 June 2010 (UTC). 'Five ฿ per customer' and '฿1,100 to start' re-matched verbatim in today's thread and the 16 July 2010 capture.",
+      "caveats": "Post #1 was edited on 1 March 2012, but the July 2010 capture (S02) has the same wording, so the quote is original. The ฿ sign is in the original; on screen write '5 bitcoins per customer'. The name 'Bitcoin Faucet' is from the site itself (S03), not from the first post.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C02",
+      "claim": "WHY HE DID IT. Andresen said he wanted bitcoin to succeed and thought it more likely to if people could get a handful of coins to try it out. The site itself said: 'No catch-- I want Bitcoin to be successful'.",
+      "category": "quote",
+      "historicalDate": "2010-06-11",
+      "evidence": "BitcoinTalk topic 183, post #1 (11 June 2010): \"Why? Because I want the Bitcoin project to succeed, and I think it is more likely to be a success if people can get a handful of coins to try it out.\" … \"Please try it out and get some free coins, even if you already have more Bitcoins than you know what to do with.\" Faucet page, 3 July 2010: \"What's the catch? No catch-- I want Bitcoin to be successful, so I created this little service to give you a few coins to start with. -- gavin\" MIT Technology Review (2014): \"Eager to see people start using Bitcoin\".",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S03",
+        "S10"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "Best on-screen quote: 'I want the Bitcoin project to succeed' (post, 11 June 2010) or 'No catch — I want Bitcoin to be successful' (site). The double hyphen 'catch--' is in the original. The page text was whitespace-normalised (the HTML has line breaks inside sentences).",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C03",
+      "claim": "WHAT YOU HAD TO DO. By July 2010 the site said: solve the 'captcha', enter your Bitcoin receiving address and press 'Get Some'. At launch there was no captcha: the limit was 5 bitcoins per IP address, once, not per day; Andresen added a one-gift-per-address rule and later the captcha as people gamed it.",
+      "category": "quote",
+      "historicalDate": "2010-06-11/2010-07-03",
+      "evidence": "Faucet page, 3 July 2010: \"I'm giving away 5 bitcoins per visitor; just solve the \"captcha\" then enter your Bitcoin Receiving address and press Get Some:\" BitcoinTalk topic 183, post #6 by Gavin Andresen (11 June 2010, 07:27:15 PM): \"And right now it is 5 bitcoins per IP address (not bitcoin address). Not per-day-- just 5.\" … \"RE: captchas: yeah, I was gonna start out with a captcha, but I wanted it to be as simple and non-threatening as possible.\" Post #13 (13 June 2010): \"I am going to add a one-donation-per-bitcoin address rule to make it a teeny-tiny bit harder to cheat.\" … \"I'll implement a CAPTCHA when (if?) the current service starts running low on coins (there are 1,570 bitcoins in the faucet right now!).\"",
+      "sourceIds": [
+        "S03",
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Cointelegraph (2021 and 2025) says visitors could get '5 BTC per day'; Andresen's own post says 'Not per-day-- just 5' (per IP address). Use 'five bitcoins each' and never 'per day'. The captcha's exact start date is unknown: not there on 11 June, promised on 13 June, present in the first capture of the site (3 July 2010).",
+      "caveats": "Script: 'Solve a simple captcha, paste your address, get five bitcoins.' True of the faucet from at least July 2010; do not say the captcha was there on day one.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C04",
+      "claim": "WHO ANDRESEN IS. A software engineer (Princeton computer science, 1988) who encountered bitcoin in 2010 and became an early bitcoin developer. MIT Technology Review says Satoshi Nakamoto picked him as his successor in late 2010; in December 2010 Andresen wrote that 'With Satoshi's blessing' he would start doing more active project management for bitcoin. He became the lead ('core maintainer') developer.",
+      "category": "fact",
+      "historicalDate": "2010-12-19",
+      "evidence": "MIT Technology Review (15 Aug 2014): \"That person is Gavin Andresen, a mild-mannered 48-year-old picked by the real Satoshi Nakamoto, whoever he or she is, as his successor in late 2010. Andresen became “core maintainer”—chief developer—of the open source code that defines the rules of Bitcoin and provides the software needed to make use of it.\" … \"he has been a software engineer ever since he graduated in computer science from Princeton in 1988\" … \"Then he encountered Bitcoin in 2010.\" BitcoinTalk topic 2367, post #1 by Gavin Andresen, \"December 19, 2010, 04:41:39 PM\": \"With Satoshi's blessing, and with great reluctance, I'm going to start doing more active project management for bitcoin.\"",
+      "sourceIds": [
+        "S10",
+        "S09"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Cointelegraph (2021) says he joined 'the core development team in 2012 after Satoshi Nakamoto ... announced they would be leaving the project'; this conflicts with his own December 2010 post and MIT Technology Review ('successor in late 2010'). Not used. CoinGeek's account of his later involvement with Craig Wright (2016) is partisan and not needed for this Short.",
+      "caveats": "The faucet came first (June 2010), six months before the hand-over. Hedge as the sources do: 'the developer Satoshi Nakamoto chose to take over the project' or 'who later took over from bitcoin's creator'. Do not say he was Satoshi (he denies it, per S10). [Fact-check 2026-12-02] 'Successor' is MIT Technology Review's characterisation (\"picked by the real Satoshi Nakamoto, whoever he or she is, as his successor in late 2010\"); Andresen's own post says only 'With Satoshi's blessing'. Always attribute it, e.g. 'who, according to MIT Technology Review, Satoshi Nakamoto picked as his successor'; never 'Satoshi's chosen heir' as bare fact. MIT says 'chief developer', so prefer 'chief developer' over 'lead developer'. Denial quote confirmed in S10: \"I am not Satoshi Nakamoto; I have never met him\".",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C05",
+      "claim": "WHAT THE COINS WERE WORTH THEN. In Andresen's own words on the faucet page (2010), when he started, bitcoins were worth about half a US penny each, so five were worth about 2.5 US cents.",
+      "category": "figure",
+      "historicalDate": "2010-06",
+      "value": 0.025,
+      "unit": "USD (approx. value of 5 BTC when the faucet started, per Andresen)",
+      "evidence": "Faucet page, 11 Sep 2010 and 22 Nov 2010 captures (first-person text under the heading 'Hey! I thought you were giving away FIVE!', on the page signed '-- gavin' and 'Created by Gavin Andresen'): \"When I started the Faucet, Bitcoins were worth about a half a US penny each, so five were worth about 2.5 US cents.\" MIT Technology Review (2014): \"A bitcoin was worth only cents at the time\". Blockworks (2025): \"Anyone who entered a Bitcoin address and solved a captcha would soon soon receive 5 BTC, worth about five cents apiece at the time.\"",
+      "sourceIds": [
+        "S05",
+        "S10",
+        "S11"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Blockworks says 'about five cents apiece' (and '$55' for the 1,100 BTC seed), ten times Andresen's own 'about a half a US penny each'. Andresen's figure fits the forum's May 2010 rate in the pizza episode ($41 for 10,000 BTC = $0.0041 each, bitcoin-pizza C03). MIT Technology Review says only 'only cents'. Use Andresen's figure, attributed. Note the 'double soon' ('would soon soon receive') is in the Blockworks original.",
+      "caveats": "Script: 'five bitcoins — worth about two and a half cents, by his own estimate.' A rough figure: there was no deep market in mid-2010. [Fact-check 2026-12-02] The quote is Andresen's own (first person on his own site, which is signed '-- gavin'). Date of the statement: written between 5 Aug 2010 (not on that capture) and 11 Sep 2010 (first capture showing it); it describes June 2010 prices. Attribute: 'by his own estimate, written in 2010'.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C06",
+      "claim": "THE CHEATER. On 4 August 2010 Andresen shut the faucet down because someone in Spain kept getting a new IP address and a new bitcoin address and solving the captcha, 'Over and over and over again'. He noted that 5 bitcoins were now 'worth a fair bit' and proposed cutting the standard gift to 0.5 BTC.",
+      "category": "quote",
+      "historicalDate": "2010-08-04",
+      "evidence": "BitcoinTalk topic 704, 'Who's the Spanish jerk draining the Faucet?', post #1 by Gavin Andresen, \"August 04, 2010, 08:40:55 PM\": \"I just shut down freebitcoins.appspot.com; it looks like somebody in Spain is being a jerk and getting a new IP address, bitcoin address, and solving the captcha. Over and over and over again:\" … \"Those IP addresses all map to Telefonica de Espana. If it was you: give them back, please:\" … \"Now that 5 bitcoins is worth a fair bit, I'm thinking I need more cheating countermeasures.\" … \"4. Make the standard amount given away 0.5 Bitcoins (Bitcoins have gone up 10 times in value since I started the Faucet).\"",
+      "sourceIds": [
+        "S08"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "The shutdown was temporary: the Wayback capture at 00:22 UTC on 5 Aug 2010, under four hours after the 20:40 UTC post, shows the site up and giving 0.05 BTC (C07). [Fact-check 2026-12-02] The payout cut came BEFORE the shutdown: BitcoinTalk post #33 (topic 183, 'August 04, 2010, 05:20:54 PM' UTC) already quotes the site's 'running dry' notice ('if you get less than five now'). Do not script 'after the cheater, he cut the gift'; say the faucet was running dry and a cheater was draining it. The thread title uses the word 'jerk'; it is his wording, fine to quote. Do not show the IP addresses on screen (they are in the post but add nothing and identify a network).",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C07",
+      "claim": "THE GIFT SHRANK. As bitcoin rose and the faucet ran low, the handout was cut: 0.05 BTC by 5 August 2010 (with 0.50 BTC when the faucet held more than 500 BTC, by September 2010), 0.005 BTC by January 2012 and 0.002 BTC by September 2012, when visitors also needed a Google account.",
+      "category": "figure",
+      "historicalDate": "2010-08-05/2012-09-19",
+      "evidence": "Faucet page, 5 Aug 2010: \"I'm giving away 0.05 bitcoins per visitor;\" … \"I was giving away 5 bitcoins, but the Faucet is running dry due to very high demand. If some kind soul refills the Faucet so it has more than 500 Bitcoins it will be more generous again.\" Faucet page, 22 Nov 2010: \"Since then, Bitcoins have gone up in value more than ten times. The rules are now: 0.50 bitcoins per visitor when the Faucet has more than 500 BTC in it, and 0.05 when it is starting to run dry.\" Faucet page, 12 Jan 2012: \"I'm giving away 0.005 bitcoins per visitor.\" Faucet page, 19 Sep 2012: \"I'm giving away 0.002 bitcoins per visitor. You need to have a Google account and will be asked to solve a 'CAPTCHA' to prove that you're a person and not a robot.\" MIT Technology Review (2014): \"Andresen reduced the size of the handout as bitcoins rose in value, then shut the site down in 2012.\"",
+      "sourceIds": [
+        "S04",
+        "S05",
+        "S06",
+        "S10"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The amounts are what each Wayback capture showed on that day; changes between captures are not dated. BitcoinTalk users in June 2011 reported '.05 BTC' and 'only giving out 0.02 bitcoins' (S01, posts #37-#38). Blockworks says the final payout was '0.0015 BTC'; no capture with that figure was found. [Fact-check 2026-12-02] The 0.50/0.05 rule text is already in the 11 Sep 2010 capture (S05 notes), so 'by September 2010', not November. The reduced payout ('running dry', 'less than five') was on the site by 17:20 UTC on 4 Aug 2010 (topic 183 post #33), before the 20:40 UTC shutdown post (C06); the exact amount that day is not stated.",
+      "caveats": "Script: 'Within two months the gift was cut to a twentieth of a bitcoin — and it kept shrinking.'",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C08",
+      "claim": "THE END. MIT Technology Review says Andresen shut the site down in 2012. The Wayback Machine shows it still giving coins on 24 September 2012 and closed 'for maintenance' from 5 October 2012; it never reopened (later captures read 'Faucet Closed').",
+      "category": "fact",
+      "historicalDate": "2012",
+      "evidence": "MIT Technology Review (2014): \"then shut the site down in 2012\". Faucet page, 5 Oct 2012: \"Faucet is being Fixed The Bitcoin Faucet is closed for maintenance. Please come back later.\" Faucet page, 7 Dec 2012 (same text in 2013, 2014 and 2015 captures): \"Faucet Closed The Faucet is being fixed; please come back in an hour or three.\" Andresen, BitcoinTalk topic 183, post #62 (15 Sep 2013): \"No, I don't have time to clean up the code, port it to the latest AppEngine API, etc.\"",
+      "sourceIds": [
+        "S10",
+        "S07",
+        "S06",
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Blockworks (2025): 'The faucet was active for a little under two years, right up until March 2012', and says a hack on a Linode server sped up its draining. The captures show it still paying out (0.002 BTC, '30.080 BTC available') on 19 Sep 2012, so 'March 2012' is not supported; the Linode hack is single-source (excluded). The site was also 'closed for maintenance' for a time in mid-2011 (1 June 2011 capture; forum posts #38-#39), then reopened.",
+      "caveats": "Say 'it ran until 2012' (about two years). Do not give a closing month. [Fact-check 2026-12-02] Re-checked against the CDX index: every 200 capture from 5 Oct 2012 to 21 Jan 2015 shows a closed page ('closed for maintenance' or 'Faucet Closed'); 404 from 11 Oct 2015. Last capture still paying: 24 Sep 2012 (0.002 BTC, '26.740 BTC available').",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C09",
+      "claim": "SCALE. The faucet is commonly reported to have given away about 19,700 BTC in total. The only retrieved source that explains the number (Blockworks, 2025) says it is the 'total volume of the faucet's address', 'nearly 19,716 BTC', and that it is 'difficult to say exactly' how much the faucet distributed, because people often sent coins straight back. No primary record of the total was found.",
+      "category": "figure",
+      "historicalDate": "2010-06/2012",
+      "value": 19700,
+      "unit": "BTC (reported total, approximate)",
+      "evidence": "Blockworks (2025): \"It’s difficult to say exactly how much bitcoin the faucet distributed overall.\" … \"often recipients would simply return the coins they received back to the faucet’s address.\" … \"The total volume of the faucet’s address amounted to nearly 19,716 BTC ($2.1 billion at current prices).\" Cointelegraph (2021): \"The Bitcoin faucet reportedly gave away 19,700 BTC to users just for solving a captcha.\" Decrypt (2025): \"That pioneering giveaway ultimately distributed 19,700 BTC, worth around $1.86 billion at current prices.\" Cointelegraph (2025): \"Andresen’s Bitcoin Faucet page handed out 19,700 Bitcoin — now worth $1.86 billion — for solving CAPTCHAs.\" Blockworks (2025), immediately after the 19,716 sentence: \"Realistically, actual distributions likely amounted to a few thousand coins at best, at least by my very surface-level count.\"",
+      "sourceIds": [
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "status": "disputed",
+      "confidence": "low",
+      "discrepancy": "Origin unclear: Cointelegraph's 2021 article (the earliest retrieved) attributes the story to a Reddit thread and says 'reportedly'; Decrypt and Cointelegraph 2025 repeat 19,700 without a method; Blockworks gives 19,716 as the address's 'total volume' and says the true distributed total is hard to know (recipients often returned coins). A crypto newsletter (share-talk, seen only in search results) says 19,715 BTC by 'early 2011'; CoinGeek says 19,700 in 2010 alone ('That same year'). The mempool.space explorer shows the donation address received about 78,299 BTC over its whole life (S19), which counts refills and recycled coins, so on-chain totals do not settle it. Not verified by MIT Technology Review, Wired or another mainstream outlet. MIT Technology Review gives no total. [Fact-check 2026-12-02] The only source that explains the figure (Blockworks) itself estimates actual distributions at 'a few thousand coins at best', i.e. it does not support 19,700 as an amount given away. On-chain lifetime totals for the two faucet donation addresses (≈78,299 BTC for 15Vj…, ≈123,732 BTC for 15Art…, mempool.space, S19) do not match 19,716 either. Further searches (Andresen's forum posts, the faucet pages 2010-2015, Wikipedia, major outlets) found no statement of a total by Andresen or a reputable primary record.",
+      "caveats": "NOT NARRATABLE as a number. [Fact-check 2026-12-02] Keep 'disputed': no primary or strong source for ~19,700 exists, and Blockworks, the figure's only explained source, thinks real distributions were 'a few thousand coins at best'. If the Short must mention scale, say only that the total is unknown, or use 'thousands of bitcoins' attributed as an estimate. Every dollar figure built on it (C11, and the removed 19,700 part of C12) inherits this status.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C10",
+      "claim": "WHAT 5 BTC IS WORTH NOW. At CoinGecko's bitcoin price at the end of 1 December 2026 (its 00:00 UTC point on 2 December), $59,632.82, five bitcoins would be worth $298,164.10, about $298,000. CoinMarketCap's close for 1 December 2026 ($59,621.58) gives $298,107.90. Both round to 'about $300,000 at 1 December 2026 prices'.",
+      "category": "figure",
+      "historicalDate": "2026-12-01",
+      "value": 298164.1,
+      "unit": "USD (5 × $59,632.82, CoinGecko, end of 1 Dec 2026 UTC)",
+      "evidence": "From episodes/bitcoin-pizza/research.json (C09 there, fact-checked 2 Dec 2026): CoinGecko API market_chart (daily, USD): [2026-12-02 00:00 UTC] 59632.82396087672 (same value from /coins/bitcoin/history?date=02-12-2026). Calculation: 5 × $59,632.82 = $298,164.10. CoinMarketCap data API, 1 Dec 2026 daily quote: \"close\":59621.5810785927, \"timeClose\":\"2026-12-01T23:59:59.999Z\". Calculation: 5 × $59,621.58 = $298,107.90. The 1,100 BTC he stocked it with: 1,100 × $59,632.82 = $65,596,102 (about $66 million).",
+      "sourceIds": [
+        "S16",
+        "S17"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "CoinGecko vs CoinMarketCap differ by 0.02% ($56.20 on 5 BTC). CoinGecko's /history?date=01-12-2026 gives $59,551.73 (START of 1 Dec) → $297,758.65. Older articles give other 'today' values for 5 BTC (Blockworks 2025 'more than half a million dollars'; Decrypt 2025 'roughly half a million dollars'); each is tied to its own date and not used.",
+      "caveats": "NOT INVESTMENT ADVICE; a moving price. Always date it: 'about $300,000 at 1 December 2026 prices'. Prices were not re-fetched for this file; they are copied from the bitcoin-pizza research (fetched 2 Dec 2026 ~06:33 UTC). The multiplication is the researcher's. [Fact-check 2026-12-02] Arithmetic re-done: 5 × 59,632.82 = 298,164.10; 5 × 59,621.58 = 298,107.90; 1,100 × 59,632.82 = 65,596,102. CoinGecko history?date=02-12-2026 re-fetched ~07:46 UTC 2 Dec 2026: 59632.82396087672, unchanged.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C11",
+      "claim": "WHAT THE REPORTED TOTAL IS WORTH NOW. If the faucet gave away about 19,700 BTC (a disputed figure, C09), at CoinGecko's end-of-1-December-2026 price ($59,632.82) that is $1,174,766,554, about $1.17 billion (CoinMarketCap close $59,621.58: $1,174,545,126). Blockworks' 19,716 BTC gives $1,175,720,679. The figure at the October 2025 all-time high would be about $2.48 billion (19,700 × $126,080). All of these inherit C09's disputed status.",
+      "category": "figure",
+      "historicalDate": "2026-12-01",
+      "value": 1174766554,
+      "unit": "USD (19,700 × $59,632.82, CoinGecko, end of 1 Dec 2026 UTC)",
+      "evidence": "Prices as in C10 (CoinGecko 59632.82396087672 at 2026-12-02 00:00 UTC; CoinMarketCap close 59621.5810785927 at 2026-12-01T23:59:59.999Z). Calculations: 19,700 × $59,632.82 = $1,174,766,554; 19,700 × $59,621.58 = $1,174,545,126; 19,716 × $59,632.82 = $1,175,720,679.12. Blockworks (2025): \"The total volume of the faucet’s address amounted to nearly 19,716 BTC\". At the CoinGecko all-time high (C12): 19,700 × $126,080 = $2,483,776,000 (moved here from C12 by the fact-check).",
+      "sourceIds": [
+        "S16",
+        "S17",
+        "S11",
+        "S12"
+      ],
+      "status": "disputed",
+      "confidence": "low",
+      "discrepancy": "The price is solid; the BTC total is not (see C09). Older 'worth today' figures for the total ($1.2 billion, Cointelegraph 2021; $1.86 billion, Decrypt/Cointelegraph May 2025; $2.1 billion, Blockworks June 2025; 'roughly $500 million', CoinGeek 2022) are tied to their own dates and not used.",
+      "caveats": "NOT INVESTMENT ADVICE. [Fact-check 2026-12-02] NOT NARRATABLE: built on the disputed C09 total, which even its only explained source (Blockworks) thinks overstates real distributions. Do not put any dollar value of the 'total' on screen. Narrate only the 5 BTC figures (C10, C12).",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C12",
+      "claim": "AT THE PEAK. At bitcoin's all-time high per CoinGecko ($126,080 on 6 October 2025), five bitcoins were worth $630,400. No higher price had been recorded as of 1-2 December 2026.",
+      "category": "figure",
+      "historicalDate": "2025-10-06",
+      "value": 630400,
+      "unit": "USD (5 × $126,080 all-time high, CoinGecko)",
+      "evidence": "From episodes/bitcoin-pizza/research.json (C10 there, fact-checked 2 Dec 2026): CoinGecko API /coins/bitcoin market_data (last_updated 2026-12-02T06:32:55Z): \"ath\" usd 126080, \"ath_date\" usd \"2025-10-06T10:57:42.000Z\". Calculation: 5 × $126,080 = $630,400. CoinMarketCap data API, 6 Oct 2025 daily quote: \"high\":126198.0696034339, \"timeHigh\":\"2025-10-06T18:59:00.000Z\" (5 × = $630,990.35); highest daily high from 7 Oct 2025 to 1 Dec 2026: 125184.0258285151.",
+      "sourceIds": [
+        "S16",
+        "S17"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "CoinGecko $126,080 (10:57 UTC) vs CoinMarketCap $126,198.07 (18:59 UTC), both 6 Oct 2025 intraday peaks, 0.09% apart. [Fact-check 2026-12-02] The ~19,700 BTC × ATH figure ($2.48 billion) was moved to the disputed claim C11 so this verified claim carries only the 5 BTC value. ATH re-checked ~07:46 UTC 2 Dec 2026: 126080, 2025-10-06T10:57:42Z.",
+      "caveats": "Intraday peak, not a close. Not investment advice. Script: 'At bitcoin's October 2025 peak, those five coins were worth about $630,000.'",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C13",
+      "claim": "THE PIZZA SUMMER. The faucet opened on 11 June 2010, twenty days after the 10,000-bitcoin pizza deal of 22 May 2010, and in the same forum community: the first reply to Andresen's announcement (post #2), about 18 minutes later, came from 'laszlo', the account that had posted the pizza deal. He wrote: 'Awesome!'",
+      "category": "fact",
+      "historicalDate": "2010-06-11",
+      "evidence": "BitcoinTalk topic 183, post #2 by laszlo, \"June 11, 2010, 05:57:05 PM\": \"Awesome!\" (post #1 by Gavin Andresen at \"June 11, 2010, 05:38:45 PM\"). Post #11 by laszlo, \"June 13, 2010, 09:07:47 AM\": \"He's giving it away, it's an honor system, so don't take more than you need\". BitcoinTalk topic 137, post #11 by laszlo, \"May 22, 2010, 07:17:26 PM\": \"I just want to report that I successfully traded 10,000 bitcoins for pizza.\" Blockworks (2025): \"At this point 15 years ago, the premier Bitcoin faucet was in full swing.\"",
+      "sourceIds": [
+        "S01",
+        "S15",
+        "S11"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "The link is drawn from the forum record (same account, same forum, dates three weeks apart); no retrieved reputable outlet explicitly ties the two stories together. 'laszlo' is identified as Laszlo Hanyecz by AP, CBS and Cointelegraph (bitcoin-pizza C01). Safe script: 'Three weeks after the pizza, on the same forum…' and, optionally, 'even the pizza guy replied: Awesome!'. 'Twenty days' = 22 May to 11 June 2010. [Fact-check 2026-12-02] Corrected: laszlo's post #2 is the FIRST reply, not the second; 17:38:45 to 17:57:05 UTC is 18 min 20 s, not 19 minutes. 'Awesome!' re-matched verbatim (also in the 16 July 2010 capture). Pizza post 22 May 2010 19:17:26 UTC to faucet post 11 June 2010 17:38:45 UTC: 20 calendar days (19 days 22 hours).",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C14",
+      "claim": "HIS VERDICT (closing). In 2013 Andresen wrote that the faucet was 'the simplest possible project I could think of to get my feet wet with Bitcoin' and that the hard part was stopping cheaters who tried to get more than their fair share; he 'was never able to come up with a really good solution'.",
+      "category": "quote",
+      "historicalDate": "2013-09-15",
+      "evidence": "BitcoinTalk topic 183, post #62 by Gavin Andresen, \"September 15, 2013, 11:36:09 PM\": \"The Faucet was the simplest possible project I could think of to get my feet wet with Bitcoin; the hard part is preventing cheaters who try to get more than their fair share, and I was never able to come up with a really good solution (that is tied into the whole identity-on-the-Internet thing, which nobody has solved).\" Faucet page, 12 Jan 2012: \"Some numbskulls were visiting the faucet over and over and over again, and the old rule of \"a few bit-pennies per IP address\" wasn't working well enough to keep them from getting more than their fair share.\"",
+      "sourceIds": [
+        "S01",
+        "S06"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "Possible closing: 'He gave away bitcoin for free — and the hardest part was stopping people taking too much.' Pairs with C06 (the Spanish cheater). Quote verbatim; the parenthesis may be dropped with an ellipsis. [Fact-check 2026-12-02] Both quotes re-matched verbatim (post #62, 15 Sep 2013 23:36:09 UTC; the 'numbskulls' text is on the 12 Jan 2012 and 19/24 Sep 2012 captures).",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "claim": "The faucet gave away 5 BTC 'per day' per visitor.",
+      "reason": "Cointelegraph (2021, 2025) says so, but Andresen's own post says 'Not per-day-- just 5' (per IP address), later one gift per bitcoin address. Wrong; not used.",
+      "sourceIds": [
+        "S12",
+        "S14",
+        "S01"
+      ]
+    },
+    {
+      "claim": "Andresen seeded the faucet with 1,100 BTC 'of his own' (about $55).",
+      "reason": "His post says only 'I've stocked it with ฿1,100'; whose coins they were is not stated in a primary source. The $55 rests on Blockworks' 'five cents apiece', ten times Andresen's own valuation (C05). '1,100 BTC to start' is fine (C01); 'his own' and '$55' are not used.",
+      "sourceIds": [
+        "S01",
+        "S11"
+      ]
+    },
+    {
+      "claim": "A hack on a Linode cloud server sped up the draining of the faucet; it ran 'until March 2012'; the last payout was 0.0015 BTC.",
+      "reason": "Single source (Blockworks newsletter, 2025). The Wayback captures show the faucet still paying 0.002 BTC on 19 Sep 2012, so 'until March 2012' is contradicted; the Linode hack and 0.0015 BTC were not confirmed in any retrieved primary source.",
+      "sourceIds": [
+        "S11",
+        "S06"
+      ]
+    },
+    {
+      "claim": "19,715 BTC had passed through the faucet by 'early 2011' / 19,700 BTC were given away in 2010 alone.",
+      "reason": "Share-talk.com (seen only in a search snippet, not retrieved; a crypto newsletter) and CoinGeek ('That same year', low reliability, BSV advocacy). Contradicted by the faucet still operating into 2012 (C07, C08). See C09.",
+      "sourceIds": [
+        "S18",
+        "S06"
+      ]
+    },
+    {
+      "claim": "The faucet's donation address received about 78,299 BTC in total.",
+      "reason": "mempool.space shows this lifetime 'funded' sum for 15VjRaDX9zpbA8LVnbrCAFzrVzN7ixHNsC, but it includes donations, refills, coins sent straight back, change outputs and any use after 2012. It is not the amount given away and would mislead. [Fact-check 2026-12-02] The later donation address 15ArtCgi3wmpQAAfYx4riaFmo4prJA4VsK shows ≈123,732 BTC lifetime for the same reasons; also not used.",
+      "sourceIds": [
+        "S19"
+      ]
+    },
+    {
+      "claim": "Andresen tipped a user 50 BTC for a security bug report.",
+      "reason": "Single secondary source (Blockworks); the forum post was not located. Not needed for a 40-second Short.",
+      "sourceIds": [
+        "S11"
+      ]
+    },
+    {
+      "claim": "Andresen was the first person to create a crypto faucet / 'the founder of the faucet concept'.",
+      "reason": "Widely repeated (Wikipedia, aggregator pages) and plausible, but no retrieved reputable source states 'first'. Script may say 'the original Bitcoin Faucet' (Decrypt: 'the original Bitcoin faucet').",
+      "sourceIds": [
+        "S13"
+      ]
+    },
+    {
+      "claim": "Andresen's 2016 support for Craig Wright's claim to be Satoshi and the loss of his commit access.",
+      "reason": "Off-topic for this Short; the only retrieved account (CoinGeek) is partisan. Would need neutral sourcing (e.g. contemporaneous Wired/BBC/Reuters) and careful wording if ever used.",
+      "sourceIds": [
+        "S18"
+      ]
+    },
+    {
+      "claim": "Older 'worth today' values: $1.2 billion (2021), roughly $500 million (2022), $1.86 billion (May 2025), $2.1 billion and 'more than half a million dollars' for 5 BTC (June 2025).",
+      "reason": "Each is tied to the price on its own publication date. Only the dated 1 December 2026 calculations (C10, C11) and the dated all-time high (C12) are for narration.",
+      "sourceIds": [
+        "S11",
+        "S12",
+        "S13",
+        "S18"
+      ]
+    },
+    {
+      "claim": "The faucet gave away about 19,700 BTC (and any dollar value of that total).",
+      "reason": "[Fact-check 2026-12-02] Not narratable: no primary or strong source (no statement by Andresen, nothing on the faucet's own pages, no major outlet quoting him); the only explained source (Blockworks) calls 19,716 the address's 'total volume' and estimates real distributions at 'a few thousand coins at best'. Kept as disputed claims C09/C11 for the record only.",
+      "sourceIds": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S19"
+      ]
+    }
+  ],
+  "data": []
+}

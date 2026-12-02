@@ -1,0 +1,876 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-faucet",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-02T07:55:05.518Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 4.2526,
+      "hash": "fb3d8c3ed7bc3881",
+      "source": "chatterbox",
+      "text": "This website gave away 5 bitcoin for free. What are they worth now?",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "This",
+          "start": 0.0572,
+          "end": 0.1914,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "website",
+          "start": 0.268,
+          "end": 0.7281,
+          "charStart": 5,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "gave",
+          "start": 0.8048,
+          "end": 0.9773,
+          "charStart": 13,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "away",
+          "start": 1.0349,
+          "end": 1.1882,
+          "charStart": 18,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "5",
+          "start": 1.3224,
+          "end": 1.5908,
+          "charStart": 23,
+          "charEnd": 24,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "bitcoin",
+          "start": 1.6867,
+          "end": 2.1084,
+          "charStart": 25,
+          "charEnd": 32,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "for",
+          "start": 2.2234,
+          "end": 2.3193,
+          "charStart": 33,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "free.",
+          "start": 2.4151,
+          "end": 2.741,
+          "charStart": 37,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "What",
+          "start": 3.1395,
+          "end": 3.2168,
+          "charStart": 43,
+          "charEnd": 47,
+          "emphasis": null
+        },
+        {
+          "text": "are",
+          "start": 3.2555,
+          "end": 3.3135,
+          "charStart": 48,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "they",
+          "start": 3.3521,
+          "end": 3.4295,
+          "charStart": 52,
+          "charEnd": 56,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 3.4874,
+          "end": 3.6808,
+          "charStart": 57,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "now?",
+          "start": 3.7581,
+          "end": 4.0481,
+          "charStart": 63,
+          "charEnd": 67,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "This website gave away five bitcoin for free.",
+          "cer": 0.027,
+          "attempts": 1
+        },
+        {
+          "text": "What are they worth now?",
+          "cer": 0.105,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "file": "audio/narration/who.wav",
+      "duration": 6.6087,
+      "hash": "00260b700c9e8455",
+      "source": "chatterbox",
+      "text": "Developer Gavin Andresen built it in June 2010 — twenty days after the famous bitcoin pizza.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Developer",
+          "start": 0.0572,
+          "end": 0.4774,
+          "charStart": 0,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "Gavin",
+          "start": 0.5347,
+          "end": 0.8021,
+          "charStart": 10,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "Andresen",
+          "start": 0.9549,
+          "end": 1.4707,
+          "charStart": 16,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "built",
+          "start": 1.8336,
+          "end": 2.0055,
+          "charStart": 25,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 2.1201,
+          "end": 2.1583,
+          "charStart": 31,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 2.2538,
+          "end": 2.292,
+          "charStart": 34,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "June",
+          "start": 2.4258,
+          "end": 2.6741,
+          "charStart": 37,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "2010",
+          "start": 2.7696,
+          "end": 3.3426,
+          "charStart": 42,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 3.3426,
+          "end": 3.3426,
+          "charStart": 47,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "twenty",
+          "start": 3.6483,
+          "end": 3.9157,
+          "charStart": 49,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 4.0112,
+          "end": 4.3359,
+          "charStart": 56,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "after",
+          "start": 4.7562,
+          "end": 4.909,
+          "charStart": 61,
+          "charEnd": 66,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 4.9472,
+          "end": 5.0045,
+          "charStart": 67,
+          "charEnd": 70,
+          "emphasis": null
+        },
+        {
+          "text": "famous",
+          "start": 5.0809,
+          "end": 5.3674,
+          "charStart": 71,
+          "charEnd": 77,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin",
+          "start": 5.4629,
+          "end": 5.864,
+          "charStart": 78,
+          "charEnd": 85,
+          "emphasis": null
+        },
+        {
+          "text": "pizza.",
+          "start": 5.9596,
+          "end": 6.418,
+          "charStart": 86,
+          "charEnd": 92,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Developer Gavin Andre-sen built it in June twenty ten twenty days after the famous bitcoin pizza.",
+          "cer": 0.125,
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "id": "then",
+      "file": "audio/narration/then.wav",
+      "duration": 2.9597,
+      "hash": "5298bbe113227ffb",
+      "source": "chatterbox",
+      "text": "Back then, those 5 coins were worth about 2.5 cents.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Back",
+          "start": 0.0572,
+          "end": 0.1913,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "then,",
+          "start": 0.2488,
+          "end": 0.4021,
+          "charStart": 5,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "those",
+          "start": 0.5746,
+          "end": 0.7471,
+          "charStart": 11,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "5",
+          "start": 0.8238,
+          "end": 1.0154,
+          "charStart": 17,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "coins",
+          "start": 1.0921,
+          "end": 1.3412,
+          "charStart": 19,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "were",
+          "start": 1.3604,
+          "end": 1.4753,
+          "charStart": 25,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 1.5137,
+          "end": 1.667,
+          "charStart": 30,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 1.7245,
+          "end": 1.9161,
+          "charStart": 36,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "2.5",
+          "start": 2.012,
+          "end": 2.4719,
+          "charStart": 42,
+          "charEnd": 45,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "cents.",
+          "start": 2.5294,
+          "end": 2.7594,
+          "charStart": 46,
+          "charEnd": 52,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Back then, those five coins were worth about two point five cents.",
+          "cer": 0.17,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-cheat",
+      "file": "audio/narration/the-cheat.wav",
+      "duration": 5.9002,
+      "hash": "75bb3b9f8109e898",
+      "source": "chatterbox",
+      "text": "Then someone in Spain kept coming back, over and over. On 4 August 2010, he shut it down.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.0572,
+          "end": 0.153,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "someone",
+          "start": 0.2873,
+          "end": 0.5365,
+          "charStart": 5,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 0.5749,
+          "end": 0.6132,
+          "charStart": 13,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "Spain",
+          "start": 0.7091,
+          "end": 0.9967,
+          "charStart": 16,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "kept",
+          "start": 1.1117,
+          "end": 1.2651,
+          "charStart": 22,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "coming",
+          "start": 1.3035,
+          "end": 1.5336,
+          "charStart": 27,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "back,",
+          "start": 1.6103,
+          "end": 1.802,
+          "charStart": 34,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "over",
+          "start": 2.0129,
+          "end": 2.1663,
+          "charStart": 40,
+          "charEnd": 44,
+          "emphasis": "gold"
+        },
+        {
+          "text": "and",
+          "start": 2.2238,
+          "end": 2.2813,
+          "charStart": 45,
+          "charEnd": 48,
+          "emphasis": "gold"
+        },
+        {
+          "text": "over.",
+          "start": 2.3772,
+          "end": 2.6456,
+          "charStart": 49,
+          "charEnd": 54,
+          "emphasis": "gold"
+        },
+        {
+          "text": "On",
+          "start": 3.0439,
+          "end": 3.0822,
+          "charStart": 55,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "4",
+          "start": 3.1397,
+          "end": 3.5423,
+          "charStart": 58,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "August",
+          "start": 3.6381,
+          "end": 3.8873,
+          "charStart": 60,
+          "charEnd": 66,
+          "emphasis": null
+        },
+        {
+          "text": "2010,",
+          "start": 3.964,
+          "end": 4.4432,
+          "charStart": 67,
+          "charEnd": 72,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 4.9224,
+          "end": 4.9799,
+          "charStart": 73,
+          "charEnd": 75,
+          "emphasis": null
+        },
+        {
+          "text": "shut",
+          "start": 5.0566,
+          "end": 5.1908,
+          "charStart": 76,
+          "charEnd": 80,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 5.2866,
+          "end": 5.3441,
+          "charStart": 81,
+          "charEnd": 83,
+          "emphasis": null
+        },
+        {
+          "text": "down.",
+          "start": 5.3825,
+          "end": 5.7467,
+          "charStart": 84,
+          "charEnd": 89,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then someone in Spain kept coming back, over and over.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "On the fourth of August twenty ten, he shut it down.",
+          "cer": 0.1,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "shrink",
+      "file": "audio/narration/shrink.wav",
+      "duration": 7.1933,
+      "hash": "5d62aa2d453ea03e",
+      "source": "chatterbox",
+      "text": "It came back, but the gift shrank — to 0.002 bitcoin. By 2012, it was gone.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "It",
+          "start": 0.0571,
+          "end": 0.0954,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "came",
+          "start": 0.1528,
+          "end": 0.3631,
+          "charStart": 3,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "back,",
+          "start": 0.4396,
+          "end": 0.6499,
+          "charStart": 8,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "but",
+          "start": 1.0324,
+          "end": 1.1471,
+          "charStart": 14,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 1.1662,
+          "end": 1.2427,
+          "charStart": 18,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "gift",
+          "start": 1.3001,
+          "end": 1.4913,
+          "charStart": 22,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "shrank",
+          "start": 1.6252,
+          "end": 1.8546,
+          "charStart": 27,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 1.8546,
+          "end": 1.8546,
+          "charStart": 34,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 1.9503,
+          "end": 2.0076,
+          "charStart": 36,
+          "charEnd": 38,
+          "emphasis": null
+        },
+        {
+          "text": "0.002",
+          "start": 2.0841,
+          "end": 3.939,
+          "charStart": 39,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin.",
+          "start": 4.1302,
+          "end": 4.5509,
+          "charStart": 45,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "By",
+          "start": 4.9487,
+          "end": 5.0447,
+          "charStart": 54,
+          "charEnd": 56,
+          "emphasis": null
+        },
+        {
+          "text": "2012,",
+          "start": 5.1215,
+          "end": 5.8513,
+          "charStart": 57,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 6.3122,
+          "end": 6.3699,
+          "charStart": 63,
+          "charEnd": 65,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 6.4275,
+          "end": 6.5427,
+          "charStart": 66,
+          "charEnd": 69,
+          "emphasis": null
+        },
+        {
+          "text": "gone.",
+          "start": 6.6387,
+          "end": 7.0036,
+          "charStart": 70,
+          "charEnd": 75,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "It came back, but the gift shrank to zero point zero zero two bitcoin.",
+          "cer": 0.018,
+          "attempts": 1
+        },
+        {
+          "text": "By twenty twelve, it was gone.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "peak",
+      "file": "audio/narration/peak.wav",
+      "duration": 6.5192,
+      "hash": "ece9cce0b1b2974b",
+      "source": "chatterbox",
+      "text": "At bitcoin’s 2025 peak, one free gift was worth $630,400.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "At",
+          "start": 0.0572,
+          "end": 0.0954,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin’s",
+          "start": 0.1909,
+          "end": 0.7066,
+          "charStart": 3,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "2025",
+          "start": 0.8022,
+          "end": 1.6235,
+          "charStart": 13,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "peak,",
+          "start": 1.7573,
+          "end": 1.9483,
+          "charStart": 18,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 2.5022,
+          "end": 2.5978,
+          "charStart": 24,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "free",
+          "start": 2.6933,
+          "end": 2.8843,
+          "charStart": 28,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "gift",
+          "start": 2.9416,
+          "end": 3.1517,
+          "charStart": 33,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 3.2472,
+          "end": 3.3809,
+          "charStart": 38,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 3.4383,
+          "end": 3.6866,
+          "charStart": 42,
+          "charEnd": 47,
+          "emphasis": null
+        },
+        {
+          "text": "$630,400.",
+          "start": 3.8967,
+          "end": 6.3227,
+          "charStart": 48,
+          "charEnd": 57,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "At bitcoin's twenty twenty-five peak, one free gift was worth six hundred and thirty thousand four hundred dollars.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 4.7303,
+      "hash": "d8b0a3c58797bf87",
+      "source": "chatterbox",
+      "text": "And on 1 December 2026? About $298,000.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "And",
+          "start": 0.0572,
+          "end": 0.1148,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 0.1723,
+          "end": 0.2107,
+          "charStart": 4,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "1",
+          "start": 0.2491,
+          "end": 0.6906,
+          "charStart": 7,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "December",
+          "start": 0.7482,
+          "end": 1.1129,
+          "charStart": 9,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "2026?",
+          "start": 1.1705,
+          "end": 1.9575,
+          "charStart": 18,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "About",
+          "start": 2.4432,
+          "end": 2.635,
+          "charStart": 24,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "$298,000.",
+          "start": 2.731,
+          "end": 4.5347,
+          "charStart": 30,
+          "charEnd": 39,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "And on the first of December twenty twenty-six?",
+          "cer": 0.026,
+          "attempts": 1
+        },
+        {
+          "text": "About two hundred and ninety-eight thousand dollars.",
+          "cer": 0.068,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

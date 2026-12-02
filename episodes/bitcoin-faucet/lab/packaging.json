@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-faucet",
+  "updatedAt": "2026-12-02T07:59:56.671Z",
+  "titles": [
+    {
+      "id": "ti-7968c583",
+      "text": "This Website Gave Away Free Bitcoin",
+      "strategy": "label",
+      "claims": [
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.1,
+            "weight": 0.2,
+            "reason": "no mystery marker."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "0 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "6 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.17,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 83%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "35 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 57,
+        "flags": [],
+        "explanation": "57/100 · best on channelPage (0.64): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.55,
+          "search": 0.16,
+          "browse": 0.5,
+          "channelPage": 0.64
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T07:53:09.529Z"
+    },
+    {
+      "id": "ti-editor-756d8fd6",
+      "text": "This Website Gave Away 5 Free Bitcoin",
+      "strategy": "specific-number",
+      "claims": [
+        "C01"
+      ],
+      "source": "editor",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.33,
+            "weight": 0.2,
+            "reason": "no mystery marker."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "7 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.17,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 83%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "37 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 69,
+        "flags": [],
+        "explanation": "69/100 · best on channelPage (0.72): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.67,
+          "search": 0.34,
+          "browse": 0.62,
+          "channelPage": 0.72
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-02T07:59:48.801Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-1_60",
+      "kind": "frame",
+      "time": 1.6,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-1.60.jpg",
+      "centralVisual": "counter: Free · per person · June 2010",
+      "text": "5 BTC",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 4-word caption on screen, shows the key figure 5 BTC.",
+      "claims": [
+        "C01"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.24,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 16 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 5 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "8 word(s) shared with the hook."
+          }
+        ],
+        "total": 74,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "74/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.7,
+          "search": 0.62,
+          "browse": 0.62
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T07:53:09.544Z"
+    },
+    {
+      "id": "cv-13_30",
+      "kind": "frame",
+      "time": 13.3,
+      "sceneId": "then",
+      "file": "lab/covers/cover-13.30.jpg",
+      "centralVisual": "counter: Value of 5 BTC · 2010",
+      "text": "2.5¢",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen, shows the key figure 5 BTC.",
+      "claims": [
+        "C05"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.32,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 19 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 2.5, 5 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 80,
+        "flags": [],
+        "explanation": "80/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.73,
+          "search": 0.66,
+          "browse": 0.66
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T07:53:09.544Z"
+    },
+    {
+      "id": "cv-30_97",
+      "kind": "frame",
+      "time": 30.97,
+      "sceneId": "peak",
+      "file": "lab/covers/cover-30.97.jpg",
+      "centralVisual": "counter: Value of 5 BTC · all-time high, 6 Oct 2025",
+      "text": "$630.4K",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, no caption on screen, shows the key figure 5 BTC.",
+      "claims": [
+        "C12"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.67,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 18 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $630.4K, 5 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "4 word(s) shared with the hook."
+          }
+        ],
+        "total": 90,
+        "flags": [],
+        "explanation": "90/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.87,
+          "search": 0.83,
+          "browse": 0.83
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T07:53:09.544Z"
+    },
+    {
+      "id": "cv-40_41",
+      "kind": "frame",
+      "time": 40.41,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-40.41.jpg",
+      "centralVisual": "counter: Value of 5 BTC · 1 Dec 2026",
+      "text": "$298K",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, no caption on screen, shows the key figure 5 BTC.",
+      "claims": [
+        "C10"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.67,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 18 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $298K, 5 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 80,
+        "flags": [],
+        "explanation": "80/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.72,
+          "search": 0.83,
+          "browse": 0.83
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T07:53:09.544Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-editor-756d8fd6",
+      "by": "Elijah",
+      "at": "2026-12-02T07:59:56.670Z",
+      "reason": "Specific number from the hook; verified",
+      "override": false
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 42,
+    "closure": 0.7,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a counter visual — match their framing so the replay cut is invisible.",
+        "example": "counter: Value of 5 BTC · 1 Dec 2026 → counter: Free · per person · June 2010"
+      }
+    ],
+    "verdict": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"This website gave away 5 bitcoin for free.\"",
+      "Ending (payoff): \"About $298,000.\""
+    ]
+  }
+}

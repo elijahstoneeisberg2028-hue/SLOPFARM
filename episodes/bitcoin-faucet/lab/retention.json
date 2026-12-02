@@ -1,0 +1,573 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-faucet",
+  "generatedAt": "2026-12-02T07:55:05.550Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 40.8667,
+  "words": 88,
+  "wps": 2.53,
+  "hook": {
+    "text": "This website gave away 5 bitcoin for free.",
+    "seconds": 2.84,
+    "firstVisual": "counter: Free · per person · June 2010",
+    "strategy": null,
+    "score": 69
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 4.8,
+        "inferred": false
+      },
+      {
+        "sceneId": "who",
+        "role": "context",
+        "start": 4.5,
+        "end": 11.7,
+        "inferred": false
+      },
+      {
+        "sceneId": "then",
+        "role": "escalation",
+        "start": 11.4,
+        "end": 14.9667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-cheat",
+        "role": "turn",
+        "start": 14.6667,
+        "end": 21.1667,
+        "inferred": false
+      },
+      {
+        "sceneId": "shrink",
+        "role": "escalation",
+        "start": 20.8667,
+        "end": 28.6667,
+        "inferred": false
+      },
+      {
+        "sceneId": "peak",
+        "role": "escalation",
+        "start": 28.3667,
+        "end": 35.5,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 35.2,
+        "end": 40.8667,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 83% of transitions.",
+      "Also resembles mystery (opens on an unknown).",
+      "No scene plays the consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "This website gave away 5 bitcoin for free.",
+      "start": 0.157,
+      "end": 2.841,
+      "words": 8,
+      "syllables": 11,
+      "wps": 2.98,
+      "numbers": [
+        "5"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cold-open",
+      "index": 1,
+      "text": "What are they worth now?",
+      "start": 3.24,
+      "end": 4.148,
+      "words": 5,
+      "syllables": 5,
+      "wps": 5.51,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 2,
+      "text": "Developer Gavin Andresen built it in June 2010 — twenty days after the famous bitcoin pizza.",
+      "start": 4.724,
+      "end": 11.085,
+      "words": 15,
+      "syllables": 28,
+      "wps": 2.36,
+      "numbers": [],
+      "dates": [
+        "June 2010"
+      ],
+      "names": [
+        "Developer Gavin Andresen"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.09
+    },
+    {
+      "sceneId": "then",
+      "index": 3,
+      "text": "Back then, those 5 coins were worth about 2.5 cents.",
+      "start": 11.624,
+      "end": 14.326,
+      "words": 10,
+      "syllables": 13,
+      "wps": 3.7,
+      "numbers": [
+        "5",
+        "2.5"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "the-cheat",
+      "index": 4,
+      "text": "Then someone in Spain kept coming back, over and over.",
+      "start": 14.891,
+      "end": 17.479,
+      "words": 10,
+      "syllables": 14,
+      "wps": 3.86,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Spain"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.2
+    },
+    {
+      "sceneId": "the-cheat",
+      "index": 5,
+      "text": "On 4 August 2010, he shut it down.",
+      "start": 17.877,
+      "end": 20.58,
+      "words": 8,
+      "syllables": 11,
+      "wps": 2.96,
+      "numbers": [],
+      "dates": [
+        "4 August 2010"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "shrink",
+      "index": 6,
+      "text": "It came back, but the gift shrank — to 0.002 bitcoin.",
+      "start": 21.09,
+      "end": 25.584,
+      "words": 10,
+      "syllables": 18,
+      "wps": 2.23,
+      "numbers": [
+        "0.002"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "shrink",
+      "index": 7,
+      "text": "By 2012, it was gone.",
+      "start": 25.982,
+      "end": 28.037,
+      "words": 5,
+      "syllables": 7,
+      "wps": 2.43,
+      "numbers": [],
+      "dates": [
+        "2012"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "peak",
+      "index": 8,
+      "text": "At bitcoin’s 2025 peak, one free gift was worth $630,400.",
+      "start": 28.591,
+      "end": 34.856,
+      "words": 10,
+      "syllables": 25,
+      "wps": 1.6,
+      "numbers": [
+        "$630,400"
+      ],
+      "dates": [
+        "2025"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.5
+    },
+    {
+      "sceneId": "payoff",
+      "index": 9,
+      "text": "And on 1 December 2026?",
+      "start": 35.424,
+      "end": 37.324,
+      "words": 5,
+      "syllables": 11,
+      "wps": 2.63,
+      "numbers": [],
+      "dates": [
+        "1 December 2026"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "payoff",
+      "index": 10,
+      "text": "About $298,000.",
+      "start": 37.81,
+      "end": 39.901,
+      "words": 2,
+      "syllables": 13,
+      "wps": 0.96,
+      "numbers": [
+        "$298,000"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "What are they worth now?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 3.24,
+          "text": "What are they worth now?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L2",
+        "question": "How can both be true — \"It came back, but the gift shrank — to 0.002 bitcoin\"?",
+        "kind": "contradiction",
+        "opened": {
+          "sceneId": "shrink",
+          "t": 21.09,
+          "text": "It came back, but the gift shrank — to 0.002 bitcoin."
+        },
+        "resolved": null,
+        "evidence": [
+          "contrast marker: but"
+        ]
+      },
+      {
+        "id": "L3",
+        "question": "And on 1 December 2026?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "payoff",
+          "t": 35.424,
+          "text": "And on 1 December 2026?"
+        },
+        "resolved": null,
+        "evidence": []
+      }
+    ],
+    "openAtEnd": 3
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 5,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 4,
+      "numbers": 2,
+      "names": 1
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 2,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 40,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 40,
+      "t1": 40.87,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "45-55",
+    "recommendedSeconds": [
+      45,
+      55
+    ],
+    "actualSeconds": 40.9,
+    "estimatedSeconds": 44.3,
+    "essentialBeats": 6,
+    "rationale": [
+      "7 narrated scene(s) introduce new verified claims → 6.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "6 essential beat(s) fit 45–55 s (up to 6) — the shortest format that delivers the story: A full arc with context, escalation, turn and consequence.",
+      "Actual length 40.9 s is under 45–55 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 44.3 s vs narration 40.9 s (-3.4 s)."
+    ]
+  },
+  "scores": {
+    "overall": 77,
+    "opening": 83,
+    "momentum": 85,
+    "clarity": 78,
+    "curiosity": 54,
+    "payoff": 100,
+    "pacing": 55
+  },
+  "findings": [
+    {
+      "rule": "context.exposition",
+      "category": "story",
+      "severity": "major",
+      "message": "7 s of context before the first escalation (about 3.4 s is the share).",
+      "sceneId": "then",
+      "at": [
+        4.35,
+        11.4
+      ],
+      "evidence": [
+        "Developer Gavin Andresen built it in June 2010 — twenty days after the famous bitcoin pizza."
+      ],
+      "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+      "subjective": true
+    },
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "40.9 s against a recommended 45–55 s for 6 essential beat(s).",
+      "evidence": [
+        "7 narrated scene(s) introduce new verified claims → 6.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "6 essential beat(s) fit 45–55 s (up to 6) — the shortest format that delivers the story: A full arc with context, escalation, turn and consequence.",
+        "Actual length 40.9 s is under 45–55 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 44.3 s vs narration 40.9 s (-3.4 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Speech rate 2.53 words/s is outside the High energy range 2.7–3.5.",
+      "evidence": [],
+      "suggestion": "Tighten the script or raise the voice tempo.",
+      "subjective": false
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 2.8 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.841
+      ],
+      "evidence": [
+        "This website gave away 5 bitcoin for free."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: What are they worth now?",
+      "sceneId": "cold-open",
+      "at": [
+        3.24,
+        3.24
+      ],
+      "evidence": [
+        "What are they worth now?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 5.51 words/s.",
+      "sceneId": "cold-open",
+      "at": [
+        3.24,
+        4.148
+      ],
+      "evidence": [
+        "What are they worth now?"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "sentence.long",
+      "category": "retention",
+      "severity": "minor",
+      "message": "15 words / 6.4 s in one sentence — split it (limit 20 words or 6 s).",
+      "sceneId": "who",
+      "at": [
+        4.724,
+        11.085
+      ],
+      "evidence": [
+        "Developer Gavin Andresen built it in June 2010 — twenty days after the famous bitcoin pizza."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"It came back, but the gift shrank — to 0.002 bitcoin\"?",
+      "sceneId": "shrink",
+      "at": [
+        21.09,
+        21.09
+      ],
+      "evidence": [
+        "It came back, but the gift shrank — to 0.002 bitcoin."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "sentence.long",
+      "category": "retention",
+      "severity": "minor",
+      "message": "10 words / 6.3 s in one sentence — split it (limit 20 words or 6 s).",
+      "sceneId": "peak",
+      "at": [
+        28.591,
+        34.856
+      ],
+      "evidence": [
+        "At bitcoin’s 2025 peak, one free gift was worth $630,400."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "info",
+      "message": "Loop never closed: And on 1 December 2026?",
+      "sceneId": "payoff",
+      "at": [
+        35.424,
+        35.424
+      ],
+      "evidence": [
+        "And on 1 December 2026?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    }
+  ]
+}

@@ -2,9 +2,20 @@
   "version": 1,
   "videoId": "kwmQVwVJAqw",
   "title": "Bank robbery trailer",
-  "publishedAt": "2021-10-10T20:00:01Z",
+  "publishedAt": "2021-10-10",
   "durationSeconds": 65,
   "url": "https://www.youtube.com/shorts/kwmQVwVJAqw",
-  "snapshots": [],
-  "updatedAt": "2026-12-01T06:57:24.314Z"
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-02T07:31:09.430Z",
+      "views": 2,
+      "engagedViews": 2,
+      "avgViewDuration": 60,
+      "avgPctViewed": 93.25,
+      "watchTimeHours": 0.0337,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261201T233109-61003fff2c-Table data.csv"
+    }
+  ],
+  "updatedAt": "2026-12-02T07:31:09.435Z"
 }
