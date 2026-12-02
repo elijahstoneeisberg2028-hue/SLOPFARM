@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "episodeId": "openai-altman",
+  "generatedAt": "2026-12-02T17:14:20.579Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 5.33,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "cut",
+      "description": "Open on the kinetic visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C01",
+        "C10",
+        "C14"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "stakes-1",
+      "sceneId": "stakes",
+      "start": -0.167,
+      "duration": 2.41,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (push).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C14"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "stakes-2",
+      "sceneId": "stakes",
+      "start": 2.241,
+      "duration": 2.13,
+      "technique": "highlight",
+      "visualType": "counter",
+      "change": "highlight",
+      "description": "Highlight \"100 million\" in the counter as it is spoken.",
+      "rationale": "figure — \"100 million\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "100",
+      "claims": [
+        "C14"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "fired-1",
+      "sceneId": "fired",
+      "start": -0.167,
+      "duration": 2.07,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (wipe).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C01"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "reason-1",
+      "sceneId": "reason",
+      "start": -0.167,
+      "duration": 2.52,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (shutter).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "reason-2",
+      "sceneId": "reason",
+      "start": 2.352,
+      "duration": 0.61,
+      "technique": "highlight",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"candid\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"candid\"; 1.2 s since the last change (High energy 1–3 s).",
+      "trigger": "candid",
+      "claims": [
+        "C02"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "quit-1",
+      "sceneId": "quit",
+      "start": -0.167,
+      "duration": 2.4,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C04"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "microsoft-1",
+      "sceneId": "microsoft",
+      "start": -0.167,
+      "duration": 3.47,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C05",
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "microsoft-2",
+      "sceneId": "microsoft",
+      "start": 3.307,
+      "duration": 2.13,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"OpenAI\".",
+      "rationale": "Fills a 3.7 s gap (High energy max 3 s).",
+      "trigger": "OpenAI",
+      "claims": [
+        "C05",
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "revolt-1",
+      "sceneId": "revolt",
+      "start": -0.167,
+      "duration": 3.47,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (push).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "revolt-2",
+      "sceneId": "revolt",
+      "start": 3.307,
+      "duration": 2.73,
+      "technique": "highlight",
+      "visualType": "counter",
+      "change": "highlight",
+      "description": "Highlight \"770\" in the counter as it is spoken.",
+      "rationale": "figure — \"770\"; 1.4 s since the last change (High energy 1–3 s).",
+      "trigger": "770",
+      "claims": [
+        "C07"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "regret-1",
+      "sceneId": "regret",
+      "start": -0.167,
+      "duration": 2.11,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "regret-2",
+      "sceneId": "regret",
+      "start": 1.94,
+      "duration": 1.06,
+      "technique": "reveal",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"I\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"I\"; 1.5 s since the last change (High energy 1–3 s).",
+      "trigger": "I",
+      "claims": [
+        "C09"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "regret-3",
+      "sceneId": "regret",
+      "start": 2.998,
+      "duration": 1,
+      "technique": "camera",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"participation\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"participation\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "participation",
+      "claims": [
+        "C09"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "back-1",
+      "sceneId": "back",
+      "start": -0.167,
+      "duration": 2.33,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C10"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "back-2",
+      "sceneId": "back",
+      "start": 2.16,
+      "duration": 2.91,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"Altman\".",
+      "rationale": "Fills a 4.0 s gap (High energy max 3 s).",
+      "trigger": "Altman",
+      "claims": [
+        "C10"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 3.94,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (iris).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C10"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-2",
+      "sceneId": "payoff",
+      "start": 3.777,
+      "duration": 1.12,
+      "technique": "highlight",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"gone\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"gone\"; 2.2 s since the last change (High energy 1–3 s).",
+      "trigger": "gone",
+      "claims": [
+        "C10"
+      ],
+      "priority": "core"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "revolt",
+      "current": "counter",
+      "suggested": "consequences",
+      "reason": "Repeats the previous scene's counter visual. Supported by C07.",
+      "params": {
+        "type": "consequences",
+        "items": [
+          {
+            "label": "Over 700 of about 770 threatened to quit"
+          }
+        ]
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 8,
+    "maxRepeat": 1,
+    "avgShotSeconds": 2.43,
+    "changesPer10s": 4.12
+  },
+  "findings": []
+}

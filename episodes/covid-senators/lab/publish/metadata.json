@@ -1,0 +1,98 @@
+{
+  "episodeId": "covid-senators",
+  "preparedAt": "2026-12-02T19:28:09.911Z",
+  "title": "Senator Richard Burr Sold Up to $1.7M Before the COVID Crash",
+  "titleSource": "selected",
+  "description": "Senator Richard Burr Sold Up to $1.7M Before the COVID Crash\n\nOn 13 February 2020, Senator Richard Burr, chair of the Senate Intelligence Committee, sold between $628,000 and $1.72 million of stock in 33 transactions, days before the COVID-19 crash. A secret recording obtained by NPR later caught him privately comparing the virus to the 1918 pandemic. Burr denied wrongdoing, saying he relied solely on public news reports; the Justice Department and the SEC closed their investigations and he was never charged. Documentary, not investment advice.\n\nSOURCES\n• Senator Dumped Up to $1.7 Million of Stock After Reassuring Public About Coronavirus Preparedness — ProPublica (2020-03-19)\n  https://www.propublica.org/article/senator-dumped-up-to-1-7-million-of-stock-after-reassuring-public-about-coronavirus-preparedness\n• Weeks Before Virus Panic, Intelligence Chairman Privately Raised Alarm, Sold Stocks — NPR (2020-03-19)\n  https://www.npr.org/2020/03/19/818192535/burr-recording-sparks-questions-about-private-comments-on-covid-19\n• Sen. Alexander & Sen. Burr: Coronavirus prevention steps the U.S. government is taking to protect you — Fox News (Opinion) (2020-02-07)\n  https://www.foxnews.com/opinion/coronavirus-prevention-steps-the-u-s-government-is-taking-to-protect-you-sen-alexander-and-sen-burr\n• Senators sold stock before steep market losses from virus — Associated Press (via PBS NewsHour) (2020-03-20)\n  https://www.pbs.org/newshour/politics/senators-sold-stock-before-steep-market-losses-from-virus\n• Sen. Burr: I sold off stocks because of TV reports, not inside info about coronavirus — NBC News (2020-03-20)\n  https://www.nbcnews.com/politics/congress/sen-burr-i-sold-stocks-because-tv-reports-not-inside-n1165036\n• Burr steps aside as Senate intelligence chair amid FBI probe — Associated Press (via KOMO News) (2020-05-14)\n  https://komonews.com/news/nation-world/burr-steps-aside-as-senate-intelligence-chair-amid-fbi-probe\n• Senator Richard Burr's phone seized in FBI insider trading investigation — CBS News (2020-05-14)\n  https://www.cbsnews.com/news/fbi-richard-burr-senator-seize-cell-phone-investigation-insider-trading/\n• Sen. Richard Burr steps down as Senate intel chair during probe of coronavirus stock sale — CNBC (2020-05-14)\n  https://www.cnbc.com/2020/05/14/sen-richard-burr-steps-down-as-senate-intel-chair-during-coronavirus-stock-sale-probe.html\n• Justice Dept. won't charge Sen. Burr over stock sales — Associated Press (via WJLA) (2021-01-19)\n  https://wjla.com/news/nation-world/justice-dept-wont-charge-sen-richard-burr-over-stock-trades\n• DOJ Drops Insider Trading Investigation Into Sen. Richard Burr — NPR (2021-01-19)\n  https://www.npr.org/2021/01/19/958622574/doj-drops-insider-trading-investigation-into-sen-richard-burr\n• Justice Department closes investigation into Senator Richard Burr over stock sales — CBS News (2021-01-20)\n  https://www.cbsnews.com/news/doj-closes-insider-trading-investigation-into-richard-burr/\n• SEC Obtains Court Order to Enforce Investigative Subpoena for Testimony (Litigation Release No. 25261; SEC v. Gerald Fauth, No. 21-mc-787, S.D.N.Y.) — U.S. Securities and Exchange Commission (2021-11-10)\n  https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25261\n• SEC Ends Insider Trading Probe of Ex-Sen. Richard Burr and Brother-In-Law Without Taking Action, Lawyers Say — CNBC (via NBC Los Angeles syndication) (2023-01-06)\n  https://nbclosangeles.com/news/business/money-report/sec-ends-insider-trading-probe-of-ex-sen-richard-burr-and-brother-in-law-without-taking-action-lawyers-say/3068392\n• S&P 500 (SP500), daily close, 2 Jan – 30 Apr 2020 — Federal Reserve Bank of St. Louis (FRED), data from S&P Dow Jones Indices LLC (2020)\n  https://fred.stlouisfed.org/series/SP500\n• In Wall Street years, 2020 felt like a decade for markets — Associated Press (via KOMO News) (2020-12-11)\n  https://komonews.com/news/coronavirus/in-wall-street-years-2020-felt-like-a-decade-for-markets\n• Burr turns over phone, Feinstein questioned by FBI in possible insider trading probe — NBC News (2020-05-14)\n  https://www.nbcnews.com/politics/justice-department/fbi-seizes-sen-richard-burr-s-cell-phone-probe-over-n1206726\n• S&P 500 closes at a record, erasing last of pandemic losses — Associated Press (via PBS NewsHour) (2020-08-18)\n  https://www.pbs.org/newshour/economy/sp-500-closes-at-a-record-erasing-last-of-pandemic-losses\n• Ex-Sen. Burr: SEC probe into trading over with 'no action' — Associated Press (via WDIV ClickOnDetroit; same text on WFAE) (2023-01-06)\n  https://www.clickondetroit.com/news/politics/2023/01/06/ex-sen-burr-sec-probe-into-trading-over-with-no-action/\n\nSilhouettes are not likenesses. This channel is documentary storytelling, not investment advice.\n\n#RichardBurr #senatorstocktrading #Congressstocktrading #COVIDcrash #stockmarketcrash2020 #insidertradinginvestigation #STOCKAct #politicsandmoney #truestory\n",
+  "tags": [
+    "Richard Burr",
+    "senator stock trading",
+    "Congress stock trading",
+    "COVID crash",
+    "stock market crash 2020",
+    "insider trading investigation",
+    "STOCK Act",
+    "politics and money",
+    "true story"
+  ],
+  "language": "en-GB",
+  "video": "render/covid-senators.mp4",
+  "captions": "subtitles/covid-senators.srt",
+  "cover": {
+    "time": 34.89,
+    "file": "lab/covers/cover-34.89.jpg",
+    "optionId": "cv-34_89",
+    "selected": false
+  },
+  "thumbnail": {
+    "file": "thumbnail/thumbnail.jpg",
+    "optionId": null,
+    "overrides": null
+  },
+  "checklist": [
+    {
+      "id": "qc",
+      "label": "QC passed",
+      "ok": true,
+      "detail": "passed · 2026-12-02T17:53:27.214Z · 0 critical",
+      "fix": "Run `npm run it -- qc covid-senators` and resolve every critical finding."
+    },
+    {
+      "id": "claims",
+      "label": "Cited claims approved by a human",
+      "ok": false,
+      "detail": "0/11 approved · pending: C01, C02, C03, C04, C06, C07, C08, C09…",
+      "fix": "Approve sources in Dashboard → Sources (research.json review.status)."
+    },
+    {
+      "id": "title",
+      "label": "Title selected",
+      "ok": true,
+      "detail": "\"Senator Richard Burr Sold Up to $1.7M Before the COVID Crash\"",
+      "fix": "npm run it -- package covid-senators select title <optionId>"
+    },
+    {
+      "id": "title-accurate",
+      "label": "Title fully supported by research",
+      "ok": true,
+      "detail": "64/100 · best on search (0.94): carries the search terms burr. 2 flag(s).",
+      "fix": "Pick an eligible title; every fact must be backed by a verified claim."
+    },
+    {
+      "id": "cover",
+      "label": "Cover frame selected",
+      "ok": false,
+      "detail": "not selected — recommended 34.89 s (kinetic)",
+      "fix": "npm run it -- package covid-senators select cover <optionId>"
+    },
+    {
+      "id": "thumbnail",
+      "label": "Thumbnail ready",
+      "ok": true,
+      "detail": "thumbnail/thumbnail.jpg",
+      "fix": "npm run it -- thumbnail covid-senators"
+    },
+    {
+      "id": "loop",
+      "label": "Loop ending checked",
+      "ok": true,
+      "detail": "No natural loop (47/100), and none is needed — the story closes on its own (closure 85%). Do not force one.",
+      "fix": "Strengthen the final line from existing claims (see Packaging → Loop)."
+    },
+    {
+      "id": "video",
+      "label": "Master video rendered",
+      "ok": true,
+      "detail": "render/covid-senators.mp4",
+      "fix": "npm run it -- render covid-senators"
+    },
+    {
+      "id": "captions",
+      "label": "Caption file (SRT)",
+      "ok": true,
+      "detail": "subtitles/covid-senators.srt",
+      "fix": "npm run it -- subtitles covid-senators"
+    }
+  ],
+  "ready": false
+}

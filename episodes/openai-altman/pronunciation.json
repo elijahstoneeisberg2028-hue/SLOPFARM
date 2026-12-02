@@ -1,0 +1,18 @@
+{
+  "name": "episode",
+  "description": "Episode-specific pronunciations. {\"match\": \"Name\", \"say\": \"Respelling\"} or {\"match\": \"Name\", \"ipa\": \"ˈnɛɪm\"}.",
+  "entries": [
+    {
+      "match": "Sutskever",
+      "say": "Soots-keh-ver"
+    },
+    {
+      "match": "ChatGPT",
+      "say": "Chat G P T"
+    },
+    {
+      "match": "OpenAI",
+      "say": "Open A I"
+    }
+  ]
+}

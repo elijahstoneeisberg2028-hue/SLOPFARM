@@ -1,0 +1,739 @@
+{
+  "episodeId": "covid-senators",
+  "fps": 30,
+  "totalSeconds": 35.36666666666667,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1572,
+      "end": 1.5159,
+      "position": "lower",
+      "words": [
+        {
+          "text": "This",
+          "start": 0.1572,
+          "end": 0.2911,
+          "emphasis": null
+        },
+        {
+          "text": "senator",
+          "start": 0.3677,
+          "end": 0.7504,
+          "emphasis": null
+        },
+        {
+          "text": "sold",
+          "start": 0.8078,
+          "end": 1.0183,
+          "emphasis": null
+        },
+        {
+          "text": "up",
+          "start": 1.114,
+          "end": 1.1906,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 1.2671000000000001,
+          "end": 1.3245,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.5159,
+      "end": 4.2,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$1.7",
+          "start": 1.5159,
+          "end": 2.2814,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 2.4727,
+          "end": 3.3148,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "in",
+          "start": 3.4296,
+          "end": 3.4679,
+          "emphasis": null
+        },
+        {
+          "text": "stock.",
+          "start": 3.5827,
+          "end": 3.8506,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "ready",
+      "start": 4.423866666666666,
+      "end": 5.630466666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Six",
+          "start": 4.423866666666666,
+          "end": 4.577066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 4.730266666666666,
+          "end": 5.017566666666666,
+          "emphasis": null
+        },
+        {
+          "text": "after",
+          "start": 5.113366666666666,
+          "end": 5.2857666666666665,
+          "emphasis": null
+        },
+        {
+          "text": "telling",
+          "start": 5.343166666666666,
+          "end": 5.572966666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "ready",
+      "start": 5.630466666666666,
+      "end": 6.779666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "America",
+          "start": 5.630466666666666,
+          "end": 5.994366666666666,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 6.128466666666666,
+          "end": 6.185866666666666,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 6.262566666666666,
+          "end": 6.415766666666666,
+          "emphasis": null
+        },
+        {
+          "text": "ready",
+          "start": 6.511466666666666,
+          "end": 6.7030666666666665,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "ready",
+      "start": 6.779666666666666,
+      "end": 7.733333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "for",
+          "start": 6.779666666666666,
+          "end": 6.8562666666666665,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 6.894566666666666,
+          "end": 6.952066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "virus.",
+          "start": 7.0094666666666665,
+          "end": 7.392566666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "crash",
+      "start": 7.9572,
+      "end": 9.534500000000001,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 7.9572,
+          "end": 8.0921,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 8.227,
+          "end": 8.2849,
+          "emphasis": null
+        },
+        {
+          "text": "market",
+          "start": 8.3427,
+          "end": 8.6511,
+          "emphasis": null
+        },
+        {
+          "text": "crashed.",
+          "start": 8.7668,
+          "end": 9.1331,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "crash",
+      "start": 9.534500000000001,
+      "end": 10.966666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "It",
+          "start": 9.534500000000001,
+          "end": 9.5731,
+          "emphasis": null
+        },
+        {
+          "text": "lost",
+          "start": 9.6503,
+          "end": 9.8241,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 9.9013,
+          "end": 10.0944,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 10.1523,
+          "end": 10.1716,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "third.",
+          "start": 10.2489,
+          "end": 10.635,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 11.190533333333333,
+      "end": 12.089833333333331,
+      "position": "lower",
+      "words": [
+        {
+          "text": "His",
+          "start": 11.190533333333333,
+          "end": 11.327233333333332,
+          "emphasis": null
+        },
+        {
+          "text": "name?",
+          "start": 11.385833333333332,
+          "end": 11.639833333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 12.115933333333333,
+      "end": 13.134633333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Richard",
+          "start": 12.115933333333333,
+          "end": 12.387633333333333,
+          "emphasis": null
+        },
+        {
+          "text": "Burr.",
+          "start": 12.445833333333333,
+          "end": 12.736933333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 13.134633333333333,
+      "end": 13.960933333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Chair",
+          "start": 13.134633333333333,
+          "end": 13.365233333333332,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 13.422833333333333,
+          "end": 13.461333333333332,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 13.518933333333333,
+          "end": 13.576633333333334,
+          "emphasis": null
+        },
+        {
+          "text": "Senate",
+          "start": 13.634233333333333,
+          "end": 13.903233333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 13.960933333333333,
+      "end": 15.3,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Intelligence",
+          "start": 13.960933333333333,
+          "end": 14.518133333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Committee.",
+          "start": 14.575833333333332,
+          "end": 14.960133333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sale",
+      "start": 15.523866666666667,
+      "end": 17.266866666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "His",
+          "start": 15.523866666666667,
+          "end": 15.638766666666667,
+          "emphasis": null
+        },
+        {
+          "text": "33",
+          "start": 15.734566666666666,
+          "end": 16.270866666666667,
+          "emphasis": null
+        },
+        {
+          "text": "sales",
+          "start": 16.385766666666665,
+          "end": 16.730566666666668,
+          "emphasis": null
+        },
+        {
+          "text": "that",
+          "start": 16.807166666666667,
+          "end": 16.941266666666667,
+          "emphasis": null
+        },
+        {
+          "text": "day",
+          "start": 17.017866666666666,
+          "end": 17.17106666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sale",
+      "start": 17.266866666666665,
+      "end": 18.833333333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "included",
+          "start": 17.266866666666665,
+          "end": 17.630766666666666,
+          "emphasis": null
+        },
+        {
+          "text": "hotel",
+          "start": 17.726566666666667,
+          "end": 18.090466666666668,
+          "emphasis": "gold"
+        },
+        {
+          "text": "stocks.",
+          "start": 18.18626666666667,
+          "end": 18.511866666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "private",
+      "start": 19.0572,
+      "end": 20.0132,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Two",
+          "start": 19.0572,
+          "end": 19.1528,
+          "emphasis": null
+        },
+        {
+          "text": "weeks",
+          "start": 19.2101,
+          "end": 19.4013,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 19.4778,
+          "end": 19.7646,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "private",
+      "start": 20.0132,
+      "end": 20.9985,
+      "position": "lower",
+      "words": [
+        {
+          "text": "in",
+          "start": 20.0132,
+          "end": 20.0514,
+          "emphasis": null
+        },
+        {
+          "text": "private,",
+          "start": 20.147,
+          "end": 20.5485,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "private",
+      "start": 21.0265,
+      "end": 22.212,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 21.0265,
+          "end": 21.0839,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 21.1604,
+          "end": 21.3898,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 21.4472,
+          "end": 21.4854,
+          "emphasis": null
+        },
+        {
+          "text": "“more",
+          "start": 21.581,
+          "end": 21.7913,
+          "emphasis": "gold"
+        },
+        {
+          "text": "akin",
+          "start": 21.8487,
+          "end": 22.0972,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "private",
+      "start": 22.212,
+      "end": 24.1,
+      "position": "lower",
+      "words": [
+        {
+          "text": "to",
+          "start": 22.212,
+          "end": 22.2884,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 22.3458,
+          "end": 22.4032,
+          "emphasis": "gold"
+        },
+        {
+          "text": "1918",
+          "start": 22.4796,
+          "end": 23.2062,
+          "emphasis": "gold"
+        },
+        {
+          "text": "pandemic.”",
+          "start": 23.3018,
+          "end": 23.7607,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "fbi",
+      "start": 24.323866666666667,
+      "end": 24.860766666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "In",
+          "start": 24.323866666666667,
+          "end": 24.381366666666665,
+          "emphasis": null
+        },
+        {
+          "text": "May,",
+          "start": 24.458066666666667,
+          "end": 24.688166666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "fbi",
+      "start": 24.860766666666667,
+      "end": 26.183866666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 24.860766666666667,
+          "end": 24.956666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "FBI",
+          "start": 25.148366666666664,
+          "end": 25.685266666666667,
+          "emphasis": null
+        },
+        {
+          "text": "seized",
+          "start": 25.819566666666667,
+          "end": 26.126366666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "fbi",
+      "start": 26.183866666666667,
+      "end": 27.142266666666664,
+      "position": "lower",
+      "words": [
+        {
+          "text": "his",
+          "start": 26.183866666666667,
+          "end": 26.318066666666667,
+          "emphasis": null
+        },
+        {
+          "text": "phone.",
+          "start": 26.413966666666667,
+          "end": 26.759066666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "fbi",
+      "start": 27.142266666666664,
+      "end": 27.585166666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 27.142266666666664,
+          "end": 27.200066666666665,
+          "emphasis": null
+        },
+        {
+          "text": "stepped",
+          "start": 27.257866666666665,
+          "end": 27.508166666666664,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "fbi",
+      "start": 27.585166666666666,
+      "end": 28.933333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "aside",
+          "start": 27.585166666666666,
+          "end": 27.931766666666665,
+          "emphasis": null
+        },
+        {
+          "text": "as",
+          "start": 28.047366666666665,
+          "end": 28.105166666666666,
+          "emphasis": null
+        },
+        {
+          "text": "chair.",
+          "start": 28.220666666666666,
+          "end": 28.625066666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "defence",
+      "start": 29.1383,
+      "end": 30.518500000000003,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Burr",
+          "start": 29.1383,
+          "end": 29.3109,
+          "emphasis": null
+        },
+        {
+          "text": "denied",
+          "start": 29.330000000000002,
+          "end": 29.617600000000003,
+          "emphasis": null
+        },
+        {
+          "text": "wrongdoing,",
+          "start": 29.6751,
+          "end": 30.1735,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "defence",
+      "start": 30.518500000000003,
+      "end": 31.2086,
+      "position": "lower",
+      "words": [
+        {
+          "text": "citing",
+          "start": 30.518500000000003,
+          "end": 30.786900000000003,
+          "emphasis": null
+        },
+        {
+          "text": "public",
+          "start": 30.863500000000002,
+          "end": 31.1127,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "defence",
+      "start": 31.2086,
+      "end": 32.166666666666664,
+      "position": "lower",
+      "words": [
+        {
+          "text": "news",
+          "start": 31.2086,
+          "end": 31.4003,
+          "emphasis": null
+        },
+        {
+          "text": "reports.",
+          "start": 31.457800000000002,
+          "end": 31.8412,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 32.39053333333334,
+      "end": 33.42403333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 32.39053333333334,
+          "end": 32.468333333333334,
+          "emphasis": null
+        },
+        {
+          "text": "outcome?",
+          "start": 32.565533333333335,
+          "end": 32.97403333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 33.45073333333333,
+      "end": 34.82783333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 33.45073333333333,
+          "end": 33.508633333333336,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 33.54723333333334,
+          "end": 33.64383333333333,
+          "emphasis": null
+        },
+        {
+          "text": "never",
+          "start": 33.721133333333334,
+          "end": 33.894933333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "charged.",
+          "start": 33.972233333333335,
+          "end": 34.377833333333335,
+          "emphasis": "gold"
+        }
+      ]
+    }
+  ]
+}

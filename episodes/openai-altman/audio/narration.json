@@ -1,0 +1,1050 @@
+{
+  "version": 1,
+  "episodeId": "openai-altman",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-02T17:14:36.002Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 5.7205,
+      "hash": "08211ab14f130ef5",
+      "source": "chatterbox",
+      "text": "ChatGPT’s company fired its CEO. Four days later, it took him back. How?",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "ChatGPT’s",
+          "start": 0.0572,
+          "end": 0.9963,
+          "charStart": 0,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "company",
+          "start": 1.073,
+          "end": 1.3988,
+          "charStart": 10,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "fired",
+          "start": 1.4946,
+          "end": 1.8204,
+          "charStart": 18,
+          "charEnd": 23,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "its",
+          "start": 1.8971,
+          "end": 1.9738,
+          "charStart": 24,
+          "charEnd": 27,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "CEO.",
+          "start": 2.0888,
+          "end": 2.8746,
+          "charStart": 28,
+          "charEnd": 32,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "Four",
+          "start": 3.254,
+          "end": 3.427,
+          "charStart": 33,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 3.4654,
+          "end": 3.6192,
+          "charStart": 38,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 3.6962,
+          "end": 3.9461,
+          "charStart": 43,
+          "charEnd": 49,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 4.3114,
+          "end": 4.369,
+          "charStart": 50,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "took",
+          "start": 4.4075,
+          "end": 4.5229,
+          "charStart": 53,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 4.5805,
+          "end": 4.6574,
+          "charStart": 58,
+          "charEnd": 61,
+          "emphasis": null
+        },
+        {
+          "text": "back.",
+          "start": 4.7151,
+          "end": 4.9458,
+          "charStart": 62,
+          "charEnd": 67,
+          "emphasis": null
+        },
+        {
+          "text": "How?",
+          "start": 5.3431,
+          "end": 5.5391,
+          "charStart": 68,
+          "charEnd": 72,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Chat G P T's company fired its C E O.",
+          "cer": 0.115,
+          "attempts": 1
+        },
+        {
+          "text": "Four days later, it took him back.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "How?",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "stakes",
+      "file": "audio/narration/stakes.wav",
+      "duration": 4.3192,
+      "hash": "d8436a6e74433cd5",
+      "source": "chatterbox",
+      "text": "Its boss, Sam Altman, had just announced 100 million weekly users.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Its",
+          "start": 0.0572,
+          "end": 0.1528,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "boss,",
+          "start": 0.2293,
+          "end": 0.478,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "Sam",
+          "start": 0.6119,
+          "end": 0.8414,
+          "charStart": 10,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "Altman,",
+          "start": 0.9945,
+          "end": 1.2623,
+          "charStart": 14,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 1.3388,
+          "end": 1.4344,
+          "charStart": 22,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "just",
+          "start": 1.5301,
+          "end": 1.7022,
+          "charStart": 26,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "announced",
+          "start": 1.7787,
+          "end": 2.1039,
+          "charStart": 31,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "100",
+          "start": 2.41,
+          "end": 2.8308,
+          "charStart": 41,
+          "charEnd": 44,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 2.9265,
+          "end": 3.2134,
+          "charStart": 45,
+          "charEnd": 52,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "weekly",
+          "start": 3.309,
+          "end": 3.6151,
+          "charStart": 53,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "users.",
+          "start": 3.7872,
+          "end": 4.1316,
+          "charStart": 60,
+          "charEnd": 66,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Its boss, Sam Altman, had just announced one hundred million weekly users.",
+          "cer": 0.05,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "fired",
+      "file": "audio/narration/fired.wav",
+      "duration": 2.0921,
+      "hash": "949a87f8448cf04e",
+      "source": "chatterbox",
+      "text": "Then OpenAI’s board fired him.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.0572,
+          "end": 0.1724,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "OpenAI’s",
+          "start": 0.3261,
+          "end": 1.0753,
+          "charStart": 5,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "board",
+          "start": 1.133,
+          "end": 1.3251,
+          "charStart": 14,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "fired",
+          "start": 1.4211,
+          "end": 1.6901,
+          "charStart": 20,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "him.",
+          "start": 1.7477,
+          "end": 1.9014,
+          "charStart": 26,
+          "charEnd": 30,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then Open A I's board fired him.",
+          "cer": 0.125,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "file": "audio/narration/reason.wav",
+      "duration": 2.4543,
+      "hash": "674cb41012825769",
+      "source": "chatterbox",
+      "text": "The board said he was “not consistently candid.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0571,
+          "end": 0.1147,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "board",
+          "start": 0.1723,
+          "end": 0.3642,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 0.4793,
+          "end": 0.6329,
+          "charStart": 10,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.7096,
+          "end": 0.7672,
+          "charStart": 15,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 0.8056,
+          "end": 0.9015,
+          "charStart": 18,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "“not",
+          "start": 0.9783,
+          "end": 1.0934,
+          "charStart": 22,
+          "charEnd": 26,
+          "emphasis": "gold"
+        },
+        {
+          "text": "consistently",
+          "start": 1.1702,
+          "end": 1.7651,
+          "charStart": 27,
+          "charEnd": 39,
+          "emphasis": "gold"
+        },
+        {
+          "text": "candid.”",
+          "start": 1.8227,
+          "end": 2.2641,
+          "charStart": 40,
+          "charEnd": 48,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "The board said he was not consistently candid.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "quit",
+      "file": "audio/narration/quit.wav",
+      "duration": 2.97,
+      "hash": "63ef4310e5ce9364",
+      "source": "chatterbox",
+      "text": "Hours later, co-founder Greg Brockman quit.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Hours",
+          "start": 0.0383,
+          "end": 0.3259,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 0.4217,
+          "end": 0.6901,
+          "charStart": 6,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "co-founder",
+          "start": 1.0543,
+          "end": 1.6102,
+          "charStart": 13,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "Greg",
+          "start": 1.706,
+          "end": 1.9169,
+          "charStart": 24,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "Brockman",
+          "start": 1.9936,
+          "end": 2.3769,
+          "charStart": 29,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "quit.",
+          "start": 2.5686,
+          "end": 2.7795,
+          "charStart": 38,
+          "charEnd": 43,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Hours later, co-founder Greg Brockman quit.",
+          "cer": 0.029,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "file": "audio/narration/microsoft.wav",
+      "duration": 5.4845,
+      "hash": "6a2b4565559a011d",
+      "source": "chatterbox",
+      "text": "Then Microsoft, which had committed $13 billion to OpenAI, said it was hiring him.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.0572,
+          "end": 0.1718,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "Microsoft,",
+          "start": 0.2674,
+          "end": 0.8791,
+          "charStart": 5,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "which",
+          "start": 0.9937,
+          "end": 1.1275,
+          "charStart": 16,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 1.204,
+          "end": 1.2804,
+          "charStart": 22,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "committed",
+          "start": 1.376,
+          "end": 1.6818,
+          "charStart": 26,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "$13",
+          "start": 1.8156,
+          "end": 2.2743,
+          "charStart": 36,
+          "charEnd": 39,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 2.389,
+          "end": 3.0198,
+          "charStart": 40,
+          "charEnd": 47,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "to",
+          "start": 3.0771,
+          "end": 3.1536,
+          "charStart": 48,
+          "charEnd": 50,
+          "emphasis": null
+        },
+        {
+          "text": "OpenAI,",
+          "start": 3.3256,
+          "end": 3.8608,
+          "charStart": 51,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 4.2239,
+          "end": 4.3768,
+          "charStart": 59,
+          "charEnd": 63,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 4.4151,
+          "end": 4.4533,
+          "charStart": 64,
+          "charEnd": 66,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 4.4915,
+          "end": 4.568,
+          "charStart": 67,
+          "charEnd": 70,
+          "emphasis": null
+        },
+        {
+          "text": "hiring",
+          "start": 4.6444,
+          "end": 5.0458,
+          "charStart": 71,
+          "charEnd": 77,
+          "emphasis": null
+        },
+        {
+          "text": "him.",
+          "start": 5.1031,
+          "end": 5.2943,
+          "charStart": 78,
+          "charEnd": 82,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then Microsoft, which had committed thirteen billion dollars to Open A I, said it was hiring him.",
+          "cer": 0.026,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "revolt",
+      "file": "audio/narration/revolt.wav",
+      "duration": 4.7344,
+      "hash": "5fcf35e8283cd33c",
+      "source": "chatterbox",
+      "text": "Then the staff revolted. Over 700 of about 770 threatened to quit.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.0572,
+          "end": 0.1922,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.308,
+          "end": 0.3852,
+          "charStart": 5,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "staff",
+          "start": 0.4238,
+          "end": 0.6939,
+          "charStart": 9,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "revolted.",
+          "start": 0.7711,
+          "end": 1.2728,
+          "charStart": 15,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "Over",
+          "start": 1.6688,
+          "end": 1.8029,
+          "charStart": 25,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "700",
+          "start": 1.8987,
+          "end": 2.4543,
+          "charStart": 30,
+          "charEnd": 33,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "of",
+          "start": 2.4927,
+          "end": 2.531,
+          "charStart": 34,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 2.6076,
+          "end": 2.7992,
+          "charStart": 37,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "770",
+          "start": 2.8759,
+          "end": 3.7572,
+          "charStart": 43,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "threatened",
+          "start": 3.8147,
+          "end": 4.1213,
+          "charStart": 47,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 4.1404,
+          "end": 4.1979,
+          "charStart": 58,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "quit.",
+          "start": 4.2746,
+          "end": 4.562,
+          "charStart": 61,
+          "charEnd": 66,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then the staff revolted.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Over seven hundred of about seven hundred and seventy threatened to quit.",
+          "cer": 0.164,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "regret",
+      "file": "audio/narration/regret.wav",
+      "duration": 4.7773,
+      "hash": "29eeb2fbb5fefcec",
+      "source": "chatterbox",
+      "text": "Even board member Ilya Sutskever signed: “I deeply regret my participation.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Even",
+          "start": 0.0572,
+          "end": 0.2293,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "board",
+          "start": 0.3058,
+          "end": 0.497,
+          "charStart": 5,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "member",
+          "start": 0.5543,
+          "end": 0.7647,
+          "charStart": 11,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "Ilya",
+          "start": 0.9176,
+          "end": 1.128,
+          "charStart": 18,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "Sutskever",
+          "start": 1.2045,
+          "end": 1.8737,
+          "charStart": 23,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "signed:",
+          "start": 2.0458,
+          "end": 2.3518,
+          "charStart": 33,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "“I",
+          "start": 2.7725,
+          "end": 2.7916,
+          "charStart": 41,
+          "charEnd": 43,
+          "emphasis": "gold"
+        },
+        {
+          "text": "deeply",
+          "start": 2.9063,
+          "end": 3.2123,
+          "charStart": 44,
+          "charEnd": 50,
+          "emphasis": "gold"
+        },
+        {
+          "text": "regret",
+          "start": 3.2696,
+          "end": 3.5947,
+          "charStart": 51,
+          "charEnd": 57,
+          "emphasis": "gold"
+        },
+        {
+          "text": "my",
+          "start": 3.6712,
+          "end": 3.7668,
+          "charStart": 58,
+          "charEnd": 60,
+          "emphasis": "gold"
+        },
+        {
+          "text": "participation.”",
+          "start": 3.8433,
+          "end": 4.6273,
+          "charStart": 61,
+          "charEnd": 76,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Even board member Ilya Soots-keh-ver signed, I deeply regret my participation.",
+          "cer": 0.109,
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "file": "audio/narration/back.wav",
+      "duration": 4.3776,
+      "hash": "0de1291c7217bf37",
+      "source": "chatterbox",
+      "text": "On day four, they struck a deal: Altman would return, with a new board.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0572,
+          "end": 0.0954,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "day",
+          "start": 0.1911,
+          "end": 0.325,
+          "charStart": 3,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "four,",
+          "start": 0.4397,
+          "end": 0.6502,
+          "charStart": 7,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "they",
+          "start": 0.7841,
+          "end": 0.8988,
+          "charStart": 13,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "struck",
+          "start": 0.9754,
+          "end": 1.2049,
+          "charStart": 18,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.2814,
+          "end": 1.3006,
+          "charStart": 25,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "deal:",
+          "start": 1.3388,
+          "end": 1.5684,
+          "charStart": 27,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "Altman",
+          "start": 2.1614,
+          "end": 2.4675,
+          "charStart": 33,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "would",
+          "start": 2.5057,
+          "end": 2.6588,
+          "charStart": 40,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "return,",
+          "start": 2.697,
+          "end": 3.0987,
+          "charStart": 46,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "with",
+          "start": 3.4048,
+          "end": 3.5196,
+          "charStart": 54,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 3.577,
+          "end": 3.5961,
+          "charStart": 59,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "new",
+          "start": 3.6343,
+          "end": 3.7683,
+          "charStart": 61,
+          "charEnd": 64,
+          "emphasis": "gold"
+        },
+        {
+          "text": "board.",
+          "start": 3.8256,
+          "end": 4.1891,
+          "charStart": 65,
+          "charEnd": 71,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "On day four, they struck a deal, Altman would return, with a new board.",
+          "cer": 0.019,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 3.5127,
+      "hash": "601be0a19bd69689",
+      "source": "chatterbox",
+      "text": "The board that fired him? All but one of them, gone.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0572,
+          "end": 0.1343,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "board",
+          "start": 0.1922,
+          "end": 0.3851,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "that",
+          "start": 0.4429,
+          "end": 0.5587,
+          "charStart": 10,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "fired",
+          "start": 0.6551,
+          "end": 0.9252,
+          "charStart": 15,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "him?",
+          "start": 1.0023,
+          "end": 1.1952,
+          "charStart": 21,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "All",
+          "start": 1.6705,
+          "end": 1.8051,
+          "charStart": 26,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "but",
+          "start": 1.8628,
+          "end": 1.9781,
+          "charStart": 30,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 2.1127,
+          "end": 2.2089,
+          "charStart": 34,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 2.2473,
+          "end": 2.2858,
+          "charStart": 38,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "them,",
+          "start": 2.3627,
+          "end": 2.4589,
+          "charStart": 41,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "gone.",
+          "start": 2.9396,
+          "end": 3.3242,
+          "charStart": 47,
+          "charEnd": 52,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "The board that fired him?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "All but one of them, gone.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

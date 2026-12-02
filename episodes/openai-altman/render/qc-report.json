@@ -1,0 +1,1134 @@
+{
+  "episodeId": "openai-altman",
+  "checkedAt": "2026-12-02T17:16:57.306Z",
+  "passed": true,
+  "summary": {
+    "pass": 25,
+    "warn": 2,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (0 warnings)"
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "pass",
+      "detail": "9 claims cited; all verified or labelled interpretation"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "warn",
+      "detail": "9 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C04, C05, C06, C07, C10, C14 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "pass",
+      "detail": "44.07 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "105/105 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "36 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "14 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "11.94 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 2.0 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "44.10 s vs timeline 44.07 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.5 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000244af0657c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 3.89,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "stakes",
+      "time": 9.03,
+      "file": "render\\frames\\02-stakes.jpg"
+    },
+    {
+      "scene": "fired",
+      "time": 12.27,
+      "file": "render\\frames\\03-fired.jpg"
+    },
+    {
+      "scene": "reason",
+      "time": 14.9,
+      "file": "render\\frames\\04-reason.jpg"
+    },
+    {
+      "scene": "quit",
+      "time": 17.98,
+      "file": "render\\frames\\05-quit.jpg"
+    },
+    {
+      "scene": "microsoft",
+      "time": 22.82,
+      "file": "render\\frames\\06-microsoft.jpg"
+    },
+    {
+      "scene": "revolt",
+      "time": 28.14,
+      "file": "render\\frames\\07-revolt.jpg"
+    },
+    {
+      "scene": "regret",
+      "time": 33.19,
+      "file": "render\\frames\\08-regret.jpg"
+    },
+    {
+      "scene": "back",
+      "time": 38.01,
+      "file": "render\\frames\\09-back.jpg"
+    },
+    {
+      "scene": "payoff",
+      "time": 42.37,
+      "file": "render\\frames\\10-payoff.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "pass",
+          "detail": "44.07 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "105/105 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "36 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "14 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "11.94 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 2.0 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "44.10 s vs timeline 44.07 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.5 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000244af0657c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000244af0657c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (0 warnings)"
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "pass",
+          "detail": "9 claims cited; all verified or labelled interpretation"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "warn",
+          "detail": "9 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C04, C05, C06, C07, C10, C14 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "FOUR DAYS ← C10"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.review-pending",
+          "category": "research",
+          "severity": "major",
+          "message": "9 cited claim(s) await human source review: C01, C02, C04, C05, C06, C07, C09, C10, C14.",
+          "evidence": [],
+          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C04, C05, C06, C07, C10, C14 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "pass",
+          "detail": "72/100 · hook ends 3 s (high-energy window met) · \"ChatGPT’s company fired its CEO.\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 10 role spans · Investigation: roles follow the investigation order in 78% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "warn",
+          "detail": "69/100 · 3 loop(s), 2 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "pass",
+          "detail": "44.1 s vs recommended 35–45 s (35-45)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "hook.slow",
+          "category": "story",
+          "severity": "minor",
+          "message": "The hook sentence ends at 3 s — after the High energy hook window of 2.5 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            2.975
+          ],
+          "evidence": [
+            "ChatGPT’s company fired its CEO."
+          ],
+          "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+          "subjective": false
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: How?",
+          "sceneId": "cold-open",
+          "at": [
+            5.443,
+            5.443
+          ],
+          "evidence": [
+            "How?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "info",
+          "message": "Loop never closed: The board that fired him?",
+          "sceneId": "payoff",
+          "at": [
+            39.824,
+            39.824
+          ],
+          "evidence": [
+            "The board that fired him?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "86/100 (narration basis, high-energy)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "pass",
+          "detail": "85/100 · 2.88 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "pass",
+          "detail": "new information throughout"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "pacing.wps",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Rushed sentence: 4.39 words/s.",
+          "sceneId": "payoff",
+          "at": [
+            39.824,
+            40.962
+          ],
+          "evidence": [
+            "The board that fired him?"
+          ],
+          "subjective": false
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "pass",
+          "detail": "both basis · 2.95 changes / 10 s · longest static 3.1 s · 5 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "4/36 pages above 20 chars/s (max 23.9)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "warn",
+          "detail": "2 page(s) under 0.5 s · one-word pages 6%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 36 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"cold-open\" holds for 6.0 s (High energy max 5 s); its own animation settles after 3.0 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            5.9667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "3.1 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "cold-open",
+          "at": [
+            2.4,
+            5.5
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 21.5 chars/s (limit 20).",
+          "sceneId": "reason",
+          "at": [
+            13.22,
+            13.88
+          ],
+          "evidence": [
+            "The board said"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 23.9 chars/s (limit 20).",
+          "sceneId": "reason",
+          "at": [
+            13.88,
+            14.34
+          ],
+          "evidence": [
+            "he was “not"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.46 s (minimum 0.5 s).",
+          "sceneId": "reason",
+          "at": [
+            13.88,
+            14.34
+          ],
+          "evidence": [
+            "he was “not"
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "visual.repeat-adjacent",
+          "category": "visual",
+          "severity": "minor",
+          "message": "2 consecutive scenes use the \"counter\" visual (High energy allows 1).",
+          "sceneId": "microsoft",
+          "at": [
+            19.0333,
+            30.1667
+          ],
+          "evidence": [
+            "microsoft",
+            "revolt"
+          ],
+          "suggestion": "Change the visual type of the middle scene, or merge the scenes into one visual with in-scene reveals.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"microsoft\" holds for 5.8 s (High energy max 5 s); its own animation settles after 1.3 s.",
+          "sceneId": "microsoft",
+          "at": [
+            19.0333,
+            24.8333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 23.1 chars/s (limit 20).",
+          "sceneId": "microsoft",
+          "at": [
+            20.19,
+            21.02
+          ],
+          "evidence": [
+            "which had committed"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"revolt\" holds for 5.0 s (High energy max 5 s); its own animation settles after 1.5 s.",
+          "sceneId": "revolt",
+          "at": [
+            24.8333,
+            29.8667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"regret\" holds for 5.1 s (High energy max 5 s); its own animation settles after 0.6 s.",
+          "sceneId": "regret",
+          "at": [
+            29.8667,
+            34.9333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "3.1 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "back",
+          "at": [
+            35.7,
+            38.8
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 23.3 chars/s (limit 20).",
+          "sceneId": "payoff",
+          "at": [
+            39.82,
+            40.21
+          ],
+          "evidence": [
+            "The board"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.39 s (minimum 0.5 s).",
+          "sceneId": "payoff",
+          "at": [
+            39.82,
+            40.21
+          ],
+          "evidence": [
+            "The board"
+          ],
+          "subjective": false
+        }
+      ]
+    },
+    "packaging": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "selected: \"OpenAI Fired Sam Altman. Then 700 Staff Revolted\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "pass",
+          "detail": "shared with hook: fir · with payoff: —"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "No natural loop (47/100), and none is needed — the story closes on its own (closure 85%). Do not force one."
+        }
+      ],
+      "findings": []
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000244af0657c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.review-pending",
+      "category": "research",
+      "severity": "major",
+      "message": "9 cited claim(s) await human source review: C01, C02, C04, C05, C06, C07, C09, C10, C14.",
+      "evidence": [],
+      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+      "subjective": false
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 3 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.975
+      ],
+      "evidence": [
+        "ChatGPT’s company fired its CEO."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How?",
+      "sceneId": "cold-open",
+      "at": [
+        5.443,
+        5.443
+      ],
+      "evidence": [
+        "How?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.39 words/s.",
+      "sceneId": "payoff",
+      "at": [
+        39.824,
+        40.962
+      ],
+      "evidence": [
+        "The board that fired him?"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"cold-open\" holds for 6.0 s (High energy max 5 s); its own animation settles after 3.0 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        5.9667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "3.1 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "cold-open",
+      "at": [
+        2.4,
+        5.5
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 21.5 chars/s (limit 20).",
+      "sceneId": "reason",
+      "at": [
+        13.22,
+        13.88
+      ],
+      "evidence": [
+        "The board said"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 23.9 chars/s (limit 20).",
+      "sceneId": "reason",
+      "at": [
+        13.88,
+        14.34
+      ],
+      "evidence": [
+        "he was “not"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.46 s (minimum 0.5 s).",
+      "sceneId": "reason",
+      "at": [
+        13.88,
+        14.34
+      ],
+      "evidence": [
+        "he was “not"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "visual.repeat-adjacent",
+      "category": "visual",
+      "severity": "minor",
+      "message": "2 consecutive scenes use the \"counter\" visual (High energy allows 1).",
+      "sceneId": "microsoft",
+      "at": [
+        19.0333,
+        30.1667
+      ],
+      "evidence": [
+        "microsoft",
+        "revolt"
+      ],
+      "suggestion": "Change the visual type of the middle scene, or merge the scenes into one visual with in-scene reveals.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"microsoft\" holds for 5.8 s (High energy max 5 s); its own animation settles after 1.3 s.",
+      "sceneId": "microsoft",
+      "at": [
+        19.0333,
+        24.8333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 23.1 chars/s (limit 20).",
+      "sceneId": "microsoft",
+      "at": [
+        20.19,
+        21.02
+      ],
+      "evidence": [
+        "which had committed"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"revolt\" holds for 5.0 s (High energy max 5 s); its own animation settles after 1.5 s.",
+      "sceneId": "revolt",
+      "at": [
+        24.8333,
+        29.8667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"regret\" holds for 5.1 s (High energy max 5 s); its own animation settles after 0.6 s.",
+      "sceneId": "regret",
+      "at": [
+        29.8667,
+        34.9333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "3.1 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "back",
+      "at": [
+        35.7,
+        38.8
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 23.3 chars/s (limit 20).",
+      "sceneId": "payoff",
+      "at": [
+        39.82,
+        40.21
+      ],
+      "evidence": [
+        "The board"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.39 s (minimum 0.5 s).",
+      "sceneId": "payoff",
+      "at": [
+        39.82,
+        40.21
+      ],
+      "evidence": [
+        "The board"
+      ],
+      "subjective": false
+    }
+  ]
+}

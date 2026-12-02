@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "episodeId": "covid-senators",
+  "generatedAt": "2026-12-02T19:25:53.580Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 4.08,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "cut",
+      "description": "Open on the kinetic visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 3.984,
+      "duration": 0.38,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"stock\".",
+      "rationale": "market — \"stock\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "stock",
+      "claims": [
+        "C03"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "ready-1",
+      "sceneId": "ready",
+      "start": -0.167,
+      "duration": 4.17,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (push).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C02",
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "crash-1",
+      "sceneId": "crash",
+      "start": -0.167,
+      "duration": 3.73,
+      "technique": "price-move",
+      "visualType": "lineChart",
+      "change": "transition",
+      "description": "Open on the lineChart visual (flash).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-1",
+      "sceneId": "who",
+      "start": -0.167,
+      "duration": 4.33,
+      "technique": "symbol",
+      "visualType": "person",
+      "change": "transition",
+      "description": "Open on the person visual (slideLeft).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C01"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "sale-1",
+      "sceneId": "sale",
+      "start": -0.167,
+      "duration": 3.13,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (wipe).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "private-1",
+      "sceneId": "private",
+      "start": -0.167,
+      "duration": 2.59,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (shutter).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C04",
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "private-2",
+      "sceneId": "private",
+      "start": 2.425,
+      "duration": 1.1,
+      "technique": "highlight",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"more\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"more\"; 2.0 s since the last change (High energy 1–3 s).",
+      "trigger": "more",
+      "claims": [
+        "C04",
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "private-3",
+      "sceneId": "private",
+      "start": 3.527,
+      "duration": 1.1,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "cut",
+      "description": "Cut to a date insert on \"1918\".",
+      "rationale": "date — \"1918\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "1918",
+      "params": {
+        "date": "1918",
+        "label": "Two weeks later, in private, he called it “more akin to the 1918 pandemic.”"
+      },
+      "claims": [
+        "C04"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "private-4",
+      "sceneId": "private",
+      "start": 4.63,
+      "duration": 0.8,
+      "technique": "reveal",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"pandemic\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"pandemic\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "pandemic",
+      "claims": [
+        "C04",
+        "C06"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "fbi-1",
+      "sceneId": "fbi",
+      "start": -0.167,
+      "duration": 2.43,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C09",
+        "C10"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "fbi-2",
+      "sceneId": "fbi",
+      "start": 2.258,
+      "duration": 2.34,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"phone\".",
+      "rationale": "Fills a 4.3 s gap (High energy max 3 s).",
+      "trigger": "phone",
+      "claims": [
+        "C09",
+        "C10"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "defence-1",
+      "sceneId": "defence",
+      "start": -0.167,
+      "duration": 2.22,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (push).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "defence-2",
+      "sceneId": "defence",
+      "start": 2.057,
+      "duration": 0.54,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"reports\".",
+      "rationale": "document — \"reports\"; 1.7 s since the last change (High energy 1–3 s).",
+      "trigger": "reports",
+      "claims": [
+        "C08"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 3.3,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (slideLeft).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C11",
+        "C13"
+      ],
+      "priority": "core"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "cold-open",
+      "current": "kinetic",
+      "suggested": "counter",
+      "reason": "Narration states money \"$1.7 million\" that the kinetic visual cannot show. Note: params withheld — not supported by a verified claim: up to $1."
+    },
+    {
+      "sceneId": "ready",
+      "current": "quote",
+      "suggested": "map",
+      "reason": "Narration states place \"America\" that the quote visual cannot show. Supported by C02, C03.",
+      "params": {
+        "type": "map",
+        "highlight": [
+          "America"
+        ],
+        "title": "Six days after telling America it was ready for the virus"
+      }
+    },
+    {
+      "sceneId": "sale",
+      "current": "kinetic",
+      "suggested": "counter",
+      "reason": "Narration states figure \"33\" that the kinetic visual cannot show. Supported by C03.",
+      "params": {
+        "type": "counter",
+        "to": 33,
+        "label": "His 33 sales that day included hotel stocks"
+      }
+    },
+    {
+      "sceneId": "private",
+      "current": "quote",
+      "suggested": "date",
+      "reason": "Narration states date \"1918\" that the quote visual cannot show. Supported by C04.",
+      "params": {
+        "type": "date",
+        "date": "1918",
+        "label": "Two weeks later, in private, he called it “more akin to the 1918 pandemic.”"
+      }
+    },
+    {
+      "sceneId": "defence",
+      "current": "quote",
+      "suggested": "document",
+      "reason": "Narration states document \"reports\" that the quote visual cannot show.",
+      "params": {
+        "type": "document",
+        "lines": [
+          {
+            "text": "Burr denied wrongdoing, citing public news reports",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "sceneId": "payoff",
+      "current": "kinetic",
+      "suggested": "verdict",
+      "reason": "Narration states legal \"charged\" that the kinetic visual cannot show.",
+      "params": {
+        "type": "verdict"
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 8,
+    "maxRepeat": 1,
+    "avgShotSeconds": 2.42,
+    "changesPer10s": 4.14
+  },
+  "findings": [
+    {
+      "rule": "shots.params-withheld",
+      "category": "visual",
+      "severity": "info",
+      "message": "Scene \"cold-open\": params withheld — not supported by a verified claim: up to $1.",
+      "sceneId": "cold-open",
+      "at": [
+        0.1,
+        4.333
+      ],
+      "evidence": [],
+      "subjective": false
+    }
+  ]
+}

@@ -1,0 +1,925 @@
+{
+  "episodeId": "openai-altman",
+  "fps": 30,
+  "totalSeconds": 44.06666666666667,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1572,
+      "end": 1.5946,
+      "position": "lower",
+      "words": [
+        {
+          "text": "ChatGPT’s",
+          "start": 0.1572,
+          "end": 1.0963,
+          "emphasis": null
+        },
+        {
+          "text": "company",
+          "start": 1.173,
+          "end": 1.4988000000000001,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.5946,
+      "end": 3.354,
+      "position": "lower",
+      "words": [
+        {
+          "text": "fired",
+          "start": 1.5946,
+          "end": 1.9204,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "its",
+          "start": 1.9971,
+          "end": 2.0738,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "CEO.",
+          "start": 2.1888,
+          "end": 2.9746,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 3.354,
+      "end": 4.4113999999999995,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Four",
+          "start": 3.354,
+          "end": 3.527,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 3.5654,
+          "end": 3.7192000000000003,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 3.7962000000000002,
+          "end": 4.0461,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 4.4113999999999995,
+      "end": 5.443099999999999,
+      "position": "lower",
+      "words": [
+        {
+          "text": "it",
+          "start": 4.4113999999999995,
+          "end": 4.468999999999999,
+          "emphasis": null
+        },
+        {
+          "text": "took",
+          "start": 4.507499999999999,
+          "end": 4.6229,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 4.680499999999999,
+          "end": 4.7574,
+          "emphasis": null
+        },
+        {
+          "text": "back.",
+          "start": 4.815099999999999,
+          "end": 5.0458,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 5.443099999999999,
+      "end": 5.966666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "How?",
+          "start": 5.443099999999999,
+          "end": 5.6391,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "stakes",
+      "start": 6.190533333333334,
+      "end": 6.745233333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Its",
+          "start": 6.190533333333334,
+          "end": 6.286133333333334,
+          "emphasis": null
+        },
+        {
+          "text": "boss,",
+          "start": 6.362633333333334,
+          "end": 6.6113333333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "stakes",
+      "start": 6.745233333333334,
+      "end": 7.472133333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Sam",
+          "start": 6.745233333333334,
+          "end": 6.974733333333334,
+          "emphasis": null
+        },
+        {
+          "text": "Altman,",
+          "start": 7.127833333333334,
+          "end": 7.3956333333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "stakes",
+      "start": 7.472133333333334,
+      "end": 9.059833333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "had",
+          "start": 7.472133333333334,
+          "end": 7.567733333333334,
+          "emphasis": null
+        },
+        {
+          "text": "just",
+          "start": 7.663433333333334,
+          "end": 7.835533333333334,
+          "emphasis": null
+        },
+        {
+          "text": "announced",
+          "start": 7.9120333333333335,
+          "end": 8.237233333333334,
+          "emphasis": null
+        },
+        {
+          "text": "100",
+          "start": 8.543333333333333,
+          "end": 8.964133333333333,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "stakes",
+      "start": 9.059833333333334,
+      "end": 10.6,
+      "position": "lower",
+      "words": [
+        {
+          "text": "million",
+          "start": 9.059833333333334,
+          "end": 9.346733333333333,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "weekly",
+          "start": 9.442333333333334,
+          "end": 9.748433333333335,
+          "emphasis": null
+        },
+        {
+          "text": "users.",
+          "start": 9.920533333333333,
+          "end": 10.264933333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "fired",
+      "start": 10.823866666666667,
+      "end": 11.899666666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 10.823866666666667,
+          "end": 10.939066666666667,
+          "emphasis": null
+        },
+        {
+          "text": "OpenAI’s",
+          "start": 11.092766666666668,
+          "end": 11.841966666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "fired",
+      "start": 11.899666666666668,
+      "end": 13,
+      "position": "lower",
+      "words": [
+        {
+          "text": "board",
+          "start": 11.899666666666668,
+          "end": 12.091766666666668,
+          "emphasis": null
+        },
+        {
+          "text": "fired",
+          "start": 12.187766666666668,
+          "end": 12.456766666666667,
+          "emphasis": null
+        },
+        {
+          "text": "him.",
+          "start": 12.514366666666668,
+          "end": 12.668066666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "reason",
+      "start": 13.223766666666666,
+      "end": 13.876266666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 13.223766666666666,
+          "end": 13.281366666666665,
+          "emphasis": null
+        },
+        {
+          "text": "board",
+          "start": 13.338966666666666,
+          "end": 13.530866666666666,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 13.645966666666666,
+          "end": 13.799566666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "reason",
+      "start": 13.876266666666666,
+      "end": 14.336866666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 13.876266666666666,
+          "end": 13.933866666666667,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 13.972266666666666,
+          "end": 14.068166666666666,
+          "emphasis": null
+        },
+        {
+          "text": "“not",
+          "start": 14.144966666666665,
+          "end": 14.260066666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "reason",
+      "start": 14.336866666666666,
+      "end": 15.766666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "consistently",
+          "start": 14.336866666666666,
+          "end": 14.931766666666666,
+          "emphasis": "gold"
+        },
+        {
+          "text": "candid.”",
+          "start": 14.989366666666665,
+          "end": 15.430766666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "quit",
+      "start": 15.971633333333333,
+      "end": 16.987633333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Hours",
+          "start": 15.971633333333333,
+          "end": 16.259233333333334,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 16.355033333333335,
+          "end": 16.623433333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "quit",
+      "start": 16.987633333333335,
+      "end": 17.926933333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "co-founder",
+          "start": 16.987633333333335,
+          "end": 17.543533333333333,
+          "emphasis": null
+        },
+        {
+          "text": "Greg",
+          "start": 17.639333333333333,
+          "end": 17.850233333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "quit",
+      "start": 17.926933333333334,
+      "end": 19.033333333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Brockman",
+          "start": 17.926933333333334,
+          "end": 18.310233333333333,
+          "emphasis": null
+        },
+        {
+          "text": "quit.",
+          "start": 18.501933333333334,
+          "end": 18.712833333333332,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "microsoft",
+      "start": 19.2572,
+      "end": 20.1937,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 19.2572,
+          "end": 19.3718,
+          "emphasis": null
+        },
+        {
+          "text": "Microsoft,",
+          "start": 19.467399999999998,
+          "end": 20.0791,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "microsoft",
+      "start": 20.1937,
+      "end": 21.0156,
+      "position": "lower",
+      "words": [
+        {
+          "text": "which",
+          "start": 20.1937,
+          "end": 20.3275,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 20.404,
+          "end": 20.4804,
+          "emphasis": null
+        },
+        {
+          "text": "committed",
+          "start": 20.576,
+          "end": 20.8818,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "microsoft",
+      "start": 21.0156,
+      "end": 23.4239,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$13",
+          "start": 21.0156,
+          "end": 21.4743,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 21.589,
+          "end": 22.2198,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "to",
+          "start": 22.2771,
+          "end": 22.3536,
+          "emphasis": null
+        },
+        {
+          "text": "OpenAI,",
+          "start": 22.5256,
+          "end": 23.0608,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "microsoft",
+      "start": 23.4239,
+      "end": 24.833333333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "said",
+          "start": 23.4239,
+          "end": 23.5768,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 23.615099999999998,
+          "end": 23.653299999999998,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 23.691499999999998,
+          "end": 23.768,
+          "emphasis": null
+        },
+        {
+          "text": "hiring",
+          "start": 23.8444,
+          "end": 24.2458,
+          "emphasis": null
+        },
+        {
+          "text": "him.",
+          "start": 24.3031,
+          "end": 24.4943,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "revolt",
+      "start": 25.0572,
+      "end": 26.6688,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 25.0572,
+          "end": 25.1922,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 25.308,
+          "end": 25.3852,
+          "emphasis": null
+        },
+        {
+          "text": "staff",
+          "start": 25.4238,
+          "end": 25.6939,
+          "emphasis": null
+        },
+        {
+          "text": "revolted.",
+          "start": 25.7711,
+          "end": 26.2728,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "revolt",
+      "start": 26.6688,
+      "end": 28.814700000000002,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Over",
+          "start": 26.6688,
+          "end": 26.8029,
+          "emphasis": null
+        },
+        {
+          "text": "700",
+          "start": 26.8987,
+          "end": 27.4543,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "of",
+          "start": 27.4927,
+          "end": 27.531,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 27.6076,
+          "end": 27.7992,
+          "emphasis": null
+        },
+        {
+          "text": "770",
+          "start": 27.8759,
+          "end": 28.7572,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "revolt",
+      "start": 28.814700000000002,
+      "end": 29.866666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "threatened",
+          "start": 28.814700000000002,
+          "end": 29.121299999999998,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 29.1404,
+          "end": 29.1979,
+          "emphasis": null
+        },
+        {
+          "text": "quit.",
+          "start": 29.2746,
+          "end": 29.562,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "regret",
+      "start": 30.090533333333337,
+      "end": 30.950933333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Even",
+          "start": 30.090533333333337,
+          "end": 30.262633333333333,
+          "emphasis": null
+        },
+        {
+          "text": "board",
+          "start": 30.339133333333336,
+          "end": 30.530333333333335,
+          "emphasis": null
+        },
+        {
+          "text": "member",
+          "start": 30.587633333333336,
+          "end": 30.798033333333336,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "regret",
+      "start": 30.950933333333335,
+      "end": 32.80583333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Ilya",
+          "start": 30.950933333333335,
+          "end": 31.161333333333335,
+          "emphasis": null
+        },
+        {
+          "text": "Sutskever",
+          "start": 31.237833333333334,
+          "end": 31.907033333333334,
+          "emphasis": null
+        },
+        {
+          "text": "signed:",
+          "start": 32.07913333333333,
+          "end": 32.385133333333336,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "regret",
+      "start": 32.80583333333333,
+      "end": 33.70453333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“I",
+          "start": 32.80583333333333,
+          "end": 32.824933333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "deeply",
+          "start": 32.93963333333333,
+          "end": 33.24563333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "regret",
+          "start": 33.302933333333335,
+          "end": 33.628033333333335,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "regret",
+      "start": 33.70453333333334,
+      "end": 34.93333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "my",
+          "start": 33.70453333333334,
+          "end": 33.800133333333335,
+          "emphasis": "gold"
+        },
+        {
+          "text": "participation.”",
+          "start": 33.87663333333334,
+          "end": 34.66063333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "back",
+      "start": 35.1572,
+      "end": 35.884100000000004,
+      "position": "lower",
+      "words": [
+        {
+          "text": "On",
+          "start": 35.1572,
+          "end": 35.1954,
+          "emphasis": null
+        },
+        {
+          "text": "day",
+          "start": 35.2911,
+          "end": 35.425000000000004,
+          "emphasis": null
+        },
+        {
+          "text": "four,",
+          "start": 35.5397,
+          "end": 35.7502,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "back",
+      "start": 35.884100000000004,
+      "end": 37.1184,
+      "position": "lower",
+      "words": [
+        {
+          "text": "they",
+          "start": 35.884100000000004,
+          "end": 35.9988,
+          "emphasis": null
+        },
+        {
+          "text": "struck",
+          "start": 36.0754,
+          "end": 36.3049,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 36.3814,
+          "end": 36.400600000000004,
+          "emphasis": null
+        },
+        {
+          "text": "deal:",
+          "start": 36.4388,
+          "end": 36.6684,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "back",
+      "start": 37.2614,
+      "end": 38.5048,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Altman",
+          "start": 37.2614,
+          "end": 37.5675,
+          "emphasis": null
+        },
+        {
+          "text": "would",
+          "start": 37.6057,
+          "end": 37.7588,
+          "emphasis": null
+        },
+        {
+          "text": "return,",
+          "start": 37.797000000000004,
+          "end": 38.1987,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "back",
+      "start": 38.5048,
+      "end": 39.6,
+      "position": "lower",
+      "words": [
+        {
+          "text": "with",
+          "start": 38.5048,
+          "end": 38.6196,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 38.677,
+          "end": 38.6961,
+          "emphasis": null
+        },
+        {
+          "text": "new",
+          "start": 38.734300000000005,
+          "end": 38.868300000000005,
+          "emphasis": "gold"
+        },
+        {
+          "text": "board.",
+          "start": 38.9256,
+          "end": 39.289100000000005,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 39.82386666666667,
+      "end": 40.20956666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 39.82386666666667,
+          "end": 39.90096666666667,
+          "emphasis": null
+        },
+        {
+          "text": "board",
+          "start": 39.958866666666665,
+          "end": 40.15176666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 40.20956666666667,
+      "end": 41.41186666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "that",
+          "start": 40.20956666666667,
+          "end": 40.32536666666667,
+          "emphasis": null
+        },
+        {
+          "text": "fired",
+          "start": 40.42176666666666,
+          "end": 40.69186666666666,
+          "emphasis": null
+        },
+        {
+          "text": "him?",
+          "start": 40.768966666666664,
+          "end": 40.961866666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 41.43716666666666,
+      "end": 42.67556666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "All",
+          "start": 41.43716666666666,
+          "end": 41.57176666666667,
+          "emphasis": null
+        },
+        {
+          "text": "but",
+          "start": 41.629466666666666,
+          "end": 41.74476666666666,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 41.87936666666666,
+          "end": 41.975566666666666,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 42.01396666666667,
+          "end": 42.05246666666667,
+          "emphasis": null
+        },
+        {
+          "text": "them,",
+          "start": 42.12936666666666,
+          "end": 42.225566666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 42.706266666666664,
+      "end": 43.540866666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "gone.",
+          "start": 42.706266666666664,
+          "end": 43.09086666666666,
+          "emphasis": "gold"
+        }
+      ]
+    }
+  ]
+}

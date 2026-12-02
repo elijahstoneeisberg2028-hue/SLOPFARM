@@ -1,0 +1,318 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "openai-altman",
+  "caseNumber": "008",
+  "meta": {
+    "title": "OpenAI Fired Sam Altman. Four Days Later, It Took Him Back",
+    "description": "On 17 November 2023, OpenAI’s board fired CEO Sam Altman, saying he was “not consistently candid”. Within four days, more than 700 of about 770 staff threatened to quit, Microsoft said it was hiring him, and OpenAI agreed to bring him back. Documentary, not investment advice.",
+    "subject": "Sam Altman and the OpenAI board",
+    "period": "November 2023",
+    "location": "San Francisco · USA",
+    "hook": "ChatGPT’s company fired its CEO. Four days later, it took him back.",
+    "tags": [
+      "Sam Altman",
+      "OpenAI",
+      "ChatGPT",
+      "Sam Altman fired",
+      "OpenAI board",
+      "Microsoft",
+      "tech history",
+      "business story",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "openai-altman-ouster",
+    "structure": "investigation",
+    "hookStrategy": "twist",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "ChatGPT’s company **fired its CEO**. Four days later, it took him back. *How?*",
+      "claims": [
+        "C01",
+        "C10",
+        "C14"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "OPENAI · NOVEMBER 2023",
+        "lines": [
+          "CEO **FIRED**",
+          "*4 days later…*",
+          "**BACK**"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "stakes",
+      "beat": "context",
+      "narration": "Its boss, Sam Altman, had just announced **100 million** weekly users.",
+      "claims": [
+        "C14"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "ChatGPT weekly users · 6 Nov 2023",
+        "from": 0,
+        "to": 100,
+        "prefix": "",
+        "suffix": "M",
+        "decimals": 0,
+        "accent": "gold",
+        "sublabel": "Announced by Sam Altman at DevDay",
+        "rollSeconds": 1,
+        "sourceId": "S16",
+        "sourceLabel": "TechCrunch"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "fired",
+      "beat": "escalation",
+      "narration": "Then OpenAI’s board fired him.",
+      "claims": [
+        "C01"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2023-11-17",
+        "label": "17 November 2023",
+        "sublabel": "OpenAI’s board removes Sam Altman as CEO",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "reason",
+      "beat": "context",
+      "narration": "The board said he was *“not consistently candid.”*",
+      "claims": [
+        "C02"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "He was not consistently candid in his communications with the board",
+        "attribution": "OpenAI’s board",
+        "context": "OpenAI announcement, 17 Nov 2023",
+        "claimId": "C02"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "quit",
+      "beat": "escalation",
+      "narration": "Hours later, co-founder Greg Brockman *quit*.",
+      "claims": [
+        "C04"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "POSTED TO STAFF · 17 NOV 2023",
+        "title": "“based on today’s news, i quit.”",
+        "body": "Greg Brockman, OpenAI co-founder and president",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "microsoft",
+      "beat": "escalation",
+      "narration": "Then Microsoft, which had committed **$13 billion** to OpenAI, said it was hiring him.",
+      "claims": [
+        "C05",
+        "C06"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Microsoft’s funding commitment to OpenAI",
+        "from": 0,
+        "to": 13,
+        "prefix": "$",
+        "suffix": "BN",
+        "decimals": 0,
+        "accent": "gold",
+        "sublabel": "Then it announced it was hiring Altman",
+        "rollSeconds": 1,
+        "sourceId": "S18",
+        "sourceLabel": "Microsoft SEC filing"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "revolt",
+      "beat": "turn",
+      "narration": "Then the staff revolted. Over **700** of about 770 threatened to quit.",
+      "claims": [
+        "C07"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Staff who threatened to quit · 20 Nov 2023",
+        "from": 0,
+        "to": 700,
+        "prefix": "",
+        "suffix": "+",
+        "decimals": 0,
+        "accent": "crimson",
+        "sublabel": "Out of about 770 employees",
+        "rollSeconds": 1.2,
+        "sourceId": "S09",
+        "sourceLabel": "Bloomberg; NYT; Wired"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "regret",
+      "beat": "escalation",
+      "narration": "Even board member Ilya Sutskever signed: *“I deeply regret my participation.”*",
+      "claims": [
+        "C09"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "I deeply regret my participation in the board’s actions.",
+        "attribution": "Ilya Sutskever, OpenAI board member",
+        "context": "Post on X, 20 Nov 2023",
+        "claimId": "C09"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "back",
+      "beat": "escalation",
+      "narration": "On day four, they struck a deal: Altman would return, with a *new board*.",
+      "claims": [
+        "C10"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2023-11-21",
+        "label": "21 November 2023",
+        "sublabel": "Agreement for Altman to return as CEO",
+        "style": "stamp",
+        "accent": "gold"
+      },
+      "transition": {
+        "type": "iris",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "The board that fired him? All but one of them, *gone*.",
+      "claims": [
+        "C10"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "THE NEW BOARD",
+        "lines": [
+          "Old board: **out**",
+          "Only one stayed"
+        ],
+        "style": "stack",
+        "align": "center"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 008 · 2023",
+    "headline": "Fired. Then Taken Back.",
+    "figure": "FOUR DAYS",
+    "figureLabel": "From firing to agreement to return",
+    "figureClaim": "C10",
+    "subject": "Sam Altman · OpenAI",
+    "date": "2023",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

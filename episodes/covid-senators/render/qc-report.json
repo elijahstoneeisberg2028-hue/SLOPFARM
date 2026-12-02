@@ -1,0 +1,1150 @@
+{
+  "episodeId": "covid-senators",
+  "checkedAt": "2026-12-02T19:30:30.892Z",
+  "passed": true,
+  "summary": {
+    "pass": 24,
+    "warn": 3,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (0 warnings)"
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "pass",
+      "detail": "11 claims cited; all verified or labelled interpretation"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "warn",
+      "detail": "11 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C03, C04, C06, C07, C09, C10, C11 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "warn",
+      "detail": "35.37 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "86/86 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "27 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "14 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "9.52 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 2.0 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "35.40 s vs timeline 35.37 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.5 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000024366036480] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 2.79,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "ready",
+      "time": 6.58,
+      "file": "render\\frames\\02-ready.jpg"
+    },
+    {
+      "scene": "crash",
+      "time": 9.92,
+      "file": "render\\frames\\03-crash.jpg"
+    },
+    {
+      "scene": "who",
+      "time": 13.84,
+      "file": "render\\frames\\04-who.jpg"
+    },
+    {
+      "scene": "sale",
+      "time": 17.68,
+      "file": "render\\frames\\05-sale.jpg"
+    },
+    {
+      "scene": "private",
+      "time": 22.28,
+      "file": "render\\frames\\06-private.jpg"
+    },
+    {
+      "scene": "fbi",
+      "time": 27.28,
+      "file": "render\\frames\\07-fbi.jpg"
+    },
+    {
+      "scene": "defence",
+      "time": 31.12,
+      "file": "render\\frames\\08-defence.jpg"
+    },
+    {
+      "scene": "payoff",
+      "time": 34.15,
+      "file": "render\\frames\\09-payoff.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "warn",
+          "detail": "35.37 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "86/86 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "27 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "14 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "9.52 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 2.0 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "35.40 s vs timeline 35.37 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.5 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000024366036480] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.timeline.runtime-target",
+          "category": "technical",
+          "severity": "major",
+          "message": "Runtime target: 35.37 s (target 40–65 s)",
+          "evidence": [],
+          "subjective": false
+        },
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000024366036480] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (0 warnings)"
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "pass",
+          "detail": "11 claims cited; all verified or labelled interpretation"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "warn",
+          "detail": "11 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C03, C04, C06, C07, C09, C10, C11 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "$1.7M ← C03"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.review-pending",
+          "category": "research",
+          "severity": "major",
+          "message": "11 cited claim(s) await human source review: C01, C02, C03, C04, C06, C07, C08, C09, C10, C11….",
+          "evidence": [],
+          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C03, C04, C06, C07, C09, C10, C11 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "pass",
+          "detail": "73/100 · hook ends 3.9 s (high-energy window missed) · \"This senator sold up to $1.7 million in stock.\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 9 role spans · Investigation: roles follow the investigation order in 75% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "warn",
+          "detail": "63/100 · 4 loop(s), 3 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "warn",
+          "detail": "35.4 s vs recommended 55–60 s (55-60)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "hook.slow",
+          "category": "story",
+          "severity": "major",
+          "message": "The hook sentence ends at 3.9 s — after the High energy hook window of 2.5 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            3.851
+          ],
+          "evidence": [
+            "This senator sold up to $1.7 million in stock."
+          ],
+          "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+          "subjective": false
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: His name?",
+          "sceneId": "who",
+          "at": [
+            11.191,
+            11.191
+          ],
+          "evidence": [
+            "His name?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "info",
+          "message": "Loop never closed: The outcome?",
+          "sceneId": "payoff",
+          "at": [
+            32.391,
+            32.391
+          ],
+          "evidence": [
+            "The outcome?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "info",
+          "message": "Loop never closed: What happens after \"He was never charged\"?",
+          "sceneId": "payoff",
+          "at": [
+            33.451,
+            33.451
+          ],
+          "evidence": [
+            "He was never charged."
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "80/100 (narration basis, high-energy)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "85/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "96/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "pass",
+          "detail": "70/100 · 3.11 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "warn",
+          "detail": "1 stretch(es) without new information"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "length.mismatch",
+          "category": "retention",
+          "severity": "minor",
+          "message": "35.4 s against a recommended 55–60 s for 7 essential beat(s).",
+          "evidence": [
+            "8 narrated scene(s) introduce new verified claims → 6.8 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+            "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+            "Actual length 35.4 s is under 55–60 s — room for one more beat or slower delivery.",
+            "Word-rate estimate 36.4 s vs narration 35.4 s (-1 s)."
+          ],
+          "suggestion": "There is room for one more documented beat.",
+          "subjective": true
+        },
+        {
+          "rule": "deadzone",
+          "category": "retention",
+          "severity": "minor",
+          "message": "4.7 s without new information (limit 4.5 s for High energy).",
+          "at": [
+            7.39,
+            12.12
+          ],
+          "evidence": [],
+          "suggestion": "Add a new fact, number or reveal inside this stretch, or cut it.",
+          "subjective": false
+        },
+        {
+          "rule": "pacing.wps",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Rushed sentence: 4.55 words/s.",
+          "sceneId": "crash",
+          "at": [
+            9.535,
+            10.635
+          ],
+          "evidence": [
+            "It lost about a third."
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "payoff",
+          "at": [
+            32.391,
+            32.974
+          ],
+          "evidence": [
+            "Burr denied wrongdoing, citing public news reports.",
+            "The outcome?"
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        },
+        {
+          "rule": "sentence.passive",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Passive voice — say who did what.",
+          "sceneId": "payoff",
+          "at": [
+            33.451,
+            34.378
+          ],
+          "evidence": [
+            "He was never charged."
+          ],
+          "subjective": true
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "pass",
+          "detail": "both basis · 3.39 changes / 10 s · longest static 4.1 s · 5 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "2/27 pages above 20 chars/s (max 23)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "warn",
+          "detail": "1 page(s) under 0.5 s · one-word pages 0%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 27 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.text-heavy",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"ready\" shows 25 words of on-screen text in 3.5 s, on top of the captions.",
+          "sceneId": "ready",
+          "at": [
+            4.2,
+            7.7333
+          ],
+          "evidence": [],
+          "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.narration-mismatch",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Narration in \"ready\" states place \"America\" that the quote visual cannot show.",
+          "sceneId": "ready",
+          "at": [
+            4.3667,
+            7.5863
+          ],
+          "evidence": [
+            "Six days after telling America it was ready for the virus."
+          ],
+          "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.text-heavy",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"crash\" shows 23 words of on-screen text in 3.2 s, on top of the captions.",
+          "sceneId": "crash",
+          "at": [
+            7.7333,
+            10.9667
+          ],
+          "evidence": [],
+          "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 23 chars/s (limit 20).",
+          "sceneId": "who",
+          "at": [
+            13.13,
+            13.96
+          ],
+          "evidence": [
+            "Chair of the Senate"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"private\" holds for 5.3 s (High energy max 5 s); its own animation settles after 0.6 s.",
+          "sceneId": "private",
+          "at": [
+            18.8333,
+            24.1
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "4.1 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "fbi",
+          "at": [
+            24.9,
+            29
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 22.6 chars/s (limit 20).",
+          "sceneId": "fbi",
+          "at": [
+            27.14,
+            27.59
+          ],
+          "evidence": [
+            "He stepped"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+          "sceneId": "fbi",
+          "at": [
+            27.14,
+            27.59
+          ],
+          "evidence": [
+            "He stepped"
+          ],
+          "subjective": false
+        }
+      ]
+    },
+    "packaging": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "selected: \"Senator Richard Burr Sold Up to $1.7M Before the COVID Crash\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "warn",
+          "detail": "shared with hook: — · with payoff: —"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "No natural loop (47/100), and none is needed — the story closes on its own (closure 85%). Do not force one."
+        }
+      ],
+      "findings": [
+        {
+          "rule": "packaging.title-hook-alignment",
+          "category": "packaging",
+          "severity": "minor",
+          "message": "The title shares no key word with the hook or the payoff — the viewer may not recognise the promised story.",
+          "evidence": [
+            "title: Senator Richard Burr Sold Up to $1.7M Before the COVID Crash",
+            "hook: $1.72 million. That is the number this whole story turns on.",
+            "payoff: He was never charged."
+          ],
+          "suggestion": "Echo the hook's key term or figure in the title.",
+          "subjective": true
+        }
+      ]
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.timeline.runtime-target",
+      "category": "technical",
+      "severity": "major",
+      "message": "Runtime target: 35.37 s (target 40–65 s)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000024366036480] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.review-pending",
+      "category": "research",
+      "severity": "major",
+      "message": "11 cited claim(s) await human source review: C01, C02, C03, C04, C06, C07, C08, C09, C10, C11….",
+      "evidence": [],
+      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+      "subjective": false
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "major",
+      "message": "The hook sentence ends at 3.9 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        3.851
+      ],
+      "evidence": [
+        "This senator sold up to $1.7 million in stock."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: His name?",
+      "sceneId": "who",
+      "at": [
+        11.191,
+        11.191
+      ],
+      "evidence": [
+        "His name?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "35.4 s against a recommended 55–60 s for 7 essential beat(s).",
+      "evidence": [
+        "8 narrated scene(s) introduce new verified claims → 6.8 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+        "Actual length 35.4 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 36.4 s vs narration 35.4 s (-1 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "deadzone",
+      "category": "retention",
+      "severity": "minor",
+      "message": "4.7 s without new information (limit 4.5 s for High energy).",
+      "at": [
+        7.39,
+        12.12
+      ],
+      "evidence": [],
+      "suggestion": "Add a new fact, number or reveal inside this stretch, or cut it.",
+      "subjective": false
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.55 words/s.",
+      "sceneId": "crash",
+      "at": [
+        9.535,
+        10.635
+      ],
+      "evidence": [
+        "It lost about a third."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        32.391,
+        32.974
+      ],
+      "evidence": [
+        "Burr denied wrongdoing, citing public news reports.",
+        "The outcome?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "payoff",
+      "at": [
+        33.451,
+        34.378
+      ],
+      "evidence": [
+        "He was never charged."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"ready\" shows 25 words of on-screen text in 3.5 s, on top of the captions.",
+      "sceneId": "ready",
+      "at": [
+        4.2,
+        7.7333
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.narration-mismatch",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Narration in \"ready\" states place \"America\" that the quote visual cannot show.",
+      "sceneId": "ready",
+      "at": [
+        4.3667,
+        7.5863
+      ],
+      "evidence": [
+        "Six days after telling America it was ready for the virus."
+      ],
+      "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"crash\" shows 23 words of on-screen text in 3.2 s, on top of the captions.",
+      "sceneId": "crash",
+      "at": [
+        7.7333,
+        10.9667
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 23 chars/s (limit 20).",
+      "sceneId": "who",
+      "at": [
+        13.13,
+        13.96
+      ],
+      "evidence": [
+        "Chair of the Senate"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"private\" holds for 5.3 s (High energy max 5 s); its own animation settles after 0.6 s.",
+      "sceneId": "private",
+      "at": [
+        18.8333,
+        24.1
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "4.1 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "fbi",
+      "at": [
+        24.9,
+        29
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 22.6 chars/s (limit 20).",
+      "sceneId": "fbi",
+      "at": [
+        27.14,
+        27.59
+      ],
+      "evidence": [
+        "He stepped"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+      "sceneId": "fbi",
+      "at": [
+        27.14,
+        27.59
+      ],
+      "evidence": [
+        "He stepped"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "packaging.title-hook-alignment",
+      "category": "packaging",
+      "severity": "minor",
+      "message": "The title shares no key word with the hook or the payoff — the viewer may not recognise the promised story.",
+      "evidence": [
+        "title: Senator Richard Burr Sold Up to $1.7M Before the COVID Crash",
+        "hook: $1.72 million. That is the number this whole story turns on.",
+        "payoff: He was never charged."
+      ],
+      "suggestion": "Echo the hook's key term or figure in the title.",
+      "subjective": true
+    }
+  ]
+}

@@ -1,0 +1,885 @@
+{
+  "version": 1,
+  "episodeId": "covid-senators",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-02T19:26:13.836Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 3.9339,
+      "hash": "2358f2b3c8e7c17c",
+      "source": "chatterbox",
+      "text": "This senator sold up to $1.7 million in stock.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "This",
+          "start": 0.0572,
+          "end": 0.1911,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "senator",
+          "start": 0.2677,
+          "end": 0.6504,
+          "charStart": 5,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "sold",
+          "start": 0.7078,
+          "end": 0.9183,
+          "charStart": 13,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "up",
+          "start": 1.014,
+          "end": 1.0906,
+          "charStart": 18,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 1.1671,
+          "end": 1.2245,
+          "charStart": 21,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "$1.7",
+          "start": 1.4159,
+          "end": 2.1814,
+          "charStart": 24,
+          "charEnd": 28,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 2.3727,
+          "end": 3.2148,
+          "charStart": 29,
+          "charEnd": 36,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "in",
+          "start": 3.3296,
+          "end": 3.3679,
+          "charStart": 37,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "stock.",
+          "start": 3.4827,
+          "end": 3.7506,
+          "charStart": 40,
+          "charEnd": 46,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "This senator sold up to one point seven million dollars in stock.",
+          "cer": 0.019,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "ready",
+      "file": "audio/narration/ready.wav",
+      "duration": 3.2196,
+      "hash": "f70bb21b6c812af5",
+      "source": "chatterbox",
+      "text": "Six days after telling America it was ready for the virus.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Six",
+          "start": 0.0572,
+          "end": 0.2104,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 0.3636,
+          "end": 0.6509,
+          "charStart": 4,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "after",
+          "start": 0.7467,
+          "end": 0.9191,
+          "charStart": 9,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "telling",
+          "start": 0.9765,
+          "end": 1.2063,
+          "charStart": 15,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "America",
+          "start": 1.2638,
+          "end": 1.6277,
+          "charStart": 23,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 1.7618,
+          "end": 1.8192,
+          "charStart": 31,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 1.8959,
+          "end": 2.0491,
+          "charStart": 34,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "ready",
+          "start": 2.1448,
+          "end": 2.3364,
+          "charStart": 38,
+          "charEnd": 43,
+          "emphasis": "gold"
+        },
+        {
+          "text": "for",
+          "start": 2.413,
+          "end": 2.4896,
+          "charStart": 44,
+          "charEnd": 47,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 2.5279,
+          "end": 2.5854,
+          "charStart": 48,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "virus.",
+          "start": 2.6428,
+          "end": 3.0259,
+          "charStart": 52,
+          "charEnd": 58,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Six days after telling America it was ready for the virus.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "crash",
+      "file": "audio/narration/crash.wav",
+      "duration": 2.9261,
+      "hash": "36069bf4df65a676",
+      "source": "chatterbox",
+      "text": "Then the market crashed. It lost about a third.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.0572,
+          "end": 0.1921,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.327,
+          "end": 0.3849,
+          "charStart": 5,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "market",
+          "start": 0.4427,
+          "end": 0.7511,
+          "charStart": 9,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "crashed.",
+          "start": 0.8668,
+          "end": 1.2331,
+          "charStart": 16,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "It",
+          "start": 1.6345,
+          "end": 1.6731,
+          "charStart": 25,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "lost",
+          "start": 1.7503,
+          "end": 1.9241,
+          "charStart": 28,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 2.0013,
+          "end": 2.1944,
+          "charStart": 33,
+          "charEnd": 38,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 2.2523,
+          "end": 2.2716,
+          "charStart": 39,
+          "charEnd": 40,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "third.",
+          "start": 2.3489,
+          "end": 2.735,
+          "charStart": 41,
+          "charEnd": 47,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then the market crashed.",
+          "cer": 0.1,
+          "attempts": 1
+        },
+        {
+          "text": "It lost about a third.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "file": "audio/narration/who.wav",
+      "duration": 4.0223,
+      "hash": "1d7b8608ceb8552d",
+      "source": "chatterbox",
+      "text": "His name? Richard Burr. Chair of the Senate Intelligence Committee.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "His",
+          "start": 0.0572,
+          "end": 0.1939,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "name?",
+          "start": 0.2525,
+          "end": 0.5065,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "Richard",
+          "start": 0.9826,
+          "end": 1.2543,
+          "charStart": 10,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "Burr.",
+          "start": 1.3125,
+          "end": 1.6036,
+          "charStart": 18,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "Chair",
+          "start": 2.0013,
+          "end": 2.2319,
+          "charStart": 24,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 2.2895,
+          "end": 2.328,
+          "charStart": 30,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 2.3856,
+          "end": 2.4433,
+          "charStart": 33,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "Senate",
+          "start": 2.5009,
+          "end": 2.7699,
+          "charStart": 37,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "Intelligence",
+          "start": 2.8276,
+          "end": 3.3848,
+          "charStart": 44,
+          "charEnd": 56,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Committee.",
+          "start": 3.4425,
+          "end": 3.8268,
+          "charStart": 57,
+          "charEnd": 67,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "His name?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Richard Burr.",
+          "cer": 0.182,
+          "attempts": 1
+        },
+        {
+          "text": "Chair of the Senate Intelligence Committee.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "sale",
+      "file": "audio/narration/sale.wav",
+      "duration": 3.2389,
+      "hash": "db307bc448c0036e",
+      "source": "chatterbox",
+      "text": "His 33 sales that day included hotel stocks.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "His",
+          "start": 0.0572,
+          "end": 0.1721,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "33",
+          "start": 0.2679,
+          "end": 0.8042,
+          "charStart": 4,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "sales",
+          "start": 0.9191,
+          "end": 1.2639,
+          "charStart": 7,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "that",
+          "start": 1.3405,
+          "end": 1.4746,
+          "charStart": 13,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "day",
+          "start": 1.5512,
+          "end": 1.7044,
+          "charStart": 18,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "included",
+          "start": 1.8002,
+          "end": 2.1641,
+          "charStart": 22,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "hotel",
+          "start": 2.2599,
+          "end": 2.6238,
+          "charStart": 31,
+          "charEnd": 36,
+          "emphasis": "gold"
+        },
+        {
+          "text": "stocks.",
+          "start": 2.7196,
+          "end": 3.0452,
+          "charStart": 37,
+          "charEnd": 44,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "His thirty-three sales that day included hotel stocks.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "private",
+      "file": "audio/narration/private.wav",
+      "duration": 4.9523,
+      "hash": "b58551a39cde461a",
+      "source": "chatterbox",
+      "text": "Two weeks later, in private, he called it “more akin to the 1918 pandemic.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Two",
+          "start": 0.0572,
+          "end": 0.1528,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "weeks",
+          "start": 0.2101,
+          "end": 0.4013,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 0.4778,
+          "end": 0.7646,
+          "charStart": 10,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 1.0132,
+          "end": 1.0514,
+          "charStart": 17,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "private,",
+          "start": 1.147,
+          "end": 1.5485,
+          "charStart": 20,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 2.0265,
+          "end": 2.0839,
+          "charStart": 29,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 2.1604,
+          "end": 2.3898,
+          "charStart": 32,
+          "charEnd": 38,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 2.4472,
+          "end": 2.4854,
+          "charStart": 39,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "“more",
+          "start": 2.581,
+          "end": 2.7913,
+          "charStart": 42,
+          "charEnd": 47,
+          "emphasis": "gold"
+        },
+        {
+          "text": "akin",
+          "start": 2.8487,
+          "end": 3.0972,
+          "charStart": 48,
+          "charEnd": 52,
+          "emphasis": "gold"
+        },
+        {
+          "text": "to",
+          "start": 3.212,
+          "end": 3.2884,
+          "charStart": 53,
+          "charEnd": 55,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 3.3458,
+          "end": 3.4032,
+          "charStart": 56,
+          "charEnd": 59,
+          "emphasis": "gold"
+        },
+        {
+          "text": "1918",
+          "start": 3.4796,
+          "end": 4.2062,
+          "charStart": 60,
+          "charEnd": 64,
+          "emphasis": "gold"
+        },
+        {
+          "text": "pandemic.”",
+          "start": 4.3018,
+          "end": 4.7607,
+          "charStart": 65,
+          "charEnd": 75,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Two weeks later, in private, he called it more akin to the nineteen eighteen pandemic.",
+          "cer": 0.014,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "fbi",
+      "file": "audio/narration/fbi.wav",
+      "duration": 4.5458,
+      "hash": "3fab2ae1b4f420e8",
+      "source": "chatterbox",
+      "text": "In May, the FBI seized his phone. He stepped aside as chair.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0572,
+          "end": 0.1147,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "May,",
+          "start": 0.1914,
+          "end": 0.4215,
+          "charStart": 3,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.5941,
+          "end": 0.69,
+          "charStart": 8,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "FBI",
+          "start": 0.8817,
+          "end": 1.4186,
+          "charStart": 12,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "seized",
+          "start": 1.5529,
+          "end": 1.8597,
+          "charStart": 16,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 1.9172,
+          "end": 2.0514,
+          "charStart": 23,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "phone.",
+          "start": 2.1473,
+          "end": 2.4924,
+          "charStart": 27,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "He",
+          "start": 2.8756,
+          "end": 2.9334,
+          "charStart": 34,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "stepped",
+          "start": 2.9912,
+          "end": 3.2415,
+          "charStart": 37,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "aside",
+          "start": 3.3185,
+          "end": 3.6651,
+          "charStart": 45,
+          "charEnd": 50,
+          "emphasis": null
+        },
+        {
+          "text": "as",
+          "start": 3.7807,
+          "end": 3.8385,
+          "charStart": 51,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "chair.",
+          "start": 3.954,
+          "end": 4.3584,
+          "charStart": 54,
+          "charEnd": 60,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "In May, the F B I seized his phone.",
+          "cer": 0.04,
+          "attempts": 1
+        },
+        {
+          "text": "He stepped aside as chair.",
+          "cer": 0.095,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "defence",
+      "file": "audio/narration/defence.wav",
+      "duration": 2.9296,
+      "hash": "ffe033c61430e1f1",
+      "source": "chatterbox",
+      "text": "Burr denied wrongdoing, citing public news reports.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Burr",
+          "start": 0.0383,
+          "end": 0.2109,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "denied",
+          "start": 0.23,
+          "end": 0.5176,
+          "charStart": 5,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "wrongdoing,",
+          "start": 0.5751,
+          "end": 1.0735,
+          "charStart": 12,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "citing",
+          "start": 1.4185,
+          "end": 1.6869,
+          "charStart": 24,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "public",
+          "start": 1.7635,
+          "end": 2.0127,
+          "charStart": 31,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "news",
+          "start": 2.1086,
+          "end": 2.3003,
+          "charStart": 38,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "reports.",
+          "start": 2.3578,
+          "end": 2.7412,
+          "charStart": 43,
+          "charEnd": 51,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Burr denied wrongdoing, citing public news reports.",
+          "cer": 0.047,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 2.2397,
+      "hash": "c472d32907126b11",
+      "source": "chatterbox",
+      "text": "The outcome? He was never charged.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0572,
+          "end": 0.135,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "outcome?",
+          "start": 0.2322,
+          "end": 0.6407,
+          "charStart": 4,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "He",
+          "start": 1.1174,
+          "end": 1.1753,
+          "charStart": 13,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 1.2139,
+          "end": 1.3105,
+          "charStart": 16,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "never",
+          "start": 1.3878,
+          "end": 1.5616,
+          "charStart": 20,
+          "charEnd": 25,
+          "emphasis": "gold"
+        },
+        {
+          "text": "charged.",
+          "start": 1.6389,
+          "end": 2.0445,
+          "charStart": 26,
+          "charEnd": 34,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "The outcome?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "He was never charged.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

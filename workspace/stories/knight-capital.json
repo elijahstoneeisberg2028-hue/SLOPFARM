@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "id": "knight-capital",
+  "title": "Knight Capital's 45-minute meltdown",
+  "subject": "Knight Capital Group",
+  "date": "2012",
+  "year": 2012,
+  "category": "billion-dollar-mistake",
+  "secondaryCategories": [],
+  "summary": "On 1 August 2012 a botched software deployment at Knight Capital sent millions of unintended orders into the US stock market; the firm lost about 440 million dollars in roughly 45 minutes and needed a rescue. The SEC later settled charges with Knight for 12 million dollars.",
+  "sources": [],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-02T16:22:37.495Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "figure: 440 million dollars",
+        "consequence: lost"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "stakes": {
+      "score": 3,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: million, millions, capital",
+        "figure: 440 million dollars"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "simplicity": {
+      "score": 2.5,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 39",
+        "capitalised names: 4"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2012"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "legal: settled"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "magnitude": {
+      "score": 3.6,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: 440 million dollars (USD)",
+        "2 figures found"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "sourceQuality": {
+      "score": 0.3,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 0",
+        "legal record terms: settled"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2012",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:22:37.496Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "knight-capital",
+  "tags": [],
+  "createdAt": "2026-12-02T16:22:37.495Z",
+  "updatedAt": "2026-12-02T16:22:38.720Z"
+}

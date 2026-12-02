@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "id": "covid-senator-stock-sales",
+  "title": "The senators who sold before the COVID crash",
+  "subject": "US senators' stock sales before the COVID-19 crash",
+  "date": "2020",
+  "year": 2020,
+  "category": "insider-trading",
+  "secondaryCategories": [],
+  "summary": "In early 2020, before the COVID-19 market crash, Senators Richard Burr and Kelly Loeffler, among others, sold large amounts of stock. The sales were investigated; the Justice Department brought no charges.",
+  "sources": [],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-02T17:24:10.422Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "consequence: sold"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "simplicity": {
+      "score": 2.6,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 43",
+        "capitalised names: 4"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2020"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "sourceQuality": {
+      "score": 0,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 0"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2020",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T17:24:10.423Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "covid-senators",
+  "tags": [],
+  "createdAt": "2026-12-02T17:24:10.422Z",
+  "updatedAt": "2026-12-02T17:24:11.628Z"
+}

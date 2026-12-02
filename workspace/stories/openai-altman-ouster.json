@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "id": "openai-altman-ouster",
+  "title": "OpenAI fired Sam Altman. Five days later he was back",
+  "subject": "Sam Altman and the OpenAI board",
+  "date": "2023",
+  "year": 2023,
+  "category": "other",
+  "secondaryCategories": [],
+  "summary": "In November 2023 OpenAI's board removed CEO Sam Altman, saying he had not been consistently candid. Nearly all staff threatened to quit and Microsoft offered him a job; within days he returned as CEO and the board was reshaped.",
+  "sources": [],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-02T16:44:40.640Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1.5,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "consequence: fired"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "simplicity": {
+      "score": 2.7,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 44",
+        "capitalised names: 5"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2023"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "sourceQuality": {
+      "score": 0,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 0"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2023",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T16:44:40.641Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "openai-altman",
+  "tags": [],
+  "createdAt": "2026-12-02T16:44:40.640Z",
+  "updatedAt": "2026-12-02T16:44:41.854Z"
+}

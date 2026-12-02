@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "episodeId": "openai-altman",
+  "extractedAt": "2026-12-02T17:14:36.077Z",
+  "title": "OpenAI Fired Sam Altman. Then 700 Staff Revolted",
+  "category": "other",
+  "hookText": "ChatGPT’s company fired its CEO.",
+  "hookWords": 5,
+  "hookSeconds": 2.98,
+  "structure": "investigation",
+  "durationSeconds": 44.0667,
+  "durationFormat": "35-45",
+  "words": 105,
+  "wps": 2.88,
+  "sceneCount": 10,
+  "visualTypes": {
+    "kinetic": 2,
+    "counter": 3,
+    "date": 2,
+    "quote": 2,
+    "evidence": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "titleStrategy": "specific-number",
+  "loopStrategy": "none",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 86,
+  "opportunityScore": 28.5,
+  "storyId": "openai-altman-ouster"
+}

@@ -1,0 +1,91 @@
+{
+  "episodeId": "covid-senators",
+  "renderedAt": "2026-12-02T19:30:26.803Z",
+  "kind": "master",
+  "output": "covid-senators.mp4",
+  "renderSeconds": 111,
+  "bundleRenderSeconds": 110,
+  "frames": 1061,
+  "fps": 30,
+  "durationSeconds": 35.4,
+  "sizeMB": 9.52,
+  "captionPages": 27,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 4.5,
+      "narration": 3.97,
+      "transition": "push"
+    },
+    {
+      "id": "ready",
+      "start": 4.2,
+      "duration": 3.83,
+      "narration": 3.23,
+      "transition": "flash"
+    },
+    {
+      "id": "crash",
+      "start": 7.73,
+      "duration": 3.53,
+      "narration": 2.93,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "who",
+      "start": 10.97,
+      "duration": 4.63,
+      "narration": 4.03,
+      "transition": "wipe"
+    },
+    {
+      "id": "sale",
+      "start": 15.3,
+      "duration": 3.83,
+      "narration": 3.27,
+      "transition": "shutter"
+    },
+    {
+      "id": "private",
+      "start": 18.83,
+      "duration": 5.57,
+      "narration": 4.97,
+      "transition": "flash"
+    },
+    {
+      "id": "fbi",
+      "start": 24.1,
+      "duration": 5.13,
+      "narration": 4.57,
+      "transition": "push"
+    },
+    {
+      "id": "defence",
+      "start": 28.93,
+      "duration": 3.53,
+      "narration": 2.93,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "payoff",
+      "start": 32.17,
+      "duration": 3.2,
+      "narration": 2.27,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.72,
+      "truePeak": -7.13,
+      "lra": 2
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 1.7
+    }
+  }
+}

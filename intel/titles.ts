@@ -83,6 +83,9 @@ const LEGAL_WORDS: Array<{re: RegExp; min: number; label: string}> = [
 	{re: /\b(arrested|caught)\b/i, min: 1, label: 'an arrest or accusation'},
 ];
 const HEDGE = /\b(allegedly|accused|alleged|accusation|suspected|charged with|indicted for)\b/i;
+/** A legal word preceded by a negation ("never charged", "was not convicted") asserts no legal step, so it needs no legal stage. */
+const NEGATED = /\b(?:never|not|no|wasn't|weren't|isn't|aren't|hasn't|haven't|hadn't|without)\s+(?:(?:been|being|ever|once|formally|criminally|publicly)\s+)*$/i;
+const isNegated = (text: string, index: number) => NEGATED.test(text.slice(Math.max(0, index - 40), index));
 
 export interface PromiseResult {
 	word: string;
@@ -134,7 +137,7 @@ export function legalWordingIssues(text: string, claims: ClaimLike[]): LegalWord
 	const stage = Object.entries(LEGAL_RANK).find(([, r]) => r === best)?.[0] ?? 'none';
 	const out: LegalWordingIssue[] = [];
 	for (const l of LEGAL_WORDS) {
-		const m = l.re.exec(plain);
+		const m = [...plain.matchAll(new RegExp(l.re.source, 'gi'))].find((x) => !isNegated(plain, x.index ?? 0));
 		if (!m) continue;
 		const sentence = plain.split(/(?<=[.!?])\s+/).find((s) => l.re.test(s)) ?? plain;
 		const min = HEDGE.test(sentence) ? 1 : l.min;

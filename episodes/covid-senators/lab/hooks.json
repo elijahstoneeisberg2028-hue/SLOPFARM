@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "episodeId": "covid-senators",
+  "updatedAt": "2026-12-02T19:25:05.171Z",
+  "hooks": [
+    {
+      "id": "hk-528908eb",
+      "text": "$1.72 million. That is the number this whole story turns on.",
+      "strategy": "money",
+      "claims": [
+        "C03"
+      ],
+      "visual": "counter $1.7M",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-02T19:25:05.123Z"
+    }
+  ],
+  "evaluations": [
+    {
+      "hookId": "hk-528908eb",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.41,
+          "weight": 0.12,
+          "reason": "Reading ease 39.7; longest sentence 9 words; 0 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 0 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.3,
+          "weight": 0.1,
+          "reason": "money at scale ($1.72 million)"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter $1.7M\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "11 words, ~5.5 s; first fact lands at ~2.1 s (window 2.5 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 1.91 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C03)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.4,
+          "weight": 0.08,
+          "reason": "1 subject word(s)."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 60,
+      "rank": 1,
+      "flags": [
+        {
+          "rule": "hook.too-long",
+          "severity": "minor",
+          "message": "About 5.5 s to say — more than twice the High energy hook window (2.5 s)."
+        }
+      ],
+      "strengths": [
+        "credibility: Every fact is documented (C03).",
+        "length: 11 words, ~5.5 s; first fact lands at ~2.1 s (window 2.5 s).",
+        "visual: Opening visual \"counter $1.7M\" shows the hook's key fact.",
+        "delivery: Harder to say: 1.91 syllables/word."
+      ],
+      "weaknesses": [
+        "About 5.5 s to say — more than twice the High energy hook window (2.5 s).",
+        "comprehension: Reading ease 39.7; longest sentence 9 words; 0 proper noun(s).",
+        "intrigue: Tension cues: stakes.",
+        "surprise: money at scale ($1.72 million)",
+        "relevance: 1 subject word(s)."
+      ],
+      "explanation": "Money hook, 11 words (~5.5 s), scoring 60/100. Strongest on credibility and length. Weakest on surprise — money at scale ($1.72 million).",
+      "words": 11,
+      "estSeconds": 5.541,
+      "eligible": true
+    }
+  ],
+  "recommendation": {
+    "hookId": "hk-528908eb",
+    "reason": "Best eligible hook (60/100, money): strong credibility, length, visual; every fact is backed by C03. Watch: hook.too-long."
+  },
+  "selection": null
+}

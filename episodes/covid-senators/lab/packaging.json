@@ -1,0 +1,866 @@
+{
+  "version": 1,
+  "episodeId": "covid-senators",
+  "updatedAt": "2026-12-02T19:28:09.904Z",
+  "titles": [
+    {
+      "id": "ti-45e50ca2",
+      "text": "Why Was Nobody Checking Burr?",
+      "strategy": "question",
+      "claims": [
+        "C13",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Question built on a documented interpretation claim.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.65,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), open question."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "0 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names burr."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.89,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 11%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.98,
+            "weight": 0.15,
+            "reason": "29 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 79,
+        "flags": [],
+        "explanation": "79/100 · best on channelPage (0.87): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.83,
+          "search": 0.76,
+          "browse": 0.83,
+          "channelPage": 0.87
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T19:28:07.086Z"
+    },
+    {
+      "id": "ti-e743d0c0",
+      "text": "A Senator Sold Up to $1.7 Million in Stock. Then COVID Crashed the Market",
+      "strategy": "label",
+      "claims": [
+        "C01",
+        "C03",
+        "C05"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.42,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 5 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.05,
+            "weight": 0.15,
+            "reason": "14 words, 5 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.33,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 67%."
+          },
+          {
+            "criterion": "length",
+            "value": 0,
+            "weight": 0.15,
+            "reason": "73 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C03, C05)."
+          }
+        ],
+        "total": 11,
+        "flags": [
+          {
+            "rule": "title.too-long",
+            "severity": "critical",
+            "message": "73 characters — over the 70-character hard maximum."
+          },
+          {
+            "rule": "title.all-caps",
+            "severity": "minor",
+            "message": "All-caps words read as shouting."
+          }
+        ],
+        "explanation": "Ineligible: 73 characters — over the 70-character hard maximum.",
+        "eligible": false,
+        "surfaces": {
+          "shortsFeed": 0.3,
+          "search": 0.34,
+          "browse": 0.24,
+          "channelPage": 0.17
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:43:22.931Z"
+    },
+    {
+      "id": "ti-editor-0d8cd429",
+      "text": "A Senator Sold Up to $1.7M in Stock. Then COVID Crashed the Market",
+      "strategy": "specific-number",
+      "claims": [
+        "C03",
+        "C07"
+      ],
+      "source": "editor",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 4 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.28,
+            "weight": 0.15,
+            "reason": "13 words, 4 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.33,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 67%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.52,
+            "weight": 0.15,
+            "reason": "66 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C03, C05)."
+          }
+        ],
+        "total": 50,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "66 characters — feeds truncate after about 50."
+          },
+          {
+            "rule": "title.all-caps",
+            "severity": "minor",
+            "message": "All-caps words read as shouting."
+          }
+        ],
+        "explanation": "50/100 · best on shortsFeed (0.40): short and curious, but in the Shorts feed the first frame sells the video, not the title. 2 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.4,
+          "search": 0.34,
+          "browse": 0.37,
+          "channelPage": 0.39
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:43:26.149Z"
+    },
+    {
+      "id": "ti-editor-12e5e59e",
+      "text": "He Sold Before the COVID Crash. He Was Never Charged",
+      "strategy": "contradiction",
+      "claims": [
+        "C03",
+        "C07",
+        "C11"
+      ],
+      "source": "editor",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.69,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "0 number(s), 3 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.67,
+            "weight": 0.15,
+            "reason": "10 words, 3 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.5,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 50%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.94,
+            "weight": 0.15,
+            "reason": "52 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C05)."
+          }
+        ],
+        "total": 65,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "52 characters — feeds truncate after about 50."
+          },
+          {
+            "rule": "title.all-caps",
+            "severity": "minor",
+            "message": "All-caps words read as shouting."
+          }
+        ],
+        "explanation": "65/100 · best on channelPage (0.73): reads well next to the cover on the channel page. 2 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.7,
+          "search": 0.24,
+          "browse": 0.68,
+          "channelPage": 0.73
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:43:27.345Z"
+    },
+    {
+      "id": "ti-editor-be0d9c0a",
+      "text": "The Senator Who Sold Before the COVID Crash",
+      "strategy": "character",
+      "claims": [
+        "C01",
+        "C03",
+        "C07"
+      ],
+      "source": "editor",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.37,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "0 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "8 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.43,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 57%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "43 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C05)."
+          }
+        ],
+        "total": 65,
+        "flags": [
+          {
+            "rule": "title.all-caps",
+            "severity": "minor",
+            "message": "All-caps words read as shouting."
+          }
+        ],
+        "explanation": "65/100 · best on channelPage (0.73): reads well next to the cover on the channel page. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.65,
+          "search": 0.24,
+          "browse": 0.64,
+          "channelPage": 0.73
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:43:28.556Z"
+    },
+    {
+      "id": "ti-editor-65246905",
+      "text": "A Senator Sold Up to $1.7M. Days Later, the COVID Crash",
+      "strategy": "specific-number",
+      "claims": [
+        "C03",
+        "C07"
+      ],
+      "source": "editor",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 3 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.59,
+            "weight": 0.15,
+            "reason": "11 words, 3 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.43,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 57%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "55 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C03, C05)."
+          }
+        ],
+        "total": 61,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "55 characters — feeds truncate after about 50."
+          },
+          {
+            "rule": "title.all-caps",
+            "severity": "minor",
+            "message": "All-caps words read as shouting."
+          }
+        ],
+        "explanation": "61/100 · best on channelPage (0.59): reads well next to the cover on the channel page. 2 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.54,
+          "search": 0.34,
+          "browse": 0.52,
+          "channelPage": 0.59
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:43:35.925Z"
+    },
+    {
+      "id": "ti-editor-4f9f08ae",
+      "text": "Senator Richard Burr Sold Up to $1.7M Before the COVID Crash",
+      "strategy": "specific-number",
+      "claims": [
+        "C01",
+        "C03",
+        "C07"
+      ],
+      "source": "editor",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.74,
+            "weight": 0.15,
+            "reason": "11 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names burr."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.43,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 57%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.7,
+            "weight": 0.15,
+            "reason": "60 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C03, C05)."
+          }
+        ],
+        "total": 64,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "60 characters — feeds truncate after about 50."
+          },
+          {
+            "rule": "title.all-caps",
+            "severity": "minor",
+            "message": "All-caps words read as shouting."
+          }
+        ],
+        "explanation": "64/100 · best on search (0.94): carries the search terms burr. 2 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.48,
+          "search": 0.94,
+          "browse": 0.6,
+          "channelPage": 0.63
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-02T17:43:37.148Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-3_37",
+      "kind": "frame",
+      "time": 3.37,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-3.37.jpg",
+      "centralVisual": "kinetic",
+      "text": "SOLD",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (line 3) has settled, clear of transitions, 4-word caption on screen, shows the key figure $1.7M.",
+      "claims": [
+        "C03"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.28,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 13 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $1.7M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 55,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "55/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.44,
+          "search": 0.64,
+          "browse": 0.44
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T19:28:07.132Z"
+    },
+    {
+      "id": "cv-12_52",
+      "kind": "frame",
+      "time": 12.52,
+      "sceneId": "who",
+      "file": "lab/covers/cover-12.52.jpg",
+      "centralVisual": "person: Richard Burr",
+      "text": "Richard Burr",
+      "strategy": "character",
+      "rationale": "After the last reveal (fact 1) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C01"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.42,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 19 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.85,
+            "weight": 0.25,
+            "reason": "Single focal point 85%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 4,
+        "flags": [
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: 009."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: 009.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.42,
+          "search": 0.21,
+          "browse": 0.64
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T19:28:07.132Z"
+    },
+    {
+      "id": "cv-17_52",
+      "kind": "frame",
+      "time": 17.52,
+      "sceneId": "sale",
+      "file": "lab/covers/cover-17.52.jpg",
+      "centralVisual": "kinetic",
+      "text": "33 sales",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, 3-word caption on screen, shows 33 (supported).",
+      "claims": [
+        "C03"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.5,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 8 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 33 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 55,
+        "flags": [],
+        "explanation": "55/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.38,
+          "search": 0.75,
+          "browse": 0.55
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T19:28:07.132Z"
+    },
+    {
+      "id": "cv-26_28",
+      "kind": "frame",
+      "time": 26.28,
+      "sceneId": "fbi",
+      "file": "lab/covers/cover-26.28.jpg",
+      "centralVisual": "date: 13 May 2020",
+      "text": "2020-05-13",
+      "strategy": "scene",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C09",
+        "C10"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.58,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 12 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 45,
+        "flags": [],
+        "explanation": "45/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.38,
+          "search": 0.59,
+          "browse": 0.54
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T19:28:07.132Z"
+    },
+    {
+      "id": "cv-34_89",
+      "kind": "frame",
+      "time": 34.89,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-34.89.jpg",
+      "centralVisual": "kinetic",
+      "text": "Justice Dept: closed",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 3) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C11",
+        "C13"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.93,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 10 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 58,
+        "flags": [],
+        "explanation": "58/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.55,
+          "search": 0.77,
+          "browse": 0.77
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T19:28:07.132Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-editor-4f9f08ae",
+      "by": "Elijah",
+      "at": "2026-12-02T17:43:43.222Z",
+      "reason": "Playbook: name + exact figure; best search score (64)",
+      "override": true
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 47,
+    "closure": 0.85,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a kinetic visual — match their framing so the replay cut is invisible.",
+        "example": "kinetic → kinetic"
+      }
+    ],
+    "verdict": "No natural loop (47/100), and none is needed — the story closes on its own (closure 85%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"This senator sold up to $1.7 million in stock.\"",
+      "Ending (payoff): \"He was never charged.\""
+    ]
+  }
+}

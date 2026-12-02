@@ -1,0 +1,561 @@
+{
+  "version": 1,
+  "episodeId": "openai-altman",
+  "generatedAt": "2026-12-02T17:14:36.048Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 44.0667,
+  "words": 105,
+  "wps": 2.88,
+  "hook": {
+    "text": "ChatGPT’s company fired its CEO.",
+    "seconds": 2.98,
+    "firstVisual": "kinetic",
+    "strategy": null,
+    "score": 49
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 6.2667,
+        "inferred": false
+      },
+      {
+        "sceneId": "stakes",
+        "role": "context",
+        "start": 5.9667,
+        "end": 10.9,
+        "inferred": false
+      },
+      {
+        "sceneId": "fired",
+        "role": "escalation",
+        "start": 10.6,
+        "end": 13.3,
+        "inferred": false
+      },
+      {
+        "sceneId": "reason",
+        "role": "context",
+        "start": 13,
+        "end": 16.0667,
+        "inferred": false
+      },
+      {
+        "sceneId": "quit",
+        "role": "escalation",
+        "start": 15.7667,
+        "end": 19.3333,
+        "inferred": false
+      },
+      {
+        "sceneId": "microsoft",
+        "role": "escalation",
+        "start": 19.0333,
+        "end": 25.1333,
+        "inferred": false
+      },
+      {
+        "sceneId": "revolt",
+        "role": "turn",
+        "start": 24.8333,
+        "end": 30.1667,
+        "inferred": false
+      },
+      {
+        "sceneId": "regret",
+        "role": "escalation",
+        "start": 29.8667,
+        "end": 35.2333,
+        "inferred": false
+      },
+      {
+        "sceneId": "back",
+        "role": "escalation",
+        "start": 34.9333,
+        "end": 39.9,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 39.6,
+        "end": 44.0667,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 78% of transitions.",
+      "Also resembles mystery (opens on an unknown).",
+      "The hook states the outcome first, then the story rewinds — an outcome-led opening.",
+      "No scene plays the consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "ChatGPT’s company fired its CEO.",
+      "start": 0.157,
+      "end": 2.975,
+      "words": 5,
+      "syllables": 9,
+      "wps": 1.77,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cold-open",
+      "index": 1,
+      "text": "Four days later, it took him back.",
+      "start": 3.354,
+      "end": 5.046,
+      "words": 7,
+      "syllables": 8,
+      "wps": 4.14,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cold-open",
+      "index": 2,
+      "text": "How?",
+      "start": 5.443,
+      "end": 5.639,
+      "words": 1,
+      "syllables": 1,
+      "wps": 5.1,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "stakes",
+      "index": 3,
+      "text": "Its boss, Sam Altman, had just announced 100 million weekly users.",
+      "start": 6.191,
+      "end": 10.265,
+      "words": 11,
+      "syllables": 17,
+      "wps": 2.7,
+      "numbers": [
+        "100 million"
+      ],
+      "dates": [],
+      "names": [
+        "Sam Altman"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "fired",
+      "index": 4,
+      "text": "Then OpenAI’s board fired him.",
+      "start": 10.824,
+      "end": 12.668,
+      "words": 5,
+      "syllables": 7,
+      "wps": 2.71,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "OpenAI"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "reason",
+      "index": 5,
+      "text": "The board said he was “not consistently candid.”",
+      "start": 13.224,
+      "end": 15.431,
+      "words": 8,
+      "syllables": 12,
+      "wps": 3.62,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "quit",
+      "index": 6,
+      "text": "Hours later, co-founder Greg Brockman quit.",
+      "start": 15.972,
+      "end": 18.713,
+      "words": 6,
+      "syllables": 10,
+      "wps": 2.19,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Greg Brockman"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.17
+    },
+    {
+      "sceneId": "microsoft",
+      "index": 7,
+      "text": "Then Microsoft, which had committed $13 billion to OpenAI, said it was hiring him.",
+      "start": 19.257,
+      "end": 24.494,
+      "words": 14,
+      "syllables": 24,
+      "wps": 2.67,
+      "numbers": [
+        "$13 billion"
+      ],
+      "dates": [],
+      "names": [
+        "Microsoft",
+        "OpenAI"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.29
+    },
+    {
+      "sceneId": "revolt",
+      "index": 8,
+      "text": "Then the staff revolted.",
+      "start": 25.057,
+      "end": 26.273,
+      "words": 4,
+      "syllables": 5,
+      "wps": 3.29,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "revolt",
+      "index": 9,
+      "text": "Over 700 of about 770 threatened to quit.",
+      "start": 26.669,
+      "end": 29.562,
+      "words": 8,
+      "syllables": 19,
+      "wps": 2.77,
+      "numbers": [
+        "700",
+        "770"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "regret",
+      "index": 10,
+      "text": "Even board member Ilya Sutskever signed: “I deeply regret my participation.”",
+      "start": 30.091,
+      "end": 34.661,
+      "words": 11,
+      "syllables": 22,
+      "wps": 2.41,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Ilya Sutskever"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.13
+    },
+    {
+      "sceneId": "back",
+      "index": 11,
+      "text": "On day four, they struck a deal: Altman would return, with a new board.",
+      "start": 35.157,
+      "end": 39.289,
+      "words": 14,
+      "syllables": 16,
+      "wps": 3.39,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Altman"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.5
+    },
+    {
+      "sceneId": "payoff",
+      "index": 12,
+      "text": "The board that fired him?",
+      "start": 39.824,
+      "end": 40.962,
+      "words": 5,
+      "syllables": 5,
+      "wps": 4.39,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 1
+    },
+    {
+      "sceneId": "payoff",
+      "index": 13,
+      "text": "All but one of them, gone.",
+      "start": 41.437,
+      "end": 43.091,
+      "words": 6,
+      "syllables": 6,
+      "wps": 3.63,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did it come to this — \"ChatGPT’s company fired its CEO\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.157,
+          "text": "ChatGPT’s company fired its CEO."
+        },
+        "resolved": {
+          "sceneId": "fired",
+          "t": 10.824,
+          "text": "Then OpenAI’s board fired him."
+        },
+        "evidence": [
+          "outcome-first hook (fired) leaves \"how?\" open",
+          "resolved by the outcome that follows + cue \"fired\""
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "How?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 5.443,
+          "text": "How?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L3",
+        "question": "The board that fired him?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "payoff",
+          "t": 39.824,
+          "text": "The board that fired him?"
+        },
+        "resolved": null,
+        "evidence": []
+      }
+    ],
+    "openAtEnd": 2
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 5,
+      "numbers": 1,
+      "names": 3
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 3,
+      "numbers": 2,
+      "names": 0
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 35,
+      "t1": 40,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 40,
+      "t1": 44.07,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "35-45",
+    "recommendedSeconds": [
+      35,
+      45
+    ],
+    "actualSeconds": 44.1,
+    "estimatedSeconds": 43.8,
+    "essentialBeats": 5,
+    "rationale": [
+      "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "5 essential beat(s) fit 35–45 s (up to 5) — the shortest format that delivers the story: A single-mechanism story with one escalation.",
+      "Actual length 44.1 s sits inside 35–45 s.",
+      "Word-rate estimate 43.8 s vs narration 44.1 s (+0.3 s)."
+    ]
+  },
+  "scores": {
+    "overall": 86,
+    "opening": 72,
+    "momentum": 100,
+    "clarity": 100,
+    "curiosity": 69,
+    "payoff": 100,
+    "pacing": 85
+  },
+  "findings": [
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 3 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.975
+      ],
+      "evidence": [
+        "ChatGPT’s company fired its CEO."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How?",
+      "sceneId": "cold-open",
+      "at": [
+        5.443,
+        5.443
+      ],
+      "evidence": [
+        "How?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.39 words/s.",
+      "sceneId": "payoff",
+      "at": [
+        39.824,
+        40.962
+      ],
+      "evidence": [
+        "The board that fired him?"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "info",
+      "message": "Loop never closed: The board that fired him?",
+      "sceneId": "payoff",
+      "at": [
+        39.824,
+        39.824
+      ],
+      "evidence": [
+        "The board that fired him?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    }
+  ]
+}

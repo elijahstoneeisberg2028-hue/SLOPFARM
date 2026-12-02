@@ -88,6 +88,14 @@ export const run = async (check: Check): Promise<void> => {
 	// ---- legal stage
 	const legal = legalWordingIssues('He was convicted of fraud.', [{id: 'X1', claim: 'He was accused of hiding losses.', status: 'verified', legalStage: 'accusation'}]);
 	check('qc: "convicted" over an accusation-only claim is a legal-stage issue', legal.some((l) => l.word.toLowerCase() === 'convicted'), JSON.stringify(legal));
+	const none = [{id: 'X2', claim: 'Prosecutors closed the case without charges.', status: 'verified', legalStage: 'none'}];
+	check(
+		'qc: negated legal words ("never charged") need no legal stage; un-negated ones still do',
+		legalWordingIssues('The outcome? He was never charged.', none).length === 0 &&
+			legalWordingIssues('He was not charged, and was never convicted.', none).length === 0 &&
+			legalWordingIssues('He was charged months later.', none).length === 1 &&
+			legalWordingIssues('Never charged? He was later convicted.', none).length === 1,
+	);
 	check('qc: hedged "accused of" wording is fine over an accusation', legalWordingIssues('He was accused of fraud.', [{id: 'X1', claim: 'Accused of fraud.', status: 'verified', legalStage: 'accusation'}]).length === 0);
 
 	// ---- subjective findings never block

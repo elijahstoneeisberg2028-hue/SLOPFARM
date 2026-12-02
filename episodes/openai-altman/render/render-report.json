@@ -1,0 +1,98 @@
+{
+  "episodeId": "openai-altman",
+  "renderedAt": "2026-12-02T17:16:50.029Z",
+  "kind": "master",
+  "output": "openai-altman.mp4",
+  "renderSeconds": 134,
+  "bundleRenderSeconds": 132,
+  "frames": 1322,
+  "fps": 30,
+  "durationSeconds": 44.1,
+  "sizeMB": 11.94,
+  "captionPages": 36,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 6.27,
+      "narration": 5.73,
+      "transition": "push"
+    },
+    {
+      "id": "stakes",
+      "start": 5.97,
+      "duration": 4.93,
+      "narration": 4.33,
+      "transition": "wipe"
+    },
+    {
+      "id": "fired",
+      "start": 10.6,
+      "duration": 2.7,
+      "narration": 2.1,
+      "transition": "shutter"
+    },
+    {
+      "id": "reason",
+      "start": 13,
+      "duration": 3.07,
+      "narration": 2.47,
+      "transition": "flash"
+    },
+    {
+      "id": "quit",
+      "start": 15.77,
+      "duration": 3.57,
+      "narration": 3,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "microsoft",
+      "start": 19.03,
+      "duration": 6.1,
+      "narration": 5.5,
+      "transition": "push"
+    },
+    {
+      "id": "revolt",
+      "start": 24.83,
+      "duration": 5.33,
+      "narration": 4.77,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "regret",
+      "start": 29.87,
+      "duration": 5.37,
+      "narration": 4.8,
+      "transition": "flash"
+    },
+    {
+      "id": "back",
+      "start": 34.93,
+      "duration": 4.97,
+      "narration": 4.4,
+      "transition": "iris"
+    },
+    {
+      "id": "payoff",
+      "start": 39.6,
+      "duration": 4.47,
+      "narration": 3.53,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.62,
+      "truePeak": -6.47,
+      "lra": 2.9
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 2.5
+    }
+  }
+}

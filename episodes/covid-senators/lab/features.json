@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "episodeId": "covid-senators",
+  "extractedAt": "2026-12-02T19:26:13.911Z",
+  "title": "Senator Richard Burr Sold Up to $1.7M Before the COVID Crash",
+  "category": "insider-trading",
+  "hookText": "This senator sold up to $1.7 million in stock.",
+  "hookWords": 9,
+  "hookSeconds": 3.85,
+  "structure": "investigation",
+  "durationSeconds": 35.3667,
+  "durationFormat": "35-45",
+  "words": 86,
+  "wps": 3.11,
+  "sceneCount": 9,
+  "visualTypes": {
+    "kinetic": 3,
+    "quote": 3,
+    "lineChart": 1,
+    "person": 1,
+    "date": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "titleStrategy": "specific-number",
+  "loopStrategy": "none",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 80,
+  "opportunityScore": 28.3,
+  "storyId": "covid-senator-stock-sales"
+}

@@ -1,0 +1,313 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "covid-senators",
+  "caseNumber": "009",
+  "meta": {
+    "title": "A Senator Sold Up to $1.7 Million in Stock. Then COVID Crashed the Market",
+    "description": "On 13 February 2020, Senator Richard Burr, chair of the Senate Intelligence Committee, sold between $628,000 and $1.72 million of stock in 33 transactions, days before the COVID-19 crash. A secret recording obtained by NPR later caught him privately comparing the virus to the 1918 pandemic. Burr denied wrongdoing, saying he relied solely on public news reports; the Justice Department and the SEC closed their investigations and he was never charged. Documentary, not investment advice.",
+    "subject": "Senator Richard Burr’s February 2020 stock sales",
+    "period": "February 2020 – January 2023",
+    "location": "Washington, D.C. · USA",
+    "hook": "This senator sold up to $1.7 million in stock, six days after telling America it was ready for the virus.",
+    "tags": [
+      "Richard Burr",
+      "senator stock trading",
+      "Congress stock trading",
+      "COVID crash",
+      "stock market crash 2020",
+      "insider trading investigation",
+      "STOCK Act",
+      "politics and money",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "covid-senator-stock-sales",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "This senator sold up to **$1.7 million** in stock.",
+      "claims": [
+        "C03"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "U.S. SENATOR · 13 FEB 2020",
+        "lines": [
+          "Up to **$1.7M**",
+          "**SOLD**",
+          "*in one day*"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "ready",
+      "beat": "escalation",
+      "narration": "Six days after telling America it was *ready* for the virus.",
+      "claims": [
+        "C02",
+        "C03"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "Better prepared than ever before to face emerging public health threats, like the coronavirus.",
+        "attribution": "Sens. Richard Burr & Lamar Alexander",
+        "context": "Fox News op-ed, 7 Feb 2020",
+        "claimId": "C02"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "crash",
+      "beat": "turn",
+      "narration": "Then the market crashed. It lost about **a third**.",
+      "claims": [
+        "C07"
+      ],
+      "visual": {
+        "type": "lineChart",
+        "title": "S&P 500 · February–March 2020",
+        "subtitle": "Daily close",
+        "data": {
+          "file": "data/sp500-fred.csv",
+          "x": "date",
+          "y": "close",
+          "from": "2020-02-03",
+          "to": "2020-03-31"
+        },
+        "annotations": [
+          {
+            "x": "2020-02-13",
+            "label": "Burr sells",
+            "accent": "gold"
+          },
+          {
+            "x": "2020-02-19",
+            "label": "Record high",
+            "accent": "cream"
+          },
+          {
+            "x": "2020-03-23",
+            "label": "−34%",
+            "accent": "crimson"
+          }
+        ],
+        "revealSeconds": 3,
+        "sourceId": "S18",
+        "sourceLabel": "S&P Dow Jones Indices via FRED"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "who",
+      "beat": "context",
+      "narration": "His name? Richard Burr. Chair of the Senate *Intelligence* Committee.",
+      "claims": [
+        "C01"
+      ],
+      "visual": {
+        "type": "person",
+        "name": "Richard Burr",
+        "role": "U.S. Senator (R) · North Carolina",
+        "detail": "Chair, Senate Intelligence Committee",
+        "facts": [
+          {
+            "k": "Also sat on",
+            "v": "Senate health committee"
+          }
+        ],
+        "silhouette": "male",
+        "caseNumber": "009"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "sale",
+      "beat": "escalation",
+      "narration": "His 33 sales that day included *hotel* stocks.",
+      "claims": [
+        "C03"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "13 FEBRUARY 2020",
+        "lines": [
+          "**33** sales",
+          "*including hotel stocks*"
+        ],
+        "style": "stack",
+        "align": "left"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "private",
+      "beat": "escalation",
+      "narration": "Two weeks later, in private, he called it *“more akin to the 1918 pandemic.”*",
+      "claims": [
+        "C04",
+        "C06"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "It is probably more akin to the 1918 pandemic.",
+        "attribution": "Sen. Richard Burr, private luncheon",
+        "context": "27 Feb 2020 · recording obtained by NPR",
+        "claimId": "C04"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "fbi",
+      "beat": "escalation",
+      "narration": "In May, the FBI seized his phone. He stepped aside as chair.",
+      "claims": [
+        "C09",
+        "C10"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2020-05-13",
+        "label": "13 May 2020",
+        "sublabel": "FBI takes his phone with a search warrant",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "defence",
+      "beat": "context",
+      "narration": "Burr denied wrongdoing, citing public news reports.",
+      "claims": [
+        "C08"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "relied solely on public news reports",
+        "attribution": "Sen. Richard Burr",
+        "context": "Statement, March 2020",
+        "claimId": "C08"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "The outcome? He was *never charged*.",
+      "claims": [
+        "C11",
+        "C13"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "THE OUTCOME",
+        "lines": [
+          "Justice Dept: **closed**",
+          "SEC: **no action**",
+          "*Never charged*"
+        ],
+        "style": "stack",
+        "align": "center"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 009 · 2020",
+    "headline": "Sold Before the Crash",
+    "figure": "$1.7M",
+    "figureLabel": "Up to, sold in one day · 13 Feb 2020",
+    "figureClaim": "C03",
+    "subject": "Sen. Richard Burr",
+    "date": "2020",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

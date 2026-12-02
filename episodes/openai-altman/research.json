@@ -1,0 +1,650 @@
+{
+  "$schema": "../../schema/research.schema.json",
+  "episodeId": "openai-altman",
+  "title": "OpenAI fired Sam Altman. Four days later he was coming back",
+  "preparedBy": "Claude (AI research assistant), first-pass research on 2026-12-02, then an independent fact-check (fresh-eyes subagent) on 2026-12-02 that reopened every source URL and confirmed each evidence quote, number, date and name. NEEDS HUMAN REVIEW before publication: every claim's review status is pending and no claim is approved.",
+  "preparedOn": "2026-12-02",
+  "summary": "On Friday 17 November 2023 the board of OpenAI, Inc. (the nonprofit that governs the ChatGPT maker) announced that Sam Altman would 'depart as CEO and leave the board of directors', saying a 'deliberative review process' had concluded he 'was not consistently candid in his communications with the board' and that the board 'no longer has confidence in his ability to continue leading OpenAI'. CTO Mira Murati became interim CEO. According to co-founder and president Greg Brockman (as reported by AP), Altman was told he was being fired in a video meeting at noon that Friday, led by chief scientist and board member Ilya Sutskever; Brockman, removed as board chairman, quit the same day ('based on today's news, i quit'). Over the weekend investors pushed for Altman's return; instead, late on Sunday 19 November the board named former Twitch CEO Emmett Shear interim CEO, and Microsoft (which had committed $13 billion to OpenAI, a total it first disclosed in an October 2024 SEC filing; CNBC reported a 49% stake) announced that Altman and Brockman would join Microsoft 'to lead a new advanced AI research team'. On Monday 20 November more than 700 of OpenAI's roughly 770 employees (Wired: 738 by 5:10 pm ET) signed a letter threatening to quit and join Microsoft unless the board resigned and reinstated Altman; even Sutskever signed and said he 'deeply regret[ted]' his part. Late on Tuesday 21 November (about 10 pm Pacific, four days after the firing) OpenAI said it had 'reached an agreement in principle' for Altman to return as CEO with a new initial board of Bret Taylor (chair), Larry Summers and Adam D'Angelo. The return was formalised on 29 November, with Microsoft given a non-voting observer seat; Altman wrote that 'we didn't lose a single employee'. At the time OpenAI was arranging an employee share sale (tender offer) reported at about $86 billion, which was put in doubt by the firing and back on track after his return (Bloomberg, CNBC). ChatGPT had 100 million weekly active users, Altman had announced at DevDay on 6 November (TechCrunch). On 8 March 2024 OpenAI published a summary of a WilmerHale review: the prior board 'acted within its broad discretion to terminate Mr. Altman', but 'his conduct did not mandate removal'; the decision stemmed from 'a breakdown in the relationship and loss of trust', not product safety, finances or the pace of development. Altman rejoined the board.",
+  "method": "Primary and official sources first: OpenAI's own posts of 17 Nov 2023 (leadership transition), 29 Nov 2023 (return, with Altman's and Bret Taylor's messages and an 8 Dec 2023 update) and 8 Mar 2024 (summary of the WilmerHale review), and the Official Microsoft Blog post 'A statement from Microsoft Chairman and CEO Satya Nadella' (17 Nov 2023, updated 21 Nov with Nadella's and Altman's later statements) plus Microsoft's 23 Jan 2023 partnership announcement. Then contemporaneous reporting: AP (two stories, read via syndicated copies on Gray TV station sites WFSB and WRDW, because apnews.com was not reachable from the research environment), Bloomberg (via Yahoo Finance Canada syndication), The New York Times (Cade Metz, via the NZ Herald reprint), Wired (which printed the full text of the employees' letter), CBS News, CNBC and TechCrunch. Reuters, The Verge, apnews.com and the WSJ could not be accessed (their sites refuse the research tool's user agent, and were not bypassed); NPR pages timed out. Each page was downloaded, converted to plain text, and evidence quotes were copied from that text, keeping the source's curly quotes and dashes. Note: AP discloses in both stories that 'The Associated Press and OpenAI have a licensing and technology agreement allowing OpenAI access to part of the AP's text archives.' No court proceedings are involved; every claim uses legalStage 'none'. The WilmerHale report itself was never published; only OpenAI's summary is available. The employees' letter is known from Wired's transcription (first posted by Kara Swisher, per CBS), not from an OpenAI document. Later lawsuits and personal matters are deliberately out of scope. FACT-CHECK (2026-12-02): an independent pass re-downloaded all 17 source pages (all returned HTTP 200) and matched every evidence quote verbatim against the page text; it added Microsoft's own SEC 10-Q filings (S18, S19) for the $13 billion figure, TechCrunch's timestamped 21 Nov report (S20) for the timing of the return announcement, and a Fox Business DevDay report (S21) as a second outlet for the 100 million weekly users figure.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "OpenAI announces leadership transition",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/",
+      "published": "2023-11-17",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "The board's own announcement of Altman's removal, with its exact wording. Also served at the old URL https://openai.com/blog/openai-announces-leadership-transition (identical page)."
+    },
+    {
+      "id": "S02",
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/",
+      "published": "2023-11-29",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Messages to staff from Sam Altman and board chair Bret Taylor; includes an update dated 8 Dec 2023 naming WilmerHale to run the review."
+    },
+    {
+      "id": "S03",
+      "title": "Review completed & Altman, Brockman to continue to lead OpenAI",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/review-completed-altman-brockman-to-continue-to-lead-openai/",
+      "published": "2024-03-08",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Contains the Special Committee's 'Summary of WilmerHale review & findings'. This is OpenAI's summary; the WilmerHale report itself was not published."
+    },
+    {
+      "id": "S04",
+      "title": "A statement from Microsoft Chairman and CEO Satya Nadella",
+      "publisher": "Microsoft (The Official Microsoft Blog)",
+      "url": "https://blogs.microsoft.com/blog/2023/11/17/a-statement-from-microsoft-chairman-and-ceo-satya-nadella/",
+      "published": "2023-11-17",
+      "accessed": "2026-12-02",
+      "type": "official",
+      "reliability": "high",
+      "notes": "The page says it 'was updated at 10:15 p.m. on Nov. 21'. It holds Altman's 21 Nov post and three Nadella statements; the page itself labels the Microsoft-hire statement 'Posted Nov. 19, 2023' and the first statement 'Posted Nov. 17, 2023' (the 21 Nov reaction sits under the update note). [Fact-check 2026-12-02] The earlier note said the statements were undated; corrected."
+    },
+    {
+      "id": "S05",
+      "title": "ChatGPT-maker OpenAI fires CEO Sam Altman, the face of the AI boom, for lack of candor with company",
+      "publisher": "Associated Press (via WFSB / Gray TV syndication)",
+      "url": "https://www.wfsb.com/2023/11/18/chatgpt-maker-openai-fires-ceo-sam-altman-face-ai-boom-lack-candor-with-company/",
+      "published": "2023-11-17",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "AP wire story, 'Published: Nov. 17, 2023 at 9:09 PM EST'. apnews.com itself was not reachable. AP discloses a licensing agreement with OpenAI."
+    },
+    {
+      "id": "S06",
+      "title": "Greg Brockman quits OpenAI after abrupt firing of Sam Altman",
+      "publisher": "TechCrunch",
+      "author": "Manish Singh",
+      "url": "https://techcrunch.com/2023/11/17/greg-brockman-quits-openai-after-abrupt-firing-of-sam-altman/",
+      "published": "2023-11-17",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Quotes Brockman's message to staff. Published 18 Nov 00:21 UTC (17 Nov US time)."
+    },
+    {
+      "id": "S07",
+      "title": "Microsoft hires Sam Altman 3 days after OpenAI fired him as CEO",
+      "publisher": "CBS News (MoneyWatch)",
+      "url": "https://www.cbsnews.com/news/microsoft-hires-fired-openai-ceo-sam-altman/",
+      "published": "2023-11-20",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Nadella's X post, Emmett Shear's appointment and his statement on safety."
+    },
+    {
+      "id": "S08",
+      "title": "OpenAI Staff Threaten to Quit Unless Board Resigns",
+      "publisher": "WIRED",
+      "author": "Will Knight and Steven Levy",
+      "url": "https://www.wired.com/story/openai-staff-walk-protest-sam-altman/",
+      "published": "2023-11-20",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Prints the full text of the employees' letter and gives a timed signature count (738 by 5:10 pm ET)."
+    },
+    {
+      "id": "S09",
+      "title": "Nearly All of OpenAI Staff Threaten to Go to Microsoft If Board Doesn't Quit",
+      "publisher": "Bloomberg (via Yahoo Finance Canada syndication)",
+      "author": "Ashlee Vance, Ed Ludlow and Vlad Savov",
+      "url": "https://ca.finance.yahoo.com/news/openai-staff-threaten-microsoft-board-144547958.html",
+      "published": "2023-11-20",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Bloomberg wire copy. Signature count; also reports the $86 billion Thrive-led employee share sale was in doubt."
+    },
+    {
+      "id": "S10",
+      "title": "Threat of OpenAI staff exodus leaves its future uncertain",
+      "publisher": "The New York Times (via NZ Herald reprint)",
+      "author": "Cade Metz et al.",
+      "url": "https://www.nzherald.co.nz/business/threat-of-openai-staff-exodus-leaves-its-future-uncertain/KRLNZPP7R5CCPPZSAKWFOWKGJI/",
+      "published": "2023-11-20",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "NYT story reprinted by the NZ Herald (page metadata: 'New York Times'; datePublished 2023-11-20T23:06Z). nytimes.com was not accessed. [Fact-check 2026-12-02] The 'nearly 800 staff' wording is in the NZ Herald's own standfirst above the NYT text; the NYT body says 'more than 700 of its 770 employees'."
+    },
+    {
+      "id": "S11",
+      "title": "Hundreds of OpenAI workers threaten to quit unless Sam Altman is reinstated as CEO",
+      "publisher": "CBS News (MoneyWatch)",
+      "author": "Kate Gibson",
+      "url": "https://www.cbsnews.com/news/openai-sam-altman-microsoft/",
+      "published": "2023-11-20",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Gives an earlier, lower signature count ('More than 500'); the letter was 'first posted online by veteran technology journalist Kara Swisher'."
+    },
+    {
+      "id": "S12",
+      "title": "Sam Altman is back as OpenAI CEO just days after being removed, along with a new board",
+      "publisher": "Associated Press (via WRDW / Gray TV syndication)",
+      "author": "Matt O'Brien",
+      "url": "https://www.wrdw.com/2023/11/22/openai-says-ousted-ceo-sam-altman-return-company-behind-chatgpt/",
+      "published": "2023-11-22",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "AP wire story (datePublished 2023-11-22T06:43Z). The same AP text is at https://www.click2houston.com/business/2023/11/22/openai-says-ousted-ceo-sam-altman-to-return-to-company-behind-chatgpt/. AP discloses a licensing agreement with OpenAI. [Fact-check 2026-12-02] Page shows 'Published : Nov. 22, 2023 at 1:43 AM EST' (= 10:43 pm PT on 21 Nov)."
+    },
+    {
+      "id": "S13",
+      "title": "Microsoft secures nonvoting board seat at OpenAI",
+      "publisher": "CNBC",
+      "author": "Hayden Field and Kif Leswing",
+      "url": "https://www.cnbc.com/2023/11/29/microsoft-secures-non-voting-board-seat-at-openai-.html",
+      "published": "2023-11-29",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "States Microsoft 'invested $13 billion into OpenAI'. [Fact-check 2026-12-02] Microsoft's own filings (S18, S19) describe $13 billion as total funding COMMITMENTS, not all paid in; CNBC's 'invested' is looser than Microsoft's wording."
+    },
+    {
+      "id": "S14",
+      "title": "How OpenAI's leadership shakeup could further boost Microsoft's AI prospects and its stock",
+      "publisher": "CNBC (Investing Club)",
+      "author": "Morgan Chittum",
+      "url": "https://www.cnbc.com/investingclub/2023/11/20/how-openais-leadership-shakeup-could-further-boost-microsofts-ai-prospects-and-its-stock.html",
+      "published": "2023-11-20",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Investing-club commentary (not the news desk); used only for the 'cumulative $13 billion' and '49% stake' wording. Fetched at https://www.cnbc.com/2023/11/20/how-openais-leadership-shakeup-could-further-boost-microsofts-ai-prospects-and-its-stock.html, which resolves to this page."
+    },
+    {
+      "id": "S15",
+      "title": "OpenAI tender offer is on track for January despite leadership fracas, sources say",
+      "publisher": "CNBC",
+      "author": "Rohan Goswami and Hayden Field",
+      "url": "https://www.cnbc.com/2023/11/30/openai-tender-offer-on-track-despite-leadership-fracas-sources.html",
+      "published": "2023-11-30",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Anonymous-source report on the ~$86 billion employee tender offer; also states Microsoft's 49% stake."
+    },
+    {
+      "id": "S16",
+      "title": "OpenAI's ChatGPT now has 100 million weekly active users",
+      "publisher": "TechCrunch",
+      "author": "Aisha Malik",
+      "url": "https://techcrunch.com/2023/11/06/openais-chatgpt-now-has-100-million-weekly-active-users/",
+      "published": "2023-11-06",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Reports Altman's announcement at OpenAI's first DevDay. OpenAI's own keynote recording was not retrieved."
+    },
+    {
+      "id": "S17",
+      "title": "Microsoft and OpenAI extend partnership",
+      "publisher": "Microsoft (The Official Microsoft Blog)",
+      "url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+      "published": "2023-01-23",
+      "accessed": "2026-12-02",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Microsoft's own wording for its 2023 investment: 'multiyear, multibillion dollar'. Gives no dollar figure. [Fact-check 2026-12-02] Microsoft later put a figure on it in SEC filings (S18, S19)."
+    },
+    {
+      "id": "S18",
+      "title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2024",
+      "publisher": "Microsoft Corporation (filed with the U.S. SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024118967/msft-20240930.htm",
+      "published": "2024-10-30",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Added by the fact-check. First filing to state the size of Microsoft's OpenAI investment: 'total funding commitments of $13 billion' (the HTML renders it '$ 13 billion'). GeekWire (30 Oct 2024) reported this was the first such disclosure."
+    },
+    {
+      "id": "S19",
+      "title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2025",
+      "publisher": "Microsoft Corporation (filed with the U.S. SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/msft-20250930.htm",
+      "published": "2025-10-29",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Added by the fact-check. Shows that even by 30 Sep 2025 only $11.6 billion of the $13 billion commitment had been funded, so in Nov 2023 the $13 billion was a commitment, not money already invested."
+    },
+    {
+      "id": "S20",
+      "title": "Sam Altman to return as OpenAI CEO",
+      "publisher": "TechCrunch",
+      "author": "Manish Singh",
+      "url": "https://techcrunch.com/2023/11/21/openai-says-sam-altman-to-return-as-ceo/",
+      "published": "2023-11-21",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Added by the fact-check for timing. Timestamp '10:06 PM PST · November 21, 2023' (datePublished 2023-11-22T06:06:55Z), so OpenAI's 'agreement in principle' post came shortly before 10:06 pm Pacific on Tuesday 21 Nov. Its text says 'said Wednesday' and 'an intense five days' (Wednesday in UTC; Friday to Tuesday counted inclusively), which is likely where the loose 'five days' phrasing comes from. Also says Microsoft 'has invested over $11 billion' and 'owns about 49%'."
+    },
+    {
+      "id": "S21",
+      "title": "OpenAI unveils customized AI bots; offers cheaper, more powerful models",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/openai-unveils-customized-ai-bots-offers-cheaper-more-powerful-models",
+      "published": "2023-11-06",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Added by the fact-check as an independent second outlet for the DevDay figure (no byline shown on the page; the text refers to 'confirming a Reuters report')."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "On Friday 17 November 2023 OpenAI's board announced, in a post on OpenAI's website, that Sam Altman would leave as CEO and leave the board. Chief technology officer Mira Murati was named interim CEO, effective immediately.",
+      "category": "date",
+      "historicalDate": "2023-11-17",
+      "evidence": "OpenAI (S01): \"November 17, 2023\" … \"The board of directors of OpenAI, Inc., the 501(c)(3) that acts as the overall governing body for all OpenAI activities, today announced that Sam Altman will depart as CEO and leave the board of directors. Mira Murati, the company’s chief technology officer, will serve as interim CEO, effective immediately.\" AP (S05): \"ChatGPT-maker Open AI said Friday it has pushed out its co-founder and CEO Sam Altman\"",
+      "sourceIds": [
+        "S01",
+        "S05"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "OpenAI's wording is 'depart'; AP's is 'pushed out' and its headline says 'fires'. 'Fired' is the standard description and the March 2024 review summary (S03) calls it 'Mr. Altman’s termination as CEO'. [Fact-check 2026-12-02] S01 and S05 quotes confirmed verbatim on the live pages; OpenAI's post is dated 'November 17, 2023'. NYT via NZ Herald (S10) says the board acted 'early Friday afternoon' (Pacific). Safe to narrate: 'On Friday 17 November 2023, OpenAI's board fired Sam Altman.'",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      }
+    },
+    {
+      "id": "C02",
+      "claim": "The board's stated reason: a 'deliberative review process' had concluded that Altman 'was not consistently candid in his communications with the board, hindering its ability to exercise its responsibilities', and 'The board no longer has confidence in his ability to continue leading OpenAI.'",
+      "category": "quote",
+      "historicalDate": "2023-11-17",
+      "evidence": "OpenAI (S01): \"Mr. Altman’s departure follows a deliberative review process by the board, which concluded that he was not consistently candid in his communications with the board, hindering its ability to exercise its responsibilities. The board no longer has confidence in his ability to continue leading OpenAI.\" AP (S05): \"OpenAI declined to answer questions on what Altman’s alleged lack of candor was about.\"",
+      "sourceIds": [
+        "S01",
+        "S05"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "Attribute to 'OpenAI's board'. The board gave no specifics at the time; do not suggest what the lack of candour concerned (see excluded). In March 2024 the WilmerHale review summary (S03) said the 17 Nov post 'accurately recounted the prior Board’s decision and rationales'. [Fact-check 2026-12-02] Confirmed verbatim in OpenAI's 17 Nov 2023 post (S01): 'he was not consistently candid in his communications with the board, hindering its ability to exercise its responsibilities.' The shorter quote 'not consistently candid in his communications with the board' is therefore exact. AP (S05) quotes only 'not consistently candid in his communications' and puts 'with the board' outside the quote marks. Attribute to 'the board said'. Safe to narrate and to show as a quote.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      }
+    },
+    {
+      "id": "C03",
+      "claim": "According to Greg Brockman's account on X (as reported by AP), Altman was asked to join a video meeting with the board (minus Brockman) at noon on Friday 17 November, where chief scientist Ilya Sutskever told him he was being fired.",
+      "category": "fact",
+      "historicalDate": "2023-11-17",
+      "evidence": "AP (S05): \"In another X post on Friday night, Brockman said Altman was asked to join a video meeting at noon Friday with the company’s board members, minus Brockman, during which OpenAI co-founder and Chief Scientist Ilya Sutskever informed Altman he was being fired.\" TechCrunch (S06): \"Brockman said in a series of tweets that Ilya Sutskever, the chief scientist at OpenAI, informed Altman about a Friday noon call on Thursday evening. On the call, Sutskever and the rest of the OpenAI board members told Altman that he had been fired.\"",
+      "sourceIds": [
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "AP and CBS say a 'video meeting'; TechCrunch says a 'call'. AP says Sutskever informed Altman; TechCrunch says Sutskever 'and the rest of the OpenAI board members' told him. Neither source gives a time zone (OpenAI is in San Francisco, so presumably Pacific time). The platform (widely reported as Google Meet) is not named in any retrieved source.",
+      "caveats": "This is one participant's (Brockman's) account, not an OpenAI statement. Narrate as 'reportedly' or 'on a video call, according to Brockman'. Brockman (S05) also said he learned of his own removal from the board 'in a separate call with Sutskever a short time later'. [Fact-check 2026-12-02] All three quotes confirmed. 'Noon' appears in AP (S05) and TechCrunch (S06, 'a Friday noon call'); CBS (S07) carries the same AP text (byline 'CBS/AP') without the time, so S05 and S07 are not independent. Everything here rests on one participant's posts: narrate only with attribution ('according to Brockman') or keep to 'the board told him on a video call'. Do not narrate Sutskever's role as established fact.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C04",
+      "claim": "OpenAI said co-founder and president Greg Brockman would step down as board chairman but stay at the company; hours later he quit, posting his message to staff: 'based on today's news, i quit.'",
+      "category": "quote",
+      "historicalDate": "2023-11-17",
+      "evidence": "OpenAI (S01): \"As a part of this transition, Greg Brockman will be stepping down as chairman of the board and will remain in his role at the company, reporting to the CEO.\" AP (S05): \"But later on X, formerly Twitter, Brockman posted a message he sent to OpenAI employees in which he wrote, “based on today’s news, i quit.”\" TechCrunch (S06): \"“But based on today’s news, I quit. Genuinely wishing you all nothing but the best. I continue to believe in the mission of creating safe AGI that benefits all of humanity.”\"",
+      "sourceIds": [
+        "S01",
+        "S05",
+        "S06"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Capitalisation differs: AP quotes 'i quit' (lower case, as in Brockman's original style); TechCrunch and CBS print 'I quit'. The words are the same.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      },
+      "caveats": "[Fact-check 2026-12-02] All quotes confirmed verbatim (S01, S05, S06; CBS S07 prints 'I quit'). TechCrunch timestamps its report 4:21 pm PST on 17 Nov, 'hours after' the firing. Safe to narrate: 'Hours later, co-founder Greg Brockman quit.'"
+    },
+    {
+      "id": "C05",
+      "claim": "Microsoft was OpenAI's biggest backer. It had committed $13 billion to OpenAI, a figure Microsoft itself first disclosed in an October 2024 SEC filing ('total funding commitments of $13 billion'); at the time CNBC reported that Microsoft had 'invested $13 billion' and held a 49% stake. Microsoft's January 2023 announcement described only a 'multiyear, multibillion dollar' investment.",
+      "category": "figure",
+      "historicalDate": "2023-11",
+      "value": 13000000000,
+      "unit": "USD committed by Microsoft to OpenAI (total funding commitments, per Microsoft's 10-Q filings)",
+      "evidence": "Microsoft 10-Q, quarter to 30 Sep 2024 (S18): \"We have an investment in OpenAI Global, LLC (“OpenAI”) and have made total funding commitments of $13 billion.\" Microsoft 10-Q, quarter to 30 Sep 2025 (S19): \"have made total funding commitments of $13 billion, of which $11.6 billion has been funded as of September 30, 2025.\" CNBC (S13): \"OpenAI's outlook has been intertwined with Microsoft since the software giant invested $13 billion into OpenAI and integrated its AI models into Office and other Microsoft programs.\" CNBC (S14): \"To date, Microsoft's AI efforts, which include a cumulative $13 billion investment in OpenAI and a 49% stake in the company\" CNBC (S15): \"Microsoft holds a 49% stake in OpenAI.\" Microsoft (S17): \"Today, we are announcing the third phase of our long-term partnership with OpenAI through a multiyear, multibillion dollar investment\"",
+      "sourceIds": [
+        "S18",
+        "S19",
+        "S13",
+        "S14",
+        "S15",
+        "S17"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "'Invested' vs 'committed': Microsoft's own filings (S18, S19) call the $13 billion 'total funding commitments' and show only $11.6 billion had actually been funded even by Sep 2025, so in Nov 2023 it was NOT all invested. CNBC (S13) says 'invested $13 billion'; CNBC Investing Club commentary (S14) 'a cumulative $13 billion investment'; TechCrunch on 21 Nov 2023 (S20) said 'invested over $11 billion'. The 49% stake is press reporting (CNBC S14, S15; TechCrunch S20 'about 49%'; TechCrunch S06 'roughly half'), not confirmed by Microsoft in 2023, and refers to OpenAI's for-profit arm. AP (S05, S12) says only 'invested billions of dollars'. Microsoft had no board seat (CNBC, S13).",
+      "caveats": "[Fact-check 2026-12-02] Reworded from 'CNBC reported invested' to Microsoft's own primary wording. All quotes re-confirmed. Narrate: 'Microsoft, which had committed $13 billion to OpenAI' (or 'its biggest backer'). Do NOT say Microsoft 'had invested $13 billion' or 'owns half of OpenAI'; if the stake is mentioned, say 'a reported 49% stake'.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      }
+    },
+    {
+      "id": "C06",
+      "claim": "After the board named former Twitch CEO Emmett Shear as a second interim CEO late on Sunday 19 November, Microsoft CEO Satya Nadella announced on X, late that Sunday night US time (Microsoft's blog dates the statement 19 Nov; US outlets reported it on Monday 20 Nov), that Altman and Brockman 'will be joining Microsoft to lead a new advanced AI research team.'",
+      "category": "quote",
+      "historicalDate": "2023-11-19",
+      "evidence": "Microsoft (S04): \"Posted Nov. 19, 2023 Satya Nadella: We remain committed to our partnership with OpenAI and have confidence in our product roadmap, our ability to continue to innovate with everything we announced at Microsoft Ignite, and in continuing to support our customers and partners. We look forward to getting to know Emmett Shear and OAI’s new leadership team and working with them. And we’re extremely excited to share the news that Sam Altman and Greg Brockman, together with colleagues, will be joining Microsoft to lead a new advanced AI research team.\" CBS (S07): \"Microsoft announced Monday that it has hired Sam Altman\" … \"Nadella also said the software maker, the largest investor in OpenAI, looked \"forward to getting to know\" OpenAI's new chief executive, former Twitch leader Emmett Shear, who was named to replace Altman.\" CBS (S11): \"After an attempt to get Altman reinstated unraveled, OpenAI's four-person board on Sunday night appointed Emmett Shear, the co-founder and former CEO of Twitch, a game-streaming website, as interim CEO, replacing Murati.\"",
+      "sourceIds": [
+        "S04",
+        "S07",
+        "S11"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Timing: Microsoft's blog (S04) labels this statement 'Posted Nov. 19, 2023'; CBS (S07) says 'Microsoft announced Monday'; CNBC (S14) says Nadella 'wrote overnight on X'; Wired (S08) says 'Hours later' after the board told staff 'last night'. It was late Sunday 19 Nov Pacific / early Monday 20 Nov Eastern and UTC. Safest narration: 'within days' or 'by Monday'.",
+      "caveats": "Altman never actually started at Microsoft; he returned to OpenAI (C11). Altman later wrote (S04) 'when i decided to join msft on sun evening, it was clear that was the best path for me and the team.' [Fact-check 2026-12-02] Quotes confirmed verbatim in S04, S07, S11. Corrected the date: the primary source dates the statement 19 Nov, not 20 Nov. Safe to narrate: 'Microsoft announced it was hiring him.'",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      }
+    },
+    {
+      "id": "C07",
+      "claim": "On Monday 20 November more than 700 of OpenAI's roughly 770 employees signed an open letter threatening to quit and join Altman at Microsoft unless the board resigned and reinstated Altman and Brockman.",
+      "category": "figure",
+      "historicalDate": "2023-11-20",
+      "value": 700,
+      "unit": "employees who signed (more than; of roughly 770)",
+      "evidence": "Bloomberg (S09): \"More than 700 of the AI firm's roughly 770 employees signed a letter on Monday addressed to OpenAI's board\" NYT via NZ Herald (S10): \"The future of OpenAI is in jeopardy after more than 700 of its 770 employees signed a letter saying they\" Wired (S08): \"By 5:10 pm ET on Monday, some 738 out of OpenAI’s around 770 employees, or about 95 percent of the company, had signed the letter.\" CBS (S11): \"More than 500 of OpenAI's roughly 770 employees are also demanding that the four-person board behind Altman's firing resign\"",
+      "sourceIds": [
+        "S09",
+        "S10",
+        "S08",
+        "S11"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The count rose during the day, so outlets differ by time of reporting: CBS 'More than 500' (earlier count); Bloomberg and NYT 'more than 700'; Wired 'more than 730' and '738' by 5:10 pm ET (about 95%); NPR (not retrieved, seen only in a search snippet) reportedly gave 702. Headcount: 'roughly/around 770' (Bloomberg, Wired, CBS), '770' (NYT), but the same NYT piece also says 'nearly 800 staff'. No official final count was published.",
+      "caveats": "Narrate 'more than 700 of about 770 staff' or 'over 90%'. Signatures were collected online and were not independently audited. [Fact-check 2026-12-02] All four counts confirmed verbatim: Bloomberg (S09) 'More than 700 of the AI firm's roughly 770 employees'; NYT (S10) 'more than 700 of its 770 employees'; Wired (S08) headline 'More than 730' and '738 out of OpenAI's around 770 employees' by 5:10 pm ET; CBS (S11) 'More than 500' (earlier count). The 'nearly 800' in S10 is the NZ Herald's own standfirst, not NYT text. Best-supported narration: 'more than 700 of OpenAI's roughly 770 employees' (three independent outlets). Avoid exact 738 or 95% (one outlet, one moment in time).",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      }
+    },
+    {
+      "id": "C08",
+      "claim": "The employees' letter told the board: 'Your conduct has made it clear you did not have the competence to oversee OpenAI' and said 'Microsoft has assured us that there are positions for all OpenAI employees at this new subsidiary should we choose to join.' They also said they could not work with people who 'lack competence, judgement and care for our mission and employees.'",
+      "category": "quote",
+      "historicalDate": "2023-11-20",
+      "evidence": "Wired (S08), letter text: \"The process through which you terminated Sam Altman and removed Greg Brockman from the board has jeopardized all of this work and undermined our mission and company. Your conduct has made it clear you did not have the competence to oversee OpenAI.\" … \"We, the undersigned, may choose to resign from OpenAI and join the newly announced Microsoft subsidiary run by Sam Altman and Greg Brockman. Microsoft has assured us that there are positions for all OpenAI employees at this new subsidiary should we choose to join. We will take this step imminently, unless all current board members resign, and the board appoints two new lead independent directors, such as Bret Taylor and Will Hurd, and reinstates Sam Altman and Greg Brockman.\" … \"We are unable to work for or with people that lack competence, judgement and care for our mission and employees.\" Bloomberg (S09): \"unable to work for or with people that lack competence, judgment and care for our mission and employees.\" … \"has assured us there are positions for all OpenAI employees\" CBS (S11): \"We are unable to work for or with people that lack competence, judgement (sic) and care for our mission and employees.\"",
+      "sourceIds": [
+        "S08",
+        "S09",
+        "S11"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Minor transcription differences: Wired prints 'judgement', CBS 'judgement (sic)', Bloomberg 'judgment'; Bloomberg quotes 'has assured us there are positions' (without 'that').",
+      "caveats": "The letter is known from press transcriptions (Wired; first posted by Kara Swisher per CBS), not from an OpenAI document. Microsoft's assurance is the employees' claim. [Fact-check 2026-12-02] Wired's full letter text confirmed. But among retrieved sources the sentence 'Your conduct has made it clear you did not have the competence to oversee OpenAI' appears ONLY in Wired (single transcription); the 'assured us' sentence is also in Bloomberg (without 'that'); CBS (S11) contains neither of those two sentences. The best-corroborated line (Wired, Bloomberg, CBS) is 'lack competence, judgement and care for our mission and employees'. If quoting on screen, prefer that line; quote 'did not have the competence to oversee OpenAI' only with the attribution 'the letter, as published by Wired'.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C09",
+      "claim": "Board member Ilya Sutskever, who had told Altman he was fired, signed the letter and posted on X on 20 November: 'I deeply regret my participation in the board's actions.'",
+      "category": "quote",
+      "historicalDate": "2023-11-20",
+      "evidence": "CBS (S11): \"\"I deeply regret my participation in the board's actions. I never intended to harm OpenAI. I love everything we've built together and I will do everything I can to reunite the company,\" Sutskever posted Monday on X.\" Wired (S08): \"Remarkably, the letter’s signees include Ilya Sutskever, the company’s chief scientist and a member of its board\" Bloomberg (S09): \"Among the many employees and executives who signed the letter were Murati, OpenAI's chief technology officer who had been named interim CEO on Friday, and Ilya Sutskever\"",
+      "sourceIds": [
+        "S11",
+        "S08",
+        "S09",
+        "S07"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "His role in telling Altman rests on Brockman's account (C03). [Fact-check 2026-12-02] Sutskever's post confirmed verbatim in CBS (S07, S11), Wired (S08, curly apostrophes) and Bloomberg (S09); Wired and Bloomberg both say he signed. Wired: he posted 'Shortly before the letter was released'; CBS S07: 'on Monday morning'. Safe to narrate: 'Even board member Ilya Sutskever signed, posting: I deeply regret my participation in the board's actions.' Do not say he 'told Altman he was fired' without 'according to Brockman'.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      }
+    },
+    {
+      "id": "C10",
+      "claim": "Four days after the firing, late on Tuesday 21 November 2023 (shortly before 10:06 pm Pacific; already Wednesday 22 November in UTC and Europe), OpenAI said on X that it had 'reached an agreement in principle' for Altman to return as CEO, with a new initial board of Bret Taylor (chair), Larry Summers and Adam D'Angelo, the only member of the old board to stay.",
+      "category": "date",
+      "historicalDate": "2023-11-21",
+      "evidence": "AP (S12): \"The San Francisco-based company said late Tuesday that it “reached an agreement in principle” for co-founder Sam Altman to return as CEO under a different board of directors.\" … \"The new board will be led by former Salesforce co-CEO Bret Taylor, who chaired Twitter’s board before Elon Musk took over the platform last year. The other members will be former U.S. Treasury Secretary Larry Summers and Quora CEO Adam D’Angelo, the only member of the previous board to stay on.\" OpenAI (S02): \"I am returning to OpenAI as CEO. Mira will return to her role as CTO. The new initial board will consist of Bret Taylor (Chair), Larry Summers, and Adam D’Angelo.\" OpenAI (S03): \"the Special Committee recommended to the full Board that it endorse the November 21 decision to rehire Mr. Altman and Mr. Brockman.\" TechCrunch (S20), timestamped \"10:06 PM PST · November 21, 2023\": \"OpenAI, which is the most valuable U.S. startup, said it has reached an “agreement in principle” for Altman’s return.\"",
+      "sourceIds": [
+        "S12",
+        "S02",
+        "S03",
+        "S04",
+        "S20"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Timing: firing announced early Friday afternoon 17 Nov Pacific (S01, S10); return agreement posted late Tuesday 21 Nov Pacific (AP S12 'late Tuesday'; TechCrunch S20 report at 10:06 pm PST; AP syndication 1:43 am EST 22 Nov; OpenAI's own S03 calls it 'the November 21 decision'). That is four days (about four and a half days of elapsed time). 'Five days later' is WRONG; it comes from UTC/European dating (22 Nov) or inclusive counting (TechCrunch S20: 'an intense five days'). The formal return came on 29 Nov (C11), twelve days after the firing.",
+      "caveats": "[Fact-check 2026-12-02] Corrected: 'four days later' is accurate; 'five days later' is not and must not be narrated. AP and OpenAI quotes confirmed verbatim. The 21 Nov announcement was an agreement in principle ('We are collaborating to figure out the details', AP S12); narrate 'Four days later, OpenAI agreed to bring him back' rather than 'he was back as CEO', since the return was formalised on 29 Nov.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      }
+    },
+    {
+      "id": "C11",
+      "claim": "On 29 November 2023 OpenAI formally announced Altman's return as CEO, Murati back as CTO and Brockman back as President, with Microsoft getting a non-voting observer seat on the board. Altman told staff: 'we didn't lose a single employee.'",
+      "category": "quote",
+      "historicalDate": "2023-11-29",
+      "evidence": "OpenAI (S02): \"November 29, 2023\" … \"Mira Murati as CTO, Greg Brockman returns as President.\" … \"Now that we’re through all of this, we didn’t lose a single employee. You stood firm for each other, this company, and our mission.\" … \"We clearly made the right choice to partner with Microsoft and I’m excited that our new board will include them as a non-voting observer.\" CNBC (S13): \"Microsoft will have a non-voting board seat at OpenAI, the company announced on Wednesday.\"",
+      "sourceIds": [
+        "S02",
+        "S13"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "'Didn't lose a single employee' is Altman's own claim, not independently verified; attribute it to him. Sutskever left the board (S02: 'Ilya will no longer serve on the board'). [Fact-check 2026-12-02] All OpenAI quotes confirmed verbatim in S02 (dated 'November 29, 2023'); CNBC (S13) confirms the non-voting seat. Safe to narrate with attribution: 'Altman told staff: we didn't lose a single employee.'",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C12",
+      "claim": "At the time, OpenAI was arranging an employee share sale led by Thrive Capital that was reported to value the company at about $86 billion; Bloomberg reported the firing put it in doubt, and CNBC reported it was back on track after Altman's return.",
+      "category": "figure",
+      "historicalDate": "2023-11",
+      "value": 86000000000,
+      "unit": "USD reported valuation in employee tender offer",
+      "evidence": "Bloomberg (S09): \"Thrive Capital had been expected to lead an offer for employee shares, a deal that would value OpenAI at $86 billion. As of this weekend, the firm had not yet wired the money and it told OpenAI that Altman's departure would affect its actions.\" CNBC (S15): \"The tender offer will value OpenAI at the same levels as previously reported in October, around $86 billion, and is being led by Josh Kushner's Thrive Capital, according to the people familiar\" … \"The round and previously reported valuation were jeopardized by Sam Altman's temporary ouster earlier in November, but his return cleared the way for the tender offer to proceed.\"",
+      "sourceIds": [
+        "S09",
+        "S15",
+        "S07"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Based on anonymous sources; OpenAI did not confirm the figure. CBS (S07) says 'a valuation in excess of $80 billion, according to media outlets including Bloomberg News and The New York Times'. Bloomberg (S09) separately reported private share blocks offered at a value 'in excess of $100 billion' the week before (see excluded). [Fact-check 2026-12-02] CNBC (S15) says the figure was 'previously reported in October' and attributes it to 'two people familiar with the matter'; Bloomberg (S09) gives no source for the $86 billion. Both outlets' quotes confirmed verbatim.",
+      "caveats": "Narrate only as reported: 'a share sale that reportedly valued OpenAI at about $86 billion'. Never state the $86 billion as an official valuation; OpenAI did not confirm it. A tender offer is a sale of existing employee shares, not new fundraising (CNBC S15). [Fact-check 2026-12-02] Attribution checked: two independent outlets (Bloomberg, CNBC), both relying on unnamed sources; keep 'reportedly' or 'Bloomberg reported'.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C13",
+      "claim": "On 8 March 2024 OpenAI published its Special Committee's summary of an outside review by law firm WilmerHale (more than 30,000 documents reviewed, dozens of interviews). According to that summary, WilmerHale found 'a breakdown in trust' between the prior board and Altman, and found that the prior board 'acted within its broad discretion to terminate Mr. Altman, but also found that his conduct did not mandate removal.' The decision did not arise from concerns about product safety or security, the pace of development, OpenAI's finances or its statements to investors, customers or business partners. Altman would rejoin the board.",
+      "category": "fact",
+      "historicalDate": "2024-03-08",
+      "evidence": "OpenAI (S03): \"March 8, 2024\" … \"WilmerHale reviewed more than 30,000 documents; conducted dozens of interviews\" … \"WilmerHale found there was a breakdown in trust between the prior Board and Mr. Altman that precipitated the events of November 17.\" … \"WilmerHale also found that the prior Board’s decision did not arise out of concerns regarding product safety or security, the pace of development, OpenAI’s finances, or its statements to investors, customers, or business partners. Instead, it was a consequence of a breakdown in the relationship and loss of trust between the prior Board and Mr. Altman.\" … \"WilmerHale found that the prior Board acted within its broad discretion to terminate Mr. Altman, but also found that his conduct did not mandate removal.\" … \"Sam Altman, as CEO, will rejoin the OpenAI Board of Directors.\"",
+      "sourceIds": [
+        "S03"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "This is OpenAI's own summary of the review, released by its Special Committee (Bret Taylor and Larry Summers, per S02); the WilmerHale report itself was not published. It is a private law-firm review, not a court finding: legalStage 'none'. Attribute as 'a review commissioned by OpenAI's new board found…'. The summary also says the prior board acted 'without advance notice to key stakeholders, and without a full inquiry'. [Fact-check 2026-12-02] Every quote confirmed verbatim against S03. Exact wording: 'WilmerHale found that the prior Board acted within its broad discretion to terminate Mr. Altman, but also found that his conduct did not mandate removal.' Attribution must make clear this is OpenAI's summary: narrate 'OpenAI said an outside law-firm review found his conduct did not mandate removal'. Do not say 'WilmerHale cleared Altman' or 'the report found' as if the report were public. S03 says Altman 'will rejoin' the board (announced 8 Mar 2024).",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C14",
+      "claim": "Eleven days before the firing, at OpenAI's first developer conference (DevDay, 6 November 2023), Altman announced that ChatGPT had 100 million weekly active users.",
+      "category": "figure",
+      "historicalDate": "2023-11-06",
+      "value": 100000000,
+      "unit": "ChatGPT weekly active users (as announced by Altman)",
+      "evidence": "TechCrunch (S16): \"ChatGPT now has 100 million weekly active users, OpenAI CEO Sam Altman announced on Monday at the company’s first developer conference in San Francisco.\" TechCrunch (S06): \"The announcement comes less than two weeks after OpenAI held its maiden developer conference, where Altman shared that ChatGPT had amassed 100 million users.\" Fox Business (S21): \"ChatGPT, launched in November 2022, now has 100 million weekly active users, Altman said.\"",
+      "sourceIds": [
+        "S16",
+        "S21",
+        "S06"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "S06 says only '100 million users'; S16 specifies 'weekly active users'. Bret Taylor's 29 Nov message (S02) says ChatGPT 'has made artificial intelligence a part of daily life for hundreds of millions of people' (unquantified). The figure is OpenAI's own, not independently audited; OpenAI's keynote recording was not retrieved.",
+      "caveats": "Narrate as '100 million people a week, according to Altman'. [Fact-check 2026-12-02] TechCrunch quotes confirmed; S06 and S16 are the same outlet, so an independent second outlet (Fox Business, S21) was added. TechCrunch timestamp 10:49 am PST, 6 Nov 2023. 'Eleven days' (6 to 17 Nov) is correct. Safe to narrate with attribution: 'Eleven days earlier, Altman had announced 100 million weekly users.'",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-02",
+        "notes": "Owner approved the cited facts in chat (approve and make public), 2 Dec 2026"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "claim": "Altman was fired because of a secret AI breakthrough ('Q*') and a staff letter warning the board about it.",
+      "reason": "Based on Reuters and The Information reports citing anonymous sources; Reuters was not accessible and the claim was never confirmed by OpenAI. The WilmerHale summary (S03) says the decision 'did not arise out of concerns regarding product safety or security, the pace of development'. Rumour: do not narrate.",
+      "sourceIds": [
+        "S03"
+      ]
+    },
+    {
+      "claim": "The real reason was a clash over AI safety or over how fast to commercialise (as speculated by analysts and in press reports).",
+      "reason": "Speculation (e.g. New Street Research in CBS S11; Bloomberg S09 'people with knowledge of the matter'). Emmett Shear said the board 'did *not* remove Sam over any specific disagreement on safety' (CBS S07) and the WilmerHale summary (S03) attributes it to a breakdown of trust. Use only the board's stated reason (C02) and the review summary (C13).",
+      "sourceIds": [
+        "S11",
+        "S09",
+        "S07",
+        "S03"
+      ]
+    },
+    {
+      "claim": "Altman's side projects (raising money for an AI chip venture from Middle Eastern funds; a hardware device with Jony Ive) triggered the firing.",
+      "reason": "Bloomberg (S09) reports the fundraising from an anonymous source but does not establish it as the cause. Not needed for the Short.",
+      "sourceIds": [
+        "S09"
+      ]
+    },
+    {
+      "claim": "The video call was on Google Meet; Sutskever texted Altman the night before; Murati was told the night before.",
+      "reason": "Details from Brockman's X posts. 'Google Meet' appears only in an Axios page that returned HTTP 403 and was not retrieved. TechCrunch (S06) quotes Brockman that management learned 'shortly after, other than Mira who found out the night prior'. Single-participant account; keep narration to 'a video call' (C03).",
+      "sourceIds": [
+        "S06"
+      ]
+    },
+    {
+      "claim": "Exactly 702 (or 738, or 95%) of 770 employees signed the letter.",
+      "reason": "Counts changed throughout the day and no official tally exists. NPR's '702' was seen only in a search snippet (page timed out). Use 'more than 700 of about 770' (C07).",
+      "sourceIds": [
+        "S08",
+        "S09",
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "claim": "OpenAI was worth more than $100 billion on private markets before the firing; some investors considered writing their stakes down to zero.",
+      "reason": "Bloomberg (S09) anonymous-source reporting only; not corroborated. Use the reported ~$86 billion tender valuation (C12) if any figure is needed.",
+      "sourceIds": [
+        "S09"
+      ]
+    },
+    {
+      "claim": "Microsoft 'owns' OpenAI or controls it.",
+      "reason": "Microsoft's reported 49% stake is in the capped-profit arm; OpenAI remained controlled by its nonprofit board and Microsoft had no board seat until it got a non-voting observer seat (S13). Avoid 'owns'.",
+      "sourceIds": [
+        "S13",
+        "S15"
+      ]
+    },
+    {
+      "claim": "Later events: former board members' public accounts of why they fired Altman (2024), the departures of Sutskever and Murati, Microsoft giving up its observer seat, and lawsuits including Musk v. OpenAI.",
+      "reason": "Out of scope for this episode by editorial choice (the story ends with the March 2024 review). Lawsuits and anything about Altman's private life are deliberately excluded.",
+      "sourceIds": []
+    },
+    {
+      "claim": "'Five days later he was back' (the original working title) / 'five days later'.",
+      "reason": "[Fact-check 2026-12-02] Inaccurate. Firing announced Fri 17 Nov 2023 (Pacific); return agreement announced late Tue 21 Nov Pacific (C10) = four days. 'Five days' comes from UTC/European dating (22 Nov) or inclusive counting. Use 'four days later'.",
+      "sourceIds": [
+        "S01",
+        "S12",
+        "S20",
+        "S03"
+      ]
+    },
+    {
+      "claim": "Microsoft 'invested $13 billion' in OpenAI (as of November 2023).",
+      "reason": "[Fact-check 2026-12-02] Microsoft's own filings (S18, S19) describe $13 billion of funding commitments, of which only $11.6 billion had been funded by Sep 2025. Use 'committed $13 billion' (C05).",
+      "sourceIds": [
+        "S18",
+        "S19",
+        "S13"
+      ]
+    }
+  ],
+  "data": []
+}

@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "episodeId": "covid-senators",
+  "generatedAt": "2026-12-02T19:26:13.883Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 35.3667,
+  "words": 86,
+  "wps": 3.11,
+  "hook": {
+    "text": "This senator sold up to $1.7 million in stock.",
+    "seconds": 3.85,
+    "firstVisual": "kinetic",
+    "strategy": null,
+    "score": 60
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 4.5,
+        "inferred": false
+      },
+      {
+        "sceneId": "ready",
+        "role": "escalation",
+        "start": 4.2,
+        "end": 8.0333,
+        "inferred": false
+      },
+      {
+        "sceneId": "crash",
+        "role": "turn",
+        "start": 7.7333,
+        "end": 11.2667,
+        "inferred": false
+      },
+      {
+        "sceneId": "who",
+        "role": "context",
+        "start": 10.9667,
+        "end": 15.6,
+        "inferred": false
+      },
+      {
+        "sceneId": "sale",
+        "role": "escalation",
+        "start": 15.3,
+        "end": 19.1333,
+        "inferred": false
+      },
+      {
+        "sceneId": "private",
+        "role": "escalation",
+        "start": 18.8333,
+        "end": 24.4,
+        "inferred": false
+      },
+      {
+        "sceneId": "fbi",
+        "role": "escalation",
+        "start": 24.1,
+        "end": 29.2333,
+        "inferred": false
+      },
+      {
+        "sceneId": "defence",
+        "role": "context",
+        "start": 28.9333,
+        "end": 32.4667,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 32.1667,
+        "end": 35.3667,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 75% of transitions.",
+      "The hook states the outcome first, then the story rewinds — an outcome-led opening.",
+      "No scene plays the consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "This senator sold up to $1.7 million in stock.",
+      "start": 0.157,
+      "end": 3.851,
+      "words": 9,
+      "syllables": 17,
+      "wps": 2.44,
+      "numbers": [
+        "$1.7 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "ready",
+      "index": 1,
+      "text": "Six days after telling America it was ready for the virus.",
+      "start": 4.424,
+      "end": 7.393,
+      "words": 11,
+      "syllables": 18,
+      "wps": 3.7,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "America"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "crash",
+      "index": 2,
+      "text": "Then the market crashed.",
+      "start": 7.957,
+      "end": 9.133,
+      "words": 4,
+      "syllables": 5,
+      "wps": 3.4,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "crash",
+      "index": 3,
+      "text": "It lost about a third.",
+      "start": 9.535,
+      "end": 10.635,
+      "words": 5,
+      "syllables": 6,
+      "wps": 4.55,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 4,
+      "text": "His name?",
+      "start": 11.191,
+      "end": 11.64,
+      "words": 2,
+      "syllables": 2,
+      "wps": 4.45,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 5,
+      "text": "Richard Burr.",
+      "start": 12.116,
+      "end": 12.737,
+      "words": 2,
+      "syllables": 3,
+      "wps": 3.22,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Richard Burr"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 6,
+      "text": "Chair of the Senate Intelligence Committee.",
+      "start": 13.135,
+      "end": 14.96,
+      "words": 6,
+      "syllables": 12,
+      "wps": 3.29,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [
+        "Senate Intelligence Committee"
+      ],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "sale",
+      "index": 7,
+      "text": "His 33 sales that day included hotel stocks.",
+      "start": 15.524,
+      "end": 18.512,
+      "words": 8,
+      "syllables": 13,
+      "wps": 2.68,
+      "numbers": [
+        "33"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "private",
+      "index": 8,
+      "text": "Two weeks later, in private, he called it “more akin to the 1918 pandemic.”",
+      "start": 19.057,
+      "end": 23.761,
+      "words": 14,
+      "syllables": 24,
+      "wps": 2.98,
+      "numbers": [],
+      "dates": [
+        "1918"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "fbi",
+      "index": 9,
+      "text": "In May, the FBI seized his phone.",
+      "start": 24.324,
+      "end": 26.759,
+      "words": 7,
+      "syllables": 9,
+      "wps": 2.87,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [
+        "FBI"
+      ],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "fbi",
+      "index": 10,
+      "text": "He stepped aside as chair.",
+      "start": 27.142,
+      "end": 28.625,
+      "words": 5,
+      "syllables": 6,
+      "wps": 3.37,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "defence",
+      "index": 11,
+      "text": "Burr denied wrongdoing, citing public news reports.",
+      "start": 29.138,
+      "end": 31.841,
+      "words": 7,
+      "syllables": 12,
+      "wps": 2.59,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Burr"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.14
+    },
+    {
+      "sceneId": "payoff",
+      "index": 12,
+      "text": "The outcome?",
+      "start": 32.391,
+      "end": 32.974,
+      "words": 2,
+      "syllables": 3,
+      "wps": 3.43,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "payoff",
+      "index": 13,
+      "text": "He was never charged.",
+      "start": 33.451,
+      "end": 34.378,
+      "words": 4,
+      "syllables": 5,
+      "wps": 4.31,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": true,
+      "newInfo": 0,
+      "repetition": 0
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did it come to this — \"This senator sold up to $1.7 million in stock\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.157,
+          "text": "This senator sold up to $1.7 million in stock."
+        },
+        "resolved": {
+          "sceneId": "crash",
+          "t": 9.535,
+          "text": "It lost about a third."
+        },
+        "evidence": [
+          "outcome-first hook (sold, million) leaves \"how?\" open",
+          "resolved by the outcome that follows + cue \"lost\""
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "His name?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "who",
+          "t": 11.191,
+          "text": "His name?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L3",
+        "question": "The outcome?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "payoff",
+          "t": 32.391,
+          "text": "The outcome?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L4",
+        "question": "What happens after \"He was never charged\"?",
+        "kind": "withheld-outcome",
+        "opened": {
+          "sceneId": "payoff",
+          "t": 33.451,
+          "text": "He was never charged."
+        },
+        "resolved": null,
+        "evidence": [
+          "short negated beat: \"He was never charged.\""
+        ]
+      }
+    ],
+    "openAtEnd": 3
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 5,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 35.37,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 35.4,
+    "estimatedSeconds": 36.4,
+    "essentialBeats": 7,
+    "rationale": [
+      "8 narrated scene(s) introduce new verified claims → 6.8 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+      "Actual length 35.4 s is under 55–60 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 36.4 s vs narration 35.4 s (-1 s)."
+    ]
+  },
+  "scores": {
+    "overall": 80,
+    "opening": 73,
+    "momentum": 85,
+    "clarity": 96,
+    "curiosity": 63,
+    "payoff": 100,
+    "pacing": 70
+  },
+  "findings": [
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "major",
+      "message": "The hook sentence ends at 3.9 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        3.851
+      ],
+      "evidence": [
+        "This senator sold up to $1.7 million in stock."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "35.4 s against a recommended 55–60 s for 7 essential beat(s).",
+      "evidence": [
+        "8 narrated scene(s) introduce new verified claims → 6.8 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+        "Actual length 35.4 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 36.4 s vs narration 35.4 s (-1 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "deadzone",
+      "category": "retention",
+      "severity": "minor",
+      "message": "4.7 s without new information (limit 4.5 s for High energy).",
+      "at": [
+        7.39,
+        12.12
+      ],
+      "evidence": [],
+      "suggestion": "Add a new fact, number or reveal inside this stretch, or cut it.",
+      "subjective": false
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.55 words/s.",
+      "sceneId": "crash",
+      "at": [
+        9.535,
+        10.635
+      ],
+      "evidence": [
+        "It lost about a third."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: His name?",
+      "sceneId": "who",
+      "at": [
+        11.191,
+        11.191
+      ],
+      "evidence": [
+        "His name?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        32.391,
+        32.974
+      ],
+      "evidence": [
+        "Burr denied wrongdoing, citing public news reports.",
+        "The outcome?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "payoff",
+      "at": [
+        33.451,
+        34.378
+      ],
+      "evidence": [
+        "He was never charged."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "info",
+      "message": "Loop never closed: The outcome?",
+      "sceneId": "payoff",
+      "at": [
+        32.391,
+        32.391
+      ],
+      "evidence": [
+        "The outcome?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "info",
+      "message": "Loop never closed: What happens after \"He was never charged\"?",
+      "sceneId": "payoff",
+      "at": [
+        33.451,
+        33.451
+      ],
+      "evidence": [
+        "He was never charged."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    }
+  ]
+}

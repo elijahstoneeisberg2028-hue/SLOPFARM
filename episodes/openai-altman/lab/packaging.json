@@ -1,0 +1,458 @@
+{
+  "version": 1,
+  "episodeId": "openai-altman",
+  "updatedAt": "2026-12-02T17:16:54.138Z",
+  "titles": [
+    {
+      "id": "ti-ec63e7b5",
+      "text": "OpenAI Fired Sam Altman. Four Days Later, It Took Him Back",
+      "strategy": "label",
+      "claims": [
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.22,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "0 number(s), 3 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.59,
+            "weight": 0.15,
+            "reason": "11 words, 3 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "Names altman, openai."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.67,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 33%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.76,
+            "weight": 0.15,
+            "reason": "58 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01)."
+          }
+        ],
+        "total": 62,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "58 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "62/100 · best on search (0.84): carries the search terms altman, openai. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.39,
+          "search": 0.84,
+          "browse": 0.41,
+          "channelPage": 0.49
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:06:59.291Z"
+    },
+    {
+      "id": "ti-editor-ff4796fe",
+      "text": "OpenAI Fired Sam Altman. Then 700 Staff Revolted",
+      "strategy": "specific-number",
+      "claims": [
+        "C01",
+        "C07"
+      ],
+      "source": "editor",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "8 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "Names altman, openai."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.67,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 33%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "48 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C07)."
+          }
+        ],
+        "total": 82,
+        "flags": [],
+        "explanation": "82/100 · best on search (0.94): carries the search terms altman, openai.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.63,
+          "search": 0.94,
+          "browse": 0.68,
+          "channelPage": 0.76
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-02T17:07:09.300Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-9_12",
+      "kind": "frame",
+      "time": 9.12,
+      "sceneId": "stakes",
+      "file": "lab/covers/cover-9.12.jpg",
+      "centralVisual": "counter: ChatGPT weekly users · 6 Nov 2023",
+      "text": "100M",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen.",
+      "claims": [
+        "C14"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.37,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 16 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 61,
+        "flags": [],
+        "explanation": "61/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.6,
+          "search": 0.48,
+          "browse": 0.68
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:06:59.332Z"
+    },
+    {
+      "id": "cv-21_05",
+      "kind": "frame",
+      "time": 21.05,
+      "sceneId": "microsoft",
+      "file": "lab/covers/cover-21.05.jpg",
+      "centralVisual": "counter: Microsoft’s funding commitment to OpenAI",
+      "text": "$13BN",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 4-word caption on screen, shows $13BN (supported).",
+      "claims": [
+        "C05",
+        "C06"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.22,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 18 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $13BN supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 54,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "54/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.39,
+          "search": 0.61,
+          "browse": 0.61
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:06:37.902Z"
+    },
+    {
+      "id": "cv-28_90",
+      "kind": "frame",
+      "time": 28.9,
+      "sceneId": "revolt",
+      "file": "lab/covers/cover-28.90.jpg",
+      "centralVisual": "counter: Staff who threatened to quit · 20 Nov 2023",
+      "text": "700+",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen, shows 700+, 770 (supported).",
+      "claims": [
+        "C07"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.32,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 19 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 700+, 770 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 60,
+        "flags": [],
+        "explanation": "60/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.43,
+          "search": 0.66,
+          "browse": 0.66
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:06:37.902Z"
+    },
+    {
+      "id": "cv-37_12",
+      "kind": "frame",
+      "time": 37.12,
+      "sceneId": "back",
+      "file": "lab/covers/cover-37.12.jpg",
+      "centralVisual": "date: 21 November 2023",
+      "text": "2023-11-21",
+      "strategy": "scene",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C10"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.9,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 11 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "3 word(s) shared with the hook."
+          }
+        ],
+        "total": 75,
+        "flags": [],
+        "explanation": "75/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.81,
+          "search": 0.75,
+          "browse": 0.7
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:16:51.231Z"
+    },
+    {
+      "id": "cv-43_61",
+      "kind": "frame",
+      "time": 43.61,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-43.61.jpg",
+      "centralVisual": "kinetic",
+      "text": "Old board: out",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C10"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.97,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 9 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 69,
+        "flags": [],
+        "explanation": "69/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.72,
+          "search": 0.78,
+          "browse": 0.78
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T17:16:51.231Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-editor-ff4796fe",
+      "by": "Elijah",
+      "at": "2026-12-02T17:07:16.853Z",
+      "reason": "Famous name + specific number; shortest; scores 82 vs 62",
+      "override": false
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 47,
+    "closure": 0.85,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a kinetic visual — match their framing so the replay cut is invisible.",
+        "example": "kinetic → kinetic"
+      }
+    ],
+    "verdict": "No natural loop (47/100), and none is needed — the story closes on its own (closure 85%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"ChatGPT’s company fired its CEO.\"",
+      "Ending (payoff): \"All but one of them, gone.\""
+    ]
+  }
+}

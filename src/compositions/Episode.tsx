@@ -42,6 +42,9 @@ const CameraDrift: React.FC<{
 	return <AbsoluteFill style={{transform: `scale(${scale}) translateY(${y}px)`, transformOrigin: origin}}>{children}</AbsoluteFill>;
 };
 
+/** Frames the first scene's visual is advanced by, so its entrance animation has finished at frame 0. */
+export const HOT_OPEN_FRAMES = 18;
+
 const SceneLayer: React.FC<{episode: Episode; t: SceneTiming; data: EpisodeProps['data']; punches: number[]}> = ({episode, t, data, punches}) => {
 	const frame = useCurrentFrame();
 	const scene = episode.scenes[t.index];
@@ -79,7 +82,14 @@ const SceneLayer: React.FC<{episode: Episode; t: SceneTiming; data: EpisodeProps
 					intensity={punchIntensity(episode, t.index)}
 					origin={scene.camera?.focus ? `${scene.camera.focus[0] * 100}% ${scene.camera.focus[1] * 100}%` : CAMERA_ORIGIN}
 				>
-					<VisualRenderer visual={scene.visual} />
+					{t.index === 0 ? (
+						// Hot open: the feed decides on the first frames, so the hook visual starts already drawn.
+						<Sequence from={-HOT_OPEN_FRAMES} layout="none">
+							<VisualRenderer visual={scene.visual} />
+						</Sequence>
+					) : (
+						<VisualRenderer visual={scene.visual} />
+					)}
 				</CameraDrift>
 				<Vignette strength={scene.background.vignette} />
 				{enter.overlay}
