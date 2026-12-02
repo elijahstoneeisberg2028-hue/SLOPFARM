@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-pizza",
+  "updatedAt": "2026-12-02T06:45:17.316Z",
+  "titles": [
+    {
+      "id": "ti-933e0269",
+      "text": "He Paid 10,000 Bitcoin for Two Pizzas",
+      "strategy": "label",
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.18,
+            "weight": 0.2,
+            "reason": "no mystery marker."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 3 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "7 words, 3 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 0%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "37 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C02)."
+          }
+        ],
+        "total": 73,
+        "flags": [],
+        "explanation": "73/100 · best on channelPage (0.65): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.59,
+          "search": 0.34,
+          "browse": 0.52,
+          "channelPage": 0.65
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-02T06:44:56.898Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-3_01",
+      "kind": "frame",
+      "time": 3.01,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-3.01.jpg",
+      "centralVisual": "counter: Paid for two pizzas · May 2010",
+      "text": "10000 BTC",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen.",
+      "claims": [
+        "C02"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.37,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 16 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "9 word(s) shared with the hook."
+          }
+        ],
+        "total": 71,
+        "flags": [],
+        "explanation": "71/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.75,
+          "search": 0.48,
+          "browse": 0.68
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T06:44:56.911Z"
+    },
+    {
+      "id": "cv-11_69",
+      "kind": "frame",
+      "time": 11.69,
+      "sceneId": "then",
+      "file": "lab/covers/cover-11.69.jpg",
+      "centralVisual": "counter: Value of 10,000 BTC · May 2010",
+      "text": "$41",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 2-word caption on screen, shows $41, 10,000, $41 (supported).",
+      "claims": [
+        "C03"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.56,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 13 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $41, 10,000, $41 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "3 word(s) shared with the hook."
+          }
+        ],
+        "total": 87,
+        "flags": [],
+        "explanation": "87/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.82,
+          "search": 0.78,
+          "browse": 0.78
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T06:44:56.911Z"
+    },
+    {
+      "id": "cv-18_85",
+      "kind": "frame",
+      "time": 18.85,
+      "sceneId": "first",
+      "file": "lab/covers/cover-18.85.jpg",
+      "centralVisual": "evidence: The first known bitcoin purchase",
+      "text": "WHY IT MATTERS",
+      "strategy": "scene",
+      "rationale": "After the last reveal (body) has settled, clear of transitions, 3-word caption on screen.",
+      "claims": [
+        "C07",
+        "C08"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.37,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 16 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "3 word(s) shared with the hook."
+          }
+        ],
+        "total": 59,
+        "flags": [],
+        "explanation": "59/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.6,
+          "search": 0.48,
+          "browse": 0.43
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T06:44:56.911Z"
+    },
+    {
+      "id": "cv-28_87",
+      "kind": "frame",
+      "time": 28.87,
+      "sceneId": "peak",
+      "file": "lab/covers/cover-28.87.jpg",
+      "centralVisual": "counter: At the all-time high · 6 Oct 2025",
+      "text": "$1.26BN",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen, shows $1.26BN, 10,000 (supported).",
+      "claims": [
+        "C10"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.38,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 15 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $1.26BN, 10,000 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 81,
+        "flags": [],
+        "explanation": "81/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.75,
+          "search": 0.69,
+          "browse": 0.69
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T06:44:56.911Z"
+    },
+    {
+      "id": "cv-35_03",
+      "kind": "frame",
+      "time": 35.03,
+      "sceneId": "now",
+      "file": "lab/covers/cover-35.03.jpg",
+      "centralVisual": "counter: Value of 10,000 BTC · 1 Dec 2026",
+      "text": "$596M",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, no caption on screen, shows the key figure $596M.",
+      "claims": [
+        "C09"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.67,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 18 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $596M, 10,000 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 90,
+        "flags": [],
+        "explanation": "90/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.87,
+          "search": 0.83,
+          "browse": 0.83
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T06:44:56.911Z"
+    },
+    {
+      "id": "cv-41_32",
+      "kind": "frame",
+      "time": 41.32,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-41.32.jpg",
+      "centralVisual": "quote",
+      "text": "You know, I don’t regret it.",
+      "strategy": "scene",
+      "rationale": "After the last reveal (attribution) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.93,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 10 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 60,
+        "flags": [],
+        "explanation": "60/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.58,
+          "search": 0.77,
+          "browse": 0.82
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T06:44:56.911Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-933e0269",
+      "by": "Elijah",
+      "at": "2026-12-02T06:45:17.315Z",
+      "reason": "The hook as a title; verified",
+      "override": false
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 42,
+    "closure": 0.7,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "callback",
+        "description": "The ending does not restate \"10,000\"; the opening's documented fact can be called back visually (on-screen figure), without adding a spoken fact.",
+        "example": "C02: THE DEAL. On 22 May 2010 Hanyecz reported on the same thread that he had 'successfully traded 10,000 bitcoins for pizza' and thanked 'jercos'. Jercos is Jeremy Sturdivant, who took the bitcoins and had two Papa John's pizzas delivered to Hanyecz's home in Florida."
+      },
+      {
+        "kind": "visual-match",
+        "description": "End on a frame that echoes the opening visual (counter: Paid for two pizzas · May 2010) instead of quote.",
+        "example": "quote → counter: Paid for two pizzas · May 2010"
+      }
+    ],
+    "verdict": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"Someone paid 10,000 bitcoin for two pizzas.\"",
+      "Ending (payoff): \"“I don’t regret it.”\""
+    ]
+  }
+}

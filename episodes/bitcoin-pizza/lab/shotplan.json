@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-pizza",
+  "generatedAt": "2026-12-02T06:42:15.235Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 2.84,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "cut",
+      "description": "Open on the counter visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 2.743,
+      "duration": 2.59,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"pizzas\".",
+      "rationale": "Fills a 4.5 s gap (High energy max 3 s).",
+      "trigger": "pizzas",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-offer-1",
+      "sceneId": "the-offer",
+      "start": -0.167,
+      "duration": 3.44,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (push).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C01",
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-offer-2",
+      "sceneId": "the-offer",
+      "start": 3.276,
+      "duration": 1.46,
+      "technique": "geo-move",
+      "visualType": "map",
+      "change": "cut",
+      "description": "Cut to a map insert on \"posted\".",
+      "rationale": "travel — \"posted\"; 2.8 s since the last change (High energy 1–3 s).",
+      "trigger": "posted",
+      "params": {
+        "title": "In May 2010, a Florida programmer named Laszlo posted the offer online"
+      },
+      "claims": [
+        "C01",
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "then-1",
+      "sceneId": "then",
+      "start": -0.167,
+      "duration": 3.47,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (wipe).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-deal-1",
+      "sceneId": "the-deal",
+      "start": -0.167,
+      "duration": 2.28,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-deal-2",
+      "sceneId": "the-deal",
+      "start": 2.117,
+      "duration": 2.25,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"two\".",
+      "rationale": "Fills a 4.0 s gap (High energy max 3 s).",
+      "trigger": "two",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "first-1",
+      "sceneId": "first",
+      "start": -0.167,
+      "duration": 1.81,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (shutter).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C07",
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "first-2",
+      "sceneId": "first",
+      "start": 1.646,
+      "duration": 2.02,
+      "technique": "highlight",
+      "visualType": "evidence",
+      "change": "highlight",
+      "description": "Highlight \"first\" in the evidence as it is spoken.",
+      "rationale": "emphasis — \"first\"; 1.2 s since the last change (High energy 1–3 s).",
+      "trigger": "first",
+      "claims": [
+        "C07",
+        "C08"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "more-1",
+      "sceneId": "more",
+      "start": -0.167,
+      "duration": 3.73,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "more-2",
+      "sceneId": "more",
+      "start": 3.563,
+      "duration": 1.93,
+      "technique": "reveal",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"bitcoin\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"bitcoin\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "bitcoin",
+      "claims": [
+        "C12"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "more-3",
+      "sceneId": "more",
+      "start": 5.495,
+      "duration": 1.24,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"it\".",
+      "rationale": "Fills a 3.2 s gap (High energy max 3 s).",
+      "trigger": "it",
+      "claims": [
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "peak-1",
+      "sceneId": "peak",
+      "start": -0.167,
+      "duration": 4.68,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (push).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C10"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "peak-2",
+      "sceneId": "peak",
+      "start": 4.509,
+      "duration": 0.56,
+      "technique": "kinetic",
+      "visualType": "counter",
+      "change": "typography",
+      "description": "Type-punch \"billion\" on screen.",
+      "rationale": "emphasis — \"billion\"; 1.3 s since the last change (High energy 1–3 s).",
+      "trigger": "billion",
+      "claims": [
+        "C10"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "now-1",
+      "sceneId": "now",
+      "start": -0.167,
+      "duration": 3.63,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (slideLeft).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "now-2",
+      "sceneId": "now",
+      "start": 3.459,
+      "duration": 2.08,
+      "technique": "highlight",
+      "visualType": "counter",
+      "change": "highlight",
+      "description": "Highlight \"$596 million\" in the counter as it is spoken.",
+      "rationale": "money — \"$596 million\"; 1.9 s since the last change (High energy 1–3 s).",
+      "trigger": "$596",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "now-3",
+      "sceneId": "now",
+      "start": 5.535,
+      "duration": 0.6,
+      "technique": "camera",
+      "visualType": "counter",
+      "change": "typography",
+      "description": "Type-punch \"million\" on screen.",
+      "rationale": "emphasis — \"million\"; 2.1 s since the last change (High energy 1–3 s).",
+      "trigger": "million",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 1.83,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (iris).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C11"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-2",
+      "sceneId": "payoff",
+      "start": 1.661,
+      "duration": 1.13,
+      "technique": "highlight",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"I\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"I\"; 1.3 s since the last change (High energy 1–3 s).",
+      "trigger": "I",
+      "claims": [
+        "C11"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "payoff-3",
+      "sceneId": "payoff",
+      "start": 2.79,
+      "duration": 1.08,
+      "technique": "reveal",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"it\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"it\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "it",
+      "claims": [
+        "C11"
+      ],
+      "priority": "optional"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "the-offer",
+      "current": "evidence",
+      "suggested": "date",
+      "reason": "Narration states date \"May 2010\" that the evidence visual cannot show. Supported by C01, C05.",
+      "params": {
+        "type": "date",
+        "date": "May 2010",
+        "label": "In May 2010, a Florida programmer named Laszlo posted the offer online"
+      }
+    },
+    {
+      "sceneId": "more",
+      "current": "kinetic",
+      "suggested": "counter",
+      "reason": "Narration states figure \"100,000\" that the kinetic visual cannot show. Supported by C12.",
+      "params": {
+        "type": "counter",
+        "to": 100000,
+        "label": "He spent about 100,000 bitcoin that summer, much of it on pizza"
+      }
+    },
+    {
+      "sceneId": "now",
+      "current": "counter",
+      "suggested": "date",
+      "reason": "Repeats the previous scene's counter visual. Supported by C09."
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 9,
+    "maxRepeat": 1,
+    "avgShotSeconds": 2.23,
+    "changesPer10s": 4.48
+  },
+  "findings": []
+}

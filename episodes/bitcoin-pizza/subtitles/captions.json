@@ -1,0 +1,835 @@
+{
+  "episodeId": "bitcoin-pizza",
+  "fps": 30,
+  "totalSeconds": 41.766666666666666,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1572,
+      "end": 1.3655000000000002,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Someone",
+          "start": 0.1572,
+          "end": 0.42569999999999997,
+          "emphasis": null
+        },
+        {
+          "text": "paid",
+          "start": 0.48319999999999996,
+          "end": 0.6749999999999999,
+          "emphasis": null
+        },
+        {
+          "text": "10,000",
+          "start": 0.7901,
+          "end": 1.3079,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.3655000000000002,
+      "end": 2.9779,
+      "position": "lower",
+      "words": [
+        {
+          "text": "bitcoin",
+          "start": 1.3655000000000002,
+          "end": 1.7107,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "for",
+          "start": 1.8066,
+          "end": 1.8833000000000002,
+          "emphasis": null
+        },
+        {
+          "text": "two",
+          "start": 1.9408,
+          "end": 2.0559,
+          "emphasis": null
+        },
+        {
+          "text": "pizzas.",
+          "start": 2.1518,
+          "end": 2.5737,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 2.9779,
+      "end": 3.4207,
+      "position": "lower",
+      "words": [
+        {
+          "text": "What",
+          "start": 2.9779,
+          "end": 3.0741,
+          "emphasis": null
+        },
+        {
+          "text": "are",
+          "start": 3.1126,
+          "end": 3.1897,
+          "emphasis": null
+        },
+        {
+          "text": "those",
+          "start": 3.2089000000000003,
+          "end": 3.3437,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 3.4207,
+      "end": 4.566666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "coins",
+          "start": 3.4207,
+          "end": 3.7095000000000002,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 3.7672,
+          "end": 3.9598,
+          "emphasis": null
+        },
+        {
+          "text": "now?",
+          "start": 4.056,
+          "end": 4.2485,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-offer",
+      "start": 4.790533333333333,
+      "end": 6.043633333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "In",
+          "start": 4.790533333333333,
+          "end": 4.828733333333333,
+          "emphasis": null
+        },
+        {
+          "text": "May",
+          "start": 4.905233333333333,
+          "end": 5.039133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "2010,",
+          "start": 5.134733333333333,
+          "end": 5.593633333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-offer",
+      "start": 6.0907333333333336,
+      "end": 7.0850333333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "a",
+          "start": 6.0907333333333336,
+          "end": 6.1098333333333334,
+          "emphasis": null
+        },
+        {
+          "text": "Florida",
+          "start": 6.167233333333334,
+          "end": 6.473133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "programmer",
+          "start": 6.549633333333333,
+          "end": 7.027733333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-offer",
+      "start": 7.0850333333333335,
+      "end": 8.442633333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "named",
+          "start": 7.0850333333333335,
+          "end": 7.276233333333334,
+          "emphasis": null
+        },
+        {
+          "text": "Laszlo",
+          "start": 7.371833333333333,
+          "end": 7.811633333333333,
+          "emphasis": null
+        },
+        {
+          "text": "posted",
+          "start": 8.041133333333333,
+          "end": 8.385333333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-offer",
+      "start": 8.442633333333333,
+      "end": 9.733333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 8.442633333333333,
+          "end": 8.519133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "offer",
+          "start": 8.595633333333334,
+          "end": 8.786833333333334,
+          "emphasis": null
+        },
+        {
+          "text": "online.",
+          "start": 8.863333333333333,
+          "end": 9.398733333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "then",
+      "start": 9.9572,
+      "end": 10.7619,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Back",
+          "start": 9.9572,
+          "end": 10.1104,
+          "emphasis": null
+        },
+        {
+          "text": "then,",
+          "start": 10.1679,
+          "end": 10.321200000000001,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "then",
+      "start": 10.7619,
+      "end": 11.6049,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 10.7619,
+          "end": 10.8385,
+          "emphasis": null
+        },
+        {
+          "text": "coins",
+          "start": 10.896,
+          "end": 11.145100000000001,
+          "emphasis": null
+        },
+        {
+          "text": "were",
+          "start": 11.1834,
+          "end": 11.3175,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 11.3559,
+          "end": 11.5283,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "then",
+      "start": 11.6049,
+      "end": 13.066666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "about",
+          "start": 11.6049,
+          "end": 11.7965,
+          "emphasis": null
+        },
+        {
+          "text": "$41.",
+          "start": 11.8732,
+          "end": 12.7354,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-deal",
+      "start": 13.290433333333333,
+      "end": 14.151633333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Four",
+          "start": 13.290433333333333,
+          "end": 13.462733333333333,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 13.500933333333332,
+          "end": 13.673233333333332,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 13.749733333333332,
+          "end": 14.017633333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-deal",
+      "start": 14.151633333333333,
+      "end": 15.510233333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "someone",
+          "start": 14.151633333333333,
+          "end": 14.457833333333333,
+          "emphasis": null
+        },
+        {
+          "text": "took",
+          "start": 14.496033333333333,
+          "end": 14.630033333333333,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 14.706533333333333,
+          "end": 14.783133333333332,
+          "emphasis": null
+        },
+        {
+          "text": "deal:",
+          "start": 14.821333333333332,
+          "end": 15.070133333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-deal",
+      "start": 15.510233333333332,
+      "end": 16.715833333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "two",
+          "start": 15.510233333333332,
+          "end": 15.625133333333332,
+          "emphasis": null
+        },
+        {
+          "text": "Papa",
+          "start": 15.720733333333332,
+          "end": 15.931233333333333,
+          "emphasis": null
+        },
+        {
+          "text": "John’s",
+          "start": 15.969533333333333,
+          "end": 16.199233333333332,
+          "emphasis": null
+        },
+        {
+          "text": "pizzas,",
+          "start": 16.256633333333333,
+          "end": 16.62023333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-deal",
+      "start": 16.715833333333332,
+      "end": 17.433333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "delivered.",
+          "start": 16.715833333333332,
+          "end": 17.136833333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "first",
+      "start": 17.657200000000003,
+      "end": 18.7679,
+      "position": "lower",
+      "words": [
+        {
+          "text": "It’s",
+          "start": 17.657200000000003,
+          "end": 17.7529,
+          "emphasis": null
+        },
+        {
+          "text": "widely",
+          "start": 17.829500000000003,
+          "end": 18.1934,
+          "emphasis": null
+        },
+        {
+          "text": "cited",
+          "start": 18.2891,
+          "end": 18.576400000000003,
+          "emphasis": null
+        },
+        {
+          "text": "as",
+          "start": 18.653000000000002,
+          "end": 18.7104,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "first",
+      "start": 18.7679,
+      "end": 19.7636,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 18.7679,
+          "end": 18.8444,
+          "emphasis": null
+        },
+        {
+          "text": "first",
+          "start": 18.9019,
+          "end": 19.1508,
+          "emphasis": "gold"
+        },
+        {
+          "text": "real-world",
+          "start": 19.227400000000003,
+          "end": 19.687,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "first",
+      "start": 19.7636,
+      "end": 21.233333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "purchase",
+          "start": 19.7636,
+          "end": 20.1275,
+          "emphasis": "gold"
+        },
+        {
+          "text": "with",
+          "start": 20.184900000000003,
+          "end": 20.2998,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin.",
+          "start": 20.357300000000002,
+          "end": 20.8934,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "more",
+      "start": 21.4572,
+      "end": 22.6661,
+      "position": "lower",
+      "words": [
+        {
+          "text": "And",
+          "start": 21.4572,
+          "end": 21.534499999999998,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 21.592499999999998,
+          "end": 21.650499999999997,
+          "emphasis": null
+        },
+        {
+          "text": "didn’t",
+          "start": 21.708499999999997,
+          "end": 21.9405,
+          "emphasis": null
+        },
+        {
+          "text": "stop.",
+          "start": 22.017799999999998,
+          "end": 22.269099999999998,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "more",
+      "start": 22.6661,
+      "end": 24.0823,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 22.6661,
+          "end": 22.723499999999998,
+          "emphasis": null
+        },
+        {
+          "text": "spent",
+          "start": 22.799999999999997,
+          "end": 23.0297,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 23.106299999999997,
+          "end": 23.278499999999998,
+          "emphasis": null
+        },
+        {
+          "text": "100,000",
+          "start": 23.3359,
+          "end": 24.0249,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "more",
+      "start": 24.0823,
+      "end": 25.4221,
+      "position": "lower",
+      "words": [
+        {
+          "text": "bitcoin",
+          "start": 24.0823,
+          "end": 24.4651,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "that",
+          "start": 24.5417,
+          "end": 24.656499999999998,
+          "emphasis": null
+        },
+        {
+          "text": "summer,",
+          "start": 24.7331,
+          "end": 25.000999999999998,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "more",
+      "start": 25.4221,
+      "end": 26.733333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "much",
+          "start": 25.4221,
+          "end": 25.5752,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 25.651699999999998,
+          "end": 25.689999999999998,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 25.7474,
+          "end": 25.8048,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 25.8814,
+          "end": 25.9197,
+          "emphasis": null
+        },
+        {
+          "text": "pizza.",
+          "start": 26.0154,
+          "end": 26.417299999999997,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "peak",
+      "start": 26.957099999999997,
+      "end": 27.9701,
+      "position": "lower",
+      "words": [
+        {
+          "text": "At",
+          "start": 26.957099999999997,
+          "end": 26.9954,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin’s",
+          "start": 27.0718,
+          "end": 27.607,
+          "emphasis": null
+        },
+        {
+          "text": "peak",
+          "start": 27.6834,
+          "end": 27.8554,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "peak",
+      "start": 27.9701,
+      "end": 29.987399999999997,
+      "position": "lower",
+      "words": [
+        {
+          "text": "in",
+          "start": 27.9701,
+          "end": 28.0083,
+          "emphasis": null
+        },
+        {
+          "text": "October",
+          "start": 28.084799999999998,
+          "end": 28.4862,
+          "emphasis": null
+        },
+        {
+          "text": "2025,",
+          "start": 28.5626,
+          "end": 29.537399999999998,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "peak",
+      "start": 29.9961,
+      "end": 32.46666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "about",
+          "start": 29.9961,
+          "end": 30.187199999999997,
+          "emphasis": null
+        },
+        {
+          "text": "$1.26",
+          "start": 30.359199999999998,
+          "end": 31.2575,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 31.4104,
+          "end": 32.1558,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "now",
+      "start": 32.690533333333335,
+      "end": 34.97513333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "On",
+          "start": 32.690533333333335,
+          "end": 32.72873333333333,
+          "emphasis": null
+        },
+        {
+          "text": "1",
+          "start": 32.786033333333336,
+          "end": 33.244733333333336,
+          "emphasis": null
+        },
+        {
+          "text": "December",
+          "start": 33.321133333333336,
+          "end": 33.66513333333333,
+          "emphasis": null
+        },
+        {
+          "text": "2026,",
+          "start": 33.74163333333333,
+          "end": 34.52513333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "now",
+      "start": 35.098533333333336,
+      "end": 35.67183333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "they",
+          "start": 35.098533333333336,
+          "end": 35.19403333333333,
+          "emphasis": null
+        },
+        {
+          "text": "were",
+          "start": 35.251333333333335,
+          "end": 35.366033333333334,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 35.40423333333333,
+          "end": 35.576233333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "now",
+      "start": 35.67183333333333,
+      "end": 38.43333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "about",
+          "start": 35.67183333333333,
+          "end": 35.86293333333333,
+          "emphasis": null
+        },
+        {
+          "text": "$596",
+          "start": 35.97763333333333,
+          "end": 37.181533333333334,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 37.37273333333333,
+          "end": 38.11803333333333,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 38.6572,
+      "end": 39.959500000000006,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Does",
+          "start": 38.6572,
+          "end": 38.8121,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 38.8509,
+          "end": 38.9283,
+          "emphasis": null
+        },
+        {
+          "text": "regret",
+          "start": 38.9865,
+          "end": 39.3158,
+          "emphasis": null
+        },
+        {
+          "text": "it?",
+          "start": 39.412600000000005,
+          "end": 39.5095,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 39.9894,
+      "end": 41.23310000000001,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“I",
+          "start": 39.9894,
+          "end": 40.008700000000005,
+          "emphasis": "gold"
+        },
+        {
+          "text": "don’t",
+          "start": 40.0862,
+          "end": 40.260400000000004,
+          "emphasis": "gold"
+        },
+        {
+          "text": "regret",
+          "start": 40.2991,
+          "end": 40.5895,
+          "emphasis": "gold"
+        },
+        {
+          "text": "it.”",
+          "start": 40.6863,
+          "end": 40.783100000000005,
+          "emphasis": "gold"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-pizza",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-02T06:42:40.934Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 4.3321,
+      "hash": "68abd52da4ff5b17",
+      "source": "chatterbox",
+      "text": "Someone paid 10,000 bitcoin for two pizzas. What are those coins worth now?",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Someone",
+          "start": 0.0572,
+          "end": 0.3257,
+          "charStart": 0,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "paid",
+          "start": 0.3832,
+          "end": 0.575,
+          "charStart": 8,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "10,000",
+          "start": 0.6901,
+          "end": 1.2079,
+          "charStart": 13,
+          "charEnd": 19,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "bitcoin",
+          "start": 1.2655,
+          "end": 1.6107,
+          "charStart": 20,
+          "charEnd": 27,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "for",
+          "start": 1.7066,
+          "end": 1.7833,
+          "charStart": 28,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "two",
+          "start": 1.8408,
+          "end": 1.9559,
+          "charStart": 32,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "pizzas.",
+          "start": 2.0518,
+          "end": 2.4737,
+          "charStart": 36,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "What",
+          "start": 2.8779,
+          "end": 2.9741,
+          "charStart": 44,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "are",
+          "start": 3.0126,
+          "end": 3.0897,
+          "charStart": 49,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "those",
+          "start": 3.1089,
+          "end": 3.2437,
+          "charStart": 53,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "coins",
+          "start": 3.3207,
+          "end": 3.6095,
+          "charStart": 59,
+          "charEnd": 64,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 3.6672,
+          "end": 3.8598,
+          "charStart": 65,
+          "charEnd": 70,
+          "emphasis": null
+        },
+        {
+          "text": "now?",
+          "start": 3.956,
+          "end": 4.1485,
+          "charStart": 71,
+          "charEnd": 75,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Someone paid ten thousand bitcoin for two pizzas.",
+          "cer": 0.073,
+          "attempts": 1
+        },
+        {
+          "text": "What are those coins worth now?",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-offer",
+      "file": "audio/narration/the-offer.wav",
+      "duration": 4.8552,
+      "hash": "3bb5f46157c02434",
+      "source": "chatterbox",
+      "text": "In May 2010, a Florida programmer named Laszlo posted the offer online.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0572,
+          "end": 0.0954,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "May",
+          "start": 0.1719,
+          "end": 0.3058,
+          "charStart": 3,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "2010,",
+          "start": 0.4014,
+          "end": 0.8603,
+          "charStart": 7,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.3574,
+          "end": 1.3765,
+          "charStart": 13,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "Florida",
+          "start": 1.4339,
+          "end": 1.7398,
+          "charStart": 15,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "programmer",
+          "start": 1.8163,
+          "end": 2.2944,
+          "charStart": 23,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "named",
+          "start": 2.3517,
+          "end": 2.5429,
+          "charStart": 34,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "Laszlo",
+          "start": 2.6385,
+          "end": 3.0783,
+          "charStart": 40,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "posted",
+          "start": 3.3078,
+          "end": 3.652,
+          "charStart": 47,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 3.7093,
+          "end": 3.7858,
+          "charStart": 54,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "offer",
+          "start": 3.8623,
+          "end": 4.0535,
+          "charStart": 58,
+          "charEnd": 63,
+          "emphasis": null
+        },
+        {
+          "text": "online.",
+          "start": 4.13,
+          "end": 4.6654,
+          "charStart": 64,
+          "charEnd": 71,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "In May twenty ten, a Florida programmer named Lazz-lo posted the offer online.",
+          "cer": 0.111,
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "id": "then",
+      "file": "audio/narration/then.wav",
+      "duration": 3.0282,
+      "hash": "86cc55526b27d429",
+      "source": "chatterbox",
+      "text": "Back then, the coins were worth about $41.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Back",
+          "start": 0.0572,
+          "end": 0.2104,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "then,",
+          "start": 0.2679,
+          "end": 0.4212,
+          "charStart": 5,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.8619,
+          "end": 0.9385,
+          "charStart": 11,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "coins",
+          "start": 0.996,
+          "end": 1.2451,
+          "charStart": 15,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "were",
+          "start": 1.2834,
+          "end": 1.4175,
+          "charStart": 21,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 1.4559,
+          "end": 1.6283,
+          "charStart": 26,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 1.7049,
+          "end": 1.8965,
+          "charStart": 32,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "$41.",
+          "start": 1.9732,
+          "end": 2.8354,
+          "charStart": 38,
+          "charEnd": 42,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Back then, the coins were worth about forty-one dollars.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-deal",
+      "file": "audio/narration/the-deal.wav",
+      "duration": 4.0747,
+      "hash": "dee4f6e66fbc843e",
+      "source": "chatterbox",
+      "text": "Four days later, someone took the deal: two Papa John’s pizzas, delivered.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Four",
+          "start": 0.0571,
+          "end": 0.2294,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "days",
+          "start": 0.2676,
+          "end": 0.4399,
+          "charStart": 5,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 0.5164,
+          "end": 0.7843,
+          "charStart": 10,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "someone",
+          "start": 0.9183,
+          "end": 1.2245,
+          "charStart": 17,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "took",
+          "start": 1.2627,
+          "end": 1.3967,
+          "charStart": 25,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 1.4732,
+          "end": 1.5498,
+          "charStart": 30,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "deal:",
+          "start": 1.588,
+          "end": 1.8368,
+          "charStart": 34,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "two",
+          "start": 2.2769,
+          "end": 2.3918,
+          "charStart": 40,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "Papa",
+          "start": 2.4874,
+          "end": 2.6979,
+          "charStart": 44,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "John’s",
+          "start": 2.7362,
+          "end": 2.9659,
+          "charStart": 49,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "pizzas,",
+          "start": 3.0233,
+          "end": 3.3869,
+          "charStart": 56,
+          "charEnd": 63,
+          "emphasis": null
+        },
+        {
+          "text": "delivered.",
+          "start": 3.4825,
+          "end": 3.9035,
+          "charStart": 64,
+          "charEnd": 74,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Four days later, someone took the deal, two Papa John's pizzas, delivered.",
+          "cer": 0.138,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "file": "audio/narration/first.wav",
+      "duration": 3.4837,
+      "hash": "277371602a754b90",
+      "source": "chatterbox",
+      "text": "It’s widely cited as the first real-world purchase with bitcoin.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "It’s",
+          "start": 0.0572,
+          "end": 0.1529,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "widely",
+          "start": 0.2295,
+          "end": 0.5934,
+          "charStart": 5,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "cited",
+          "start": 0.6891,
+          "end": 0.9764,
+          "charStart": 12,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "as",
+          "start": 1.053,
+          "end": 1.1104,
+          "charStart": 18,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 1.1679,
+          "end": 1.2444,
+          "charStart": 21,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "first",
+          "start": 1.3019,
+          "end": 1.5508,
+          "charStart": 25,
+          "charEnd": 30,
+          "emphasis": "gold"
+        },
+        {
+          "text": "real-world",
+          "start": 1.6274,
+          "end": 2.087,
+          "charStart": 31,
+          "charEnd": 41,
+          "emphasis": "gold"
+        },
+        {
+          "text": "purchase",
+          "start": 2.1636,
+          "end": 2.5275,
+          "charStart": 42,
+          "charEnd": 50,
+          "emphasis": "gold"
+        },
+        {
+          "text": "with",
+          "start": 2.5849,
+          "end": 2.6998,
+          "charStart": 51,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin.",
+          "start": 2.7573,
+          "end": 3.2934,
+          "charStart": 56,
+          "charEnd": 64,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "It's widely cited as the first real-world purchase with bitcoin.",
+          "cer": 0.019,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "file": "audio/narration/more.wav",
+      "duration": 5.2077,
+      "hash": "32b66ed4807e4b43",
+      "source": "chatterbox",
+      "text": "And he didn’t stop. He spent about 100,000 bitcoin that summer, much of it on pizza.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "And",
+          "start": 0.0572,
+          "end": 0.1345,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.1925,
+          "end": 0.2505,
+          "charStart": 4,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "didn’t",
+          "start": 0.3085,
+          "end": 0.5405,
+          "charStart": 7,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "stop.",
+          "start": 0.6178,
+          "end": 0.8691,
+          "charStart": 14,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "He",
+          "start": 1.2661,
+          "end": 1.3235,
+          "charStart": 20,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "spent",
+          "start": 1.4,
+          "end": 1.6297,
+          "charStart": 23,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 1.7063,
+          "end": 1.8785,
+          "charStart": 29,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "100,000",
+          "start": 1.9359,
+          "end": 2.6249,
+          "charStart": 35,
+          "charEnd": 42,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "bitcoin",
+          "start": 2.6823,
+          "end": 3.0651,
+          "charStart": 43,
+          "charEnd": 50,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "that",
+          "start": 3.1417,
+          "end": 3.2565,
+          "charStart": 51,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "summer,",
+          "start": 3.3331,
+          "end": 3.601,
+          "charStart": 56,
+          "charEnd": 63,
+          "emphasis": null
+        },
+        {
+          "text": "much",
+          "start": 4.0221,
+          "end": 4.1752,
+          "charStart": 64,
+          "charEnd": 68,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 4.2517,
+          "end": 4.29,
+          "charStart": 69,
+          "charEnd": 71,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 4.3474,
+          "end": 4.4048,
+          "charStart": 72,
+          "charEnd": 74,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 4.4814,
+          "end": 4.5197,
+          "charStart": 75,
+          "charEnd": 77,
+          "emphasis": null
+        },
+        {
+          "text": "pizza.",
+          "start": 4.6154,
+          "end": 5.0173,
+          "charStart": 78,
+          "charEnd": 84,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "And he didn't stop.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "He spent about one hundred thousand bitcoin that summer, much of it on pizza.",
+          "cer": 0.113,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "peak",
+      "file": "audio/narration/peak.wav",
+      "duration": 5.4486,
+      "hash": "8a4c48fe1ee049e7",
+      "source": "chatterbox",
+      "text": "At bitcoin’s peak in October 2025, about $1.26 billion.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "At",
+          "start": 0.0571,
+          "end": 0.0954,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "bitcoin’s",
+          "start": 0.1718,
+          "end": 0.707,
+          "charStart": 3,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "peak",
+          "start": 0.7834,
+          "end": 0.9554,
+          "charStart": 13,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 1.0701,
+          "end": 1.1083,
+          "charStart": 18,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "October",
+          "start": 1.1848,
+          "end": 1.5862,
+          "charStart": 21,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "2025,",
+          "start": 1.6626,
+          "end": 2.6374,
+          "charStart": 29,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 3.0961,
+          "end": 3.2872,
+          "charStart": 35,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "$1.26",
+          "start": 3.4592,
+          "end": 4.3575,
+          "charStart": 41,
+          "charEnd": 46,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 4.5104,
+          "end": 5.2558,
+          "charStart": 47,
+          "charEnd": 55,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "At bitcoin's peak in October twenty twenty-five, about one point two six billion dollars.",
+          "cer": 0.014,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "file": "audio/narration/now.wav",
+      "duration": 5.6731,
+      "hash": "9241a3ae3fa90375",
+      "source": "chatterbox",
+      "text": "On 1 December 2026, they were worth about $596 million.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0572,
+          "end": 0.0954,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "1",
+          "start": 0.1527,
+          "end": 0.6114,
+          "charStart": 3,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "December",
+          "start": 0.6878,
+          "end": 1.0318,
+          "charStart": 5,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "2026,",
+          "start": 1.1083,
+          "end": 1.8918,
+          "charStart": 14,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "they",
+          "start": 2.4652,
+          "end": 2.5607,
+          "charStart": 20,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "were",
+          "start": 2.618,
+          "end": 2.7327,
+          "charStart": 25,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 2.7709,
+          "end": 2.9429,
+          "charStart": 30,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 3.0385,
+          "end": 3.2296,
+          "charStart": 36,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "$596",
+          "start": 3.3443,
+          "end": 4.5482,
+          "charStart": 42,
+          "charEnd": 46,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 4.7394,
+          "end": 5.4847,
+          "charStart": 47,
+          "charEnd": 55,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "On the first of December twenty twenty-six, they were worth about five hundred and ninety-six million dollars.",
+          "cer": 0.056,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 2.3752,
+      "hash": "d97bcd266d4fb9da",
+      "source": "chatterbox",
+      "text": "Does he regret it? “I don’t regret it.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Does",
+          "start": 0.0572,
+          "end": 0.2121,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.2509,
+          "end": 0.3283,
+          "charStart": 5,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "regret",
+          "start": 0.3865,
+          "end": 0.7158,
+          "charStart": 8,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "it?",
+          "start": 0.8126,
+          "end": 0.9095,
+          "charStart": 15,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "“I",
+          "start": 1.3894,
+          "end": 1.4087,
+          "charStart": 19,
+          "charEnd": 21,
+          "emphasis": "gold"
+        },
+        {
+          "text": "don’t",
+          "start": 1.4862,
+          "end": 1.6604,
+          "charStart": 22,
+          "charEnd": 27,
+          "emphasis": "gold"
+        },
+        {
+          "text": "regret",
+          "start": 1.6991,
+          "end": 1.9895,
+          "charStart": 28,
+          "charEnd": 34,
+          "emphasis": "gold"
+        },
+        {
+          "text": "it.”",
+          "start": 2.0863,
+          "end": 2.1831,
+          "charStart": 35,
+          "charEnd": 39,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Does he regret it?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "I don't regret it.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

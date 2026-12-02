@@ -1,0 +1,29 @@
+He Paid 10,000 Bitcoin for Two Pizzas
+
+In May 2010 a Florida programmer paid 10,000 bitcoin for two pizzas — widely cited as the first real-world bitcoin purchase. What those coins were worth then, what they were worth on 1 December 2026, and whether he regrets it. Documentary, not investment advice.
+
+SOURCES
+• Pizza for bitcoins? (BitcoinTalk, Economy > Marketplace, topic 137) — Bitcoin Forum (bitcointalk.org) (2010-05-18)
+  https://bitcointalk.org/index.php?topic=137.0
+• Celebrating Bitcoin Pizza Day: the Time a Bitcoin User Bought 2 Pizzas for 10,000 BTC — CoinDesk (George Kaloudis) (2023-05-22)
+  https://www.coindesk.com/consensus-magazine/2023/05/22/celebrating-bitcoin-pizza-day-the-time-a-bitcoin-user-bought-2-pizzas-for-10000-btc/
+• Bitcoin Pizza Guy: Laszlo Hanyecz on Why Bitcoin Is Still the Only Flavor of Crypto for Him — Cointelegraph (Molly Jane Zuckerman) (2018-05-27)
+  https://cointelegraph.com/news/bitcoin-pizza-guy-laszlo-hanyecz-on-why-bitcoin-is-still-the-only-flavor-of-crypto-for-him
+• 15 years ago, a software developer paid for two pizzas with 10,000 bitcoin. Those pies would be worth $1.1 billion today (AP) — Fortune (Associated Press, Alan Suderman) (2025-05-22)
+  https://fortune.com/article/pizza-bitcoin-day-story-laszlo-hanyecz-papa-johns-pizzas-value/
+• Meet the man who spent millions worth of bitcoin on pizza — CBS News (60 Minutes) (2019-05-16)
+  https://www.cbsnews.com/news/meet-the-man-who-spent-millions-worth-of-bitcoin-on-pizza-60-minutes-2019-05-16/
+• The story behind "Bitcoin Pizza Day" — CBS News (60 Minutes Overtime, Evie Salomon) (2019-05-22)
+  https://www.cbsnews.com/news/the-story-behind-bitcoin-pizza-day-2019-05-22/
+• The Man Behind Bitcoin Pizza Day Is More Than a Meme: He’s a Mining Pioneer — Bitcoin Magazine (Colin Harper) (2019-05-22)
+  https://bitcoinmagazine.com/culture/the-man-behind-bitcoin-pizza-day-is-more-than-a-meme-hes-a-mining-pioneer
+• Bitcoin (BTC) price in USD — daily market chart and coin summary (CoinGecko public API v3) — CoinGecko (2026-12-02)
+  https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=5&interval=daily
+• Current price of Bitcoin for December 1, 2026 — Fortune (Joseph Hostetler) (2026-12-01)
+  https://fortune.com/article/price-of-bitcoin-12-01-2026/
+• Bitcoin (BTC) historical daily OHLCV, 29 Nov to 1 Dec 2026 and Oct 2025 to Dec 2026 (CoinMarketCap data API) — CoinMarketCap (2026-12-01)
+  https://api.coinmarketcap.com/data-api/v3/cryptocurrency/historical?id=1&convertId=2781&timeStart=1795910400&timeEnd=1796169600&interval=daily
+
+Silhouettes are not likenesses. This channel is documentary storytelling, not investment advice.
+
+#bitcoinpizza #BitcoinPizzaDay #LaszloHanyecz #bitcoin #10000bitcoin #cryptohistory #financialhistory #truestory

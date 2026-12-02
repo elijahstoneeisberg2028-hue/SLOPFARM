@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "bitcoin-pizza",
+  "title": "The 10,000 bitcoin pizza",
+  "subject": "Laszlo Hanyecz and Bitcoin Pizza Day",
+  "date": "2010",
+  "year": 2010,
+  "category": "unexpected-fortune",
+  "secondaryCategories": [],
+  "summary": "On 22 May 2010 programmer Laszlo Hanyecz paid 10,000 bitcoin for two pizzas, the first widely cited real-world bitcoin purchase.",
+  "sources": [
+    {
+      "title": "https://bitcointalk.org/index.php?topic=137.0",
+      "url": "https://bitcointalk.org/index.php?topic=137.0",
+      "type": "primary",
+      "reliability": "medium"
+    }
+  ],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-02T06:26:09.128Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "simplicity": {
+      "score": 2.1,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 30",
+        "capitalised names: 2"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2010"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "uniqueness": {
+      "score": 2.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: first",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "sourceQuality": {
+      "score": 1.8,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 1 (primary×1)"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    },
+    "relevance": {
+      "score": 2.8,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "modern echoes: bitcoin",
+        "year 2010",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T06:26:09.129Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "bitcoin-pizza",
+  "tags": [],
+  "createdAt": "2026-12-02T06:26:09.128Z",
+  "updatedAt": "2026-12-02T06:26:10.478Z"
+}

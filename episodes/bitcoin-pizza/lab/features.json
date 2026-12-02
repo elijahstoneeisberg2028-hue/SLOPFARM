@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "episodeId": "bitcoin-pizza",
+  "extractedAt": "2026-12-02T06:42:41.002Z",
+  "title": "He Paid 10,000 Bitcoin for Two Pizzas",
+  "category": "unexpected-fortune",
+  "hookText": "Someone paid 10,000 bitcoin for two pizzas.",
+  "hookWords": 7,
+  "hookSeconds": 2.57,
+  "structure": "investigation",
+  "durationSeconds": 41.7667,
+  "durationFormat": "35-45",
+  "words": 98,
+  "wps": 2.8,
+  "sceneCount": 9,
+  "visualTypes": {
+    "counter": 4,
+    "evidence": 2,
+    "date": 1,
+    "kinetic": 1,
+    "quote": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 81,
+  "opportunityScore": 31.8,
+  "storyId": "bitcoin-pizza"
+}

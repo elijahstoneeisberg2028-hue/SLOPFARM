@@ -1,0 +1,301 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "bitcoin-pizza",
+  "caseNumber": "006",
+  "meta": {
+    "title": "He Paid 10,000 Bitcoin for Two Pizzas",
+    "description": "In May 2010 a Florida programmer paid 10,000 bitcoin for two pizzas — widely cited as the first real-world bitcoin purchase. What those coins were worth then, what they were worth on 1 December 2026, and whether he regrets it. Documentary, not investment advice.",
+    "subject": "Laszlo Hanyecz and Bitcoin Pizza Day",
+    "period": "2010–2026",
+    "location": "Florida · USA",
+    "hook": "Someone paid 10,000 bitcoin for two pizzas.",
+    "tags": [
+      "bitcoin pizza",
+      "Bitcoin Pizza Day",
+      "Laszlo Hanyecz",
+      "bitcoin",
+      "10000 bitcoin",
+      "crypto history",
+      "financial history",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "bitcoin-pizza",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "Someone paid **10,000 bitcoin** for two pizzas. What are those coins worth now?",
+      "claims": [
+        "C02"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Paid for two pizzas · May 2010",
+        "from": 10000,
+        "to": 10000,
+        "prefix": "",
+        "suffix": " BTC",
+        "decimals": 0,
+        "accent": "gold",
+        "sublabel": "Two large pizzas, delivered",
+        "rollSeconds": 0.3,
+        "sourceId": "S01",
+        "sourceLabel": "BitcoinTalk forum"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-offer",
+      "beat": "context",
+      "narration": "In May 2010, a Florida programmer named Laszlo posted the offer online.",
+      "claims": [
+        "C01",
+        "C05"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "BITCOINTALK FORUM · 18 MAY 2010",
+        "title": "10,000 bitcoins for two large pizzas",
+        "body": "Posted by Laszlo Hanyecz, a programmer in Florida.",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "then",
+      "beat": "escalation",
+      "narration": "Back then, the coins were worth about **$41**.",
+      "claims": [
+        "C03"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Value of 10,000 BTC · May 2010",
+        "from": 0,
+        "to": 41,
+        "prefix": "$",
+        "suffix": "",
+        "decimals": 0,
+        "accent": "cream",
+        "sublabel": "About $41",
+        "rollSeconds": 0.9,
+        "sourceId": "S04",
+        "sourceLabel": "AP; BitcoinTalk"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-deal",
+      "beat": "escalation",
+      "narration": "Four days later, someone took the deal: two Papa John’s pizzas, delivered.",
+      "claims": [
+        "C02"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2010-05-22",
+        "label": "22 May 2010",
+        "sublabel": "Delivered to his home in Florida",
+        "style": "stamp",
+        "accent": "gold"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "first",
+      "beat": "turn",
+      "narration": "It’s widely cited as the *first real-world purchase* with bitcoin.",
+      "claims": [
+        "C07",
+        "C08"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "WHY IT MATTERS",
+        "title": "The first known bitcoin purchase",
+        "body": "Every 22 May is now “Bitcoin Pizza Day”.",
+        "items": [],
+        "illustration": "banknotes"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "more",
+      "beat": "escalation",
+      "narration": "And he didn’t stop. He spent about **100,000 bitcoin** that summer, much of it on pizza.",
+      "claims": [
+        "C12"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "SUMMER 2010",
+        "lines": [
+          "**100,000** BTC",
+          "spent that summer"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "peak",
+      "beat": "escalation",
+      "narration": "At bitcoin’s peak in October 2025, about **$1.26 billion**.",
+      "claims": [
+        "C10"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "At the all-time high · 6 Oct 2025",
+        "from": 0,
+        "to": 1.26,
+        "prefix": "$",
+        "suffix": "BN",
+        "decimals": 2,
+        "accent": "crimson",
+        "sublabel": "10,000 BTC",
+        "rollSeconds": 1.2,
+        "sourceId": "S09",
+        "sourceLabel": "CoinGecko; CoinMarketCap"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "now",
+      "beat": "turn",
+      "narration": "On 1 December 2026, they were worth about **$596 million**.",
+      "claims": [
+        "C09"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Value of 10,000 BTC · 1 Dec 2026",
+        "from": 0,
+        "to": 596,
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 0,
+        "accent": "crimson",
+        "sublabel": "At that day’s closing price",
+        "rollSeconds": 1.4,
+        "sourceId": "S09",
+        "sourceLabel": "CoinGecko; CoinMarketCap"
+      },
+      "transition": {
+        "type": "iris",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "Does he regret it? *“I don’t regret it.”*",
+      "claims": [
+        "C11"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "You know, I don’t regret it.",
+        "attribution": "Laszlo Hanyecz",
+        "context": "Cointelegraph, 2018",
+        "claimId": "C11"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 006 · 2010",
+    "headline": "Two Pizzas. 10,000 Bitcoin.",
+    "figure": "$596M",
+    "figureLabel": "Their value on 1 Dec 2026",
+    "figureClaim": "C09",
+    "subject": "Bitcoin Pizza Day",
+    "date": "2010",
+    "illustration": "banknotes",
+    "accent": "gold",
+    "headlineScale": 1
+  }
+}

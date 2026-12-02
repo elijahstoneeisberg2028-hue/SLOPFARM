@@ -1,0 +1,1319 @@
+{
+  "episodeId": "bitcoin-pizza",
+  "checkedAt": "2026-12-02T06:45:21.603Z",
+  "passed": true,
+  "summary": {
+    "pass": 25,
+    "warn": 2,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (0 warnings)"
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "pass",
+      "detail": "10 claims cited; all verified or labelled interpretation"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "warn",
+      "detail": "10 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C02, C03, C09, C10, C12 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "pass",
+      "detail": "41.77 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "98/98 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "30 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "12 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "10.59 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 1.8 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "41.80 s vs timeline 41.77 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.5 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 3.02,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "the-offer",
+      "time": 7.96,
+      "file": "render\\frames\\02-the-offer.jpg"
+    },
+    {
+      "scene": "then",
+      "time": 11.99,
+      "file": "render\\frames\\03-then.jpg"
+    },
+    {
+      "scene": "the-deal",
+      "time": 15.96,
+      "file": "render\\frames\\04-the-deal.jpg"
+    },
+    {
+      "scene": "first",
+      "time": 19.98,
+      "file": "render\\frames\\05-first.jpg"
+    },
+    {
+      "scene": "more",
+      "time": 24.83,
+      "file": "render\\frames\\06-more.jpg"
+    },
+    {
+      "scene": "peak",
+      "time": 30.47,
+      "file": "render\\frames\\07-peak.jpg"
+    },
+    {
+      "scene": "now",
+      "time": 36.35,
+      "file": "render\\frames\\08-now.jpg"
+    },
+    {
+      "scene": "payoff",
+      "time": 40.5,
+      "file": "render\\frames\\09-payoff.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "pass",
+          "detail": "41.77 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "98/98 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "30 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "12 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "10.59 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 1.8 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "41.80 s vs timeline 41.77 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.5 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (0 warnings)"
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "pass",
+          "detail": "10 claims cited; all verified or labelled interpretation"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "warn",
+          "detail": "10 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C02, C03, C09, C10, C12 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "$596M ← C09"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.review-pending",
+          "category": "research",
+          "severity": "major",
+          "message": "10 cited claim(s) await human source review: C01, C02, C03, C05, C07, C08, C09, C10, C11, C12.",
+          "evidence": [],
+          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C02, C03, C09, C10, C12 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "pass",
+          "detail": "82/100 · hook ends 2.6 s (high-energy window met) · \"Someone paid 10,000 bitcoin for two pizzas.\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 9 role spans · Investigation: roles follow the investigation order in 88% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "warn",
+          "detail": "56/100 · 2 loop(s), 2 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "warn",
+          "detail": "41.8 s vs recommended 55–60 s (55-60)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "hook.slow",
+          "category": "story",
+          "severity": "minor",
+          "message": "The hook sentence ends at 2.6 s — after the High energy hook window of 2.5 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            2.574
+          ],
+          "evidence": [
+            "Someone paid 10,000 bitcoin for two pizzas."
+          ],
+          "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+          "subjective": false
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: What are those coins worth now?",
+          "sceneId": "cold-open",
+          "at": [
+            2.978,
+            2.978
+          ],
+          "evidence": [
+            "What are those coins worth now?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "context.exposition",
+          "category": "story",
+          "severity": "minor",
+          "message": "5.3 s of context before the first escalation (about 3.5 s is the share).",
+          "sceneId": "then",
+          "at": [
+            4.43,
+            9.7333
+          ],
+          "evidence": [
+            "In May 2010, a Florida programmer named Laszlo posted the offer online."
+          ],
+          "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "info",
+          "message": "Loop never closed: Does he regret it?",
+          "sceneId": "payoff",
+          "at": [
+            38.657,
+            38.657
+          ],
+          "evidence": [
+            "Does he regret it?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "81/100 (narration basis, high-energy)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "75/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "pass",
+          "detail": "70/100 · 2.8 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "pass",
+          "detail": "new information throughout"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "length.mismatch",
+          "category": "retention",
+          "severity": "minor",
+          "message": "41.8 s against a recommended 55–60 s for 7 essential beat(s).",
+          "evidence": [
+            "8 narrated scene(s) introduce new verified claims → 7.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+            "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+            "Actual length 41.8 s is under 55–60 s — room for one more beat or slower delivery.",
+            "Word-rate estimate 44.6 s vs narration 41.8 s (-2.8 s)."
+          ],
+          "suggestion": "There is room for one more documented beat.",
+          "subjective": true
+        },
+        {
+          "rule": "pacing.wps",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Rushed sentence: 4.72 words/s.",
+          "sceneId": "cold-open",
+          "at": [
+            2.978,
+            4.249
+          ],
+          "evidence": [
+            "What are those coins worth now?"
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "more",
+          "at": [
+            21.457,
+            22.269
+          ],
+          "evidence": [
+            "It’s widely cited as the first real-world purchase with bitcoin.",
+            "And he didn’t stop."
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        },
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "payoff",
+          "at": [
+            38.657,
+            39.51
+          ],
+          "evidence": [
+            "On 1 December 2026, they were worth about $596 million.",
+            "Does he regret it?"
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "pass",
+          "detail": "both basis · 2.39 changes / 10 s · longest static 3.8 s · 5 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "5/30 pages above 20 chars/s (max 31.6)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "warn",
+          "detail": "1 page(s) under 0.5 s · one-word pages 3%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 30 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 31.6 chars/s (limit 20).",
+          "sceneId": "cold-open",
+          "at": [
+            2.98,
+            3.42
+          ],
+          "evidence": [
+            "What are those"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 20.1 chars/s (limit 20).",
+          "sceneId": "the-offer",
+          "at": [
+            6.09,
+            7.09
+          ],
+          "evidence": [
+            "a Florida programmer"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 23.7 chars/s (limit 20).",
+          "sceneId": "then",
+          "at": [
+            10.76,
+            11.6
+          ],
+          "evidence": [
+            "the coins were worth"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 20.1 chars/s (limit 20).",
+          "sceneId": "first",
+          "at": [
+            18.77,
+            19.76
+          ],
+          "evidence": [
+            "the first real-world"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 26.2 chars/s (limit 20).",
+          "sceneId": "now",
+          "at": [
+            35.1,
+            35.67
+          ],
+          "evidence": [
+            "they were worth"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.repeat-overall",
+          "category": "visual",
+          "severity": "minor",
+          "message": "The \"counter\" visual is used in 4 of 9 scenes.",
+          "evidence": [
+            "cold-open",
+            "then",
+            "peak",
+            "now"
+          ],
+          "suggestion": "Vary the visual vocabulary: charts, documents, maps, timelines and kinetic type each tell a different part of the story.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "3.6 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "cold-open",
+          "at": [
+            1.1,
+            4.7
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+          "sceneId": "cold-open",
+          "at": [
+            2.98,
+            3.42
+          ],
+          "evidence": [
+            "What are those"
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"the-offer\" holds for 5.2 s (High energy max 5 s); its own animation settles after 0.6 s.",
+          "sceneId": "the-offer",
+          "at": [
+            4.5667,
+            9.7333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "3.5 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "the-offer",
+          "at": [
+            6.3,
+            9.8
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "3.8 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "the-deal",
+          "at": [
+            13.8,
+            17.6
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"more\" holds for 5.5 s (High energy max 5 s); its own animation settles after 1.6 s.",
+          "sceneId": "more",
+          "at": [
+            21.2333,
+            26.7333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.repeat-adjacent",
+          "category": "visual",
+          "severity": "minor",
+          "message": "2 consecutive scenes use the \"counter\" visual (High energy allows 1).",
+          "sceneId": "peak",
+          "at": [
+            26.7333,
+            38.7333
+          ],
+          "evidence": [
+            "peak",
+            "now"
+          ],
+          "suggestion": "Change the visual type of the middle scene, or merge the scenes into one visual with in-scene reveals.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"peak\" holds for 5.7 s (High energy max 5 s); its own animation settles after 1.5 s.",
+          "sceneId": "peak",
+          "at": [
+            26.7333,
+            32.4667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"now\" holds for 6.0 s (High energy max 5 s); its own animation settles after 1.7 s.",
+          "sceneId": "now",
+          "at": [
+            32.4667,
+            38.4333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        }
+      ]
+    },
+    "packaging": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "selected: \"He Paid 10,000 Bitcoin for Two Pizzas\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "pass",
+          "detail": "shared with hook: paid, 10,000, bitcoin, two, pizza · with payoff: —"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one."
+        }
+      ],
+      "findings": []
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 9 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001f103df7280] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.review-pending",
+      "category": "research",
+      "severity": "major",
+      "message": "10 cited claim(s) await human source review: C01, C02, C03, C05, C07, C08, C09, C10, C11, C12.",
+      "evidence": [],
+      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 31.6 chars/s (limit 20).",
+      "sceneId": "cold-open",
+      "at": [
+        2.98,
+        3.42
+      ],
+      "evidence": [
+        "What are those"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 20.1 chars/s (limit 20).",
+      "sceneId": "the-offer",
+      "at": [
+        6.09,
+        7.09
+      ],
+      "evidence": [
+        "a Florida programmer"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 23.7 chars/s (limit 20).",
+      "sceneId": "then",
+      "at": [
+        10.76,
+        11.6
+      ],
+      "evidence": [
+        "the coins were worth"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 20.1 chars/s (limit 20).",
+      "sceneId": "first",
+      "at": [
+        18.77,
+        19.76
+      ],
+      "evidence": [
+        "the first real-world"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 26.2 chars/s (limit 20).",
+      "sceneId": "now",
+      "at": [
+        35.1,
+        35.67
+      ],
+      "evidence": [
+        "they were worth"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 2.6 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.574
+      ],
+      "evidence": [
+        "Someone paid 10,000 bitcoin for two pizzas."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: What are those coins worth now?",
+      "sceneId": "cold-open",
+      "at": [
+        2.978,
+        2.978
+      ],
+      "evidence": [
+        "What are those coins worth now?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "context.exposition",
+      "category": "story",
+      "severity": "minor",
+      "message": "5.3 s of context before the first escalation (about 3.5 s is the share).",
+      "sceneId": "then",
+      "at": [
+        4.43,
+        9.7333
+      ],
+      "evidence": [
+        "In May 2010, a Florida programmer named Laszlo posted the offer online."
+      ],
+      "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+      "subjective": true
+    },
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "41.8 s against a recommended 55–60 s for 7 essential beat(s).",
+      "evidence": [
+        "8 narrated scene(s) introduce new verified claims → 7.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+        "Actual length 41.8 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 44.6 s vs narration 41.8 s (-2.8 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.72 words/s.",
+      "sceneId": "cold-open",
+      "at": [
+        2.978,
+        4.249
+      ],
+      "evidence": [
+        "What are those coins worth now?"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "more",
+      "at": [
+        21.457,
+        22.269
+      ],
+      "evidence": [
+        "It’s widely cited as the first real-world purchase with bitcoin.",
+        "And he didn’t stop."
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        38.657,
+        39.51
+      ],
+      "evidence": [
+        "On 1 December 2026, they were worth about $596 million.",
+        "Does he regret it?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.repeat-overall",
+      "category": "visual",
+      "severity": "minor",
+      "message": "The \"counter\" visual is used in 4 of 9 scenes.",
+      "evidence": [
+        "cold-open",
+        "then",
+        "peak",
+        "now"
+      ],
+      "suggestion": "Vary the visual vocabulary: charts, documents, maps, timelines and kinetic type each tell a different part of the story.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "3.6 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "cold-open",
+      "at": [
+        1.1,
+        4.7
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+      "sceneId": "cold-open",
+      "at": [
+        2.98,
+        3.42
+      ],
+      "evidence": [
+        "What are those"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"the-offer\" holds for 5.2 s (High energy max 5 s); its own animation settles after 0.6 s.",
+      "sceneId": "the-offer",
+      "at": [
+        4.5667,
+        9.7333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "3.5 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "the-offer",
+      "at": [
+        6.3,
+        9.8
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "3.8 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "the-deal",
+      "at": [
+        13.8,
+        17.6
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"more\" holds for 5.5 s (High energy max 5 s); its own animation settles after 1.6 s.",
+      "sceneId": "more",
+      "at": [
+        21.2333,
+        26.7333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.repeat-adjacent",
+      "category": "visual",
+      "severity": "minor",
+      "message": "2 consecutive scenes use the \"counter\" visual (High energy allows 1).",
+      "sceneId": "peak",
+      "at": [
+        26.7333,
+        38.7333
+      ],
+      "evidence": [
+        "peak",
+        "now"
+      ],
+      "suggestion": "Change the visual type of the middle scene, or merge the scenes into one visual with in-scene reveals.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"peak\" holds for 5.7 s (High energy max 5 s); its own animation settles after 1.5 s.",
+      "sceneId": "peak",
+      "at": [
+        26.7333,
+        32.4667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"now\" holds for 6.0 s (High energy max 5 s); its own animation settles after 1.7 s.",
+      "sceneId": "now",
+      "at": [
+        32.4667,
+        38.4333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    }
+  ]
+}

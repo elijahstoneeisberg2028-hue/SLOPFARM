@@ -1,0 +1,91 @@
+{
+  "episodeId": "bitcoin-pizza",
+  "renderedAt": "2026-12-02T06:44:55.731Z",
+  "kind": "master",
+  "output": "bitcoin-pizza.mp4",
+  "renderSeconds": 135,
+  "bundleRenderSeconds": 133,
+  "frames": 1253,
+  "fps": 30,
+  "durationSeconds": 41.8,
+  "sizeMB": 10.59,
+  "captionPages": 30,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 4.87,
+      "narration": 4.33,
+      "transition": "push"
+    },
+    {
+      "id": "the-offer",
+      "start": 4.57,
+      "duration": 5.47,
+      "narration": 4.87,
+      "transition": "wipe"
+    },
+    {
+      "id": "then",
+      "start": 9.73,
+      "duration": 3.63,
+      "narration": 3.03,
+      "transition": "flash"
+    },
+    {
+      "id": "the-deal",
+      "start": 13.07,
+      "duration": 4.67,
+      "narration": 4.1,
+      "transition": "shutter"
+    },
+    {
+      "id": "first",
+      "start": 17.43,
+      "duration": 4.1,
+      "narration": 3.5,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "more",
+      "start": 21.23,
+      "duration": 5.8,
+      "narration": 5.23,
+      "transition": "push"
+    },
+    {
+      "id": "peak",
+      "start": 26.73,
+      "duration": 6.03,
+      "narration": 5.47,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "now",
+      "start": 32.47,
+      "duration": 6.27,
+      "narration": 5.7,
+      "transition": "iris"
+    },
+    {
+      "id": "payoff",
+      "start": 38.43,
+      "duration": 3.33,
+      "narration": 2.4,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.54,
+      "truePeak": -7.11,
+      "lra": 2.2
+    },
+    "after": {
+      "integrated": -14,
+      "truePeak": -1.5,
+      "lra": 1.7
+    }
+  }
+}
