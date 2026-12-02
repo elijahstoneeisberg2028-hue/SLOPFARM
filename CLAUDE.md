@@ -48,5 +48,6 @@ Routine videos don't need multi-agent workflows beyond the step-4 fact-check sub
 - Retention engine built (see docs/TRANSFORMATION_PROGRESS.md): Story Lab, Shots, Packaging, six-category QC, Story Radar, analytics/insights, YouTube connection. Code on branch `retention-engine`.
 - RTX 5080 setup: torch 2.7.1 cu128; chatterbox-tts installed with `--no-deps` (it pins torch 2.6) — don't "fix" that.
 - YouTube channel connected (INTrades, @interesting.trades); OAuth client + token in `workspace/config/` (git-ignored, never print or commit). Google app in Testing mode expires the connection weekly until published.
-- Uploaded as private: Case 001 `barings-leeson-v2`, Case 002 `ubs-adoboli`. `barings-leeson` (v1) is the original render — leave it untouched.
+- Uploaded: Case 001 `barings-leeson-v2`, Case 002 `ubs-adoboli`, Case 003 `moldova-bank-theft` (private); Case 004 `malaysia-1mdb` (public — the owner may ask for public uploads directly). `barings-leeson` (v1) is the original render — leave it untouched.
+- Experiment running: "Short and fast vs 60 s documentary" (workspace/experiments/).
 - Known open item: hooks often end at ~4.6–5 s (target 3 s) — prefer shorter hooks.

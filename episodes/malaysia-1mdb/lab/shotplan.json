@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "episodeId": "malaysia-1mdb",
+  "generatedAt": "2026-12-01T23:29:51.553Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 1.77,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "cut",
+      "description": "Open on the counter visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 1.671,
+      "duration": 1.67,
+      "technique": "kinetic",
+      "visualType": "counter",
+      "change": "typography",
+      "description": "Type-punch \"million\" on screen.",
+      "rationale": "emphasis — \"million\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "million",
+      "claims": [
+        "C09"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "cold-open-3",
+      "sceneId": "cold-open",
+      "start": 3.342,
+      "duration": 0.79,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"bank\".",
+      "rationale": "structure — \"bank\"; 1.7 s since the last change (High energy 1–3 s).",
+      "trigger": "bank",
+      "claims": [
+        "C09"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-gift-1",
+      "sceneId": "the-gift",
+      "start": -0.167,
+      "duration": 2.93,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (push).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C10"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-fund-1",
+      "sceneId": "the-fund",
+      "start": -0.167,
+      "duration": 2.46,
+      "technique": "building",
+      "visualType": "company",
+      "change": "transition",
+      "description": "Open on the company visual (flash).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C09",
+        "C10",
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-fund-2",
+      "sceneId": "the-fund",
+      "start": 2.298,
+      "duration": 1.47,
+      "technique": "highlight",
+      "visualType": "company",
+      "change": "highlight",
+      "description": "Highlight \"Malaysia\" in the company as it is spoken.",
+      "rationale": "place — \"Malaysia\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "Malaysia’s",
+      "claims": [
+        "C09",
+        "C10",
+        "C02"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-total-1",
+      "sceneId": "the-total",
+      "start": -0.167,
+      "duration": 2.78,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (wipe).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C01"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-total-2",
+      "sceneId": "the-total",
+      "start": 2.617,
+      "duration": 1.01,
+      "technique": "reveal",
+      "visualType": "counter",
+      "change": "highlight",
+      "description": "Highlight \"$4.5 billion\" in the counter as it is spoken.",
+      "rationale": "money — \"$4.5 billion\"; 1.3 s since the last change (High energy 1–3 s).",
+      "trigger": "$4.5",
+      "claims": [
+        "C01"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-total-3",
+      "sceneId": "the-total",
+      "start": 3.624,
+      "duration": 1.14,
+      "technique": "kinetic",
+      "visualType": "counter",
+      "change": "typography",
+      "description": "Type-punch \"billion\" on screen.",
+      "rationale": "emphasis — \"billion\"; 1.0 s since the last change (High energy 1–3 s).",
+      "trigger": "billion",
+      "claims": [
+        "C01"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-film-1",
+      "sceneId": "the-film",
+      "start": -0.167,
+      "duration": 3.14,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-film-2",
+      "sceneId": "the-film",
+      "start": 2.976,
+      "duration": 0.46,
+      "technique": "highlight",
+      "visualType": "evidence",
+      "change": "highlight",
+      "description": "Highlight \"Street\" in the evidence as it is spoken.",
+      "rationale": "emphasis — \"Street\"; 1.3 s since the last change (High energy 1–3 s).",
+      "trigger": "Street",
+      "claims": [
+        "C05"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-yacht-1",
+      "sceneId": "the-yacht",
+      "start": -0.167,
+      "duration": 3.72,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (shutter).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-yacht-2",
+      "sceneId": "the-yacht",
+      "start": 3.55,
+      "duration": 0.55,
+      "technique": "kinetic",
+      "visualType": "counter",
+      "change": "typography",
+      "description": "Type-punch \"million\" on screen.",
+      "rationale": "emphasis — \"million\"; 1.7 s since the last change (High energy 1–3 s).",
+      "trigger": "million",
+      "claims": [
+        "C06"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-bank-1",
+      "sceneId": "the-bank",
+      "start": -0.167,
+      "duration": 4,
+      "technique": "chart",
+      "visualType": "barChart",
+      "change": "transition",
+      "description": "Open on the barChart visual (push).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C11",
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-bank-2",
+      "sceneId": "the-bank",
+      "start": 3.834,
+      "duration": 1.79,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"Then\".",
+      "rationale": "cause — \"Then\"; 2.2 s since the last change (High energy 1–3 s).",
+      "trigger": "Then",
+      "claims": [
+        "C11",
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-bank-3",
+      "sceneId": "the-bank",
+      "start": 5.626,
+      "duration": 1.12,
+      "technique": "highlight",
+      "visualType": "barChart",
+      "change": "highlight",
+      "description": "Highlight \"$2.9 billion\" in the barChart as it is spoken.",
+      "rationale": "money — \"$2.9 billion\"; 1.8 s since the last change (High energy 1–3 s).",
+      "trigger": "$2.9",
+      "claims": [
+        "C11",
+        "C12"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-bank-4",
+      "sceneId": "the-bank",
+      "start": 6.746,
+      "duration": 0.59,
+      "technique": "camera",
+      "visualType": "barChart",
+      "change": "typography",
+      "description": "Type-punch \"billion\" on screen.",
+      "rationale": "emphasis — \"billion\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "billion",
+      "claims": [
+        "C11",
+        "C12"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-fugitive-1",
+      "sceneId": "the-fugitive",
+      "start": -0.167,
+      "duration": 1.84,
+      "technique": "symbol",
+      "visualType": "person",
+      "change": "transition",
+      "description": "Open on the person visual (slideLeft).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C04"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-fugitive-2",
+      "sceneId": "the-fugitive",
+      "start": 1.672,
+      "duration": 2.99,
+      "technique": "kinetic",
+      "visualType": "person",
+      "change": "typography",
+      "description": "Type-punch \"but\" on screen.",
+      "rationale": "contrast — \"but\"; 1.2 s since the last change (High energy 1–3 s).",
+      "trigger": "but",
+      "claims": [
+        "C04"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-verdict-1",
+      "sceneId": "the-verdict",
+      "start": -0.167,
+      "duration": 4.83,
+      "technique": "court-document",
+      "visualType": "verdict",
+      "change": "transition",
+      "description": "Open on the verdict visual (iris).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C20"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 4.38,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (slideLeft).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C24"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-2",
+      "sceneId": "payoff",
+      "start": 4.217,
+      "duration": 2.18,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"until\".",
+      "rationale": "cause — \"until\"; 2.5 s since the last change (High energy 1–3 s).",
+      "trigger": "until",
+      "claims": [
+        "C24"
+      ],
+      "priority": "core"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "the-fugitive",
+      "current": "person",
+      "suggested": "verdict",
+      "reason": "Narration states legal \"charged\" that the person visual cannot show. Supported by C04.",
+      "params": {
+        "type": "verdict",
+        "defendant": "Financier Jho Low"
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 10,
+    "maxRepeat": 1,
+    "avgShotSeconds": 2.16,
+    "changesPer10s": 4.62
+  },
+  "findings": []
+}

@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "episodeId": "malaysia-1mdb",
+  "generatedAt": "2026-12-01T23:30:21.923Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 46.2333,
+  "words": 113,
+  "wps": 2.89,
+  "hook": {
+    "text": "$681 million hit a prime minister’s bank account.",
+    "seconds": 3.28,
+    "firstVisual": "counter: Into one personal account · 2013",
+    "strategy": null,
+    "score": 65
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 3.9,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-gift",
+        "role": "context",
+        "start": 3.6,
+        "end": 6.5667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-fund",
+        "role": "context",
+        "start": 6.2667,
+        "end": 10.8667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-total",
+        "role": "escalation",
+        "start": 10.5667,
+        "end": 15.4,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-film",
+        "role": "escalation",
+        "start": 15.1,
+        "end": 18.3333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-yacht",
+        "role": "escalation",
+        "start": 18.0333,
+        "end": 22.1333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-bank",
+        "role": "turn",
+        "start": 21.8333,
+        "end": 29.4667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-fugitive",
+        "role": "consequence",
+        "start": 29.1667,
+        "end": 34.1333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-verdict",
+        "role": "consequence",
+        "start": 33.8333,
+        "end": 39.8333,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 39.5333,
+        "end": 46.2333,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 100% of transitions."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "$681 million hit a prime minister’s bank account.",
+      "start": 0.154,
+      "end": 3.277,
+      "words": 8,
+      "syllables": 19,
+      "wps": 2.56,
+      "numbers": [
+        "$681 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-gift",
+      "index": 1,
+      "text": "He called it a gift from Saudi royalty.",
+      "start": 3.82,
+      "end": 5.961,
+      "words": 8,
+      "syllables": 12,
+      "wps": 3.74,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Saudi"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-fund",
+      "index": 2,
+      "text": "A court ruled it was 1MDB money — Malaysia’s own state fund.",
+      "start": 6.487,
+      "end": 10.235,
+      "words": 12,
+      "syllables": 19,
+      "wps": 3.2,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Malaysia"
+      ],
+      "orgs": [
+        "MDB"
+      ],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-total",
+      "index": 3,
+      "text": "US prosecutors say insiders took over $4.5 billion from the fund.",
+      "start": 10.787,
+      "end": 14.785,
+      "words": 11,
+      "syllables": 23,
+      "wps": 2.75,
+      "numbers": [
+        "$4.5 billion"
+      ],
+      "dates": [],
+      "names": [
+        "US"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.14
+    },
+    {
+      "sceneId": "the-film",
+      "index": 4,
+      "text": "Some, they say, helped fund The Wolf of Wall Street.",
+      "start": 15.32,
+      "end": 17.729,
+      "words": 10,
+      "syllables": 10,
+      "wps": 4.15,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Wolf of Wall Street"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "the-yacht",
+      "index": 5,
+      "text": "Plus a superyacht — later sold for $126 million.",
+      "start": 18.254,
+      "end": 21.537,
+      "words": 8,
+      "syllables": 19,
+      "wps": 2.44,
+      "numbers": [
+        "$126 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.17
+    },
+    {
+      "sceneId": "the-bank",
+      "index": 6,
+      "text": "Goldman Sachs raised $6.5 billion for 1MDB.",
+      "start": 22.054,
+      "end": 25.695,
+      "words": 8,
+      "syllables": 16,
+      "wps": 2.2,
+      "numbers": [
+        "$6.5 billion"
+      ],
+      "dates": [],
+      "names": [
+        "Goldman Sachs"
+      ],
+      "orgs": [
+        "MDB"
+      ],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.43
+    },
+    {
+      "sceneId": "the-bank",
+      "index": 7,
+      "text": "Then it agreed to pay over $2.9 billion.",
+      "start": 26.078,
+      "end": 28.844,
+      "words": 8,
+      "syllables": 15,
+      "wps": 2.89,
+      "numbers": [
+        "$2.9 billion"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "the-fugitive",
+      "index": 8,
+      "text": "Financier Jho Low was charged but never tried.",
+      "start": 29.387,
+      "end": 31.992,
+      "words": 8,
+      "syllables": 11,
+      "wps": 3.07,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Financier Jho Low"
+      ],
+      "orgs": [],
+      "passive": true,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-fugitive",
+      "index": 9,
+      "text": "He is still a fugitive.",
+      "start": 32.377,
+      "end": 33.515,
+      "words": 5,
+      "syllables": 7,
+      "wps": 4.39,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-verdict",
+      "index": 10,
+      "text": "A court convicted Najib on all 25 charges: fifteen years.",
+      "start": 34.054,
+      "end": 38.017,
+      "words": 10,
+      "syllables": 15,
+      "wps": 2.52,
+      "numbers": [
+        "25"
+      ],
+      "dates": [],
+      "names": [
+        "Najib"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.14
+    },
+    {
+      "sceneId": "the-verdict",
+      "index": 11,
+      "text": "He is appealing.",
+      "start": 38.403,
+      "end": 39.219,
+      "words": 3,
+      "syllables": 5,
+      "wps": 3.68,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "payoff",
+      "index": 12,
+      "text": "Malaysia has spent 42.5 billion ringgit on the fund’s debts — and pays until 2039.",
+      "start": 39.754,
+      "end": 45.288,
+      "words": 14,
+      "syllables": 28,
+      "wps": 2.53,
+      "numbers": [
+        "42.5 billion"
+      ],
+      "dates": [
+        "2039"
+      ],
+      "names": [
+        "Malaysia"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.44
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did it come to this — \"$681 million hit a prime minister’s bank account\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.154,
+          "text": "$681 million hit a prime minister’s bank account."
+        },
+        "resolved": {
+          "sceneId": "the-yacht",
+          "t": 18.254,
+          "text": "Plus a superyacht — later sold for $126 million."
+        },
+        "evidence": [
+          "outcome-first hook (million) leaves \"how?\" open",
+          "resolved by shared million + cue \"sold\""
+        ]
+      }
+    ],
+    "openAtEnd": 0
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 35,
+      "t1": 40,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 40,
+      "t1": 45,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 45,
+      "t1": 46.23,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 46.2,
+    "estimatedSeconds": 47.7,
+    "essentialBeats": 9,
+    "rationale": [
+      "9 narrated scene(s) introduce new verified claims → 7.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "8 distinct names exceed the comfortable 5 → +1.5 beat(s) of orientation.",
+      "9 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+      "Actual length 46.2 s is under 55–60 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 47.7 s vs narration 46.2 s (-1.5 s)."
+    ]
+  },
+  "scores": {
+    "overall": 85,
+    "opening": 79,
+    "momentum": 85,
+    "clarity": 86,
+    "curiosity": 93,
+    "payoff": 100,
+    "pacing": 70
+  },
+  "findings": [
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "46.2 s against a recommended 55–60 s for 9 essential beat(s).",
+      "evidence": [
+        "9 narrated scene(s) introduce new verified claims → 7.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "8 distinct names exceed the comfortable 5 → +1.5 beat(s) of orientation.",
+        "9 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+        "Actual length 46.2 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 47.7 s vs narration 46.2 s (-1.5 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 3.3 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        3.277
+      ],
+      "evidence": [
+        "$681 million hit a prime minister’s bank account."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "context.exposition",
+      "category": "story",
+      "severity": "minor",
+      "message": "7.1 s of context before the first escalation (about 3.8 s is the share).",
+      "sceneId": "the-total",
+      "at": [
+        3.46,
+        10.5667
+      ],
+      "evidence": [
+        "He called it a gift from Saudi royalty.",
+        "A court ruled it was 1MDB money — Malaysia’s own state fund."
+      ],
+      "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "the-fugitive",
+      "at": [
+        29.387,
+        31.992
+      ],
+      "evidence": [
+        "Financier Jho Low was charged but never tried."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.39 words/s.",
+      "sceneId": "the-fugitive",
+      "at": [
+        32.377,
+        33.515
+      ],
+      "evidence": [
+        "He is still a fugitive."
+      ],
+      "subjective": false
+    }
+  ]
+}

@@ -103,10 +103,10 @@ const SMALL_NUMBERS: Record<string, number> = {
 };
 const SMALL_NUMBER_ALT = Object.keys(SMALL_NUMBERS).join('|');
 
-const CURRENCY_SYMBOL: Record<string, string> = {'£': 'GBP', $: 'USD', 'US$': 'USD', '€': 'EUR', '¥': 'JPY'};
+const CURRENCY_SYMBOL: Record<string, string> = {'£': 'GBP', $: 'USD', 'US$': 'USD', '€': 'EUR', '¥': 'JPY', RM: 'MYR'};
 const CURRENCY_WORD: Record<string, string> = {
 	pound: 'GBP', pounds: 'GBP', sterling: 'GBP', dollar: 'USD', dollars: 'USD', euro: 'EUR', euros: 'EUR', yen: 'JPY',
-	francs: 'CHF', marks: 'DEM', 'deutsche marks': 'DEM', 'pounds sterling': 'GBP',
+	francs: 'CHF', marks: 'DEM', ringgit: 'MYR', 'deutsche marks': 'DEM', 'pounds sterling': 'GBP',
 };
 const SCALE: Record<string, number> = {k: 1e3, thousand: 1e3, m: 1e6, mn: 1e6, million: 1e6, b: 1e9, bn: 1e9, billion: 1e9, tn: 1e12, trillion: 1e12};
 const FRACTION_CHAR: Record<string, number> = {'½': 0.5, '¼': 0.25, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3};
@@ -231,8 +231,8 @@ export function extractNumbers(text: string): ExtractedNumber[] {
 		out.push(rec);
 	};
 
-	// Money with a symbol: £827 million, £1, $1.4bn, $2.3BN (thumbnails use capitals), £20M+, US$5.
-	for (const m of plain.matchAll(/(US\$|[£$€¥])\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:\s?([bB][nN]|[tT][nN]|[mM][nN]|[mMkKbB]|thousand|million|billion|trillion)(?![\p{L}\d]))?(\+)?/gu)) {
+	// Money with a symbol: £827 million, £1, $1.4bn, $2.3BN (thumbnails use capitals), £20M+, US$5, RM42.5 billion (ringgit).
+	for (const m of plain.matchAll(/(US\$|(?<!\p{L})RM(?=\s?\d)|[£$€¥])\s?(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:\s?([bB][nN]|[tT][nN]|[mM][nN]|[mMkKbB]|thousand|million|billion|trillion)(?![\p{L}\d]))?(\+)?/gu)) {
 		const mant = parseNum(m[2] + (m[3] ?? ''));
 		const scale = m[4] ? SCALE[m[4].toLowerCase()] : undefined;
 		add(m.index!, m.index! + m[0].length, {
@@ -245,7 +245,7 @@ export function extractNumbers(text: string): ExtractedNumber[] {
 		});
 	}
 	// Money with a currency word: "660 million pounds".
-	for (const m of plain.matchAll(/(?<![\p{L}\d.,])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:\s?(thousand|million|billion|trillion|bn|mn|m)\b)?\s+(pounds sterling|deutsche marks|pounds?|sterling|dollars?|euros?|yen|francs|marks)\b/giu)) {
+	for (const m of plain.matchAll(/(?<![\p{L}\d.,])(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(?:\s?(thousand|million|billion|trillion|bn|mn|m)\b)?\s+(pounds sterling|deutsche marks|pounds?|sterling|dollars?|euros?|yen|francs|marks|ringgit)\b/giu)) {
 		const scale = m[3] ? SCALE[m[3].toLowerCase()] : undefined;
 		add(m.index!, m.index! + m[0].length, {
 			value: parseNum(m[1] + (m[2] ?? '')) * (scale ?? 1),
@@ -377,7 +377,8 @@ interface Tok {
 }
 
 const cleanName = (s: string) => s.replace(/['’]s$/i, '').replace(/['’]$/, '').trim();
-const isCap = (t: string) => /^\p{Lu}/u.test(t);
+/** Capitalised: starts with a capital, or digits then a capital ("1MDB"). */
+const isCap = (t: string) => /^\d*\p{Lu}/u.test(t);
 const isAcronym = (t: string) => /^(?:\p{Lu}{2,6}|(?:\p{Lu}\.){2,})$/u.test(t);
 
 /** Classify one candidate name without context. */
@@ -435,7 +436,15 @@ export function extractNames(text: string, known?: string[]): ExtractedName[] {
 	const hasLower = /\p{Ll}/u.test(plain);
 	const K = knownIndex(known);
 	const toks: Tok[] = tokenSpans(plain)
-		.filter((t) => /\p{L}/u.test(t.text))
+		// Re-join a digit prefix the tokenizer split off: "1MDB" is one name, not "1" + "MDB".
+		.map((t, k, all) => {
+			const prev = all[k - 1];
+			const afterDigit = !!prev && prev.end === t.start && /\d$/.test(prev.text);
+			// A scale suffix glued to a number ("$1BN", "£20M") is part of the number, not a name.
+			if (afterDigit && /^(?:BN|MN|TN|[MKB])$/i.test(t.text)) return null;
+			return afterDigit && /^\d+$/.test(prev.text) && /^\p{Lu}/u.test(t.text) ? {text: prev.text + t.text, start: prev.start, end: t.end} : t;
+		})
+		.filter((t): t is {text: string; start: number; end: number} => !!t && /\p{L}/u.test(t.text))
 		.map((t, k) => ({...t, index: k}));
 	// Words that appear capitalised somewhere not at a sentence start (proper-noun evidence).
 	const sentenceInitial = (i: number) => {
@@ -655,8 +664,8 @@ const parsedCache = new WeakMap<ClaimLike, ParsedClaim>();
 /** Parse a claim's value/unit into a number candidate ("GBP million (lower bound)" → money ×1e6 more-than). */
 function numberFromValue(value: number, unit: string | undefined): ExtractedNumber {
 	const u = (unit ?? '').toLowerCase();
-	const code = /\b(gbp|usd|eur|jpy|chf|dem|frf|hkd|sgd|cny|inr|aud|cad)\b/.exec(u)?.[1]?.toUpperCase();
-	const word = /\b(pounds?|sterling|dollars?|euros?|yen)\b/.exec(u)?.[1];
+	const code = /\b(gbp|usd|eur|jpy|chf|dem|frf|hkd|sgd|cny|inr|aud|cad|myr)\b/.exec(u)?.[1]?.toUpperCase();
+	const word = /\b(pounds?|sterling|dollars?|euros?|yen|ringgit)\b/.exec(u)?.[1];
 	const sym = /us\$|[£$€¥]/.exec(unit ?? '')?.[0];
 	const currency = code ?? (word ? CURRENCY_WORD[word] : sym ? CURRENCY_SYMBOL[sym.toUpperCase() === 'US$' ? 'US$' : sym] : undefined);
 	const scaleWord = /\b(thousand|million|billion|trillion|bn|mn|tn|k|m)\b/.exec(u)?.[1];

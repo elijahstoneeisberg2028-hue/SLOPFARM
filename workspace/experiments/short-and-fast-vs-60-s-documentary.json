@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "short-and-fast-vs-60-s-documentary",
+  "title": "Short and fast vs 60 s documentary",
+  "hypothesis": "A 35-45 s package (hook under 3 s, faster voice, high-energy pacing, no end card, fewer words per card) raises the share of the video watched compared with the 60 s documentary style.",
+  "variable": "duration",
+  "control": {
+    "label": "documentary",
+    "value": "60 s",
+    "episodeIds": [
+      "barings-leeson-v2",
+      "ubs-adoboli"
+    ]
+  },
+  "treatment": {
+    "label": "short-fast",
+    "value": "35-45 s package",
+    "episodeIds": [
+      "moldova-bank-theft"
+    ]
+  },
+  "metrics": [
+    "avgPctViewed",
+    "avgViewDuration",
+    "subscribersGained"
+  ],
+  "status": "running",
+  "createdAt": "2026-12-01T16:29:16.826Z",
+  "updatedAt": "2026-12-01T16:29:16.826Z"
+}

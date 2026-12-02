@@ -1,0 +1,1117 @@
+{
+  "version": 1,
+  "episodeId": "malaysia-1mdb",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.12,
+  "generatedAt": "2026-12-01T23:30:21.864Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 3.357,
+      "hash": "0570d82161f8eb14",
+      "source": "chatterbox",
+      "text": "$681 million hit a prime minister’s bank account.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "$681",
+          "start": 0.0536,
+          "end": 1.0947,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 1.1665,
+          "end": 1.7947,
+          "charStart": 5,
+          "charEnd": 12,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "hit",
+          "start": 1.8665,
+          "end": 1.9563,
+          "charStart": 13,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.9922,
+          "end": 2.0101,
+          "charStart": 17,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "prime",
+          "start": 2.0639,
+          "end": 2.2793,
+          "charStart": 19,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "minister’s",
+          "start": 2.3152,
+          "end": 2.6563,
+          "charStart": 25,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "bank",
+          "start": 2.7101,
+          "end": 2.8537,
+          "charStart": 36,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "account.",
+          "start": 2.9076,
+          "end": 3.1768,
+          "charStart": 41,
+          "charEnd": 49,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Six hundred and eighty-one million dollars hit a prime minister's bank account.",
+          "cer": 0.015,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-gift",
+      "file": "audio/narration/the-gift.wav",
+      "duration": 2.3556,
+      "hash": "32af8fee27728cf5",
+      "source": "chatterbox",
+      "text": "He called it a gift from Saudi royalty.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0536,
+          "end": 0.1075,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 0.1615,
+          "end": 0.3774,
+          "charStart": 3,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 0.4314,
+          "end": 0.4674,
+          "charStart": 10,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 0.5393,
+          "end": 0.5573,
+          "charStart": 13,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "gift",
+          "start": 0.6113,
+          "end": 0.8452,
+          "charStart": 15,
+          "charEnd": 19,
+          "emphasis": "gold"
+        },
+        {
+          "text": "from",
+          "start": 1.151,
+          "end": 1.259,
+          "charStart": 20,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "Saudi",
+          "start": 1.3669,
+          "end": 1.6548,
+          "charStart": 25,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "royalty.",
+          "start": 1.7088,
+          "end": 2.1946,
+          "charStart": 31,
+          "charEnd": 39,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "He called it a gift from Saudi royalty.",
+          "cer": 0.097,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-fund",
+      "file": "audio/narration/the-fund.wav",
+      "duration": 3.9837,
+      "hash": "a735f4f3e5182c44",
+      "source": "chatterbox",
+      "text": "A court ruled it was 1MDB money — Malaysia’s own state fund.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0536,
+          "end": 0.0715,
+          "charStart": 0,
+          "charEnd": 1,
+          "emphasis": null
+        },
+        {
+          "text": "court",
+          "start": 0.1253,
+          "end": 0.3226,
+          "charStart": 2,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "ruled",
+          "start": 0.3943,
+          "end": 0.5737,
+          "charStart": 8,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 0.6454,
+          "end": 0.6813,
+          "charStart": 14,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 0.7351,
+          "end": 0.8247,
+          "charStart": 17,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "1MDB",
+          "start": 1.0041,
+          "end": 1.7573,
+          "charStart": 21,
+          "charEnd": 25,
+          "emphasis": "gold"
+        },
+        {
+          "text": "money",
+          "start": 1.9725,
+          "end": 2.1518,
+          "charStart": 26,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 2.1518,
+          "end": 2.1518,
+          "charStart": 32,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "Malaysia’s",
+          "start": 2.5105,
+          "end": 2.923,
+          "charStart": 34,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "own",
+          "start": 3.0665,
+          "end": 3.192,
+          "charStart": 45,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "state",
+          "start": 3.3175,
+          "end": 3.5507,
+          "charStart": 49,
+          "charEnd": 54,
+          "emphasis": null
+        },
+        {
+          "text": "fund.",
+          "start": 3.6045,
+          "end": 3.8017,
+          "charStart": 55,
+          "charEnd": 60,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "A court ruled it was one M D B money Malaysia's own state fund.",
+          "cer": 0.104,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-total",
+      "file": "audio/narration/the-total.wav",
+      "duration": 4.2378,
+      "hash": "cca0f3ac37568088",
+      "source": "chatterbox",
+      "text": "US prosecutors say insiders took over $4.5 billion from the fund.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "US",
+          "start": 0.0536,
+          "end": 0.197,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "prosecutors",
+          "start": 0.2867,
+          "end": 0.8425,
+          "charStart": 3,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "say",
+          "start": 0.8783,
+          "end": 1.0218,
+          "charStart": 15,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "insiders",
+          "start": 1.1473,
+          "end": 1.5955,
+          "charStart": 19,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "took",
+          "start": 1.6493,
+          "end": 1.7748,
+          "charStart": 28,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "over",
+          "start": 1.8645,
+          "end": 2.0079,
+          "charStart": 33,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "$4.5",
+          "start": 2.1155,
+          "end": 2.6892,
+          "charStart": 38,
+          "charEnd": 42,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 2.8864,
+          "end": 3.5498,
+          "charStart": 43,
+          "charEnd": 50,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "from",
+          "start": 3.6036,
+          "end": 3.7112,
+          "charStart": 51,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 3.7471,
+          "end": 3.8008,
+          "charStart": 56,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "fund.",
+          "start": 3.8546,
+          "end": 4.0519,
+          "charStart": 60,
+          "charEnd": 65,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "U S prosecutors say insiders took over four point five billion dollars from the fund.",
+          "cer": 0.157,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-film",
+      "file": "audio/narration/the-film.wav",
+      "duration": 2.6438,
+      "hash": "2e2305813e8bac0c",
+      "source": "chatterbox",
+      "text": "Some, they say, helped fund The Wolf of Wall Street.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Some,",
+          "start": 0.0536,
+          "end": 0.2333,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": null
+        },
+        {
+          "text": "they",
+          "start": 0.3052,
+          "end": 0.4311,
+          "charStart": 6,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "say,",
+          "start": 0.485,
+          "end": 0.6647,
+          "charStart": 11,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "helped",
+          "start": 0.8984,
+          "end": 1.1141,
+          "charStart": 16,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "fund",
+          "start": 1.2039,
+          "end": 1.4556,
+          "charStart": 23,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "The",
+          "start": 1.5275,
+          "end": 1.5994,
+          "charStart": 28,
+          "charEnd": 31,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Wolf",
+          "start": 1.6353,
+          "end": 1.815,
+          "charStart": 32,
+          "charEnd": 36,
+          "emphasis": "gold"
+        },
+        {
+          "text": "of",
+          "start": 1.9049,
+          "end": 1.9409,
+          "charStart": 37,
+          "charEnd": 39,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Wall",
+          "start": 1.9948,
+          "end": 2.1565,
+          "charStart": 40,
+          "charEnd": 44,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Street.",
+          "start": 2.2284,
+          "end": 2.4621,
+          "charStart": 45,
+          "charEnd": 52,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Some, they say, helped fund The Wolf of Wall Street.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-yacht",
+      "file": "audio/narration/the-yacht.wav",
+      "duration": 3.516,
+      "hash": "cd23cfa5a723d9a7",
+      "source": "chatterbox",
+      "text": "Plus a superyacht — later sold for $126 million.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Plus",
+          "start": 0.0536,
+          "end": 0.233,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 0.2868,
+          "end": 0.3048,
+          "charStart": 5,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "superyacht",
+          "start": 0.4124,
+          "end": 0.8431,
+          "charStart": 7,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 0.8431,
+          "end": 0.8431,
+          "charStart": 18,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "later",
+          "start": 0.9149,
+          "end": 1.1661,
+          "charStart": 20,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "sold",
+          "start": 1.2199,
+          "end": 1.4532,
+          "charStart": 26,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "for",
+          "start": 1.5249,
+          "end": 1.6326,
+          "charStart": 31,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "$126",
+          "start": 1.6864,
+          "end": 2.5477,
+          "charStart": 35,
+          "charEnd": 39,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 2.6733,
+          "end": 3.3372,
+          "charStart": 40,
+          "charEnd": 48,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Plus a superyacht later sold for one hundred and twenty-six million dollars.",
+          "cer": 0.143,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-bank",
+      "file": "audio/narration/the-bank.wav",
+      "duration": 7.0266,
+      "hash": "f9fa5d98d0e90ffe",
+      "source": "chatterbox",
+      "text": "Goldman Sachs raised $6.5 billion for 1MDB. Then it agreed to pay over $2.9 billion.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Goldman",
+          "start": 0.0536,
+          "end": 0.3406,
+          "charStart": 0,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "Sachs",
+          "start": 0.4303,
+          "end": 0.6635,
+          "charStart": 8,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "raised",
+          "start": 0.7352,
+          "end": 0.9864,
+          "charStart": 14,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "$6.5",
+          "start": 1.1119,
+          "end": 1.8474,
+          "charStart": 21,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "billion",
+          "start": 1.9909,
+          "end": 2.5829,
+          "charStart": 26,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "for",
+          "start": 2.6367,
+          "end": 2.7264,
+          "charStart": 34,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "1MDB.",
+          "start": 2.8699,
+          "end": 3.695,
+          "charStart": 38,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "Then",
+          "start": 4.0777,
+          "end": 4.2214,
+          "charStart": 44,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 4.401,
+          "end": 4.4549,
+          "charStart": 49,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "agreed",
+          "start": 4.5088,
+          "end": 4.7423,
+          "charStart": 52,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 4.7782,
+          "end": 4.8321,
+          "charStart": 59,
+          "charEnd": 61,
+          "emphasis": null
+        },
+        {
+          "text": "pay",
+          "start": 4.868,
+          "end": 5.0117,
+          "charStart": 62,
+          "charEnd": 65,
+          "emphasis": null
+        },
+        {
+          "text": "over",
+          "start": 5.1195,
+          "end": 5.2452,
+          "charStart": 66,
+          "charEnd": 70,
+          "emphasis": null
+        },
+        {
+          "text": "$2.9",
+          "start": 5.2991,
+          "end": 6.0175,
+          "charStart": 71,
+          "charEnd": 75,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 6.1073,
+          "end": 6.8438,
+          "charStart": 76,
+          "charEnd": 84,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Goldman Sachs raised six point five billion dollars for one M D B.",
+          "cer": 0.094,
+          "attempts": 1
+        },
+        {
+          "text": "Then it agreed to pay over two point nine billion dollars.",
+          "cer": 0.064,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-fugitive",
+      "file": "audio/narration/the-fugitive.wav",
+      "duration": 4.3676,
+      "hash": "203da8ac86983267",
+      "source": "chatterbox",
+      "text": "Financier Jho Low was charged but never tried. He is still a fugitive.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Financier",
+          "start": 0.0536,
+          "end": 0.5925,
+          "charStart": 0,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "Jho",
+          "start": 0.6464,
+          "end": 0.8441,
+          "charStart": 10,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "Low",
+          "start": 0.8441,
+          "end": 1.0417,
+          "charStart": 14,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 1.1674,
+          "end": 1.2573,
+          "charStart": 18,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "charged",
+          "start": 1.3651,
+          "end": 1.7962,
+          "charStart": 22,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "but",
+          "start": 1.8861,
+          "end": 1.9759,
+          "charStart": 30,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "never",
+          "start": 2.0477,
+          "end": 2.2094,
+          "charStart": 34,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "tried.",
+          "start": 2.2633,
+          "end": 2.6586,
+          "charStart": 40,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "He",
+          "start": 3.0436,
+          "end": 3.0978,
+          "charStart": 47,
+          "charEnd": 49,
+          "emphasis": null
+        },
+        {
+          "text": "is",
+          "start": 3.2062,
+          "end": 3.2424,
+          "charStart": 50,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "still",
+          "start": 3.3147,
+          "end": 3.5496,
+          "charStart": 53,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 3.6219,
+          "end": 3.64,
+          "charStart": 59,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "fugitive.",
+          "start": 3.6942,
+          "end": 4.1821,
+          "charStart": 61,
+          "charEnd": 70,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Financier Joe Low was charged but never tried.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "He is still a fugitive.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-verdict",
+      "file": "audio/narration/the-verdict.wav",
+      "duration": 5.398,
+      "hash": "8a2cd82e9efee0d8",
+      "source": "chatterbox",
+      "text": "A court convicted Najib on all 25 charges: fifteen years. He is appealing.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0536,
+          "end": 0.0715,
+          "charStart": 0,
+          "charEnd": 1,
+          "emphasis": null
+        },
+        {
+          "text": "court",
+          "start": 0.1432,
+          "end": 0.3046,
+          "charStart": 2,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "convicted",
+          "start": 0.3943,
+          "end": 0.7888,
+          "charStart": 8,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "Najib",
+          "start": 0.8784,
+          "end": 1.3267,
+          "charStart": 18,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 1.4343,
+          "end": 1.4702,
+          "charStart": 24,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "all",
+          "start": 1.6316,
+          "end": 1.7392,
+          "charStart": 27,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "25",
+          "start": 1.8288,
+          "end": 2.3668,
+          "charStart": 31,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "charges:",
+          "start": 2.4385,
+          "end": 2.8509,
+          "charStart": 34,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "fifteen",
+          "start": 3.2275,
+          "end": 3.622,
+          "charStart": 43,
+          "charEnd": 50,
+          "emphasis": "gold"
+        },
+        {
+          "text": "years.",
+          "start": 3.7117,
+          "end": 4.0165,
+          "charStart": 51,
+          "charEnd": 57,
+          "emphasis": "gold"
+        },
+        {
+          "text": "He",
+          "start": 4.403,
+          "end": 4.4937,
+          "charStart": 58,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "is",
+          "start": 4.6569,
+          "end": 4.7295,
+          "charStart": 61,
+          "charEnd": 63,
+          "emphasis": null
+        },
+        {
+          "text": "appealing.",
+          "start": 4.8021,
+          "end": 5.2193,
+          "charStart": 64,
+          "charEnd": 74,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "A court convicted Nah-jeeb on all twenty-five charges, fifteen years.",
+          "cer": 0.054,
+          "attempts": 1
+        },
+        {
+          "text": "He is appealing.",
+          "cer": 0.077,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 5.766,
+      "hash": "5456a07a08943089",
+      "source": "chatterbox",
+      "text": "Malaysia has spent 42.5 billion ringgit on the fund’s debts — and pays until 2039.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Malaysia",
+          "start": 0.0536,
+          "end": 0.4656,
+          "charStart": 0,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "has",
+          "start": 0.6088,
+          "end": 0.6984,
+          "charStart": 9,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "spent",
+          "start": 0.7701,
+          "end": 0.985,
+          "charStart": 13,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "42.5",
+          "start": 1.0746,
+          "end": 1.7731,
+          "charStart": 19,
+          "charEnd": 23,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 1.8627,
+          "end": 2.1493,
+          "charStart": 24,
+          "charEnd": 31,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "ringgit",
+          "start": 2.2567,
+          "end": 2.6329,
+          "charStart": 32,
+          "charEnd": 39,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "on",
+          "start": 2.7583,
+          "end": 2.812,
+          "charStart": 40,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 2.8478,
+          "end": 2.9016,
+          "charStart": 43,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "fund’s",
+          "start": 2.9732,
+          "end": 3.224,
+          "charStart": 47,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "debts",
+          "start": 3.2956,
+          "end": 3.5643,
+          "charStart": 54,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 3.5643,
+          "end": 3.5643,
+          "charStart": 60,
+          "charEnd": 61,
+          "emphasis": null
+        },
+        {
+          "text": "and",
+          "start": 3.8867,
+          "end": 3.9583,
+          "charStart": 62,
+          "charEnd": 65,
+          "emphasis": null
+        },
+        {
+          "text": "pays",
+          "start": 4.03,
+          "end": 4.2987,
+          "charStart": 66,
+          "charEnd": 70,
+          "emphasis": null
+        },
+        {
+          "text": "until",
+          "start": 4.3882,
+          "end": 4.6032,
+          "charStart": 71,
+          "charEnd": 76,
+          "emphasis": null
+        },
+        {
+          "text": "2039.",
+          "start": 4.6748,
+          "end": 5.5883,
+          "charStart": 77,
+          "charEnd": 82,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Malaysia has spent forty-two point five billion ring-git on the fund's debts and pays until twenty thirty-nine.",
+          "cer": 0.144,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

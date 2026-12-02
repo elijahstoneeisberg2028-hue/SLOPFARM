@@ -139,6 +139,7 @@ const ROLE_WORDS: Array<[RegExp, string]> = [
 const COLLAPSE_STRONG = /\b(collaps\w*|unable to continue trading|administration|bankrupt\w*|insolven\w*|went under|liquidat\w*|wound up)\b/i;
 const COLLAPSE_WEAK = /\bfailed\b|\bfailure of the (?:bank|firm|company)\b/i;
 const SALE_RE = /\b(took control|bought|sold|acquired|sale|takeover|for a symbolic)\b/i;
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const LOSS_RE = /\blosse?s?\b|\blost\b/i;
 const HIDDEN_RE = /\b(hidden|hid|hide|conceal\w*|secret\w*)\b/i;
 const FULL_DATE = /^(\d{4})-(\d{2})-(\d{2})$/;
@@ -246,8 +247,14 @@ export function buildFactSheet(ctx: StoryContext): FactSheet {
 	const loss = pickMax(claims.filter((c) => !HIDDEN_RE.test(plainOf(c))).flatMap(lossMoneyIn)) ?? pickMax(claims.flatMap(lossMoneyIn));
 	const hidden = pickMax(claims.filter((c) => HIDDEN_RE.test(plainOf(c))).flatMap(lossMoneyIn));
 	const profit = pickMax(claims.filter((c) => /\bprofits?\b/i.test(plainOf(c))).flatMap(moneyIn));
+	// The sale must be OF the institution ("ING took control of Barings for £1"), not of something bought
+	// with its money ("a superyacht bought with money taken from 1MDB … sold for $126 million").
+	const instCore = instName ? escapeRe(instName.split(/\s+/)[0]) : null;
+	const SALE_OF_INST = instCore
+		? new RegExp(`\\b(?:took control of|bought|acquired|takeover of|sold)\\s+(?:the\\s+)?${instCore}\\b|\\b${instCore}(?:\\s+\\w+){0,3}\\s+(?:was|were)\\s+(?:sold|bought|acquired|taken over)\\b`, 'i')
+		: null;
 	let sale: FactSheet['sale'] = null;
-	for (const c of claims.filter((x) => SALE_RE.test(plainOf(x)))) {
+	for (const c of claims.filter((x) => SALE_RE.test(plainOf(x)) && !!SALE_OF_INST?.test(plainOf(x)))) {
 		const m = pickMin(moneyIn(c));
 		if (m && (!sale || m.value < sale.value)) {
 			const buyer = extractNames(plainOf(c), known).find((n) => n.kind === 'org' && n.raw !== instName)?.raw ?? null;
@@ -291,8 +298,24 @@ export function buildFactSheet(ctx: StoryContext): FactSheet {
 
 	let sentence: FactSheet['sentence'] = null;
 	for (const c of claims.filter((x) => x.legalStage === 'sentence' || /\bsentenced\b/i.test(plainOf(x)))) {
-		const m = /\bsentenced\b(?:\s+\w+){0,3}?\s+to\s+([^,.;]+?\byears?)\b/i.exec(plainOf(c));
-		if (m) {
+		const plain = plainOf(c);
+		const m = /\bsentenced\b(?:\s+\w+){0,3}?\s+to\s+([^,.;]+?\byears?)\b/i.exec(plain);
+		// The sentence must belong to the protagonist: the nearest person named before "sentenced", in the
+		// same sentence, is the actor (never "Najib … sentenced" attached to Jho Low, or Leissner's term to Ng).
+		if (m && actor) {
+			const isActor = (s: string) => new RegExp(`\\b${escapeRe(actor.surname)}\\b`, 'i').test(s);
+			// Active voice names the person after the verb: "a court sentenced Leeson to …".
+			const object = m[0].slice('sentenced'.length, m[0].search(/\s+to\s+/i)).trim();
+			if (object && /\p{Lu}/u.test(object)) {
+				if (!isActor(object)) continue;
+			} else {
+				// Passive voice or a pronoun ("Ng was sentenced", "sentenced him"): the nearest person before it.
+				const sentStart = Math.max(plain.lastIndexOf('. ', m.index), plain.lastIndexOf('; ', m.index)) + 1;
+				const persons = extractNames(plain.slice(sentStart, m.index), known).filter((n) => n.kind === 'person');
+				if (!isActor(persons[persons.length - 1]?.raw ?? '')) continue;
+			}
+		}
+		if (m && actor) {
 			sentence = {phrase: m[1], claim: c.id};
 			break;
 		}

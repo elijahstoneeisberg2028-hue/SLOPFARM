@@ -173,11 +173,12 @@
       "updatedAt": "2026-12-01T04:56:30.963Z"
     }
   },
-  "status": "candidate",
+  "status": "in-production",
+  "episodeId": "malaysia-1mdb",
   "tags": [
     "wikipedia",
     "wiki-category:Financial scandals"
   ],
   "createdAt": "2026-12-01T04:45:51.470Z",
-  "updatedAt": "2026-12-01T04:56:31.000Z"
+  "updatedAt": "2026-12-01T23:07:43.605Z"
 }

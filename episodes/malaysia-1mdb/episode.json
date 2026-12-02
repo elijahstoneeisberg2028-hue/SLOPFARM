@@ -1,0 +1,356 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "malaysia-1mdb",
+  "caseNumber": "004",
+  "meta": {
+    "title": "The Prime Minister’s $681 Million",
+    "description": "In 2013, $681 million reached the personal bank account of Malaysia’s prime minister. A court later ruled it was money from 1MDB, the country’s state fund. How the 1MDB scandal reached Hollywood, Goldman Sachs and a superyacht.",
+    "subject": "The 1MDB scandal",
+    "period": "2009–2026",
+    "location": "Kuala Lumpur · Malaysia",
+    "hook": "$681 million hit a prime minister’s bank account.",
+    "tags": [
+      "1MDB",
+      "Malaysia",
+      "Najib Razak",
+      "Jho Low",
+      "Goldman Sachs",
+      "Wolf of Wall Street",
+      "financial scandal",
+      "financial history"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.12
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "1mdb",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "**$681 million** hit a prime minister’s bank account.",
+      "claims": [
+        "C09"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Into one personal account · 2013",
+        "from": 681,
+        "to": 681,
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 0,
+        "accent": "crimson",
+        "sublabel": "Najib Razak · Malaysia",
+        "rollSeconds": 0.3,
+        "sourceId": "S19",
+        "sourceLabel": "KL High Court via Malay Mail"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-gift",
+      "beat": "context",
+      "narration": "He called it a *gift* from Saudi royalty.",
+      "claims": [
+        "C10"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "HIS EXPLANATION",
+        "title": "“A donation”",
+        "body": "Najib said the money was a gift from the Saudi royal family.",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-fund",
+      "beat": "context",
+      "narration": "A court ruled it was *1MDB* money — Malaysia’s own state fund.",
+      "claims": [
+        "C09",
+        "C10",
+        "C02"
+      ],
+      "visual": {
+        "type": "company",
+        "name": "1MDB",
+        "founded": "2009",
+        "tagline": "Malaysia’s state development fund",
+        "facts": [
+          {
+            "k": "Advisory board chair",
+            "v": "Najib Razak"
+          },
+          {
+            "k": "“Donation letters”",
+            "v": "Ruled forged"
+          }
+        ],
+        "illustration": "skyline"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-total",
+      "beat": "escalation",
+      "narration": "US prosecutors say insiders took over **$4.5 billion** from the fund.",
+      "claims": [
+        "C01"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Alleged · US Department of Justice",
+        "from": 0,
+        "to": 4.5,
+        "prefix": "$",
+        "suffix": "BN",
+        "decimals": 1,
+        "accent": "crimson",
+        "sublabel": "Taken from 1MDB, 2009–2015",
+        "rollSeconds": 1.2,
+        "sourceId": "S02",
+        "sourceLabel": "US Department of Justice"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-film",
+      "beat": "escalation",
+      "narration": "Some, they say, helped fund *The Wolf of Wall Street*.",
+      "claims": [
+        "C05"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "DOJ ALLEGATION",
+        "title": "The Wolf of Wall Street (2013)",
+        "body": "The producer, Red Granite, paid $60 million to settle — without admitting wrongdoing.",
+        "items": [],
+        "illustration": "banknotes"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-yacht",
+      "beat": "escalation",
+      "narration": "Plus a superyacht — later sold for **$126 million**.",
+      "claims": [
+        "C06"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Superyacht Equanimity · sold 2019",
+        "from": 0,
+        "to": 126,
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 0,
+        "accent": "gold",
+        "sublabel": "Seized at the DOJ’s request",
+        "rollSeconds": 1,
+        "sourceId": "S12",
+        "sourceLabel": "Malay Mail; The Star"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-bank",
+      "beat": "turn",
+      "narration": "Goldman Sachs raised $6.5 billion for 1MDB. Then it agreed to pay over **$2.9 billion**.",
+      "claims": [
+        "C11",
+        "C12"
+      ],
+      "visual": {
+        "type": "barChart",
+        "title": "Goldman Sachs and 1MDB",
+        "bars": [
+          {
+            "label": "Bonds raised, 2012–13",
+            "value": 6.5,
+            "display": "$6.5BN",
+            "accent": "cream"
+          },
+          {
+            "label": "Agreed to pay, 2020",
+            "value": 2.9,
+            "display": "$2.9BN+",
+            "accent": "crimson"
+          }
+        ],
+        "sourceId": "S05",
+        "sourceLabel": "US Department of Justice"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-fugitive",
+      "beat": "consequences",
+      "narration": "Financier Jho Low was charged but never tried. He is still a *fugitive*.",
+      "claims": [
+        "C04"
+      ],
+      "visual": {
+        "type": "person",
+        "name": "Jho Low",
+        "role": "Malaysian financier",
+        "detail": "Charged in the US and Malaysia · denies wrongdoing",
+        "facts": [
+          {
+            "k": "Tried",
+            "v": "Never"
+          },
+          {
+            "k": "Status",
+            "v": "Fugitive"
+          }
+        ],
+        "silhouette": "male",
+        "caseNumber": "004"
+      },
+      "transition": {
+        "type": "iris",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-verdict",
+      "beat": "consequences",
+      "narration": "A court convicted Najib on all 25 charges: *fifteen years*. He is appealing.",
+      "claims": [
+        "C20"
+      ],
+      "visual": {
+        "type": "verdict",
+        "court": "Kuala Lumpur High Court",
+        "date": "26 December 2025",
+        "defendant": "Najib Razak",
+        "outcome": "15 YEARS",
+        "charges": [
+          "Abuse of power",
+          "Money laundering"
+        ],
+        "note": "Under appeal · term begins August 2028"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "Malaysia has spent **42.5 billion ringgit** on the fund’s debts — and pays until 2039.",
+      "claims": [
+        "C24"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Spent on 1MDB’s debts · to Aug 2026",
+        "from": 0,
+        "to": 42.5,
+        "prefix": "RM",
+        "suffix": "BN",
+        "decimals": 1,
+        "accent": "crimson",
+        "sublabel": "Final notes mature in 2039",
+        "rollSeconds": 1.6,
+        "sourceId": "S34",
+        "sourceLabel": "Malaysian Parliament via Malay Mail"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 004 · 1MDB",
+    "headline": "The Prime Minister’s Account",
+    "figure": "$681M",
+    "figureLabel": "Into one personal account",
+    "figureClaim": "C09",
+    "subject": "Malaysia",
+    "date": "2013",
+    "illustration": "banknotes",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

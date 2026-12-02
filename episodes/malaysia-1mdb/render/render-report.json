@@ -1,0 +1,98 @@
+{
+  "episodeId": "malaysia-1mdb",
+  "renderedAt": "2026-12-01T23:32:49.023Z",
+  "kind": "master",
+  "output": "malaysia-1mdb.mp4",
+  "renderSeconds": 147,
+  "bundleRenderSeconds": 145,
+  "frames": 1387,
+  "fps": 30,
+  "durationSeconds": 46.3,
+  "sizeMB": 12.91,
+  "captionPages": 34,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 3.9,
+      "narration": 3.37,
+      "transition": "push"
+    },
+    {
+      "id": "the-gift",
+      "start": 3.6,
+      "duration": 2.97,
+      "narration": 2.37,
+      "transition": "flash"
+    },
+    {
+      "id": "the-fund",
+      "start": 6.27,
+      "duration": 4.6,
+      "narration": 4,
+      "transition": "wipe"
+    },
+    {
+      "id": "the-total",
+      "start": 10.57,
+      "duration": 4.83,
+      "narration": 4.27,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "the-film",
+      "start": 15.1,
+      "duration": 3.23,
+      "narration": 2.67,
+      "transition": "shutter"
+    },
+    {
+      "id": "the-yacht",
+      "start": 18.03,
+      "duration": 4.1,
+      "narration": 3.53,
+      "transition": "push"
+    },
+    {
+      "id": "the-bank",
+      "start": 21.83,
+      "duration": 7.63,
+      "narration": 7.03,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "the-fugitive",
+      "start": 29.17,
+      "duration": 4.97,
+      "narration": 4.4,
+      "transition": "iris"
+    },
+    {
+      "id": "the-verdict",
+      "start": 33.83,
+      "duration": 6,
+      "narration": 5.4,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "payoff",
+      "start": 39.53,
+      "duration": 6.7,
+      "narration": 5.77,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.3,
+      "truePeak": -5.72,
+      "lra": 2.6
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 2
+    }
+  }
+}

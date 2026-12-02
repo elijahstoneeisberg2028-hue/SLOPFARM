@@ -1,0 +1,638 @@
+{
+  "version": 1,
+  "episodeId": "malaysia-1mdb",
+  "updatedAt": "2026-12-01T23:41:02.053Z",
+  "titles": [
+    {
+      "id": "ti-e2b72acc",
+      "text": "The Prime Minister’s $681 Million",
+      "strategy": "label",
+      "claims": [
+        "C09"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.3,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 0%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "33 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C09)."
+          }
+        ],
+        "total": 78,
+        "flags": [],
+        "explanation": "78/100 · best on channelPage (0.76): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.65,
+          "search": 0.34,
+          "browse": 0.65,
+          "channelPage": 0.76
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-01T23:32:50.201Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-2_83",
+      "kind": "frame",
+      "time": 2.83,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-2.83.jpg",
+      "centralVisual": "counter: Into one personal account · 2013",
+      "text": "$681M",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 2-word caption on screen, shows the key figure $681M.",
+      "claims": [
+        "C09"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.42,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 19 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $681M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 63,
+        "flags": [],
+        "explanation": "63/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.47,
+          "search": 0.71,
+          "browse": 0.71
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:32:50.237Z"
+    },
+    {
+      "id": "cv-12_70",
+      "kind": "frame",
+      "time": 12.7,
+      "sceneId": "the-total",
+      "file": "lab/covers/cover-12.70.jpg",
+      "centralVisual": "counter: Alleged · US Department of Justice",
+      "text": "$4.5BN",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 4-word caption on screen, shows $4.5BN (supported).",
+      "claims": [],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.23,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 17 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $4.5BN supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 64,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "64/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.54,
+          "search": 0.62,
+          "browse": 0.62
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:32:50.237Z"
+    },
+    {
+      "id": "cv-20_05",
+      "kind": "frame",
+      "time": 20.05,
+      "sceneId": "the-yacht",
+      "file": "lab/covers/cover-20.05.jpg",
+      "centralVisual": "counter: Superyacht Equanimity · sold 2019",
+      "text": "$126M",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen, shows $126M (supported).",
+      "claims": [
+        "C06"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.35,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 17 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $126M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 61,
+        "flags": [],
+        "explanation": "61/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.44,
+          "search": 0.68,
+          "browse": 0.68
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:32:50.237Z"
+    },
+    {
+      "id": "cv-30_88",
+      "kind": "frame",
+      "time": 30.88,
+      "sceneId": "the-fugitive",
+      "file": "lab/covers/cover-30.88.jpg",
+      "centralVisual": "person: Jho Low",
+      "text": "Jho Low",
+      "strategy": "character",
+      "rationale": "After the last reveal (fact 2) has settled, clear of transitions, 4-word caption on screen.",
+      "claims": [
+        "C04"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.22,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 18 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.85,
+            "weight": 0.25,
+            "reason": "Single focal point 85%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 0,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          },
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: 004."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: 004.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.34,
+          "search": 0.11,
+          "browse": 0.54
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:32:50.237Z"
+    },
+    {
+      "id": "cv-37_28",
+      "kind": "frame",
+      "time": 37.28,
+      "sceneId": "the-verdict",
+      "file": "lab/covers/cover-37.28.jpg",
+      "centralVisual": "verdict: Najib Razak",
+      "text": "Kuala Lumpur High Court",
+      "strategy": "consequence",
+      "rationale": "After the last reveal (note) has settled, clear of transitions, 2-word caption on screen, shows 15 (supported).",
+      "claims": [
+        "C20"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.33,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 23 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 15 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 57,
+        "flags": [],
+        "explanation": "57/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.4,
+          "search": 0.67,
+          "browse": 0.62
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:32:50.237Z"
+    },
+    {
+      "id": "cv-45_78",
+      "kind": "frame",
+      "time": 45.78,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-45.78.jpg",
+      "centralVisual": "counter: Spent on 1MDB’s debts · to Aug 2026",
+      "text": "RM42.5BN",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (counter lands) has settled, clear of transitions, no caption on screen, shows RM42.5BN (supported).",
+      "claims": [
+        "C24"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.57,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 21 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) RM42.5BN supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 77,
+        "flags": [],
+        "explanation": "77/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.68,
+          "search": 0.78,
+          "browse": 0.78
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:32:50.237Z"
+    },
+    {
+      "id": "th-62ef7497",
+      "kind": "thumbnail",
+      "thumbnail": {
+        "layout": "dossier",
+        "kicker": "Case 004 · 1MDB",
+        "headline": "The Prime Minister’s $681 Million",
+        "figure": "$681M",
+        "figureLabel": "Into one personal account",
+        "figureClaim": "C09"
+      },
+      "centralVisual": "dossier layout · $681M",
+      "text": "The Prime Minister’s $681 Million",
+      "strategy": "figure-dossier",
+      "rationale": "Dossier card: the documented figure $681M (C09) as the single focal point under the top title.",
+      "claims": [
+        "C09"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.78,
+            "weight": 0.3,
+            "reason": "Headline 33 characters, 5 words."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.95,
+            "weight": 0.25,
+            "reason": "Single focal point 95%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 17,
+        "flags": [
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: $681."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: $681.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.6,
+          "search": 0.39,
+          "browse": 0.87
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:40:46.180Z"
+    },
+    {
+      "id": "th-24411757",
+      "kind": "thumbnail",
+      "thumbnail": {
+        "layout": "headline",
+        "kicker": "Case 004 · 1MDB",
+        "headline": "The Prime Minister’s $681 Million"
+      },
+      "centralVisual": "headline layout",
+      "text": "The Prime Minister’s $681 Million",
+      "strategy": "headline-only",
+      "rationale": "Headline card without a figure: one idea, largest type, best legibility at feed size.",
+      "claims": [
+        "C09"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.78,
+            "weight": 0.3,
+            "reason": "Headline 33 characters, 5 words."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 16,
+        "flags": [
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: $681."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: $681.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.58,
+          "search": 0.39,
+          "browse": 0.84
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:40:46.180Z"
+    },
+    {
+      "id": "th-bdfe96d7",
+      "kind": "thumbnail",
+      "thumbnail": {
+        "layout": "portrait",
+        "kicker": "Case 004 · 1MDB",
+        "headline": "The Prime Minister’s $681 Million",
+        "subject": "Jho Low"
+      },
+      "centralVisual": "portrait layout",
+      "text": "The Prime Minister’s $681 Million",
+      "strategy": "character",
+      "rationale": "Portrait layout around Jho Low (silhouette, never a likeness).",
+      "claims": [
+        "C09"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.78,
+            "weight": 0.3,
+            "reason": "Headline 33 characters, 5 words."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 16,
+        "flags": [
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: $681."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: $681.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.58,
+          "search": 0.39,
+          "browse": 0.84
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:40:46.180Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-e2b72acc",
+      "by": "Elijah",
+      "at": "2026-12-01T23:41:02.052Z",
+      "reason": "Verified hook figure (C09); true for every person named",
+      "override": false
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 51,
+    "closure": 1,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "callback",
+        "description": "The ending does not restate \"$681 million\"; the opening's documented fact can be called back visually (on-screen figure), without adding a spoken fact.",
+        "example": "C09: About US$681 million reached Najib Razak's personal bank account: the High Court convicted him (December 2025, under appeal) on charges that included receiving US$681 million (RM2.08 billion) belonging to a 1MDB subsidiary, transferred from Tanore Finance Corporation into his AmIslamic account in nine transactions between 22 March and 10 April 2013; US$620 million was later sent back to Tanore in August 2013."
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a counter visual — match their framing so the replay cut is invisible.",
+        "example": "counter: Spent on 1MDB’s debts · to Aug 2026 → counter: Into one personal account · 2013"
+      }
+    ],
+    "verdict": "No natural loop (51/100), and none is needed — the story closes on its own (closure 100%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"$681 million hit a prime minister’s bank account.\"",
+      "Ending (payoff): \"Malaysia has spent 42.5 billion ringgit on the fund’s debts — and pays until 2039.\""
+    ]
+  },
+  "notes": "Thumbnail concepts are stored as overrides (not rendered): pipeline/render.ts renders thumbnails only from episode.json."
+}

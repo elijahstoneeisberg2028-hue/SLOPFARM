@@ -1,0 +1,98 @@
+{
+  "episodeId": "moldova-bank-theft",
+  "renderedAt": "2026-12-01T16:35:21.132Z",
+  "kind": "master",
+  "output": "moldova-bank-theft.mp4",
+  "renderSeconds": 114,
+  "bundleRenderSeconds": 113,
+  "frames": 1203,
+  "fps": 30,
+  "durationSeconds": 40.2,
+  "sizeMB": 9.87,
+  "captionPages": 37,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 2.9,
+      "narration": 2.37,
+      "transition": "push"
+    },
+    {
+      "id": "scale",
+      "start": 2.6,
+      "duration": 3.33,
+      "narration": 2.77,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "nickname",
+      "start": 5.63,
+      "duration": 2.97,
+      "narration": 2.4,
+      "transition": "wipe"
+    },
+    {
+      "id": "the-loans",
+      "start": 8.3,
+      "duration": 3.57,
+      "narration": 3,
+      "transition": "ledger"
+    },
+    {
+      "id": "the-algorithm",
+      "start": 11.57,
+      "duration": 5.6,
+      "narration": 5,
+      "transition": "flash"
+    },
+    {
+      "id": "the-switch",
+      "start": 16.87,
+      "duration": 5.67,
+      "narration": 5.1,
+      "transition": "shutter"
+    },
+    {
+      "id": "the-van",
+      "start": 22.23,
+      "duration": 4.37,
+      "narration": 3.8,
+      "transition": "iris"
+    },
+    {
+      "id": "the-bailout",
+      "start": 26.3,
+      "duration": 4.73,
+      "narration": 4.17,
+      "transition": "push"
+    },
+    {
+      "id": "the-verdict",
+      "start": 30.73,
+      "duration": 5.17,
+      "narration": 4.57,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "payoff",
+      "start": 35.6,
+      "duration": 4.5,
+      "narration": 3.57,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.5,
+      "truePeak": -6.18,
+      "lra": 2.7
+    },
+    "after": {
+      "integrated": -14.02,
+      "truePeak": -1.5,
+      "lra": 1.6
+    }
+  }
+}

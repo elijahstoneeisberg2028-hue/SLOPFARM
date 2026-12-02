@@ -1,0 +1,975 @@
+{
+  "episodeId": "moldova-bank-theft",
+  "fps": 30,
+  "totalSeconds": 40.1,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.15360000000000001,
+      "end": 0.729,
+      "position": "lower",
+      "words": [
+        {
+          "text": "About",
+          "start": 0.15360000000000001,
+          "end": 0.2975,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 0.33340000000000003,
+          "end": 0.35140000000000005,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 0.4053,
+          "end": 0.6571,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 0.729,
+      "end": 1.5023000000000002,
+      "position": "lower",
+      "words": [
+        {
+          "text": "dollars",
+          "start": 0.729,
+          "end": 0.9808,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "vanished",
+          "start": 1.0707,
+          "end": 1.4123,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.5023000000000002,
+      "end": 2.6,
+      "position": "lower",
+      "words": [
+        {
+          "text": "from",
+          "start": 1.5023000000000002,
+          "end": 1.6101,
+          "emphasis": null
+        },
+        {
+          "text": "three",
+          "start": 1.736,
+          "end": 1.9158000000000002,
+          "emphasis": null
+        },
+        {
+          "text": "banks.",
+          "start": 1.9878,
+          "end": 2.2575000000000003,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "scale",
+      "start": 2.8202666666666665,
+      "end": 3.6468666666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Roughly",
+          "start": 2.8202666666666665,
+          "end": 3.1077666666666666,
+          "emphasis": null
+        },
+        {
+          "text": "an",
+          "start": 3.1616666666666666,
+          "end": 3.1975666666666664,
+          "emphasis": "gold"
+        },
+        {
+          "text": "eighth",
+          "start": 3.3772666666666664,
+          "end": 3.556966666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "scale",
+      "start": 3.6468666666666665,
+      "end": 4.473466666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 3.6468666666666665,
+          "end": 3.6827666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "Moldova’s",
+          "start": 3.7546666666666666,
+          "end": 4.3116666666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "scale",
+      "start": 4.473466666666667,
+      "end": 5.633333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "entire",
+          "start": 4.473466666666667,
+          "end": 4.8867666666666665,
+          "emphasis": null
+        },
+        {
+          "text": "economy.",
+          "start": 4.976566666666667,
+          "end": 5.317966666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "nickname",
+      "start": 5.8536,
+      "end": 6.9147,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Moldovans",
+          "start": 5.8536,
+          "end": 6.3212,
+          "emphasis": null
+        },
+        {
+          "text": "call",
+          "start": 6.3932,
+          "end": 6.555,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 6.627,
+          "end": 6.663,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 6.7528999999999995,
+          "end": 6.8248,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "nickname",
+      "start": 6.9147,
+      "end": 8.3,
+      "position": "lower",
+      "words": [
+        {
+          "text": "theft",
+          "start": 6.9147,
+          "end": 7.1845,
+          "emphasis": "gold"
+        },
+        {
+          "text": "of",
+          "start": 7.3644,
+          "end": 7.400399999999999,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 7.4543,
+          "end": 7.5263,
+          "emphasis": "gold"
+        },
+        {
+          "text": "century.",
+          "start": 7.5622,
+          "end": 7.9939,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-loans",
+      "start": 8.520266666666666,
+      "end": 9.292566666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Hundreds",
+          "start": 8.520266666666666,
+          "end": 8.807666666666666,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 8.843566666666668,
+          "end": 8.879466666666668,
+          "emphasis": null
+        },
+        {
+          "text": "loans",
+          "start": 8.951366666666667,
+          "end": 9.220766666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-loans",
+      "start": 9.292566666666668,
+      "end": 9.975066666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "flowed",
+          "start": 9.292566666666668,
+          "end": 9.508066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 9.543966666666666,
+          "end": 9.579966666666667,
+          "emphasis": null
+        },
+        {
+          "text": "at",
+          "start": 9.651766666666667,
+          "end": 9.687666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "least",
+          "start": 9.741566666666667,
+          "end": 9.885266666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-loans",
+      "start": 9.975066666666667,
+      "end": 10.639566666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "seventy-seven",
+          "start": 9.975066666666667,
+          "end": 10.549766666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-loans",
+      "start": 10.639566666666667,
+      "end": 11.566666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "linked",
+          "start": 10.639566666666667,
+          "end": 10.819166666666668,
+          "emphasis": null
+        },
+        {
+          "text": "companies.",
+          "start": 10.891066666666667,
+          "end": 11.268166666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-algorithm",
+      "start": 11.786933333333332,
+      "end": 12.434233333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Money",
+          "start": 11.786933333333332,
+          "end": 11.948733333333333,
+          "emphasis": null
+        },
+        {
+          "text": "moved",
+          "start": 12.002633333333332,
+          "end": 12.164533333333333,
+          "emphasis": null
+        },
+        {
+          "text": "through",
+          "start": 12.200433333333333,
+          "end": 12.362233333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-algorithm",
+      "start": 12.434233333333333,
+      "end": 13.261333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "chains",
+          "start": 12.434233333333333,
+          "end": 12.703933333333332,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 12.757833333333332,
+          "end": 12.793833333333332,
+          "emphasis": null
+        },
+        {
+          "text": "accounts",
+          "start": 12.865733333333333,
+          "end": 13.189333333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-algorithm",
+      "start": 13.261333333333333,
+      "end": 14.369433333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "within",
+          "start": 13.261333333333333,
+          "end": 13.495033333333332,
+          "emphasis": null
+        },
+        {
+          "text": "seconds.",
+          "start": 13.638933333333332,
+          "end": 13.980533333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-algorithm",
+      "start": 14.369433333333333,
+      "end": 15.340533333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 14.369433333333333,
+          "end": 14.980933333333333,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 15.016833333333333,
+          "end": 15.160733333333333,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 15.214633333333332,
+          "end": 15.250633333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-algorithm",
+      "start": 15.340533333333333,
+      "end": 16.866666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "pointed",
+          "start": 15.340533333333333,
+          "end": 15.610333333333333,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 15.664233333333332,
+          "end": 15.736233333333333,
+          "emphasis": null
+        },
+        {
+          "text": "an",
+          "start": 15.808133333333332,
+          "end": 15.844133333333332,
+          "emphasis": null
+        },
+        {
+          "text": "algorithm.",
+          "start": 16.059933333333333,
+          "end": 16.54543333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-switch",
+      "start": 17.086933333333334,
+      "end": 17.606633333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then,",
+          "start": 17.086933333333334,
+          "end": 17.248233333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-switch",
+      "start": 17.606633333333335,
+      "end": 18.701733333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "in",
+          "start": 17.606633333333335,
+          "end": 17.642433333333337,
+          "emphasis": null
+        },
+        {
+          "text": "two",
+          "start": 17.767833333333336,
+          "end": 17.875333333333334,
+          "emphasis": null
+        },
+        {
+          "text": "days,",
+          "start": 17.964933333333335,
+          "end": 18.251733333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-switch",
+      "start": 18.771333333333335,
+      "end": 19.667333333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "one",
+          "start": 18.771333333333335,
+          "end": 18.860933333333335,
+          "emphasis": null
+        },
+        {
+          "text": "bank’s",
+          "start": 18.932633333333335,
+          "end": 19.183533333333337,
+          "emphasis": null
+        },
+        {
+          "text": "entire",
+          "start": 19.237233333333336,
+          "end": 19.577733333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-switch",
+      "start": 19.667333333333335,
+      "end": 20.814133333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "loan",
+          "start": 19.667333333333335,
+          "end": 19.828633333333336,
+          "emphasis": null
+        },
+        {
+          "text": "book",
+          "start": 19.900233333333336,
+          "end": 20.043633333333336,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 20.151133333333334,
+          "end": 20.258633333333336,
+          "emphasis": null
+        },
+        {
+          "text": "moved",
+          "start": 20.348233333333337,
+          "end": 20.634933333333336,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-switch",
+      "start": 20.814133333333334,
+      "end": 22.233333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "using",
+          "start": 20.814133333333334,
+          "end": 20.993333333333336,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 21.047133333333335,
+          "end": 21.065033333333336,
+          "emphasis": null
+        },
+        {
+          "text": "fake",
+          "start": 21.136733333333336,
+          "end": 21.333833333333335,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "overdraft.",
+          "start": 21.423433333333335,
+          "end": 21.925133333333335,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-van",
+      "start": 22.453599999999998,
+      "end": 23.3864,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Staff",
+          "start": 22.453599999999998,
+          "end": 22.7047,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 22.7944,
+          "end": 22.9379,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 22.991699999999998,
+          "end": 23.0456,
+          "emphasis": null
+        },
+        {
+          "text": "van",
+          "start": 23.0814,
+          "end": 23.278799999999997,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-van",
+      "start": 23.3864,
+      "end": 24.050099999999997,
+      "position": "lower",
+      "words": [
+        {
+          "text": "carrying",
+          "start": 23.3864,
+          "end": 23.673399999999997,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 23.7272,
+          "end": 23.799,
+          "emphasis": null
+        },
+        {
+          "text": "loan",
+          "start": 23.834899999999998,
+          "end": 23.9604,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-van",
+      "start": 24.050099999999997,
+      "end": 25.1803,
+      "position": "lower",
+      "words": [
+        {
+          "text": "files",
+          "start": 24.050099999999997,
+          "end": 24.3371,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 24.391,
+          "end": 24.4806,
+          "emphasis": null
+        },
+        {
+          "text": "stolen",
+          "start": 24.5703,
+          "end": 24.911199999999997,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-van",
+      "start": 25.1803,
+      "end": 26.3,
+      "position": "lower",
+      "words": [
+        {
+          "text": "then",
+          "start": 25.1803,
+          "end": 25.2879,
+          "emphasis": null
+        },
+        {
+          "text": "found",
+          "start": 25.3955,
+          "end": 25.592799999999997,
+          "emphasis": null
+        },
+        {
+          "text": "burned.",
+          "start": 25.700499999999998,
+          "end": 25.987499999999997,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-bailout",
+      "start": 26.520266666666664,
+      "end": 26.968566666666664,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 26.520266666666664,
+          "end": 26.591966666666664,
+          "emphasis": null
+        },
+        {
+          "text": "central",
+          "start": 26.627866666666666,
+          "end": 26.878866666666664,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-bailout",
+      "start": 26.968566666666664,
+      "end": 27.936866666666663,
+      "position": "lower",
+      "words": [
+        {
+          "text": "bank",
+          "start": 26.968566666666664,
+          "end": 27.129966666666665,
+          "emphasis": null
+        },
+        {
+          "text": "covered",
+          "start": 27.255466666666663,
+          "end": 27.506466666666665,
+          "emphasis": null
+        },
+        {
+          "text": "it:",
+          "start": 27.560266666666664,
+          "end": 27.596166666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-bailout",
+      "start": 27.936866666666663,
+      "end": 29.478966666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "about",
+          "start": 27.936866666666663,
+          "end": 28.116166666666665,
+          "emphasis": null
+        },
+        {
+          "text": "14",
+          "start": 28.223766666666666,
+          "end": 28.654166666666665,
+          "emphasis": "gold"
+        },
+        {
+          "text": "billion",
+          "start": 28.797566666666665,
+          "end": 29.084466666666664,
+          "emphasis": "gold"
+        },
+        {
+          "text": "lei",
+          "start": 29.192066666666665,
+          "end": 29.389366666666664,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-bailout",
+      "start": 29.478966666666665,
+      "end": 30.733333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "in",
+          "start": 29.478966666666665,
+          "end": 29.514866666666666,
+          "emphasis": null
+        },
+        {
+          "text": "emergency",
+          "start": 29.568666666666665,
+          "end": 30.016966666666665,
+          "emphasis": null
+        },
+        {
+          "text": "loans.",
+          "start": 30.088666666666665,
+          "end": 30.411466666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-verdict",
+      "start": 30.953599999999998,
+      "end": 31.9054,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Businessman",
+          "start": 30.953599999999998,
+          "end": 31.4564,
+          "emphasis": null
+        },
+        {
+          "text": "Ilan",
+          "start": 31.600099999999998,
+          "end": 31.8156,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-verdict",
+      "start": 31.9054,
+      "end": 32.929,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Shor",
+          "start": 31.9054,
+          "end": 32.1029,
+          "emphasis": null
+        },
+        {
+          "text": "got",
+          "start": 32.354299999999995,
+          "end": 32.48,
+          "emphasis": null
+        },
+        {
+          "text": "fifteen",
+          "start": 32.551899999999996,
+          "end": 32.875099999999996,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-verdict",
+      "start": 32.929,
+      "end": 34.2451,
+      "position": "lower",
+      "words": [
+        {
+          "text": "years",
+          "start": 32.929,
+          "end": 33.1445,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 33.270199999999996,
+          "end": 33.3241,
+          "emphasis": null
+        },
+        {
+          "text": "absentia.",
+          "start": 33.3959,
+          "end": 33.9167,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-verdict",
+      "start": 34.2451,
+      "end": 35.6,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 34.2451,
+          "end": 34.317499999999995,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 34.3718,
+          "end": 34.444199999999995,
+          "emphasis": null
+        },
+        {
+          "text": "already",
+          "start": 34.5166,
+          "end": 34.8425,
+          "emphasis": null
+        },
+        {
+          "text": "fled.",
+          "start": 34.933,
+          "end": 35.2769,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 35.82026666666667,
+      "end": 36.825066666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "A",
+          "start": 35.82026666666667,
+          "end": 35.838166666666666,
+          "emphasis": null
+        },
+        {
+          "text": "decade",
+          "start": 35.892066666666665,
+          "end": 36.17916666666667,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 36.25086666666667,
+          "end": 36.520066666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 36.825066666666665,
+      "end": 37.865766666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "barely",
+          "start": 36.825066666666665,
+          "end": 37.09426666666666,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 37.16596666666666,
+          "end": 37.18396666666666,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "fifth",
+          "start": 37.327466666666666,
+          "end": 37.52486666666667,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "of",
+          "start": 37.596666666666664,
+          "end": 37.63256666666666,
+          "emphasis": null
+        },
+        {
+          "text": "that",
+          "start": 37.66846666666667,
+          "end": 37.794066666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 37.865766666666666,
+      "end": 39.571866666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "bailout",
+          "start": 37.865766666666666,
+          "end": 38.26056666666666,
+          "emphasis": null
+        },
+        {
+          "text": "has",
+          "start": 38.314366666666665,
+          "end": 38.404066666666665,
+          "emphasis": null
+        },
+        {
+          "text": "been",
+          "start": 38.47586666666667,
+          "end": 38.61946666666667,
+          "emphasis": null
+        },
+        {
+          "text": "repaid.",
+          "start": 38.69116666666667,
+          "end": 39.12186666666666,
+          "emphasis": null
+        }
+      ]
+    }
+  ]
+}

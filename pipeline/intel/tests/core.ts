@@ -136,6 +136,10 @@ export const run = async (check: Check): Promise<void> => {
 	const orgs = F.extractNames('The Bank of England said Mr Leeson flew to Kuala Lumpur.');
 	check('extractNames org/person/place heuristics', eq(orgs.map((n) => [n.raw, n.kind]), [['Bank of England', 'org'], ['Mr Leeson', 'person'], ['Kuala Lumpur', 'place']]), show(orgs));
 	check('extractNames known names classify surnames', F.extractNames('Leeson ran.', ['Nick Leeson']).some((n) => n.raw === 'Leeson' && n.kind === 'person'));
+	const alnum = F.extractNames('A court ruled it was 1MDB money, not $1BN of gifts.').map((n) => n.raw);
+	check('extractNames keeps "1MDB" whole and ignores "$1BN"', alnum.includes('1MDB') && !alnum.includes('MDB') && !alnum.some((r) => /BN/.test(r)), show(alnum));
+	const myr = F.extractNumbers('It spent 42.5 billion ringgit; RM42.5 billion; RM 2.08 billion.');
+	check('extractNumbers ringgit (word and RM symbol) → MYR money', myr.length === 3 && myr.every((n) => n.kind === 'money' && n.currency === 'MYR') && myr[0].value === 42.5e9, show(myr));
 
 	/* ------------------------------------------------ facts: facts, keys, support */
 	const facts = F.extractFacts(narration.collapse, 'collapse');

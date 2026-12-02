@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "episodeId": "moldova-bank-theft",
+  "generatedAt": "2026-12-01T16:33:26.805Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 1.99,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "cut",
+      "description": "Open on the counter visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C01",
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 1.888,
+      "duration": 0.61,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"banks\".",
+      "rationale": "structure — \"banks\"; 1.4 s since the last change (High energy 1–3 s).",
+      "trigger": "banks",
+      "claims": [
+        "C01",
+        "C03"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "scale-1",
+      "sceneId": "scale",
+      "start": -0.167,
+      "duration": 3.03,
+      "technique": "chart",
+      "visualType": "pie",
+      "change": "transition",
+      "description": "Open on the pie visual (push).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C04"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "nickname-1",
+      "sceneId": "nickname",
+      "start": -0.167,
+      "duration": 2.67,
+      "technique": "headline",
+      "visualType": "headlines",
+      "change": "transition",
+      "description": "Open on the headlines visual (slideLeft).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C23",
+        "C18"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-loans-1",
+      "sceneId": "the-loans",
+      "start": -0.167,
+      "duration": 3.27,
+      "technique": "document",
+      "visualType": "document",
+      "change": "transition",
+      "description": "Open on the document visual (wipe).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-algorithm-1",
+      "sceneId": "the-algorithm",
+      "start": -0.167,
+      "duration": 2.07,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (ledger).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-algorithm-2",
+      "sceneId": "the-algorithm",
+      "start": 1.906,
+      "duration": 1.7,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"seconds\".",
+      "rationale": "Fills a 4.7 s gap (High energy max 3 s).",
+      "trigger": "seconds",
+      "claims": [
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-algorithm-3",
+      "sceneId": "the-algorithm",
+      "start": 3.607,
+      "duration": 1.53,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"pointed\".",
+      "rationale": "Fills a 3.2 s gap (High energy max 3 s).",
+      "trigger": "pointed",
+      "claims": [
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-switch-1",
+      "sceneId": "the-switch",
+      "start": -0.167,
+      "duration": 2.07,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (flash).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-switch-2",
+      "sceneId": "the-switch",
+      "start": 1.899,
+      "duration": 1.42,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"bank’s\".",
+      "rationale": "structure — \"bank\"; 1.6 s since the last change (High energy 1–3 s).",
+      "trigger": "bank’s",
+      "claims": [
+        "C06"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-switch-3",
+      "sceneId": "the-switch",
+      "start": 3.315,
+      "duration": 1.88,
+      "technique": "geo-move",
+      "visualType": "map",
+      "change": "cut",
+      "description": "Cut to a map insert on \"moved\".",
+      "rationale": "travel — \"moved\"; 1.4 s since the last change (High energy 1–3 s).",
+      "trigger": "moved",
+      "params": {
+        "title": "Then, in two days, one bank’s entire loan book was moved — using a fake overdraft"
+      },
+      "claims": [
+        "C06"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-van-1",
+      "sceneId": "the-van",
+      "start": -0.167,
+      "duration": 2.95,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (shutter).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-van-2",
+      "sceneId": "the-van",
+      "start": 2.78,
+      "duration": 1.12,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"then\".",
+      "rationale": "cause — \"then\"; 1.8 s since the last change (High energy 1–3 s).",
+      "trigger": "then",
+      "claims": [
+        "C09"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "the-bailout-1",
+      "sceneId": "the-bailout",
+      "start": -0.167,
+      "duration": 4.43,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (iris).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C11"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-verdict-1",
+      "sceneId": "the-verdict",
+      "start": -0.167,
+      "duration": 4.2,
+      "technique": "court-document",
+      "visualType": "verdict",
+      "change": "transition",
+      "description": "Open on the verdict visual (push).",
+      "rationale": "New scene: consequence beat.",
+      "claims": [
+        "C18",
+        "C19"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "the-verdict-2",
+      "sceneId": "the-verdict",
+      "start": 4.033,
+      "duration": 0.67,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"fled\".",
+      "rationale": "travel — \"fled\"; 2.4 s since the last change (High energy 1–3 s).",
+      "trigger": "fled",
+      "claims": [
+        "C18",
+        "C19"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 4.5,
+      "technique": "chart",
+      "visualType": "barChart",
+      "change": "transition",
+      "description": "Open on the barChart visual (slideLeft).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C12",
+        "C11"
+      ],
+      "priority": "core"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "the-switch",
+      "current": "date",
+      "suggested": "map",
+      "reason": "Narration states travel \"moved\" that the date visual cannot show.",
+      "params": {
+        "type": "map",
+        "title": "Then, in two days, one bank’s entire loan book was moved — using a fake overdraft"
+      }
+    },
+    {
+      "sceneId": "the-verdict",
+      "current": "verdict",
+      "suggested": "map",
+      "reason": "Narration states travel \"fled\" that the verdict visual cannot show.",
+      "params": {
+        "type": "map",
+        "title": "He had already fled"
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 9,
+    "maxRepeat": 2,
+    "avgShotSeconds": 2.36,
+    "changesPer10s": 4.24
+  },
+  "findings": []
+}

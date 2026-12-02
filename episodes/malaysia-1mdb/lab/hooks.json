@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "episodeId": "malaysia-1mdb",
+  "updatedAt": "2026-12-01T23:29:17.743Z",
+  "hooks": [
+    {
+      "id": "hk-53b9d001",
+      "text": "$6.5 billion. That is the number this whole story turns on.",
+      "strategy": "money",
+      "claims": [
+        "C11"
+      ],
+      "visual": "counter $6.5B",
+      "source": "auto",
+      "status": "candidate",
+      "createdAt": "2026-12-01T23:29:17.692Z"
+    }
+  ],
+  "evaluations": [
+    {
+      "hookId": "hk-53b9d001",
+      "criteria": [
+        {
+          "criterion": "comprehension",
+          "value": 0.59,
+          "weight": 0.12,
+          "reason": "Reading ease 55.1; longest sentence 9 words; 0 proper noun(s)."
+        },
+        {
+          "criterion": "intrigue",
+          "value": 0.37,
+          "weight": 0.14,
+          "reason": "Tension cues: stakes."
+        },
+        {
+          "criterion": "specificity",
+          "value": 0.6,
+          "weight": 0.1,
+          "reason": "1 documented number(s), 0 date(s), 0 name(s)."
+        },
+        {
+          "criterion": "surprise",
+          "value": 0.5,
+          "weight": 0.1,
+          "reason": "money at scale ($6.5 billion)"
+        },
+        {
+          "criterion": "visual",
+          "value": 1,
+          "weight": 0.08,
+          "reason": "Opening visual \"counter $6.5B\" shows the hook's key fact."
+        },
+        {
+          "criterion": "length",
+          "value": 1,
+          "weight": 0.1,
+          "reason": "11 words, ~4.9 s; first fact lands at ~1.7 s (window 2.5 s)."
+        },
+        {
+          "criterion": "delivery",
+          "value": 0.85,
+          "weight": 0.08,
+          "reason": "Harder to say: 1.73 syllables/word."
+        },
+        {
+          "criterion": "credibility",
+          "value": 1,
+          "weight": 0.12,
+          "reason": "Every fact is documented (C11)."
+        },
+        {
+          "criterion": "relevance",
+          "value": 0.4,
+          "weight": 0.08,
+          "reason": "0 subject word(s), points at the payoff."
+        },
+        {
+          "criterion": "openLoop",
+          "value": 0.5,
+          "weight": 0.08,
+          "reason": "Little left unanswered that the rest of the video answers."
+        }
+      ],
+      "total": 67,
+      "rank": 1,
+      "flags": [],
+      "strengths": [
+        "credibility: Every fact is documented (C11).",
+        "length: 11 words, ~4.9 s; first fact lands at ~1.7 s (window 2.5 s).",
+        "visual: Opening visual \"counter $6.5B\" shows the hook's key fact.",
+        "delivery: Harder to say: 1.73 syllables/word."
+      ],
+      "weaknesses": [
+        "intrigue: Tension cues: stakes.",
+        "relevance: 0 subject word(s), points at the payoff."
+      ],
+      "explanation": "Money hook, 11 words (~4.9 s), scoring 67/100. Strongest on credibility and length. Weakest on intrigue — Tension cues: stakes.",
+      "words": 11,
+      "estSeconds": 4.88,
+      "eligible": true
+    }
+  ],
+  "recommendation": {
+    "hookId": "hk-53b9d001",
+    "reason": "Best eligible hook (67/100, money): strong credibility, length, visual; every fact is backed by C11."
+  },
+  "selection": null
+}

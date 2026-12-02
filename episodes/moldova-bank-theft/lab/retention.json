@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "episodeId": "moldova-bank-theft",
+  "generatedAt": "2026-12-01T16:35:35.061Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 40.1,
+  "words": 112,
+  "wps": 3.35,
+  "hook": {
+    "text": "About a billion dollars vanished from three banks.",
+    "seconds": 2.26,
+    "firstVisual": "counter: Vanished · Moldova 2014",
+    "strategy": null,
+    "score": 63
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 2.9,
+        "inferred": false
+      },
+      {
+        "sceneId": "scale",
+        "role": "context",
+        "start": 2.6,
+        "end": 5.9333,
+        "inferred": false
+      },
+      {
+        "sceneId": "nickname",
+        "role": "context",
+        "start": 5.6333,
+        "end": 8.6,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-loans",
+        "role": "escalation",
+        "start": 8.3,
+        "end": 11.8667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-algorithm",
+        "role": "escalation",
+        "start": 11.5667,
+        "end": 17.1667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-switch",
+        "role": "turn",
+        "start": 16.8667,
+        "end": 22.5333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-van",
+        "role": "turn",
+        "start": 22.2333,
+        "end": 26.6,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-bailout",
+        "role": "consequence",
+        "start": 26.3,
+        "end": 31.0333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-verdict",
+        "role": "consequence",
+        "start": 30.7333,
+        "end": 35.9,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 35.6,
+        "end": 40.1,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 100% of transitions.",
+      "Also resembles mystery (opens on an unknown)."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "About a billion dollars vanished from three banks.",
+      "start": 0.154,
+      "end": 2.258,
+      "words": 8,
+      "syllables": 12,
+      "wps": 3.8,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "scale",
+      "index": 1,
+      "text": "Roughly an eighth of Moldova’s entire economy.",
+      "start": 2.82,
+      "end": 5.318,
+      "words": 7,
+      "syllables": 14,
+      "wps": 2.8,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Moldova"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "nickname",
+      "index": 2,
+      "text": "Moldovans call it the theft of the century.",
+      "start": 5.854,
+      "end": 7.994,
+      "words": 8,
+      "syllables": 12,
+      "wps": 3.74,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-loans",
+      "index": 3,
+      "text": "Hundreds of loans flowed to at least seventy-seven linked companies.",
+      "start": 8.52,
+      "end": 11.268,
+      "words": 10,
+      "syllables": 17,
+      "wps": 3.64,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-algorithm",
+      "index": 4,
+      "text": "Money moved through chains of accounts within seconds.",
+      "start": 11.787,
+      "end": 13.981,
+      "words": 8,
+      "syllables": 12,
+      "wps": 3.65,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-algorithm",
+      "index": 5,
+      "text": "Investigators said it pointed to an algorithm.",
+      "start": 14.369,
+      "end": 16.545,
+      "words": 7,
+      "syllables": 13,
+      "wps": 3.22,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-switch",
+      "index": 6,
+      "text": "Then, in two days, one bank’s entire loan book was moved — using a fake overdraft.",
+      "start": 17.087,
+      "end": 21.925,
+      "words": 15,
+      "syllables": 19,
+      "wps": 3.1,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": true,
+      "newInfo": 1,
+      "repetition": 0.36
+    },
+    {
+      "sceneId": "the-van",
+      "index": 7,
+      "text": "Staff said the van carrying the loan files was stolen — then found burned.",
+      "start": 22.454,
+      "end": 25.988,
+      "words": 13,
+      "syllables": 16,
+      "wps": 3.68,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": true,
+      "newInfo": 1,
+      "repetition": 0.22
+    },
+    {
+      "sceneId": "the-bailout",
+      "index": 8,
+      "text": "The central bank covered it: about 14 billion lei in emergency loans.",
+      "start": 26.52,
+      "end": 30.412,
+      "words": 12,
+      "syllables": 20,
+      "wps": 3.08,
+      "numbers": [
+        "14 billion"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.38
+    },
+    {
+      "sceneId": "the-verdict",
+      "index": 9,
+      "text": "Businessman Ilan Shor got fifteen years in absentia.",
+      "start": 30.954,
+      "end": 33.917,
+      "words": 8,
+      "syllables": 16,
+      "wps": 2.7,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Businessman Ilan Shor"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-verdict",
+      "index": 10,
+      "text": "He had already fled.",
+      "start": 34.245,
+      "end": 35.277,
+      "words": 4,
+      "syllables": 6,
+      "wps": 3.88,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "payoff",
+      "index": 11,
+      "text": "A decade later, barely a fifth of that bailout has been repaid.",
+      "start": 35.82,
+      "end": 39.122,
+      "words": 12,
+      "syllables": 18,
+      "wps": 3.63,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "What was vanished from three banks?",
+        "kind": "mystery",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.154,
+          "text": "About a billion dollars vanished from three banks."
+        },
+        "resolved": null,
+        "evidence": [
+          "mystery marker: vanished"
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "What lies behind \"Then, in two days, one bank’s entire loan book was moved —…\"?",
+        "kind": "mystery",
+        "opened": {
+          "sceneId": "the-switch",
+          "t": 17.087,
+          "text": "Then, in two days, one bank’s entire loan book was moved — using a fake overdraft."
+        },
+        "resolved": null,
+        "evidence": [
+          "mystery marker: fake"
+        ]
+      }
+    ],
+    "openAtEnd": 2
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 2,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 35,
+      "t1": 40,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 40,
+      "t1": 40.1,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 40.1,
+    "estimatedSeconds": 41.1,
+    "essentialBeats": 8,
+    "rationale": [
+      "10 narrated scene(s) introduce new verified claims → 8.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "8 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+      "Actual length 40.1 s is under 55–60 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 41.1 s vs narration 40.1 s (-1 s)."
+    ]
+  },
+  "scores": {
+    "overall": 83,
+    "opening": 82,
+    "momentum": 85,
+    "clarity": 89,
+    "curiosity": 56,
+    "payoff": 100,
+    "pacing": 85
+  },
+  "findings": [
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "40.1 s against a recommended 55–60 s for 8 essential beat(s).",
+      "evidence": [
+        "10 narrated scene(s) introduce new verified claims → 8.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "8 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+        "Actual length 40.1 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 41.1 s vs narration 40.1 s (-1 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: What was vanished from three banks?",
+      "sceneId": "cold-open",
+      "at": [
+        0.154,
+        0.154
+      ],
+      "evidence": [
+        "About a billion dollars vanished from three banks."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "context.exposition",
+      "category": "story",
+      "severity": "minor",
+      "message": "5.9 s of context before the first escalation (about 3.3 s is the share).",
+      "sceneId": "the-loans",
+      "at": [
+        2.44,
+        8.3
+      ],
+      "evidence": [
+        "Roughly an eighth of Moldova’s entire economy.",
+        "Moldovans call it the theft of the century."
+      ],
+      "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"“The theft of the century”\" word for word.",
+      "sceneId": "nickname",
+      "at": [
+        5.854,
+        7.994
+      ],
+      "evidence": [
+        "Moldovans call it the theft of the century."
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: What lies behind \"Then, in two days, one bank’s entire loan book was moved —…\"?",
+      "sceneId": "the-switch",
+      "at": [
+        17.087,
+        17.087
+      ],
+      "evidence": [
+        "Then, in two days, one bank’s entire loan book was moved — using a fake overdraft."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "the-switch",
+      "at": [
+        17.087,
+        21.925
+      ],
+      "evidence": [
+        "Then, in two days, one bank’s entire loan book was moved — using a fake overdraft."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "the-van",
+      "at": [
+        22.454,
+        25.988
+      ],
+      "evidence": [
+        "Staff said the van carrying the loan files was stolen — then found burned."
+      ],
+      "subjective": true
+    }
+  ]
+}

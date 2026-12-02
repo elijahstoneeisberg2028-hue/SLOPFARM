@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "episodeId": "malaysia-1mdb",
+  "extractedAt": "2026-12-01T23:30:21.948Z",
+  "title": "The Prime Minister’s $681 Million",
+  "category": "financial-crime",
+  "hookText": "$681 million hit a prime minister’s bank account.",
+  "hookWords": 8,
+  "hookSeconds": 3.28,
+  "structure": "investigation",
+  "durationSeconds": 46.2333,
+  "durationFormat": "45-55",
+  "words": 113,
+  "wps": 2.89,
+  "sceneCount": 10,
+  "visualTypes": {
+    "counter": 4,
+    "evidence": 2,
+    "company": 1,
+    "barChart": 1,
+    "person": 1,
+    "verdict": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.12,
+  "retentionScore": 85,
+  "opportunityScore": 44.6,
+  "storyId": "1mdb"
+}

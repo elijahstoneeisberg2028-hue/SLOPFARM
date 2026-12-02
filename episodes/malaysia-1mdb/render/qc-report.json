@@ -1,0 +1,1153 @@
+{
+  "episodeId": "malaysia-1mdb",
+  "checkedAt": "2026-12-01T23:41:06.724Z",
+  "passed": true,
+  "summary": {
+    "pass": 24,
+    "warn": 4,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (1 warnings)"
+    },
+    {
+      "group": "Inputs",
+      "name": "Validation warning",
+      "status": "warn",
+      "detail": "scene 4 \"the-total\": claim C01 is an ALLEGATION — narration must not present it as proven."
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "warn",
+      "detail": "11 claims cited; not fully verified: C01 (allegation)"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "warn",
+      "detail": "11 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C01, C02, C04, C06, C10, C11, C12, C20, C24 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "pass",
+      "detail": "46.23 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "111/111 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "34 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "13 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "12.91 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 2.0 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "46.30 s vs timeline 46.23 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 192 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.3 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001d8aa516d00] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 2.42,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "the-gift",
+      "time": 5.44,
+      "file": "render\\frames\\02-the-gift.jpg"
+    },
+    {
+      "scene": "the-fund",
+      "time": 9.12,
+      "file": "render\\frames\\03-the-fund.jpg"
+    },
+    {
+      "scene": "the-total",
+      "time": 13.56,
+      "file": "render\\frames\\04-the-total.jpg"
+    },
+    {
+      "scene": "the-film",
+      "time": 17.1,
+      "file": "render\\frames\\05-the-film.jpg"
+    },
+    {
+      "scene": "the-yacht",
+      "time": 20.58,
+      "file": "render\\frames\\06-the-yacht.jpg"
+    },
+    {
+      "scene": "the-bank",
+      "time": 26.57,
+      "file": "render\\frames\\07-the-bank.jpg"
+    },
+    {
+      "scene": "the-fugitive",
+      "time": 32.25,
+      "file": "render\\frames\\08-the-fugitive.jpg"
+    },
+    {
+      "scene": "the-verdict",
+      "time": 37.55,
+      "file": "render\\frames\\09-the-verdict.jpg"
+    },
+    {
+      "scene": "payoff",
+      "time": 43.69,
+      "file": "render\\frames\\10-payoff.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "pass",
+          "detail": "46.23 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "111/111 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "34 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "13 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "12.91 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 2.0 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "46.30 s vs timeline 46.23 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 192 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.3 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001d8aa516d00] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001d8aa516d00] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (1 warnings)"
+        },
+        {
+          "group": "Inputs",
+          "name": "Validation warning",
+          "status": "warn",
+          "detail": "scene 4 \"the-total\": claim C01 is an ALLEGATION — narration must not present it as proven."
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "warn",
+          "detail": "11 claims cited; not fully verified: C01 (allegation)"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "warn",
+          "detail": "11 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C01, C02, C04, C06, C10, C11, C12, C20, C24 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "$681M ← C09"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.claim-status",
+          "category": "research",
+          "severity": "major",
+          "message": "Cited claims not verified/interpretation: C01 (allegation).",
+          "evidence": [],
+          "suggestion": "Verify these claims or stop citing them.",
+          "subjective": false
+        },
+        {
+          "rule": "research.review-pending",
+          "category": "research",
+          "severity": "major",
+          "message": "11 cited claim(s) await human source review: C01, C02, C04, C05, C06, C09, C10, C11, C12, C20….",
+          "evidence": [],
+          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+          "subjective": false
+        },
+        {
+          "rule": "research.uncited-support",
+          "category": "research",
+          "severity": "major",
+          "message": "number \"over $4.5 billion\" is supported by C11, C16, which this scene does not cite.",
+          "sceneId": "the-total",
+          "at": [
+            10.73,
+            14.97
+          ],
+          "evidence": [],
+          "suggestion": "Add C11 to the scene's claims.",
+          "subjective": false
+        },
+        {
+          "rule": "research.inputs.validation-warning",
+          "category": "research",
+          "severity": "minor",
+          "message": "Validation warning: scene 4 \"the-total\": claim C01 is an ALLEGATION — narration must not present it as proven.",
+          "evidence": [],
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C01, C02, C04, C06, C10, C11, C12, C20, C24 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "pass",
+          "detail": "79/100 · hook ends 3.3 s (high-energy window missed) · \"$681 million hit a prime minister’s bank account.\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 10 role spans · Investigation: roles follow the investigation order in 100% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "pass",
+          "detail": "93/100 · 1 loop(s), 0 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "warn",
+          "detail": "46.2 s vs recommended 55–60 s (55-60)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "hook.slow",
+          "category": "story",
+          "severity": "minor",
+          "message": "The hook sentence ends at 3.3 s — after the High energy hook window of 2.5 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            3.277
+          ],
+          "evidence": [
+            "$681 million hit a prime minister’s bank account."
+          ],
+          "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+          "subjective": false
+        },
+        {
+          "rule": "context.exposition",
+          "category": "story",
+          "severity": "minor",
+          "message": "7.1 s of context before the first escalation (about 3.8 s is the share).",
+          "sceneId": "the-total",
+          "at": [
+            3.46,
+            10.5667
+          ],
+          "evidence": [
+            "He called it a gift from Saudi royalty.",
+            "A court ruled it was 1MDB money — Malaysia’s own state fund."
+          ],
+          "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "85/100 (narration basis, high-energy)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "85/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "86/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "pass",
+          "detail": "70/100 · 2.89 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "pass",
+          "detail": "new information throughout"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "length.mismatch",
+          "category": "retention",
+          "severity": "minor",
+          "message": "46.2 s against a recommended 55–60 s for 9 essential beat(s).",
+          "evidence": [
+            "9 narrated scene(s) introduce new verified claims → 7.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+            "8 distinct names exceed the comfortable 5 → +1.5 beat(s) of orientation.",
+            "9 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+            "Actual length 46.2 s is under 55–60 s — room for one more beat or slower delivery.",
+            "Word-rate estimate 47.7 s vs narration 46.2 s (-1.5 s)."
+          ],
+          "suggestion": "There is room for one more documented beat.",
+          "subjective": true
+        },
+        {
+          "rule": "sentence.passive",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Passive voice — say who did what.",
+          "sceneId": "the-fugitive",
+          "at": [
+            29.387,
+            31.992
+          ],
+          "evidence": [
+            "Financier Jho Low was charged but never tried."
+          ],
+          "subjective": true
+        },
+        {
+          "rule": "pacing.wps",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Rushed sentence: 4.39 words/s.",
+          "sceneId": "the-fugitive",
+          "at": [
+            32.377,
+            33.515
+          ],
+          "evidence": [
+            "He is still a fugitive."
+          ],
+          "subjective": false
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "pass",
+          "detail": "both basis · 3.02 changes / 10 s · longest static 3.2 s · 6 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "3/34 pages above 20 chars/s (max 25.1)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "warn",
+          "detail": "1 page(s) under 0.5 s · one-word pages 3%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 34 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.repeat-overall",
+          "category": "visual",
+          "severity": "minor",
+          "message": "The \"counter\" visual is used in 4 of 10 scenes.",
+          "evidence": [
+            "cold-open",
+            "the-total",
+            "the-yacht",
+            "payoff"
+          ],
+          "suggestion": "Vary the visual vocabulary: charts, documents, maps, timelines and kinetic type each tell a different part of the story.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 25.1 chars/s (limit 20).",
+          "sceneId": "cold-open",
+          "at": [
+            2.09,
+            2.81
+          ],
+          "evidence": [
+            "a prime minister’s"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 23.5 chars/s (limit 20).",
+          "sceneId": "the-fund",
+          "at": [
+            6.49,
+            7.17
+          ],
+          "evidence": [
+            "A court ruled it"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.25 s (minimum 0.5 s).",
+          "sceneId": "the-film",
+          "at": [
+            15.32,
+            15.57
+          ],
+          "evidence": [
+            "Some,"
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"the-bank\" holds for 7.3 s (High energy max 5 s); its own animation settles after 1.8 s.",
+          "sceneId": "the-bank",
+          "at": [
+            21.8333,
+            29.1667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "3.2 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "the-bank",
+          "at": [
+            24.2,
+            27.4
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 20.2 chars/s (limit 20).",
+          "sceneId": "the-bank",
+          "at": [
+            26.08,
+            27.12
+          ],
+          "evidence": [
+            "Then it agreed to pay"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"the-verdict\" holds for 5.7 s (High energy max 5 s); its own animation settles after 1.0 s.",
+          "sceneId": "the-verdict",
+          "at": [
+            33.8333,
+            39.5333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"payoff\" holds for 6.7 s (High energy max 5 s); its own animation settles after 1.9 s.",
+          "sceneId": "payoff",
+          "at": [
+            39.5333,
+            46.2333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        }
+      ]
+    },
+    "packaging": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "selected: \"The Prime Minister’s $681 Million\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "warn",
+          "detail": "shared with hook: — · with payoff: —"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "No natural loop (51/100), and none is needed — the story closes on its own (closure 100%). Do not force one."
+        }
+      ],
+      "findings": [
+        {
+          "rule": "packaging.title-hook-alignment",
+          "category": "packaging",
+          "severity": "minor",
+          "message": "The title shares no key word with the hook or the payoff — the viewer may not recognise the promised story.",
+          "evidence": [
+            "title: The Prime Minister’s $681 Million",
+            "hook: $6.5 billion. That is the number this whole story turns on.",
+            "payoff: Malaysia has spent 42.5 billion ringgit on the fund’s debts — and pays until 2039."
+          ],
+          "suggestion": "Echo the hook's key term or figure in the title.",
+          "subjective": true
+        }
+      ]
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 000001d8aa516d00] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.claim-status",
+      "category": "research",
+      "severity": "major",
+      "message": "Cited claims not verified/interpretation: C01 (allegation).",
+      "evidence": [],
+      "suggestion": "Verify these claims or stop citing them.",
+      "subjective": false
+    },
+    {
+      "rule": "research.review-pending",
+      "category": "research",
+      "severity": "major",
+      "message": "11 cited claim(s) await human source review: C01, C02, C04, C05, C06, C09, C10, C11, C12, C20….",
+      "evidence": [],
+      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+      "subjective": false
+    },
+    {
+      "rule": "research.uncited-support",
+      "category": "research",
+      "severity": "major",
+      "message": "number \"over $4.5 billion\" is supported by C11, C16, which this scene does not cite.",
+      "sceneId": "the-total",
+      "at": [
+        10.73,
+        14.97
+      ],
+      "evidence": [],
+      "suggestion": "Add C11 to the scene's claims.",
+      "subjective": false
+    },
+    {
+      "rule": "research.inputs.validation-warning",
+      "category": "research",
+      "severity": "minor",
+      "message": "Validation warning: scene 4 \"the-total\": claim C01 is an ALLEGATION — narration must not present it as proven.",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 3.3 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        3.277
+      ],
+      "evidence": [
+        "$681 million hit a prime minister’s bank account."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "context.exposition",
+      "category": "story",
+      "severity": "minor",
+      "message": "7.1 s of context before the first escalation (about 3.8 s is the share).",
+      "sceneId": "the-total",
+      "at": [
+        3.46,
+        10.5667
+      ],
+      "evidence": [
+        "He called it a gift from Saudi royalty.",
+        "A court ruled it was 1MDB money — Malaysia’s own state fund."
+      ],
+      "suggestion": "Merge the context scenes into one line, or weave the background into the escalation.",
+      "subjective": true
+    },
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "46.2 s against a recommended 55–60 s for 9 essential beat(s).",
+      "evidence": [
+        "9 narrated scene(s) introduce new verified claims → 7.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "8 distinct names exceed the comfortable 5 → +1.5 beat(s) of orientation.",
+        "9 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+        "Actual length 46.2 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 47.7 s vs narration 46.2 s (-1.5 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "the-fugitive",
+      "at": [
+        29.387,
+        31.992
+      ],
+      "evidence": [
+        "Financier Jho Low was charged but never tried."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.39 words/s.",
+      "sceneId": "the-fugitive",
+      "at": [
+        32.377,
+        33.515
+      ],
+      "evidence": [
+        "He is still a fugitive."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "visual.repeat-overall",
+      "category": "visual",
+      "severity": "minor",
+      "message": "The \"counter\" visual is used in 4 of 10 scenes.",
+      "evidence": [
+        "cold-open",
+        "the-total",
+        "the-yacht",
+        "payoff"
+      ],
+      "suggestion": "Vary the visual vocabulary: charts, documents, maps, timelines and kinetic type each tell a different part of the story.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 25.1 chars/s (limit 20).",
+      "sceneId": "cold-open",
+      "at": [
+        2.09,
+        2.81
+      ],
+      "evidence": [
+        "a prime minister’s"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 23.5 chars/s (limit 20).",
+      "sceneId": "the-fund",
+      "at": [
+        6.49,
+        7.17
+      ],
+      "evidence": [
+        "A court ruled it"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.25 s (minimum 0.5 s).",
+      "sceneId": "the-film",
+      "at": [
+        15.32,
+        15.57
+      ],
+      "evidence": [
+        "Some,"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"the-bank\" holds for 7.3 s (High energy max 5 s); its own animation settles after 1.8 s.",
+      "sceneId": "the-bank",
+      "at": [
+        21.8333,
+        29.1667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "3.2 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "the-bank",
+      "at": [
+        24.2,
+        27.4
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 20.2 chars/s (limit 20).",
+      "sceneId": "the-bank",
+      "at": [
+        26.08,
+        27.12
+      ],
+      "evidence": [
+        "Then it agreed to pay"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"the-verdict\" holds for 5.7 s (High energy max 5 s); its own animation settles after 1.0 s.",
+      "sceneId": "the-verdict",
+      "at": [
+        33.8333,
+        39.5333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"payoff\" holds for 6.7 s (High energy max 5 s); its own animation settles after 1.9 s.",
+      "sceneId": "payoff",
+      "at": [
+        39.5333,
+        46.2333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "packaging.title-hook-alignment",
+      "category": "packaging",
+      "severity": "minor",
+      "message": "The title shares no key word with the hook or the payoff — the viewer may not recognise the promised story.",
+      "evidence": [
+        "title: The Prime Minister’s $681 Million",
+        "hook: $6.5 billion. That is the number this whole story turns on.",
+        "payoff: Malaysia has spent 42.5 billion ringgit on the fund’s debts — and pays until 2039."
+      ],
+      "suggestion": "Echo the hook's key term or figure in the title.",
+      "subjective": true
+    }
+  ]
+}

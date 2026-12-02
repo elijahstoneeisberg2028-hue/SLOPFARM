@@ -1,0 +1,26 @@
+{
+  "name": "episode",
+  "description": "Episode-specific pronunciations. {\"match\": \"Name\", \"say\": \"Respelling\"} or {\"match\": \"Name\", \"ipa\": \"ˈnɛɪm\"}.",
+  "entries": [
+    {
+      "match": "1MDB",
+      "say": "one M D B"
+    },
+    {
+      "match": "Najib",
+      "say": "Nah-jeeb"
+    },
+    {
+      "match": "Razak",
+      "say": "Rah-zuck"
+    },
+    {
+      "match": "Jho Low",
+      "say": "Joe Low"
+    },
+    {
+      "match": "ringgit",
+      "say": "ring-git"
+    }
+  ]
+}

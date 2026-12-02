@@ -1,0 +1,999 @@
+{
+  "$schema": "../../schema/research.schema.json",
+  "episodeId": "moldova-bank-theft",
+  "title": "Moldova's 'Theft of the Century': the 2014 bank fraud",
+  "preparedBy": "Claude (AI research assistant) — requires human review before publication",
+  "preparedOn": "2026-12-01",
+  "summary": "Between 2012 and November 2014, three Moldovan banks — Banca de Economii (BEM), Banca Socială and Unibank, together about a third of the banking system — were drained through hundreds of loans to linked companies. The forensic firm Kroll, hired by the National Bank of Moldova (NBM), found the loans were tied to a group around businessman Ilan Shor (Șor) and laundered mainly through accounts at two Latvian banks. Lending to connected companies more than doubled between May and November 2014, to MDL 13 billion on 24 November 2014; on 25–26 November 2014 the whole BEM loan portfolio was switched to Banca Socială using a fake overdraft, and the banks collapsed at the end of November 2014, shortly before the parliamentary elections. The loan exposure was about US$1 billion; Kroll's 2017 summary put the identified loss at 'at least USD 600 million and potentially as much as USD 900 million'. The NBM lent the banks MDL 14.12 billion in emergency loans under a state guarantee; the IMF put the deposit bailout at about 12% of GDP, and the press variously describes the theft as about one-eighth, 12% or 13% of GDP. The debt was converted into 25-year government bonds; by 31 October 2025 only 2,921 million lei had been repaid. The banks' licences were withdrawn on 16 October 2015. Tens of thousands protested in Chișinău on 6 September 2015. Ex-PM Vlad Filat was arrested on 15 October 2015 and on 27 June 2016 sentenced to nine years for corruption (bribery) and abuse of office; he was paroled in December 2019. Shor was sentenced at first instance to 7½ years (2017 per Interfax and Radio Moldova; Reuters and AP say 2015); on 13 April 2023 the Chișinău Court of Appeal, hearing him in absentia, raised this to 15 years for fraud and money laundering, and Moldova's Supreme Court of Justice upheld it on 13 December 2024. Vladimir Plahotniuc, charged in 2020 and extradited from Greece in September 2025, was convicted at first instance on 22 April 2026 (19 years, for creating and leading a criminal organisation, fraud and money laundering); both sides appealed, and the appeal was still pending at the Chișinău Court of Appeal in the latest source retrieved (16 November 2026), so the verdict is not final.",
+  "method": "Primary weight went to official documents: Kroll's Project Tenor II Summary Report for the National Bank of Moldova (20 December 2017; text extracted from the NBM-hosted PDF with pdftotext, whose spurious letter-spacing such as 'K roll' was normalised in the quotes), NBM press releases (25 March 2016, 22 September 2016, 7 March 2018), the IMF's January 2016 Country Report No. 16/19 (2015 Article IV staff report; PDF text extracted), the Anticorruption Prosecutor's Office release on the 13 April 2023 appeal ruling, the US Treasury release of 26 October 2022 and Moldpres (state news agency) reports on the Plahotniuc case. Contemporaneous wire copy (Reuters via Yahoo, AP via KSAT/Fox News/WTOP), RFE/RL, VOA, OCCRP, Interfax, Al Jazeera, Euronews, Radio Moldova and Logos Press supplied dates, legal stages and GDP framing. RFE/RL, Reuters, AP, Treasury, Euronews, Al Jazeera, Prosecutor's Office, Radio Moldova, Moldpres, Logos Press, VOA, OCCRP and CNBC texts were downloaded and the quoted sentences matched word for word on 2026-12-01; Interfax quotes are short extracts read through a fetch tool. Wikipedia was used only as a lead and supports no verified claim. Pages that refused access (Intellinews, IPN, Ziarul de Gardă, anticoruptie.md, Stabroek News/PressReader) are not cited. The 2015 Kroll Scoping Phase report itself was not retrieved; it is known here only through the 2017 summary, the IMF and NBM. Independent fact-check (2026-12-01, separate AI pass, still needs human review): every cited source was re-downloaded (Kroll and IMF PDFs text-extracted; NBM S04 page, Interfax and the other pages downloaded in full) and every quoted fragment in 'evidence' was machine-matched against the source text (all found; Kroll's page break inside the C08 quote checked by eye). Added: S30 (Cotidianul, Plahotniuc appeal status 16 Nov 2026), S31 (Moldova Live, second source for the Supreme Court ruling on Shor), S32 (NBM 2020 report on the emergency loans, which gives the per-bank special-administration dates) and S33 (NBM governor's briefing of 1 December 2014). Corrections are recorded in the affected claims (C01, C06, C08, C11, C12, C17, C19, C22).",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Project Tenor II — Summary Report (prepared for the National Bank of Moldova)",
+      "publisher": "Kroll (published by the National Bank of Moldova)",
+      "url": "https://bnm.md/files/Kroll_%20Summary%20Report.pdf",
+      "published": "2017-12-20",
+      "accessed": "2026-12-01",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Forensic investigation commissioned by the NBM (Kroll with Steptoe & Johnson). It is an investigator's report, not a court finding; it uses hedged language ('appears', 'suggest', 'suspected fraud'). The NBM says the summary was published on its website on 21 December 2017 (S03). The report says Kroll had not met Mr Shor and did not comment on a statement purportedly by him."
+    },
+    {
+      "id": "S02",
+      "title": "Press release, 25 March 2016 (Kroll's first formal progress briefing)",
+      "publisher": "National Bank of Moldova",
+      "url": "https://bnm.md/en/content/press-release-1",
+      "published": "2016-03-25",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Read from the NBM's printable PDF (https://bnm.md/en/printpdf/content/press-release-1)."
+    },
+    {
+      "id": "S03",
+      "title": "The National Bank of Moldova received the final investigation report of the companies Kroll and Steptoe & Johnson",
+      "publisher": "National Bank of Moldova",
+      "url": "https://www.bnm.md/en/content/national-bank-moldova-received-final-investigation-report-companies-kroll-and-steptoe",
+      "published": "2018-03-07",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high"
+    },
+    {
+      "id": "S04",
+      "title": "Information on Banca de Economii S.A., BC \"Banca Socială\" S.A. and B.C. \"Unibank\" S.A.",
+      "publisher": "National Bank of Moldova",
+      "url": "https://bnm.md/en/print/content/information-banca-de-economii-sa-bc-banca-sociala-sa-and-bc-unibank-sa",
+      "published": "2016-09-22",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Gives the emergency-loan totals per bank. Fact-check 2026-12-01: page downloaded in full and the figures confirmed verbatim (total MDL 14,121,758,000.0 used; BEM 9,273,217,000.0; Banca Socială 2,700,000,000.0 used of a 2,807,760,000.0 line; Unibank 2,148,541,000.0 used of 2,323,541,000.0; the per-bank figures sum to the total). Loans were granted under Government Decisions no. 938 of 13.11.14 and no. 124 of 30.03.15."
+    },
+    {
+      "id": "S05",
+      "title": "Republic of Moldova: Staff Report for the 2015 Article IV Consultation and Third Post-Program Monitoring Discussions (IMF Country Report No. 16/19)",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/external/pubs/ft/scr/2016/cr1619.pdf",
+      "published": "2016-01",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Executive Board consideration 16 December 2015. Text extracted from the PDF; Box 1 covers the origins of the banking crisis."
+    },
+    {
+      "id": "S06",
+      "title": "Moldovan opposition leader gets 15 years for huge bank theft (Reuters)",
+      "publisher": "Yahoo News / Reuters",
+      "author": "Alexander Tanas",
+      "url": "https://www.yahoo.com/news/moldovan-opposition-leader-gets-15-204037396.html",
+      "published": "2023-04-13",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Says the original 7½-year term was handed down 'by a lower court in 2015' — other sources say 2017 (see C17)."
+    },
+    {
+      "id": "S07",
+      "title": "The Chișinău Court of Appeals definitively sentenced Ilan Şor to 15 years in prison",
+      "publisher": "Anticorruption Prosecutor's Office of the Republic of Moldova (procuratura.md)",
+      "url": "https://procuratura.md/anticoruptie/comunicate/comunicate-de-presa/chisinau-court-appeals-definitively-sentenced-ilan-sor-15-years",
+      "published": "2023-04-13",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Statement by the prosecuting authority (a party to the case), giving the articles of the Criminal Code and the terms per count."
+    },
+    {
+      "id": "S08",
+      "title": "Moldovan oligarch sentenced to 15 years in $1B bank theft (Associated Press)",
+      "publisher": "KSAT / Associated Press",
+      "url": "https://www.ksat.com/news/world/2023/04/14/moldovan-oligarch-sentenced-to-15-years-in-1b-bank-theft/",
+      "published": "2023-04-14",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Says he was 'initially sentenced in 2015' (see C17)."
+    },
+    {
+      "id": "S09",
+      "title": "Moldovan Court Increases Fugitive Shor's Prison Sentence To 15 Years",
+      "publisher": "Radio Free Europe/Radio Liberty (Current Time)",
+      "url": "https://www.rferl.org/a/moldova-shor-15-years-prison/32363349.html",
+      "published": "2023-04-14",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Dates the ruling 'April 14'; the court, prosecutors, Reuters, AP and Interfax say 13 April 2023."
+    },
+    {
+      "id": "S10",
+      "title": "Fugitive Moldovan oligarch Ilan Shor sentenced to 15 years in prison - final verdict",
+      "publisher": "Interfax",
+      "url": "https://interfax.com/newsroom/top-stories/89602/",
+      "published": "2023-04-13",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Fact-check 2026-12-01: full article text downloaded; the quoted extracts match. It also says 'Shor was arrested in May 2015' and that the first-instance ruling 'was appealed with the Appeals Chamber and has not yet come into force'."
+    },
+    {
+      "id": "S11",
+      "title": "SCJ, final decision on Ilan Șor's case",
+      "publisher": "Radio Moldova (public broadcaster)",
+      "url": "https://radiomoldova.md/p/44583",
+      "published": "2024-12-13",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Supreme Court of Justice ruling; corroborated by Moldova Live (S31, citing IPN), retrieved in the fact-check."
+    },
+    {
+      "id": "S12",
+      "title": "Former Moldovan PM Jailed For Nine Years",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/moldova-former-prime-minister-filat-jailed-9-years/27823377.html",
+      "published": "2016-06-27",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Based on reporting by Bloknot-moldova.md and Interfax."
+    },
+    {
+      "id": "S13",
+      "title": "Former Moldovan PM Convicted Of Bribery Released From Prison",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/former-moldovan-pm-convicted-of-bribery-released-from-prison/30306678.html",
+      "published": "2019-12-04",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Based on reporting by Balkan Insight, Ziarul de Garda, Media Maker and Interfax."
+    },
+    {
+      "id": "S14",
+      "title": "Moldovan Court Sentences Former PM to 9-Year Term",
+      "publisher": "Voice of America",
+      "url": "https://www.voanews.com/a/moldova-court-sentences-former-pm-nine-year-term/3394375.html",
+      "published": "2016-06-27",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S15",
+      "title": "Moldovan ex-premier gets 9 years in prison for bribery (Associated Press)",
+      "publisher": "Fox News / Associated Press",
+      "url": "https://www.foxnews.com/world/moldovan-ex-premier-gets-9-years-in-prison-for-bribery",
+      "published": "2016-06-27",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Contains the sentence 'connected to alleged bribes he gave businessman and mayor Ilan Shor', which inverts the direction of the bribe reported elsewhere (S13, S27). Used only for the charge wording and the date."
+    },
+    {
+      "id": "S16",
+      "title": "Moldova: Former PM Sentenced in Billion-Dollar Bank Fraud Case",
+      "publisher": "OCCRP",
+      "url": "https://www.occrp.org/en/daily/5424-moldova-former-pm-sentenced-in-billion-dollar-bank-fraud-case",
+      "published": "2016-06-30",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Quotes RFE/RL for 'some 16 billion lei (US$ 870 million) in emergency loans', which differs from the NBM's MDL 14.12 billion (see C11)."
+    },
+    {
+      "id": "S17",
+      "title": "Moldovan Protest Leaders Set Up Tent City, Vow To Stay Until Demands Met",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/moldova-protests-bank-fraud/27229723.html",
+      "published": "2015-09-07",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S18",
+      "title": "Treasury Targets Corruption and the Kremlin's Malign Influence Operations in Moldova (press release jy1049)",
+      "publisher": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/news/press-releases/jy1049",
+      "published": "2022-10-26",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high"
+    },
+    {
+      "id": "S19",
+      "title": "Moldovan Oligarch Vladimir Plahotniuc Sentenced To 19 Years In Prison",
+      "publisher": "Radio Free Europe/Radio Liberty (Moldovan Service)",
+      "url": "https://www.rferl.org/a/moldova-vladimir-plahotniuc-fraud-sentence-prison/33738033.html",
+      "published": "2026-04-22",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S20",
+      "title": "A Moldovan oligarch and ex-opposition leader gets a 19-year sentence in a $1 billion bank fraud case (Associated Press)",
+      "publisher": "WTOP / Associated Press",
+      "url": "https://wtop.com/news/2026/04/a-moldovan-oligarch-and-ex-opposition-leader-gets-a-19-year-sentence-in-a-1-billion-bank-fraud-case/",
+      "published": "2026-04-22",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S21",
+      "title": "Moldovan oligarch Vladimir Plahotniuc sentenced to 19 years in prison over $1bn fraud",
+      "publisher": "Euronews",
+      "author": "Gavin Blackburn & Aleksandar Brezar",
+      "url": "https://www.euronews.com/2026/04/22/moldovan-oligarch-vladimir-plahotniuc-sentenced-to-19-years-in-prison-over-1bn-fraud",
+      "published": "2026-04-22",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Credits AP and AFP."
+    },
+    {
+      "id": "S22",
+      "title": "Conviction of Vladimir Plahotniuc in bank fraud case",
+      "publisher": "Moldpres (state news agency)",
+      "url": "https://www.moldpres.md/eng/society/conviction-of-vladimir-plahotniuc-in-bank-fraud-case",
+      "published": "2026-04-23",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Reports the Anticorruption Prosecutor's Office's account of the evidence (prosecution's side). Fact-check 2026-12-01: downloaded in full. It quotes prosecutor Marcel Dumbravan: 'The court ordered that funds corresponding to the damage caused by the crime, in the amount of 39.2 million dollars and 3.5 million euros, be collected from the defendant in favor of the civil party, the Ministry of Finance', and says he 'has been in pre‑trial detention since 25 September 2025'."
+    },
+    {
+      "id": "S23",
+      "title": "PHOTO // Bank Fraud file reaches Moldova's Court of Appeal: prosecutors seek 25 years in prison for Vladimir Plahotniuc",
+      "publisher": "Moldpres (state news agency)",
+      "url": "https://www.moldpres.md/eng/society/photo-bank-fraud-file-reaches-moldova-s-court-of-appeal-prosecutors-seek-25-years-in-prison-for-vladimir-plahotniuc",
+      "published": "2026-05-26",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Gives the appeal timetable. A later source (S30, 16 November 2026) shows the appeal still pending; no appeal ruling was found."
+    },
+    {
+      "id": "S24",
+      "title": "Moldovan oligarch extradited to face charges over $1bn fraud",
+      "publisher": "Al Jazeera (byline 'By News Agencies'; cites AFP and local media)",
+      "url": "https://www.aljazeera.com/news/2025/9/25/moldovan-oligarch-extradited-to-face-charges-over-1bn-fraud",
+      "published": "2025-09-25",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium"
+    },
+    {
+      "id": "S25",
+      "title": "Moldova: Someone stole $1 billion. That's an eighth of its GDP",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2015/05/05/moldova-someone-stole-1-billion-thats-an-eighth-of-its-gdp.html",
+      "published": "2015-05-05",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium"
+    },
+    {
+      "id": "S26",
+      "title": "The anniversary of the 'billion theft': only a fifth of the funds recovered",
+      "publisher": "Logos Press",
+      "author": "Svetlana Rudenco",
+      "url": "https://logos-pres.md/en/news/the-anniversary-of-the-billion-theft-only-a-fifth-of-the-funds-recovered/",
+      "published": "2025-12-01",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Quotes a Ministry of Finance letter (the source names the signatory as 'Finance Minister Andrian Gavrilice'). The ministry letter itself was not retrieved."
+    },
+    {
+      "id": "S27",
+      "title": "Two huge scams. One Moldovan businessman.",
+      "publisher": "OCCRP",
+      "author": "Iurie Sanduța",
+      "url": "https://www.occrp.org/en/laundromat/two-huge-scams-intersect-at-one-moldovan-businessman",
+      "published": "2017-03-20",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S28",
+      "title": "Ex-Moldovan PM is jailed for nine years for abuse of power",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2016/06/28/ex-moldovan-pm-is-jailed-for-nine-years-for-abuse-of-power",
+      "published": "2016-06-28",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Read through a fetch tool. Used only for the discrepancy over how Filat's offences are described."
+    },
+    {
+      "id": "S29",
+      "title": "2014 Moldovan bank fraud scandal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2014_Moldovan_bank_fraud_scandal",
+      "accessed": "2026-12-01",
+      "type": "reference",
+      "reliability": "medium",
+      "notes": "Lead only. Cited solely in 'excluded' for tempting details it carries that were not confirmed elsewhere."
+    },
+    {
+      "id": "S30",
+      "title": "Procurorii cer 25 de ani de închisoare pentru Vladimir Plahotniuc în dosarul „Frauda bancară”. Apărarea solicită anularea condamnării și rejudecarea cauzei",
+      "publisher": "Cotidianul (Moldova)",
+      "author": "Tarlapan Octav",
+      "url": "https://cotidianul.md/42776/procurorii-cer-25-de-ani-de-inchisoare-pentru-vladimir-plahotniuc-in-dosarul-frauda-bancara-apararea-solicita-anularea-condamnarii-si-rejudecarea-cauzei/",
+      "published": "2026-11-16",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Romanian. Downloaded in full; the latest retrieved report on the Plahotniuc appeal. Says the Court of Appeal had yet to decide. A search on 2026-12-01 found no later appeal ruling."
+    },
+    {
+      "id": "S31",
+      "title": "Breaking News! Irrevocable Decision in Ilan Shor's Case: The Fugitive Oligarch Remains Sentenced to 15 Years in Prison",
+      "publisher": "Moldova Live (citing IPN)",
+      "author": "Alexandrina Leahu",
+      "url": "https://moldovalive.md/?p=29589",
+      "published": "2024-12-13",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Downloaded in full. Second source for the Supreme Court of Justice ruling of 13 December 2024."
+    },
+    {
+      "id": "S32",
+      "title": "Raport cu privire la legalitatea acordării, în perioada 2014-2015, a creditelor de urgență, asigurate cu garanții de stat, pentru Banca de Economii S.A., B.C. „UNIBANK” S.A. și B.C. „BANCA SOCIALĂ” S.A.",
+      "publisher": "National Bank of Moldova",
+      "url": "https://www.bnm.md/files/Raport_1.pdf",
+      "published": "2020",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Romanian. Prepared under Parliament Decision no. 143 of 17.10.2019. PDF text extracted (pdftotext drops Romanian diacritics). Gives the NBM board decisions placing each bank under special administration and the emergency-loan contracts."
+    },
+    {
+      "id": "S33",
+      "title": "Declarația guvernatorului Băncii Naționale a Moldovei la briefingul din 1 decembrie 2014",
+      "publisher": "National Bank of Moldova",
+      "url": "https://www.bnm.md/en/print/node/51152",
+      "published": "2014-12-01",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Romanian. Governor's statement made after BEM and Banca Socială were placed under special administration; used only for BEM's ownership context (C03)."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "About US$1 billion is the figure officials and the press give for the theft from three Moldovan banks (US Treasury: 'the 2014 theft of $1 billion from Moldovan banks'). It is the banks' loan exposure: the IMF says exposure to the related entities 'reached nearly MDL 18 billion (or about US$1 billion) before the banks collapsed', and Kroll put the three banks' combined loan exposure at about USD 1 billion when they collapsed at the end of November 2014.",
+      "category": "figure",
+      "historicalDate": "2014-11",
+      "value": 1,
+      "unit": "USD billion (approximate loan exposure)",
+      "evidence": "Kroll (2017): \"which appears to have ultimately resulted in their collapse at the end of November 2014 with a combined loan exposure in the region of USD 1 billion.\" … \"The total loan exposure of the Three Moldovan Banks increased from USD 491 million at the beginning of 2012 to approximately USD 1 billion by the end of November 2014.\" IMF (Jan 2016): \"a deliberate attempt to maximize exposure to the related entities--which reached nearly MDL 18 billion (or about US$1 billion) before the banks collapsed.\" … \"the bank fraud of $1 billion that was uncovered in late 2014.\" Reuters (2023): \"the theft of $1 billion in bank assets in the impoverished European state.\" US Treasury (2022): \"the 2014 theft of $1 billion from Moldovan banks.\"",
+      "sourceIds": [
+        "S01",
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "'$1 billion' is the size of the loan exposure, which is what officials and the press call the theft. Kroll's estimate of the actual loss is lower: 'at least USD 600 million and potentially as much as USD 900 million' (see C02). Kroll also traced 'end transactions totalling approximately USD 1.0 billion' that originated at least in part from the loans. An AP figure of 'up to $1.5 billion' (2015) appeared only in search-result snippets and was not retrieved (see excluded). RFE/RL (2015) says 'Nearly $1 billion'; OCCRP (2016) says 'more than US$ 1 billion'. Fact-check note: the original claim said the money was 'taken out … in 2014'; Kroll says the fraud 'took place over at least three years, and intensified in 2014', and Kroll's USD 1 billion is the TOTAL loan exposure of the three banks (of which 'around 80%' was to Shor Group companies in November 2014), while the IMF's 'about US$1 billion' is exposure to related entities. Claim reworded accordingly.",
+      "caveats": "Script choice: 'about a billion dollars' or 'roughly $1 billion', as the commonly cited figure. Don't present $1bn as the precisely proven loss.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C02",
+      "claim": "Kroll, hired by the National Bank of Moldova, found that the three banks issued US$2.9 billion of loans to Shor Group companies in 2012–2014, most of which was recycled to repay earlier loans; it put the money stolen at 'at least USD 600 million and potentially as much as USD 900 million'. Kroll's Scoping Phase was reported on 2 April 2015; its Phase II summary is dated 20 December 2017 (published by the NBM on 21 December 2017); the final report reached the NBM on 6 March 2018.",
+      "category": "figure",
+      "historicalDate": "2017-12-20",
+      "value": 600,
+      "unit": "USD million (Kroll's minimum loss estimate)",
+      "evidence": "Kroll (2017): \"Loan funds provided by the Three Moldovan Banks to Shor Group companies totalled USD 2.9 billion between 2012 and 2014.\" … \"approximately USD 2.6 billion was passed to the Core Laundering Mechanism, and approximately USD 2.0 billion was returned back to accounts at the Three Moldovan Banks. This left a value of approximately USD 600 million which appears to have been stolen\" … \"Therefore the total loss identified was at least USD 600 million and potentially as much as USD 900 million.\" … \"Kroll's Scoping Phase investigation (the \"Scoping Phase\"), as reported on 2 April 2015\". NBM (7 March 2018): \"on the evening of 6 March 2018 received the final investigation report on banking fraud from the companies Kroll and Steptoe & Johnson.\" … \"A summary of the investigation report … was published on 21 December 2017 on the NBM official webpage\".",
+      "sourceIds": [
+        "S01",
+        "S03"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The 2.9bn is gross lending over three years, much of it recycled; it is NOT the amount stolen. NBM's March 2016 interim briefing (S02) identified 'more than USD 350 million of payments that can be directly attributed to the fraud' at that stage. OCCRP (2017) says the 2015 Kroll report was issued 'in April 2015'; the date it was made public (search results attribute publication to parliamentary speaker Andrian Candu in May 2015) was not confirmed from a retrieved source.",
+      "caveats": "Kroll's report is a forensic investigation for the NBM, not a court judgment. It speaks of a 'suspected fraud' and of funds that 'appear' to have been stolen. Attribute: 'investigators hired by the central bank found…'.",
+      "legalStage": "finding",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C03",
+      "claim": "The three banks were Banca de Economii (BEM), Banca Socială and Unibank; together they made up about a third of Moldova's banking system.",
+      "category": "fact",
+      "historicalDate": "2014",
+      "evidence": "IMF (Jan 2016): \"Three banks--Banca de Economii (BEM), Banca Sociala, and Unibank--representing a third of the system were closed in October 2015\" … \"three banks constituting around one third of the system's assets collapsed in late 2014 as a result of large-scale fraudulent transactions that went unaddressed despite warning signs\". NBM (2016): \"The fraud resulted in the collapse in late 2014 of Banca Economii SA (\"BEM\"), Banca Sociala SA (\"BS\"), and Unibank SA (\"UB\")\".",
+      "sourceIds": [
+        "S05",
+        "S02",
+        "S32",
+        "S33"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "CNBC (2015) says one of the three was state-owned (BEM is widely described so). Fact-check: BEM's ownership is complicated. The NBM's 2020 report (S32) calls the Ministry of Finance BEM's 'acționarul majoritar' (majority shareholder) when describing 2010–2014 supervision, but the NBM governor said on 1 December 2014 (S33) that the state again held 'cota majoritară de 56.13 la sută' only after a Supreme Court decision annulling BEM's August 2013 capital increase — i.e. the state's majority had been diluted in 2013. Do not call BEM simply 'state-owned' on screen; if needed, say 'the state savings bank' only with editor approval.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C04",
+      "claim": "The sum was roughly an eighth of Moldova's annual GDP (sources give 'one-eighth', 'about 12 percent' and 'about 13 percent'); the IMF put the bailout of deposits at around 12% of GDP.",
+      "category": "figure",
+      "historicalDate": "2014",
+      "value": 12.5,
+      "unit": "percent of GDP (one-eighth; approximate)",
+      "evidence": "RFE/RL (Sept 2015): \"Nearly $1 billion -- around one-eighth of the country's gross domestic product -- disappeared from three banks\". CNBC (May 2015): \"it's an eighth of the country's gross domestic product (GDP).\" Reuters (2023): \"amounted to the equivalent of one eighth of national annual output.\" AP (2023): \"equivalent to about one-eighth of gross domestic product\". AP (2026): \"about an eighth of Moldova's annual GDP at the time\". RFE/RL (2026): \"approximately $1 billion -- roughly 12 percent of the country's economic output\". Al Jazeera (2025): \"amounted to about 12 percent of the nation's gross domestic product (GDP) at the time.\" VOA (2016): \"nearly 13 percent of the tiny country's annual GDP.\" OCCRP (2016): \"about 13 percent of the country's annual gross domestic product.\" IMF (Jan 2016): \"The decision to bailout deposits in the amount of MDL 14.2 billion (around 12 percent of GDP)\".",
+      "sourceIds": [
+        "S17",
+        "S25",
+        "S06",
+        "S08",
+        "S20",
+        "S19",
+        "S24",
+        "S14",
+        "S16",
+        "S05"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "One-eighth (12.5%): RFE/RL 2015, CNBC 2015, Reuters 2023, AP 2023, AP 2026, Euronews 2026. About 12%: RFE/RL 2026, Al Jazeera/AFP 2025. About/nearly 13%: VOA 2016, OCCRP 2016. 15%: seen only in a search snippet of a 2015 AP report, not retrieved. The IMF's 12% measures the MDL 14.2bn deposit bailout, not the stolen sum. No source states which year's GDP or exchange rate was used.",
+      "caveats": "Script choice: 'about an eighth of the country's entire economy' (wording shared by most sources). Do not show a precise percentage.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C05",
+      "claim": "Lending surged in the final months: between May and 24 November 2014 so-called lending to connected companies more than doubled, to MDL 13 billion; by the end of October 2014 nearly 70% of the three banks' loans were to Shor Group companies, rising to around 80% during November.",
+      "category": "date",
+      "historicalDate": "2014-11-24",
+      "value": 13,
+      "unit": "MDL billion (connected lending at 24 Nov 2014)",
+      "evidence": "NBM (25 March 2016): \"Kroll has initially focussed on the period between May and November 2014, as it was during this time that so-called lending to connected companies by the Three Moldovan Banks more than doubled, to MDL 13 billion at 24 November 2014.\" Kroll (2017): \"By the end of October 2014, nearly 70% of the total loan exposure was to Shor Group companies. This exposure increased again during November 2014 to around 80% of the total loan assets of the Three Moldovan Banks.\" … \"Kroll focussed on the period between 1 and 24 November 2014 in BEM as that was when the greatest increase in loans issued took place.\"",
+      "sourceIds": [
+        "S02",
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "Kroll also says the fraud 'took place over at least three years, and intensified in 2014'. Don't imply it all happened in November.",
+      "legalStage": "finding",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C06",
+      "claim": "On 25 and 26 November 2014, days before the central bank took control of the banks (BEM was placed under special administration on 27 November and Banca Socială on 30 November 2014, per the NBM; Kroll's summary says 28 November 2014 for 'the banks') and shortly before the November 2014 parliamentary elections, BEM's entire corporate loan portfolio — close to USD 1 billion, per Kroll — was switched to Banca Socială using a fake overdraft at a Latvian bank, which allowed a further misappropriation of funds.",
+      "category": "date",
+      "historicalDate": "2014-11-25",
+      "evidence": "Kroll (2017): \"Finally, the entire loan portfolio was switched from BEM to BS on 25 and 26 November 2014 by creating a fake overdraft facility with Latvian Bank 2 in the books of BS. The purpose of this switch of the loan portfolio from BEM to BS is not yet clear, but had the effect of concentrating the entire loan portfolio into BS and allowing a further misappropriation of funds to take place\" … \"Following this switch, BEM's only assets were the interbank deposits held at BS.\" … \"shortly prior to the banks being placed under special administration on 28 November 2014.\" … \"How was the entire loan portfolio at BEM, of close to USD 1 billion switched from BEM to BS on 25 and 26 November 2014?\" … \"Loans totalling USD 956 million were issued by BS on the 25 and 26 November 2014 to five companies in the Shor Group.\" NBM (2020 report, Romanian; diacritics restored from the text extraction): \"prin Hotărîrile Consiliului de administrație nr.248 din 27.11.2014, nr.253 din 30.11.2014 și, respectiv, nr.296 din 30.12.2014, Banca Națională a instituit regimul de administrare specială la aceste bănci\" (by board decisions no. 248 of 27.11.2014, no. 253 of 30.11.2014 and no. 296 of 30.12.2014 respectively [BEM, Banca Socială, Unibank], the National Bank instituted special administration at these banks). RFE/RL (2015): \"disappeared from three banks shortly before the November 2014 parliamentary elections.\"",
+      "sourceIds": [
+        "S01",
+        "S32",
+        "S17"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Special administration date (CORRECTED in fact-check): the original claim gave '28 November 2014, per Kroll'. The NBM's own 2020 report (S32) cites board decisions dated 27.11.2014 (BEM), 30.11.2014 (Banca Socială) and 30.12.2014 (Unibank); an NBM communiqué also says Unibank's special administration began on 30 December 2014 at 11:30. Kroll's summary says 'the banks' on 28 November 2014; a Yale case study (search results only) says BEM 27 Nov and Banca Socială 28 Nov. Use 'in the last days of November 2014' on screen. The USD 956 million of BS loans on 25–26 November refinanced (paid down) BEM's loans — it is a switch of the loan book, not by itself a new USD 956m theft. The IMF says special administration lasted 'over 10 months' before the October 2015 licence withdrawals. Wikipedia's widely repeated 'more than $750 million … in just three days, between November 24 and 26' is NOT supported by any retrieved primary source (see excluded).",
+      "caveats": "Script choice: 'in the last days of November 2014' / 'in two days, the whole loan book was moved'. Don't say $1bn vanished in three days. The election date itself (30 November 2014) was not confirmed from a retrieved source, so say 'days before a national election' only as 'shortly before', per RFE/RL.",
+      "legalStage": "finding",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C07",
+      "claim": "How it was done (per Kroll): a group linked to Ilan Shor quietly took stakes in all three banks from 2012, then had them issue hundreds of loans to at least 77 linked companies; the money was laundered through 81 accounts at two Latvian banks, mostly held by UK limited partnerships and offshore companies, while liquidity was faked to the regulator with Russian-bank deposits that apparently did not exist.",
+      "category": "fact",
+      "historicalDate": "2012-2014",
+      "evidence": "Kroll (2017): \"The suspected fraud involved the issuing of hundreds of loans to linked companies, the majority of which were transferred to a laundering mechanism in Latvia.\" … \"At least 77 companies with accounts at the Three Moldovan Banks made up this group.\" … \"there appears to have been a concerted effort on the part of the Shor Group to gain control of the banks as early as 2012 / 2013 and to conceal this through the use of an established network of nominees, shell companies and offshore accounts.\" … \"A total of 81 bank accounts at the two Latvian banks were identified as \"Core Laundering Accounts\"\" … \"The majority of these accounts were held in the names of UK limited partnerships, or companies registered in offshore locations such as Belize, BVI and Panama.\" … \"documents strongly suggest that collateral used to secure the increasing loan portfolio, namely cash placements at Russian banks made as a result of interbank deposits from the same Russian banks, did not exist.\" NBM (2016): the Shor Group \"directly controlled important decision making within the Three Moldovan Banks including decisions on providing \"loans\" to connected companies that were never intended to be repaid\".",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "These are the conclusions of an investigation commissioned by the NBM, not a court. Shor disputes them. On screen: 'investigators found…' or 'according to Kroll'. Shor's own criminal convictions are in C17–C19.",
+      "legalStage": "finding",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C08",
+      "claim": "Striking detail: Kroll said the complexity and timing of the transactions indicated 'the use of a complex algorithm' able to execute a high volume of transactions through internet banking portals within a very short time, and that there were 'numerous examples' of funds flowing through a series of accounts within seconds.",
+      "category": "fact",
+      "historicalDate": "2014",
+      "evidence": "Kroll (2017): \"The mechanism was a highly coordinated professional laundering operation. The complexity and timing of the transactions indicates the use of a complex algorithm that had the ability to execute a high volume of transactions through internet banking portals within a very short period of time. There are numerous examples where funds flowed through a series of accounts within seconds.\"",
+      "sourceIds": [
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "Kroll infers the algorithm from timing ('indicates the use of'); it does not say it found the software. Phrase as 'investigators said the timing suggested an algorithm'. Fact-check: quote confirmed word for word in section 2.5 'Laundering mechanisms' (it runs across a page break). The original claim's 'so automated' and 'computer algorithm' were paraphrases; the claim now uses Kroll's words. Safe on-screen line: 'money moved through a chain of accounts within seconds'.",
+      "legalStage": "finding",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C09",
+      "claim": "Striking detail: just before the banks were put under special administration, a van carrying BEM's loan files for archiving — operated by a company linked to the Shor Group — was, according to BEM staff, stolen and later found burned; staff had also tried to delete electronic files.",
+      "category": "fact",
+      "historicalDate": "2014-11",
+      "evidence": "Kroll (2017): \"a large number of documents relating to the issuance of loans at the Three Moldovan Banks disappeared in suspicious circumstances shortly prior to the banks being placed under special administration on 28 November 2014. A van operated by a company linked to the Shor Group used to transport BEM files from the bank for archiving was, according to BEM staff, stolen and later found burned.\" … \"individuals within the Three Moldovan Banks had attempted to delete electronic files relating to the issuing of the loans\". Also: \"the majority of documentation relating to the loans issued to Shor Group companies was destroyed in suspicious circumstances just prior to the collapse\".",
+      "sourceIds": [
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "caveats": "The theft and burning of the van rest on what BEM staff told Kroll ('according to BEM staff'). Kroll did not say who stole it. Wikipedia adds an exact date (27 November) and '12 sacks' of files; neither was confirmed from a primary source (see excluded). Script: 'the bank's loan files went missing — investigators were told the van carrying them was stolen and found burned.'",
+      "legalStage": "finding",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C10",
+      "claim": "The three banks were kept alive under National Bank special administration for over ten months; their licences were withdrawn on 16 October 2015 and they went into liquidation.",
+      "category": "date",
+      "historicalDate": "2015-10-16",
+      "evidence": "IMF (Jan 2016): \"Special administration had been in place in these banks for over 10 months before their licenses were withdrawn on October 16, 2015. The costs could have been lowered by starting the liquidation process significantly earlier.\" … \"were closed in October 2015, after being under special administration of the National Bank of Moldova (NBM) for almost one year.\" Logos Press / Ministry of Finance: \"From the moment of license revocation (16.10.2015)\".",
+      "sourceIds": [
+        "S05",
+        "S26"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C11",
+      "claim": "To keep paying depositors and other creditors, the National Bank of Moldova lent the three banks MDL 14.12 billion in emergency loans under a state guarantee (November 2014–October 2015). The guarantee came from a secret government decree (Government Decision no. 938 of 13 November 2014, published only in April 2015; per the IMF initially up to MDL 9.4 billion, raised to MDL 14.5 billion in 2015). The IMF put the deposit bailout at MDL 14.2 billion, around 12% of GDP.",
+      "category": "figure",
+      "historicalDate": "2014-11",
+      "value": 14.12,
+      "unit": "MDL billion (NBM emergency loans)",
+      "evidence": "NBM (22 Sept 2016): \"During November 2014 - October 2015, the National Bank of Moldova granted to Banca de Economii S.A., BC \"BANCA SOCIALĂ\" S.A. and B.C. \"UNIBANK\" S.A. emergency loans under State guarantee, in the total amount of MDL 14,121,758,000.0\" (amounts used: BEM 9,273,217,000.0; Banca Socială 2,700,000,000.0; Unibank 2,148,541,000.0) … \"Loan granted under the Decision of the Government no.938 of 13.11.14 (Official Monitor no.93 of 14.04.15)\". IMF (Jan 2016): \"In response to significant liquidity pressures at BEM in early November 2014, the National Committee for Financial Stability (NCFS) approved a secret government decree that authorized issuance of a state guarantee to the NBM to provide liquidity to banks in an amount up to MDL 9.4 billion (this figure was further increased to MDL 14.5 billion in 2015)\" … \"The decision to bailout deposits in the amount of MDL 14.2 billion (around 12 percent of GDP) led to a massive injection of liquidity and a large loss of foreign exchange reserves\".",
+      "sourceIds": [
+        "S04",
+        "S05",
+        "S32",
+        "S26"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "MDL 14.12bn (NBM, loans actually used), MDL 14.2bn (IMF, deposits bailed out), MDL 14.5bn (IMF, guarantee ceiling in 2015), 'some 16 billion lei (US$ 870 million)' (RFE/RL as quoted by OCCRP 2016), MDL 13.58bn (bond conversion, C12). No USD conversion is given by an official source. Guarantee ceilings also differ: IMF 'up to MDL 9.4 billion' then 'MDL 14.5 billion'; NBM 2020 report: first emergency loans 'în sumă totală de 9 434,5 mil. lei' and a second government decision (no. 124 of 30.03.2015) for 'până la 5 340,0 mil. lei'; Logos Press: guarantees 'up to LE 9,500 million' (November 2014) and 'up to LE 5,340 million' (March 2015). The NBM 2020 report gives the total granted as '14 121,5 mil. lei' vs 14,121.758 million in the 2016 release (rounding-level difference). Cross-check: Logos Press's 2,921m repaid + 11,200.8m outstanding = 14,121.8m, matching the NBM total.",
+      "caveats": "Fact-check 2026-12-01: S04 downloaded in full and per-bank figures confirmed (they sum to the total). Keep the figure in lei or say 'about 12% of GDP' (IMF).",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C12",
+      "claim": "Taxpayers ended up with the bill: under a law adopted on 3 October 2016 the government's debt to the central bank arising from the guarantees was converted into long-term government bonds of up to 13.58 billion lei, with a maturity of up to 25 years and an effective interest rate of 5% a year. A decade on, from the licence withdrawals (16 October 2015) to 31 October 2025, the banks in liquidation had repaid only 2,921 million lei of the emergency credits and still owed 11,200.8 million lei.",
+      "category": "figure",
+      "historicalDate": "2025-10-31",
+      "value": 2921,
+      "unit": "MDL million repaid (16 Oct 2015 – 31 Oct 2025)",
+      "evidence": "Logos Press (1 Dec 2025): \"On October 3, 2016, through the assumption of responsibility by the Government (led by Pavel Filip) before the Parliament, the Law on the issuance of State Bonds was adopted to repay the Government's debt to the NBM arising from the respective State guarantees. According to this law, the debt was converted into long-term government bonds with a maturity of up to 25 years and an effective interest rate of 5% p.a., totaling up to 13.58 billion lei.\" Ministry of Finance, quoted: \"From the moment of license revocation (16.10.2015) until 31.10.2025, the banks in the process of liquidation made payments for the repayment of extraordinary credits in the total amount of 2,921 million lei, of which 780.6 million lei were repaid to the National Bank of Moldova and 2,140.4 million lei were transferred to the state budget.\" … \"As of 31.10.2025, the debt balance of banks in the process of liquidation amounts to 11,200.8 million lei\". IMF (Jan 2016): \"The increase in government debt by 12 percent of GDP from the bank bailout\" … \"The collapse of these banks has cost the state around 12 percent of GDP\". OCCRP (2017): \"The money disappeared leaving taxpayers with the debt, the banks collapsed\".",
+      "sourceIds": [
+        "S26",
+        "S05",
+        "S27"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "caveats": "The bond-law details and repayment figures rest on one outlet (Logos Press) quoting a Ministry of Finance letter that was not itself retrieved. Fact-check 2026-12-01: S26 re-downloaded in full; all figures confirmed, and the article itself dates the law to 3 October 2016 (the original caveat said this was unconfirmed). Internal cross-check: 2,921m repaid + 11,200.8m outstanding = 14,121.8m, matching the NBM's emergency-loan total (C11). '25 years' is a MAXIMUM ('maturity of up to 25 years'): say 'bonds lasting up to 25 years', not 'repaid over 25 years'. The 2,921m is repayment of the emergency credits by the banks in liquidation (NBM + state budget), not recovery of stolen money as such. The IMF figure (12% of GDP) is a 2015 projection.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C13",
+      "claim": "On 6 September 2015 tens of thousands of people protested in central Chișinău over the bank fraud (police estimated more than 60,000), demanding the president's resignation, early elections and the resignation of senior central bank and prosecution officials; organisers set up a tent camp.",
+      "category": "date",
+      "historicalDate": "2015-09-06",
+      "evidence": "RFE/RL (7 Sept 2015): \"Tens of thousands of people joined the protest in central Chisinau on September 6 to call for the resignation of President Nicolae Timofti and for early elections following a $1 billion bank fraud in the impoverished country. They also demanded the resignation of senior officials at Moldova's central bank and the attorney general's office. Police estimate that more than 60,000 people attended the six-hour protest\" … \"Some 30 tents were set up in the evening on the main square of Chisinau\".",
+      "sourceIds": [
+        "S17"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Crowd size varies by date and source: the September 6 rally was 'tens of thousands' (RFE/RL, police 'more than 60,000'); search snippets (not retrieved) report about 20,000 on 13 September (Time/BBC) and about 10,000 on 4 October 2015 (AP). The IMF (S05) refers to 'growing anti-corruption protests'.",
+      "caveats": "Use 'tens of thousands'.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C14",
+      "claim": "Former prime minister Vlad Filat (PM 2009–2013) was arrested on 15 October 2015 on charges linked to the bank fraud — described by the IMF as 'embezzlement of $260 million' and by RFE/RL as taking bribes. His party's government was dismissed by a no-confidence vote on 29 October 2015.",
+      "category": "legal",
+      "historicalDate": "2015-10-15",
+      "evidence": "IMF (Jan 2016): \"The coalition received a blow after the October 15 arrest of Vlad Filat, the leader of the Liberal Democratic Party to which Strele also belongs. Filat was arrested on charges of embezzlement of $260 million, linked to the bank fraud of $1 billion that was uncovered in late 2014. The government was dismissed with a no confidence vote in Parliament on October 29, 2015\". RFE/RL (2016): \"Filat, who was Moldova's prime minister in 2009-2013, was arrested in mid-October and charged with taking bribes in a $1 billion bank-fraud case.\" RFE/RL (2019): \"was arrested on October 15, 2015.\" VOA: \"was arrested last year during a parliamentary session after months of public protests\".",
+      "sourceIds": [
+        "S05",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Charge description and amount differ: 'embezzlement of $260 million' (IMF) vs 'taking bribes' (RFE/RL). OCCRP (2017) says Shor told prosecutors of 'a $250 million bribe he allegedly paid' to Filat. The IMF text extraction shows the PM's name as 'Strele' (quoted as extracted; the PM was Valeriu Streleț).",
+      "caveats": "Charge stage only. Conviction is in C15.",
+      "legalStage": "charge",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C15",
+      "claim": "On 27 June 2016 a Chișinău court convicted Vlad Filat of corruption (bribe-taking) and abuse of office/influence peddling in connection with the $1 billion bank-fraud case and sentenced him to nine years in prison, with a five-year ban on public office and confiscation of property. Prosecutors, who had sought 19 years, called it too mild. He denied wrongdoing and called the case political.",
+      "category": "legal",
+      "historicalDate": "2016-06-27",
+      "value": 9,
+      "unit": "years' imprisonment",
+      "evidence": "RFE/RL (27 June 2016): \"A court in Chisinau on June 27 found Filat guilty of abuse of office and corruption and sentenced him the same day. The court also ruled to strip Filat of a state award and confiscate his property. He was also barred from holding public office for five years. Prosecutors said after the sentence was read out that the ruling was \"too mild,\" and they will appeal it. Prosecutors had demanded Filat be sent to jail for 19 years.\" AP (2016): \"sentenced former Prime Minister Vlad Filat to nine years in prison on charges of taking bribes and influence trafficking.\" RFE/RL (2019): \"A court in Chisinau on June 27, 2016 found Filat guilty on charges related to bribery in a $1 billion bank fraud case. Aside from abusing office, he was specficially found guilty of taking a $250 million bribe from businessman Ilan Shor\". VOA: \"Filat has denied any connection to the bank fraud.\"",
+      "sourceIds": [
+        "S12",
+        "S15",
+        "S13",
+        "S14",
+        "S28"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Offence wording varies: 'abuse of office and corruption' (RFE/RL 2016, 2019), 'taking bribes and influence trafficking' (AP), 'corruption and abuse of power' (VOA), 'abuse of power' (Euronews, S28). Search results (IPN, not retrieved) use 'influence peddling and passive corruption', the likely Moldovan legal terms. The bribe amount — '$250 million bribe from businessman Ilan Shor' — rests on RFE/RL 2019 (and OCCRP 2017 for Shor's allegation); the IMF said 'embezzlement of $260 million' at the arrest stage. AP's line 'alleged bribes he gave businessman and mayor Ilan Shor' inverts the direction and is treated as an error. Filat was NOT convicted of the bank theft itself; his lawyer said the case had nothing to do with bank fraud (search snippet).",
+      "caveats": "Say 'jailed for nine years for corruption linked to the scandal', not 'convicted of stealing the billion'. Fact-check: all quotes confirmed. The 27 June 2016 ruling was a first-instance (district court) verdict — AP: 'A district court in Chisinau sentenced Filat … The sentence can be appealed.' He then served the sentence until parole (C16), so 'jailed for nine years' is safe; the claim's mention of 'influence peddling' rests on AP's 'influence trafficking'. AP (S15) also says the October 2015 arrest was 'in a separate case which has not gone to trial', and VOA says he 'faces related charges in a separate case' — another reason not to tie the conviction to the theft itself. Appeal outcomes (Court of Appeal November 2016; Supreme Court of Justice February 2017) were seen only in search snippets and are not stated.",
+      "legalStage": "sentence",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C16",
+      "claim": "Filat was released early on parole in December 2019, after the Chișinău Court of Appeal reduced his sentence; he had served about 4½ years of the nine.",
+      "category": "legal",
+      "historicalDate": "2019-12",
+      "evidence": "RFE/RL (4 Dec 2019): \"Former Moldovan Prime Minister Vlad Filat was released early from prison on parole to the surprise of the country's leadership on December 4. President Igor Dodon said he did not expect Filat's release on parole after he had spent 4 1/2 years of his 9-year prison sentence for abuse of office and corruption.\" … \"Filat was released after the Chisinau Court of Appeal reduced his sentence.\"",
+      "sourceIds": [
+        "S13"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "RFE/RL says 'on December 4' in an article timestamped early on 4 December; search results (Moldpres, Wikipedia) indicate 3 December 2019. Use 'December 2019'. '4 1/2 years' is attributed to President Dodon. Arrest in Oct 2015 to Dec 2019 is about 4 years 2 months, so the figure is approximate.",
+      "caveats": "Release on parole is not an acquittal; the conviction stands. A claim in search results that his conviction was 'later overturned' was not supported (see excluded).",
+      "legalStage": "sentence",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C17",
+      "claim": "Ilan Shor, whom Kroll placed at the centre of the fraud (C07), was arrested in 2015 and convicted at first instance and sentenced to 7½ years (in 2017 according to Interfax and Radio Moldova; Reuters and AP say 2015). Both sides appealed, and the sentence did not take effect while the appeal ran.",
+      "category": "legal",
+      "historicalDate": "2017-06",
+      "value": 7.5,
+      "unit": "years' imprisonment (first instance)",
+      "evidence": "Interfax (2023): \"sentenced to seven and a half years' imprisonment for fraud and money laundering in 2017\". Radio Moldova (2024): \"In June 2017, Ilan Shor was sentenced to seven and a half years in prison for causing damage to the state through fraud and breach of trust.\" Reuters (2023): \"The 15-year sentence was double the original 7 1/2-year jail term handed down by a lower court in 2015.\" … \"Sor's appeal dragged on for eight years.\" AP (2023): \"He was initially sentenced in 2015 to seven and a half years in jail, but his appeal dragged on for years.\" OCCRP (2017): \"Shor was arrested in 2015 on money laundering and embezzlement charges.\" Interfax (2023): \"Shor was arrested in May 2015\" … \"The ruling was appealed with the Appeals Chamber and has not yet come into force.\" Anticorruption Prosecutor's Office (2023): the Court of Appeals \"rejected as untimely the joint appeal of lawyers Calaida and Colenco; rejected as unfounded the appeal of lawyers Balan and Ulanov; admitted the appeal of the prosecution and the representative of Banca de Economii (BEM)\". Moldova Live (2024): \"In June 2017, Ilan Shor was sentenced to seven and a half years in prison for defrauding the state through deceit and abuse of trust.\"",
+      "sourceIds": [
+        "S10",
+        "S11",
+        "S31",
+        "S07",
+        "S06",
+        "S08",
+        "S27"
+      ],
+      "status": "disputed",
+      "confidence": "medium",
+      "discrepancy": "Year of first-instance sentence: 2017 / June 2017 (Interfax; Radio Moldova; Moldova Live/IPN; Intellinews and the Reuters reprint in Stabroek News dated 22 June 2017, seen only in search results) vs 2015 (Reuters 2023, AP 2023). 2015 is the year of his arrest, which probably explains the wire error, but this is unresolved. Charges at first instance: 'fraud and money laundering' (Interfax) vs 'fraud and breach of trust' (Radio Moldova). The court (Buiucani district court per Intellinews, not retrieved) is not stated.",
+      "caveats": "Script choice: 'first sentenced to seven and a half years' with no year. His role at BEM (board chair, per Wikipedia only) is not stated (see excluded).",
+      "legalStage": "conviction",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C18",
+      "claim": "On 13 April 2023 the Chișinău Court of Appeal, hearing the case in absentia, doubled Shor's sentence to 15 years: 12 years for fraud (art. 190(5) Criminal Code) and 6 years for money laundering (art. 243(3)), combined into 15 years, plus a five-year ban on banking positions; it ordered him to pay BEM 5,291,708,829 lei (about $290–295 million). Shor called the ruling illegal and said he would not abide by it.",
+      "category": "legal",
+      "historicalDate": "2023-04-13",
+      "value": 15,
+      "unit": "years' imprisonment",
+      "evidence": "Anticorruption Prosecutor's Office: \"Today, April 13, 2023, at 17:55, after two days of hearing oral arguments, the Chișinău Court of Appeals issued its decision in the Ilan Șor case\" … \"Ilan Şor was found guilty of committing the crime provided for by art. 190 para. (5) of the Criminal Code (fraud), with the establishment of a sentence of 12 years in prison\" … \"art. 243 para. (3) from the Criminal Code (money laundering), with the establishment of a 6-year prison sentence\" … \"determining a final combined sentence of 15 years of imprisonment\" … \"BEM's civil action was fully admitted, with a judgment in the amount of 5,291,708,829 Moldovan lei ( $ 295,462,562 USD / € 267,204,837 Euro )\". Reuters: \"A court in Moldova on Thursday imposed a 15-year jail sentence in absentia\" … \"on charges of fraud and money laundering\" … \"\"This ruling doesn't bother me in the least and I won't abide by it,\" he wrote on Facebook.\" AP: \"sentenced in absentia Thursday to 15 years in jail\". RFE/RL: \"the appeal was heard in absentia.\"",
+      "sourceIds": [
+        "S07",
+        "S06",
+        "S08",
+        "S09"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Date: 13 April 2023 (court/prosecutors, Reuters, AP, Interfax) vs 'April 14' (RFE/RL, published the next morning). Money: confiscation of assets worth '$277 million' (Reuters), 'confiscation of $290 million of his assets' (AP), order to return 'more than 5.2 billion Moldovan lei ($290 million USD …)' and a civil judgment of 5,291,708,829 lei (= $295,462,562, prosecutors). Reuters/AP describe confiscation; the prosecutors describe a civil-claim award to BEM. Use the lei figure or 'about $290 million'.",
+      "caveats": "This is the appeal-stage conviction and sentence; it was final and enforceable but open to cassation (C19). He was absent: say 'in absentia'.",
+      "legalStage": "sentence",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C19",
+      "claim": "On 13 December 2024 Moldova's Supreme Court of Justice rejected Shor's defence appeals and upheld the 15-year sentence. Shor had fled Moldova in June 2019; in 2023 he was reported to be in Israel.",
+      "category": "legal",
+      "historicalDate": "2024-12-13",
+      "evidence": "Radio Moldova (13 Dec 2024): \"The Supreme Court of Justice has made its final decision regarding Ilan Șor's case, rejecting the defense's appeals. Ilan Șor has been sentenced to 15 years in prison for bank fraud. The Supreme Court upheld the ruling made by the Chișinău Court of Appeal on April 13, 2023.\" Moldova Live (13 Dec 2024, citing IPN): \"The Supreme Court of Justice (SCJ) rejected the appeal filed by Ilan Shor's lawyers on Friday, December 13, thereby upholding the Chisinau Court of Appeal's decision from April 13, 2023, sentencing Shor to 15 years in prison\". Interfax (2023): \"Shor fled Moldova in June 2019\". Reuters (2023): \"In 2019, he secretly left the country and is now believed to be in Israel.\" AP (2023): \"fled Moldova in 2019 to evade corruption charges and has since been living in exile in Israel, where he was born.\"",
+      "sourceIds": [
+        "S11",
+        "S31",
+        "S10",
+        "S06",
+        "S08"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Supreme Court ruling: confirmed by two retrieved outlets (Radio Moldova; Moldova Live citing IPN), both dated 13 December 2024 and both quoting the ruling's reasoning; the court's own text was not retrieved. Flight: 'June 2019' (Interfax) vs 'the summer of 2019' (Radio Moldova). Whereabouts: Israel (2023 reports); RFE/RL (2026) says he 'had previously fled to Russia'. His current location is not stated.",
+      "caveats": "Say 'fled the country' without naming where he is now.",
+      "legalStage": "appeal",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C20",
+      "claim": "On 26 October 2022 the US Treasury sanctioned Shor (under a Russia-related order, for Kremlin-backed influence operations; the release notes he 'was previously arrested on money laundering and embezzlement charges related to the 2014 theft of $1 billion') and Vladimir Plahotniuc (under the Global Magnitsky corruption order, for 'state capture'). The State Department had imposed visa restrictions on Plahotniuc in January 2020.",
+      "category": "legal",
+      "historicalDate": "2022-10-26",
+      "evidence": "US Treasury (26 Oct 2022): \"Ilan Mironovich Shor (Shor) is a Moldovan politician and chairman of the Shor Party, a populist Moldovan political party. He was previously arrested on money laundering and embezzlement charges related to the 2014 theft of $1 billion from Moldovan banks.\" … \"OFAC is designating Ilan Mironovich Shor pursuant to E.O. 14024\" … \"The designations include former Moldovan government official Vladimir Plahotniuc, who engaged in state capture\" … \"OFAC is designating Plahotniuc pursuant to E.O. 13818\" … \"The State Department imposed visa restrictions on Plahotniuc in January 2020 under Section 7031(c)\".",
+      "sourceIds": [
+        "S18"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "AP (2023) dates Shor's US sanctioning to 'December 2022'; the Treasury release is dated 26 October 2022. Al Jazeera (2025) says 'The EU, US and United Kingdom have all imposed sanctions on Plahotniuc'.",
+      "caveats": "These are administrative sanctions designations, not criminal findings, and NEITHER designation was imposed for the bank theft itself. Don't say 'the US sanctioned them for the theft'.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C21",
+      "claim": "Vladimir Plahotniuc, former leader of the Democratic Party and described by Reuters as 'deemed the mastermind' of the theft, was charged by Moldovan prosecutors in 2020 (creation of an organised criminal group, extortion and fraud). He left Moldova in June 2019, was detained in Greece in July 2025 and extradited to Moldova on 25 September 2025. He denies wrongdoing.",
+      "category": "legal",
+      "historicalDate": "2025-09-25",
+      "evidence": "Reuters (2023): \"Sor was associated with the man deemed the mastermind of the theft, Vlad Plahotniuc, who wielded huge political and financial influence as leader of the Democratic Party. In 2020, Moldovan prosecutors charged Plahotniuc with creation of an organised criminal group, extortion and fraud in relation to the theft. Plahotniuc, whose lawyers deny he was involved, has also fled the country.\" Al Jazeera (25 Sept 2025): \"The 59-year-old oligarch, accused of orchestrating the disappearance of $1bn from Moldovan banks in 2014, arrived in Chisinau on Thursday under tight security.\" … \"Plahotniuc was detained in July at Athens airport on an Interpol red notice\". AP (2026): \"Plahotniuc fled to the United States from Moldova in June 2019 after failing to form a government with his Democratic Party. He was detained in Greece in July last year and extradited in September to Moldova, where he was placed under pre-trial detention.\" Moldpres: held \"since 25 September 2025\".",
+      "sourceIds": [
+        "S06",
+        "S24",
+        "S20",
+        "S22"
+      ],
+      "status": "allegation",
+      "confidence": "high",
+      "caveats": "'Mastermind' is an accusation: Reuters attributes it ('deemed'). Before 22 April 2026 his status was charge only. Moldpres detail ('since 25 September 2025') was read through a fetch tool.",
+      "legalStage": "charge",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C22",
+      "claim": "On 22 April 2026 the Chișinău Court (Buiucani seat) convicted Plahotniuc at first instance of creating and leading a criminal organisation, fraud and money laundering in the bank-fraud case and sentenced him to 19 years; he was not in the courtroom. Prosecutors alleged he received $39 million and €3.5 million of the stolen funds via Shor-controlled companies. Both sides appealed (prosecutors seek 25 years; the defence seeks annulment of the conviction — acquittal per Moldpres, a retrial per Cotidianul); the first appeal hearing was set for 24 August 2026, and as of 16 November 2026 the Chișinău Court of Appeal had not yet ruled, so the verdict is not final.",
+      "category": "legal",
+      "historicalDate": "2026-04-22",
+      "value": 19,
+      "unit": "years' imprisonment (first instance, under appeal)",
+      "evidence": "RFE/RL (22 Apr 2026): \"In a ruling delivered by Chisinau's Buiucani Court on April 22, Plahotniuc, who was not present in the court room, was found guilty of bank fraud, organizing a criminal group, and money laundering\" … \"Plahotniuc, 60, has denied any wrongdoing and described the case against him as political. His lawyer, Lucian Rogac, called the court ruling \"illegal\" and said it will be appealed.\" AP (2026): \"Prosecutors alleged that he received $39 million and 3.5 million euros of the stolen funds through companies controlled by another Moldovan oligarch, Ilan Shor.\" Moldpres (26 May 2026): \"The sentence of the Chisinau Court, Buiucani seat, delivered on April 22, 2026, was appealed by both parties.\" … \"The first hearing in the case was scheduled for August 24, 2026.\" … \"Until a final decision is issued, the preventive measure of pre-trial detention has been maintained.\" … \"Vladimir Plahotniuc's lawyers are seeking the annulment of the sentence and his acquittal\". Moldpres (23 Apr 2026): \"The judges of the Chişinău Court, Buiucani office, convicted Vladimir Plahotniuc yesterday to 19 years in prison. He was found guilty of committing the offenses of creating and leading a criminal organization, fraud, and money laundering.\" … \"Until the sentence becomes final, the preventive measure of pre‑trial detention has been maintained\". Cotidianul (16 Nov 2026, Romanian): \"Luni, 16 noiembrie, la Curtea de Apel Chișinău, acuzarea a solicitat aplicarea pedepsei maxime de 25 de ani de detenție\" … \"În prezent, Curtea de Apel Chișinău urmează să examineze argumentele ambelor părți și să decidă dacă menține hotărârea primei instanțe, modifică pedeapsa sau dispune rejudecarea cauzei.\" (The Court of Appeal is now to examine both sides' arguments and decide whether to uphold the first-instance ruling, change the sentence or order a retrial.)",
+      "sourceIds": [
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S30"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Charges as summarised: 'bank fraud, organizing a criminal group, and money laundering' (RFE/RL); 'creating and participating in a criminal organization to fraud and money laundering' (AP); 'creating and leading a criminal organization, fraud and money laundering' (Moldpres). Amount received: '$39 million and 3.5 million euros' (AP, prosecutors' allegation) vs 'more than $43 million' (RFE/RL). Damages ordered: the court ordered '39.2 million dollars and 3.5 million euros' to be collected for the civil party, the Ministry of Finance (prosecutor quoted by Moldpres S22); 'about $60 million' is the prosecution's damages figure / seizure (AP: 'the state would seek $60 million in damages'; Euronews: 'seizure of some $60 million'; Moldpres S23: 'approximately 60 million US dollars'). Cotidianul says the prosecution put his benefit at 'aproximativ 39,3 milioane de dolari și 3,5 milioane de euro' and that he was convicted on 'cinci capete de acuzare' (five counts). A Romanian outlet (g4media, search snippet only) gave 16 April 2026; all retrieved sources say 22 April.",
+      "caveats": "FIRST-INSTANCE CONVICTION, UNDER APPEAL, NOT FINAL (as of the latest retrieved source, Cotidianul 16 November 2026; a search on 1 December 2026 found no appeal ruling — re-check before publishing). Say 'convicted at first instance… he is appealing'. Do NOT say 'in absentia': he was in pre-trial detention but did not attend the hearing. The amounts he 'received' are the prosecution's allegation.",
+      "legalStage": "conviction",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C23",
+      "claim": "In Moldova the affair is known as 'the theft of the century'.",
+      "category": "fact",
+      "evidence": "Reuters (2023): \"in an affair known locally as the \"theft of the century\".\" Al Jazeera (2025): \"The fraud, known locally as the \"theft of the century,\"\". RFE/RL (2026): \"a decade-old bank fraud case known as \"the theft of the century.\"\" Euronews (2026): \"in a scandal that became known as \"theft of the century\".\" OCCRP (2017): \"In the Republic of Moldova, they call it the \"Theft of the Century.\"\"",
+      "sourceIds": [
+        "S06",
+        "S24",
+        "S19",
+        "S21",
+        "S27"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "RFE/RL also used 'Heist Of The Century' in a 2015 headline link. Local Romanian usage ('furtul miliardului', 'the theft of the billion') was not researched.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "C24",
+      "claim": "The IMF said the warning signs were known: concerns about BEM were raised from 2012, supervisors noted suspicious activity but acted inadequately, the authorities kept pushing state-company deposits into BEM into late 2014, and the delay in closing the banks raised the cost.",
+      "category": "interpretation",
+      "historicalDate": "2016-01",
+      "evidence": "IMF (Jan 2016): \"Concerns about BEM were raised starting with the fifth review of the last IMF program in 2012.\" … \"Dubious lending activities of these banks were largely known, but supervisory action was slow to come.\" … \"While the supervisory authorities duly noted these and other suspicious activities, efforts to address them were inadequate. In addition, the enforcement of some regulations was obstructed by numerous court decisions.\" … \"the authorities continued to support the bank's liquidity by coercing deposits of large state-owned enterprises into BEM well into late 2014.\" Executive Directors \"regretted that delays in addressing long-identified governance issues in the banking sector ultimately led to large-scale fraud with substantial economic costs.\"",
+      "sourceIds": [
+        "S05"
+      ],
+      "status": "interpretation",
+      "confidence": "high",
+      "caveats": "The IMF's assessment, not a legal finding about any individual official.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "claim": "'More than $750 million was extracted in just three days, between 24 and 26 November 2014' / 'the billion vanished in three days'.",
+      "reason": "Appears in Wikipedia (and is widely repeated) but no retrieved primary source supports the $750m-in-three-days figure. Kroll's 2017 summary documents the switch of the loan portfolio from BEM to Banca Socială on 25–26 November and the lending surge from 1–24 November, not a $750m extraction. A related claim that Kroll found 'at least 13.5 billion lei' transferred to five Shor-linked companies between 24 and 26 November was seen only in Wikipedia and search snippets; The Moscow Times reportedly uses 13.5bn lei for the deposit bailout instead. Fact-check note: Kroll's 2017 summary does say 'Loans totalling USD 956 million were issued by BS on the 25 and 26 November 2014 to five companies in the Shor Group' — but these loans paid down the existing BEM loans (the 'Switch'), so they are not evidence that $750m+ was newly extracted in three days. Use C05/C06.",
+      "sourceIds": [
+        "S29",
+        "S01"
+      ]
+    },
+    {
+      "claim": "'Up to $1.5 billion' was stolen; or the theft was '15% of GDP'.",
+      "reason": "Seen only in search-result snippets of 2015 AP copy (Fox News/Moscow Times reprints), not retrieved. Official sources (IMF, Kroll, NBM) give about $1bn exposure and a $600m–$900m loss.",
+      "sourceIds": []
+    },
+    {
+      "claim": "Vladimir Plahotniuc is guilty of / masterminded the theft (stated as fact).",
+      "reason": "He has a FIRST-INSTANCE conviction (22 April 2026) that both sides appealed; no final verdict was found. 'Mastermind' is Reuters' attributed phrase ('deemed the mastermind') and Wikipedia's wording. Use C21/C22 with 'convicted at first instance, under appeal'.",
+      "sourceIds": [
+        "S06",
+        "S22",
+        "S23",
+        "S29"
+      ]
+    },
+    {
+      "claim": "Plahotniuc was sentenced 'in absentia'.",
+      "reason": "Sources say he 'was not present in the court room' / 'did not attend', but he was in pre-trial detention in Moldova. 'In absentia' (used for Shor) does not apply as described in the retrieved sources.",
+      "sourceIds": [
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "claim": "Filat's conviction was later overturned.",
+      "reason": "Appeared only in a search-engine summary. Retrieved sources show a parole release after a sentence reduction (RFE/RL 2019). Search snippets (IPN, not retrieved) indicate the Supreme Court of Justice made the sentence final in February 2017 and later refused to reopen the case despite an ECtHR fair-trial finding. Not used.",
+      "sourceIds": [
+        "S13"
+      ]
+    },
+    {
+      "claim": "Ilan Shor chaired BEM's board until 28 November 2014; Shor ran Orhei as mayor while under house arrest.",
+      "reason": "Board chairmanship comes only from Wikipedia. Mayor of Orhei appears in AP 2016 copy ('businessman and mayor Ilan Shor') and search snippets, but his election and house-arrest details were not retrieved from a reliable source. Not used on screen.",
+      "sourceIds": [
+        "S29",
+        "S15"
+      ]
+    },
+    {
+      "claim": "Shor's current whereabouts (Israel or Russia).",
+      "reason": "2023 reports say he was believed to be in Israel; RFE/RL 2026 says he 'had previously fled to Russia'. Say only that he fled Moldova in 2019.",
+      "sourceIds": [
+        "S06",
+        "S08",
+        "S19"
+      ]
+    },
+    {
+      "claim": "On 27 November 2014 the government secretly approved $870 million in emergency loans; a van carrying '12 sacks' of bank files was burned on 27 November.",
+      "reason": "Wikipedia details. The IMF confirms a secret decree (guarantee up to MDL 9.4bn) but gives no USD figure or date; OCCRP quotes RFE/RL for '16 billion lei (US$ 870 million)'. Kroll confirms the van but gives no date or number of sacks.",
+      "sourceIds": [
+        "S29",
+        "S05",
+        "S16",
+        "S01"
+      ]
+    },
+    {
+      "claim": "The election date (30 Nov 2014); Banca Socială placed under special administration on 28 November 2014.",
+      "reason": "Fact-check update: the per-bank special-administration dates are now confirmed from the NBM's 2020 report (S32) and used in C06 — BEM 27.11.2014, Banca Socială 30.11.2014 (not 28 Nov as in the Yale case study), Unibank 30.12.2014; Kroll's '28 November 2014' for 'the banks' is recorded as a discrepancy. The election date was not confirmed from a retrieved source (the NBM governor's 1 Dec 2014 briefing, S33, refers only to 'ziua alegerilor', election day); keep 'shortly before the elections'.",
+      "sourceIds": [
+        "S01",
+        "S32",
+        "S33"
+      ]
+    },
+    {
+      "claim": "Veaceslav Platon was jailed for stealing from BEM; Ion Rusu and others were convicted.",
+      "reason": "Reuters mentions Platon was jailed 'in connection with the scandal', but his charges, sentence and later legal history were not researched. Out of scope for a 40-second video.",
+      "sourceIds": [
+        "S06",
+        "S29"
+      ]
+    },
+    {
+      "claim": "US sanctions on Shor/Plahotniuc were imposed for the bank theft.",
+      "reason": "Incorrect: Shor was designated under E.O. 14024 for Russia-linked influence operations and Plahotniuc under E.O. 13818 for corruption/state capture. The Treasury mentions the theft only as background for Shor (C20).",
+      "sourceIds": [
+        "S18"
+      ]
+    },
+    {
+      "claim": "Only a fifth of the stolen money has been recovered.",
+      "reason": "This is Logos Press's headline framing. The underlying data concern repayment of the NBM emergency credits (2,921 million lei of a much larger debt), not recovery of the stolen funds as such. Use C12's figures with that wording.",
+      "sourceIds": [
+        "S26"
+      ]
+    },
+    {
+      "claim": "Kroll's 2015 report was made public by parliamentary speaker Andrian Candu in May 2015; Shor sued Kroll in the UK in December 2017; Filat was convicted in France of money laundering in December 2025.",
+      "reason": "Seen only in search snippets; not retrieved from reliable sources.",
+      "sourceIds": []
+    }
+  ],
+  "data": []
+}

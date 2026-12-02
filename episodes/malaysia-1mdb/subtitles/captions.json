@@ -1,0 +1,945 @@
+{
+  "episodeId": "malaysia-1mdb",
+  "fps": 30,
+  "totalSeconds": 46.233333333333334,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.15360000000000001,
+      "end": 2.0922,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$681",
+          "start": 0.15360000000000001,
+          "end": 1.1947,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 1.2665000000000002,
+          "end": 1.8947,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "hit",
+          "start": 1.9665000000000001,
+          "end": 2.0563,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 2.0922,
+      "end": 2.8101000000000003,
+      "position": "lower",
+      "words": [
+        {
+          "text": "a",
+          "start": 2.0922,
+          "end": 2.1101,
+          "emphasis": null
+        },
+        {
+          "text": "prime",
+          "start": 2.1639,
+          "end": 2.3793,
+          "emphasis": null
+        },
+        {
+          "text": "minister’s",
+          "start": 2.4152,
+          "end": 2.7563,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 2.8101000000000003,
+      "end": 3.6,
+      "position": "lower",
+      "words": [
+        {
+          "text": "bank",
+          "start": 2.8101000000000003,
+          "end": 2.9537,
+          "emphasis": null
+        },
+        {
+          "text": "account.",
+          "start": 3.0076,
+          "end": 3.2768,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-gift",
+      "start": 3.8202666666666665,
+      "end": 4.917666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 3.8202666666666665,
+          "end": 3.8741666666666665,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 3.928166666666667,
+          "end": 4.144066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 4.198066666666667,
+          "end": 4.234066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 4.3059666666666665,
+          "end": 4.323966666666666,
+          "emphasis": null
+        },
+        {
+          "text": "gift",
+          "start": 4.377966666666667,
+          "end": 4.611866666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-gift",
+      "start": 4.917666666666666,
+      "end": 6.266666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "from",
+          "start": 4.917666666666666,
+          "end": 5.025666666666666,
+          "emphasis": null
+        },
+        {
+          "text": "Saudi",
+          "start": 5.133566666666667,
+          "end": 5.421466666666666,
+          "emphasis": null
+        },
+        {
+          "text": "royalty.",
+          "start": 5.475466666666667,
+          "end": 5.961266666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-fund",
+      "start": 6.486933333333334,
+      "end": 7.168433333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "A",
+          "start": 6.486933333333334,
+          "end": 6.504833333333334,
+          "emphasis": null
+        },
+        {
+          "text": "court",
+          "start": 6.558633333333334,
+          "end": 6.755933333333333,
+          "emphasis": null
+        },
+        {
+          "text": "ruled",
+          "start": 6.827633333333334,
+          "end": 7.007033333333333,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 7.078733333333334,
+          "end": 7.114633333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-fund",
+      "start": 7.168433333333334,
+      "end": 8.943833333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "was",
+          "start": 7.168433333333334,
+          "end": 7.258033333333334,
+          "emphasis": null
+        },
+        {
+          "text": "1MDB",
+          "start": 7.437433333333334,
+          "end": 8.190633333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "money",
+          "start": 8.405833333333334,
+          "end": 8.585133333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-fund",
+      "start": 8.943833333333334,
+      "end": 9.750833333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Malaysia’s",
+          "start": 8.943833333333334,
+          "end": 9.356333333333334,
+          "emphasis": null
+        },
+        {
+          "text": "own",
+          "start": 9.499833333333333,
+          "end": 9.625333333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-fund",
+      "start": 9.750833333333333,
+      "end": 10.566666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "state",
+          "start": 9.750833333333333,
+          "end": 9.984033333333333,
+          "emphasis": null
+        },
+        {
+          "text": "fund.",
+          "start": 10.037833333333333,
+          "end": 10.235033333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-total",
+      "start": 10.786933333333332,
+      "end": 11.880633333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "US",
+          "start": 10.786933333333332,
+          "end": 10.930333333333332,
+          "emphasis": null
+        },
+        {
+          "text": "prosecutors",
+          "start": 11.020033333333332,
+          "end": 11.575833333333332,
+          "emphasis": null
+        },
+        {
+          "text": "say",
+          "start": 11.611633333333332,
+          "end": 11.755133333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-total",
+      "start": 11.880633333333332,
+      "end": 13.619733333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "insiders",
+          "start": 11.880633333333332,
+          "end": 12.328833333333332,
+          "emphasis": null
+        },
+        {
+          "text": "took",
+          "start": 12.382633333333333,
+          "end": 12.508133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "over",
+          "start": 12.597833333333332,
+          "end": 12.741233333333332,
+          "emphasis": null
+        },
+        {
+          "text": "$4.5",
+          "start": 12.848833333333332,
+          "end": 13.422533333333332,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-total",
+      "start": 13.619733333333333,
+      "end": 15.1,
+      "position": "lower",
+      "words": [
+        {
+          "text": "billion",
+          "start": 13.619733333333333,
+          "end": 14.283133333333332,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "from",
+          "start": 14.336933333333333,
+          "end": 14.444533333333332,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 14.480433333333332,
+          "end": 14.534133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "fund.",
+          "start": 14.587933333333332,
+          "end": 14.785233333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-film",
+      "start": 15.320266666666667,
+      "end": 15.571866666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Some,",
+          "start": 15.320266666666667,
+          "end": 15.499966666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-film",
+      "start": 15.571866666666667,
+      "end": 16.165066666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "they",
+          "start": 15.571866666666667,
+          "end": 15.697766666666668,
+          "emphasis": null
+        },
+        {
+          "text": "say,",
+          "start": 15.751666666666667,
+          "end": 15.931366666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-film",
+      "start": 16.165066666666668,
+      "end": 17.171566666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "helped",
+          "start": 16.165066666666668,
+          "end": 16.380766666666666,
+          "emphasis": null
+        },
+        {
+          "text": "fund",
+          "start": 16.470566666666667,
+          "end": 16.722266666666666,
+          "emphasis": null
+        },
+        {
+          "text": "The",
+          "start": 16.79416666666667,
+          "end": 16.86606666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Wolf",
+          "start": 16.901966666666667,
+          "end": 17.081666666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-film",
+      "start": 17.171566666666667,
+      "end": 18.033333333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 17.171566666666667,
+          "end": 17.20756666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Wall",
+          "start": 17.261466666666667,
+          "end": 17.423166666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Street.",
+          "start": 17.495066666666666,
+          "end": 17.72876666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-yacht",
+      "start": 18.2536,
+      "end": 19.1149,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Plus",
+          "start": 18.2536,
+          "end": 18.433,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 18.4868,
+          "end": 18.5048,
+          "emphasis": null
+        },
+        {
+          "text": "superyacht",
+          "start": 18.6124,
+          "end": 19.0431,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-yacht",
+      "start": 19.1149,
+      "end": 19.724899999999998,
+      "position": "lower",
+      "words": [
+        {
+          "text": "later",
+          "start": 19.1149,
+          "end": 19.3661,
+          "emphasis": null
+        },
+        {
+          "text": "sold",
+          "start": 19.4199,
+          "end": 19.6532,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-yacht",
+      "start": 19.724899999999998,
+      "end": 21.833333333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "for",
+          "start": 19.724899999999998,
+          "end": 19.8326,
+          "emphasis": null
+        },
+        {
+          "text": "$126",
+          "start": 19.8864,
+          "end": 20.7477,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 20.8733,
+          "end": 21.5372,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-bank",
+      "start": 22.0536,
+      "end": 23.1119,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Goldman",
+          "start": 22.0536,
+          "end": 22.3406,
+          "emphasis": null
+        },
+        {
+          "text": "Sachs",
+          "start": 22.4303,
+          "end": 22.6635,
+          "emphasis": null
+        },
+        {
+          "text": "raised",
+          "start": 22.7352,
+          "end": 22.9864,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-bank",
+      "start": 23.1119,
+      "end": 26.0777,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$6.5",
+          "start": 23.1119,
+          "end": 23.8474,
+          "emphasis": "gold"
+        },
+        {
+          "text": "billion",
+          "start": 23.9909,
+          "end": 24.5829,
+          "emphasis": "gold"
+        },
+        {
+          "text": "for",
+          "start": 24.6367,
+          "end": 24.726399999999998,
+          "emphasis": null
+        },
+        {
+          "text": "1MDB.",
+          "start": 24.8699,
+          "end": 25.695,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-bank",
+      "start": 26.0777,
+      "end": 27.119500000000002,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 26.0777,
+          "end": 26.2214,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 26.401,
+          "end": 26.454900000000002,
+          "emphasis": null
+        },
+        {
+          "text": "agreed",
+          "start": 26.5088,
+          "end": 26.7423,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 26.7782,
+          "end": 26.8321,
+          "emphasis": null
+        },
+        {
+          "text": "pay",
+          "start": 26.868000000000002,
+          "end": 27.0117,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-bank",
+      "start": 27.119500000000002,
+      "end": 29.166666666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "over",
+          "start": 27.119500000000002,
+          "end": 27.2452,
+          "emphasis": null
+        },
+        {
+          "text": "$2.9",
+          "start": 27.2991,
+          "end": 28.0175,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 28.107300000000002,
+          "end": 28.8438,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-fugitive",
+      "start": 29.38693333333333,
+      "end": 30.698433333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Financier",
+          "start": 29.38693333333333,
+          "end": 29.925833333333333,
+          "emphasis": null
+        },
+        {
+          "text": "Jho",
+          "start": 29.979733333333332,
+          "end": 30.177433333333333,
+          "emphasis": null
+        },
+        {
+          "text": "Low",
+          "start": 30.177433333333333,
+          "end": 30.37503333333333,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 30.500733333333333,
+          "end": 30.590633333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-fugitive",
+      "start": 30.698433333333334,
+      "end": 32.376933333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "charged",
+          "start": 30.698433333333334,
+          "end": 31.12953333333333,
+          "emphasis": null
+        },
+        {
+          "text": "but",
+          "start": 31.21943333333333,
+          "end": 31.30923333333333,
+          "emphasis": null
+        },
+        {
+          "text": "never",
+          "start": 31.38103333333333,
+          "end": 31.54273333333333,
+          "emphasis": null
+        },
+        {
+          "text": "tried.",
+          "start": 31.596633333333333,
+          "end": 31.991933333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-fugitive",
+      "start": 32.376933333333334,
+      "end": 33.833333333333336,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 32.376933333333334,
+          "end": 32.431133333333335,
+          "emphasis": null
+        },
+        {
+          "text": "is",
+          "start": 32.53953333333333,
+          "end": 32.57573333333333,
+          "emphasis": null
+        },
+        {
+          "text": "still",
+          "start": 32.64803333333333,
+          "end": 32.882933333333334,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 32.95523333333333,
+          "end": 32.97333333333333,
+          "emphasis": null
+        },
+        {
+          "text": "fugitive.",
+          "start": 33.02753333333333,
+          "end": 33.515433333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-verdict",
+      "start": 34.0536,
+      "end": 35.4343,
+      "position": "lower",
+      "words": [
+        {
+          "text": "A",
+          "start": 34.0536,
+          "end": 34.0715,
+          "emphasis": null
+        },
+        {
+          "text": "court",
+          "start": 34.1432,
+          "end": 34.3046,
+          "emphasis": null
+        },
+        {
+          "text": "convicted",
+          "start": 34.3943,
+          "end": 34.7888,
+          "emphasis": null
+        },
+        {
+          "text": "Najib",
+          "start": 34.8784,
+          "end": 35.3267,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-verdict",
+      "start": 35.4343,
+      "end": 37.2275,
+      "position": "lower",
+      "words": [
+        {
+          "text": "on",
+          "start": 35.4343,
+          "end": 35.4702,
+          "emphasis": null
+        },
+        {
+          "text": "all",
+          "start": 35.6316,
+          "end": 35.7392,
+          "emphasis": null
+        },
+        {
+          "text": "25",
+          "start": 35.8288,
+          "end": 36.3668,
+          "emphasis": null
+        },
+        {
+          "text": "charges:",
+          "start": 36.4385,
+          "end": 36.8509,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-verdict",
+      "start": 37.2275,
+      "end": 38.403,
+      "position": "lower",
+      "words": [
+        {
+          "text": "fifteen",
+          "start": 37.2275,
+          "end": 37.622,
+          "emphasis": "gold"
+        },
+        {
+          "text": "years.",
+          "start": 37.7117,
+          "end": 38.0165,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-verdict",
+      "start": 38.403,
+      "end": 39.53333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 38.403,
+          "end": 38.4937,
+          "emphasis": null
+        },
+        {
+          "text": "is",
+          "start": 38.6569,
+          "end": 38.7295,
+          "emphasis": null
+        },
+        {
+          "text": "appealing.",
+          "start": 38.8021,
+          "end": 39.2193,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 39.753600000000006,
+      "end": 40.7746,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Malaysia",
+          "start": 39.753600000000006,
+          "end": 40.165600000000005,
+          "emphasis": null
+        },
+        {
+          "text": "has",
+          "start": 40.308800000000005,
+          "end": 40.3984,
+          "emphasis": null
+        },
+        {
+          "text": "spent",
+          "start": 40.4701,
+          "end": 40.685,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 40.7746,
+      "end": 42.4583,
+      "position": "lower",
+      "words": [
+        {
+          "text": "42.5",
+          "start": 40.7746,
+          "end": 41.4731,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 41.5627,
+          "end": 41.8493,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "ringgit",
+          "start": 41.956700000000005,
+          "end": 42.3329,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 42.4583,
+      "end": 43.5867,
+      "position": "lower",
+      "words": [
+        {
+          "text": "on",
+          "start": 42.4583,
+          "end": 42.512,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 42.5478,
+          "end": 42.601600000000005,
+          "emphasis": null
+        },
+        {
+          "text": "fund’s",
+          "start": 42.6732,
+          "end": 42.92400000000001,
+          "emphasis": null
+        },
+        {
+          "text": "debts",
+          "start": 42.9956,
+          "end": 43.264300000000006,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 43.5867,
+      "end": 45.73830000000001,
+      "position": "lower",
+      "words": [
+        {
+          "text": "and",
+          "start": 43.5867,
+          "end": 43.658300000000004,
+          "emphasis": null
+        },
+        {
+          "text": "pays",
+          "start": 43.730000000000004,
+          "end": 43.9987,
+          "emphasis": null
+        },
+        {
+          "text": "until",
+          "start": 44.0882,
+          "end": 44.303200000000004,
+          "emphasis": null
+        },
+        {
+          "text": "2039.",
+          "start": 44.3748,
+          "end": 45.28830000000001,
+          "emphasis": "gold"
+        }
+      ]
+    }
+  ]
+}

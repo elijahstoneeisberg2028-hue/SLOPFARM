@@ -174,11 +174,12 @@
       "updatedAt": "2026-12-01T05:07:58.855Z"
     }
   },
-  "status": "candidate",
+  "status": "in-production",
+  "episodeId": "moldova-bank-theft",
   "tags": [
     "wikipedia",
     "wiki-category:Accounting scandals"
   ],
   "createdAt": "2026-12-01T04:45:51.470Z",
-  "updatedAt": "2026-12-01T05:07:58.856Z"
+  "updatedAt": "2026-12-01T15:59:46.875Z"
 }

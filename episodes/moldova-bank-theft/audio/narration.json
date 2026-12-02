@@ -1,0 +1,1112 @@
+{
+  "version": 1,
+  "episodeId": "moldova-bank-theft",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.12,
+  "generatedAt": "2026-12-01T16:33:26.816Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 2.3413,
+      "hash": "d6a7504b6671d3dc",
+      "source": "chatterbox",
+      "text": "About a billion dollars vanished from three banks.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "About",
+          "start": 0.0536,
+          "end": 0.1975,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 0.2334,
+          "end": 0.2514,
+          "charStart": 6,
+          "charEnd": 7,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 0.3053,
+          "end": 0.5571,
+          "charStart": 8,
+          "charEnd": 15,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "dollars",
+          "start": 0.629,
+          "end": 0.8808,
+          "charStart": 16,
+          "charEnd": 23,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "vanished",
+          "start": 0.9707,
+          "end": 1.3123,
+          "charStart": 24,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "from",
+          "start": 1.4023,
+          "end": 1.5101,
+          "charStart": 33,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "three",
+          "start": 1.636,
+          "end": 1.8158,
+          "charStart": 38,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "banks.",
+          "start": 1.8878,
+          "end": 2.1575,
+          "charStart": 44,
+          "charEnd": 50,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "About a billion dollars vanished from three banks.",
+          "cer": 0.048,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "file": "audio/narration/scale.wav",
+      "duration": 2.736,
+      "hash": "cbc2bd6633bf57b6",
+      "source": "chatterbox",
+      "text": "Roughly an eighth of Moldova’s entire economy.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Roughly",
+          "start": 0.0536,
+          "end": 0.3411,
+          "charStart": 0,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "an",
+          "start": 0.395,
+          "end": 0.4309,
+          "charStart": 8,
+          "charEnd": 10,
+          "emphasis": "gold"
+        },
+        {
+          "text": "eighth",
+          "start": 0.6106,
+          "end": 0.7903,
+          "charStart": 11,
+          "charEnd": 17,
+          "emphasis": "gold"
+        },
+        {
+          "text": "of",
+          "start": 0.8802,
+          "end": 0.9161,
+          "charStart": 18,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "Moldova’s",
+          "start": 0.988,
+          "end": 1.545,
+          "charStart": 21,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "entire",
+          "start": 1.7068,
+          "end": 2.1201,
+          "charStart": 31,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "economy.",
+          "start": 2.2099,
+          "end": 2.5513,
+          "charStart": 38,
+          "charEnd": 46,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Roughly an eighth of Moldova's entire economy.",
+          "cer": 0.079,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "nickname",
+      "file": "audio/narration/nickname.wav",
+      "duration": 2.3732,
+      "hash": "9afe12fcba1e4465",
+      "source": "chatterbox",
+      "text": "Moldovans call it the theft of the century.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Moldovans",
+          "start": 0.0536,
+          "end": 0.5212,
+          "charStart": 0,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "call",
+          "start": 0.5932,
+          "end": 0.755,
+          "charStart": 10,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 0.827,
+          "end": 0.863,
+          "charStart": 15,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.9529,
+          "end": 1.0248,
+          "charStart": 18,
+          "charEnd": 21,
+          "emphasis": "gold"
+        },
+        {
+          "text": "theft",
+          "start": 1.1147,
+          "end": 1.3845,
+          "charStart": 22,
+          "charEnd": 27,
+          "emphasis": "gold"
+        },
+        {
+          "text": "of",
+          "start": 1.5644,
+          "end": 1.6004,
+          "charStart": 28,
+          "charEnd": 30,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 1.6543,
+          "end": 1.7263,
+          "charStart": 31,
+          "charEnd": 34,
+          "emphasis": "gold"
+        },
+        {
+          "text": "century.",
+          "start": 1.7622,
+          "end": 2.1939,
+          "charStart": 35,
+          "charEnd": 43,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Moldovans call it the theft of the century.",
+          "cer": 0.057,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-loans",
+      "file": "audio/narration/the-loans.wav",
+      "duration": 2.9811,
+      "hash": "bf44848d75e9f2fa",
+      "source": "chatterbox",
+      "text": "Hundreds of loans flowed to at least seventy-seven linked companies.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Hundreds",
+          "start": 0.0536,
+          "end": 0.341,
+          "charStart": 0,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 0.3769,
+          "end": 0.4128,
+          "charStart": 9,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "loans",
+          "start": 0.4847,
+          "end": 0.7541,
+          "charStart": 12,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "flowed",
+          "start": 0.8259,
+          "end": 1.0414,
+          "charStart": 18,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 1.0773,
+          "end": 1.1133,
+          "charStart": 25,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "at",
+          "start": 1.1851,
+          "end": 1.221,
+          "charStart": 28,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "least",
+          "start": 1.2749,
+          "end": 1.4186,
+          "charStart": 31,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "seventy-seven",
+          "start": 1.5084,
+          "end": 2.0831,
+          "charStart": 37,
+          "charEnd": 50,
+          "emphasis": null
+        },
+        {
+          "text": "linked",
+          "start": 2.1729,
+          "end": 2.3525,
+          "charStart": 51,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "companies.",
+          "start": 2.4244,
+          "end": 2.8015,
+          "charStart": 58,
+          "charEnd": 68,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Hundreds of loans flowed to at least seventy-seven linked companies.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-algorithm",
+      "file": "audio/narration/the-algorithm.wav",
+      "duration": 4.9928,
+      "hash": "f3da6eaaa6a59a4d",
+      "source": "chatterbox",
+      "text": "Money moved through chains of accounts within seconds. Investigators said it pointed to an algorithm.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Money",
+          "start": 0.0536,
+          "end": 0.2154,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": null
+        },
+        {
+          "text": "moved",
+          "start": 0.2693,
+          "end": 0.4312,
+          "charStart": 6,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "through",
+          "start": 0.4671,
+          "end": 0.6289,
+          "charStart": 12,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "chains",
+          "start": 0.7009,
+          "end": 0.9706,
+          "charStart": 20,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 1.0245,
+          "end": 1.0605,
+          "charStart": 27,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "accounts",
+          "start": 1.1324,
+          "end": 1.456,
+          "charStart": 30,
+          "charEnd": 38,
+          "emphasis": null
+        },
+        {
+          "text": "within",
+          "start": 1.528,
+          "end": 1.7617,
+          "charStart": 39,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "seconds.",
+          "start": 1.9056,
+          "end": 2.2472,
+          "charStart": 46,
+          "charEnd": 54,
+          "emphasis": null
+        },
+        {
+          "text": "Investigators",
+          "start": 2.6361,
+          "end": 3.2476,
+          "charStart": 55,
+          "charEnd": 68,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 3.2835,
+          "end": 3.4274,
+          "charStart": 69,
+          "charEnd": 73,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 3.4813,
+          "end": 3.5173,
+          "charStart": 74,
+          "charEnd": 76,
+          "emphasis": null
+        },
+        {
+          "text": "pointed",
+          "start": 3.6072,
+          "end": 3.877,
+          "charStart": 77,
+          "charEnd": 84,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 3.9309,
+          "end": 4.0029,
+          "charStart": 85,
+          "charEnd": 87,
+          "emphasis": null
+        },
+        {
+          "text": "an",
+          "start": 4.0748,
+          "end": 4.1108,
+          "charStart": 88,
+          "charEnd": 90,
+          "emphasis": null
+        },
+        {
+          "text": "algorithm.",
+          "start": 4.3266,
+          "end": 4.8121,
+          "charStart": 91,
+          "charEnd": 101,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Money moved through chains of accounts within seconds.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Investigators said it pointed to an algorithm.",
+          "cer": 0.077,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-switch",
+      "file": "audio/narration/the-switch.wav",
+      "duration": 5.074,
+      "hash": "a4c35c6fda4a9bec",
+      "source": "chatterbox",
+      "text": "Then, in two days, one bank’s entire loan book was moved — using a fake overdraft.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then,",
+          "start": 0.0536,
+          "end": 0.2149,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 0.5733,
+          "end": 0.6091,
+          "charStart": 6,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "two",
+          "start": 0.7345,
+          "end": 0.842,
+          "charStart": 9,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "days,",
+          "start": 0.9316,
+          "end": 1.2184,
+          "charStart": 13,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "one",
+          "start": 1.738,
+          "end": 1.8276,
+          "charStart": 19,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "bank’s",
+          "start": 1.8993,
+          "end": 2.1502,
+          "charStart": 23,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "entire",
+          "start": 2.2039,
+          "end": 2.5444,
+          "charStart": 30,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "loan",
+          "start": 2.634,
+          "end": 2.7953,
+          "charStart": 37,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "book",
+          "start": 2.8669,
+          "end": 3.0103,
+          "charStart": 42,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 3.1178,
+          "end": 3.2253,
+          "charStart": 47,
+          "charEnd": 50,
+          "emphasis": null
+        },
+        {
+          "text": "moved",
+          "start": 3.3149,
+          "end": 3.6016,
+          "charStart": 51,
+          "charEnd": 56,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 3.6016,
+          "end": 3.6016,
+          "charStart": 57,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "using",
+          "start": 3.7808,
+          "end": 3.96,
+          "charStart": 59,
+          "charEnd": 64,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 4.0138,
+          "end": 4.0317,
+          "charStart": 65,
+          "charEnd": 66,
+          "emphasis": null
+        },
+        {
+          "text": "fake",
+          "start": 4.1034,
+          "end": 4.3005,
+          "charStart": 67,
+          "charEnd": 71,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "overdraft.",
+          "start": 4.3901,
+          "end": 4.8918,
+          "charStart": 72,
+          "charEnd": 82,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then, in two days, one bank's entire loan book was moved using a fake overdraft.",
+          "cer": 0.081,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-van",
+      "file": "audio/narration/the-van.wav",
+      "duration": 3.7725,
+      "hash": "a09cf34168689b44",
+      "source": "chatterbox",
+      "text": "Staff said the van carrying the loan files was stolen — then found burned.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Staff",
+          "start": 0.0536,
+          "end": 0.3047,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 0.3944,
+          "end": 0.5379,
+          "charStart": 6,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.5917,
+          "end": 0.6456,
+          "charStart": 11,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "van",
+          "start": 0.6814,
+          "end": 0.8788,
+          "charStart": 15,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "carrying",
+          "start": 0.9864,
+          "end": 1.2734,
+          "charStart": 19,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 1.3272,
+          "end": 1.399,
+          "charStart": 28,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "loan",
+          "start": 1.4349,
+          "end": 1.5604,
+          "charStart": 32,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "files",
+          "start": 1.6501,
+          "end": 1.9371,
+          "charStart": 37,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 1.991,
+          "end": 2.0806,
+          "charStart": 43,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "stolen",
+          "start": 2.1703,
+          "end": 2.5112,
+          "charStart": 47,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 2.5112,
+          "end": 2.5112,
+          "charStart": 54,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "then",
+          "start": 2.7803,
+          "end": 2.8879,
+          "charStart": 56,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "found",
+          "start": 2.9955,
+          "end": 3.1928,
+          "charStart": 61,
+          "charEnd": 66,
+          "emphasis": null
+        },
+        {
+          "text": "burned.",
+          "start": 3.3005,
+          "end": 3.5875,
+          "charStart": 67,
+          "charEnd": 74,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Staff said the van carrying the loan files was stolen then found burned.",
+          "cer": 0.051,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-bailout",
+      "file": "audio/narration/the-bailout.wav",
+      "duration": 4.1386,
+      "hash": "a606bdd6184c5bef",
+      "source": "chatterbox",
+      "text": "The central bank covered it: about 14 billion lei in emergency loans.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0536,
+          "end": 0.1253,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "central",
+          "start": 0.1612,
+          "end": 0.4122,
+          "charStart": 4,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "bank",
+          "start": 0.5019,
+          "end": 0.6633,
+          "charStart": 12,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "covered",
+          "start": 0.7888,
+          "end": 1.0398,
+          "charStart": 17,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "it:",
+          "start": 1.0936,
+          "end": 1.1295,
+          "charStart": 25,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 1.4702,
+          "end": 1.6495,
+          "charStart": 29,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "14",
+          "start": 1.7571,
+          "end": 2.1875,
+          "charStart": 35,
+          "charEnd": 37,
+          "emphasis": "gold"
+        },
+        {
+          "text": "billion",
+          "start": 2.3309,
+          "end": 2.6178,
+          "charStart": 38,
+          "charEnd": 45,
+          "emphasis": "gold"
+        },
+        {
+          "text": "lei",
+          "start": 2.7254,
+          "end": 2.9227,
+          "charStart": 46,
+          "charEnd": 49,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 3.0123,
+          "end": 3.0482,
+          "charStart": 50,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "emergency",
+          "start": 3.102,
+          "end": 3.5503,
+          "charStart": 53,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "loans.",
+          "start": 3.622,
+          "end": 3.9448,
+          "charStart": 63,
+          "charEnd": 69,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "The central bank covered it, about fourteen billion lei in emergency loans.",
+          "cer": 0.048,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-verdict",
+      "file": "audio/narration/the-verdict.wav",
+      "duration": 4.5537,
+      "hash": "5eda93b0c0f5752b",
+      "source": "chatterbox",
+      "text": "Businessman Ilan Shor got fifteen years in absentia. He had already fled.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Businessman",
+          "start": 0.0536,
+          "end": 0.5564,
+          "charStart": 0,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "Ilan",
+          "start": 0.7001,
+          "end": 0.9156,
+          "charStart": 12,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "Shor",
+          "start": 1.0054,
+          "end": 1.2029,
+          "charStart": 17,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "got",
+          "start": 1.4543,
+          "end": 1.58,
+          "charStart": 22,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "fifteen",
+          "start": 1.6519,
+          "end": 1.9751,
+          "charStart": 26,
+          "charEnd": 33,
+          "emphasis": "gold"
+        },
+        {
+          "text": "years",
+          "start": 2.029,
+          "end": 2.2445,
+          "charStart": 34,
+          "charEnd": 39,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 2.3702,
+          "end": 2.4241,
+          "charStart": 40,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "absentia.",
+          "start": 2.4959,
+          "end": 3.0167,
+          "charStart": 43,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "He",
+          "start": 3.3451,
+          "end": 3.4175,
+          "charStart": 53,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 3.4718,
+          "end": 3.5442,
+          "charStart": 56,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "already",
+          "start": 3.6166,
+          "end": 3.9425,
+          "charStart": 60,
+          "charEnd": 67,
+          "emphasis": null
+        },
+        {
+          "text": "fled.",
+          "start": 4.033,
+          "end": 4.3769,
+          "charStart": 68,
+          "charEnd": 73,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Businessman Ilan Shor got fifteen years in absentia.",
+          "cer": 0.114,
+          "attempts": 1
+        },
+        {
+          "text": "He had already fled.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 3.5414,
+      "hash": "ee80d3cfb72673e4",
+      "source": "chatterbox",
+      "text": "A decade later, barely a fifth of that bailout has been repaid.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0536,
+          "end": 0.0715,
+          "charStart": 0,
+          "charEnd": 1,
+          "emphasis": null
+        },
+        {
+          "text": "decade",
+          "start": 0.1254,
+          "end": 0.4125,
+          "charStart": 2,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "later,",
+          "start": 0.4842,
+          "end": 0.7534,
+          "charStart": 9,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "barely",
+          "start": 1.0584,
+          "end": 1.3276,
+          "charStart": 16,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.3993,
+          "end": 1.4173,
+          "charStart": 23,
+          "charEnd": 24,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "fifth",
+          "start": 1.5608,
+          "end": 1.7582,
+          "charStart": 25,
+          "charEnd": 30,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "of",
+          "start": 1.83,
+          "end": 1.8659,
+          "charStart": 31,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "that",
+          "start": 1.9018,
+          "end": 2.0274,
+          "charStart": 34,
+          "charEnd": 38,
+          "emphasis": null
+        },
+        {
+          "text": "bailout",
+          "start": 2.0991,
+          "end": 2.4939,
+          "charStart": 39,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "has",
+          "start": 2.5477,
+          "end": 2.6374,
+          "charStart": 47,
+          "charEnd": 50,
+          "emphasis": null
+        },
+        {
+          "text": "been",
+          "start": 2.7092,
+          "end": 2.8528,
+          "charStart": 51,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "repaid.",
+          "start": 2.9245,
+          "end": 3.3552,
+          "charStart": 56,
+          "charEnd": 63,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "A decade later, barely a fifth of that bailout has been repaid.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

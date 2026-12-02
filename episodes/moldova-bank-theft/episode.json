@@ -1,0 +1,351 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "moldova-bank-theft",
+  "caseNumber": "003",
+  "meta": {
+    "title": "The Theft of the Century",
+    "description": "In 2014 about a billion dollars vanished from three Moldovan banks — roughly an eighth of the country’s economy. How the “theft of the century” worked, and who paid for it.",
+    "subject": "The 2014 Moldovan bank fraud",
+    "period": "2012–2024",
+    "location": "Chișinău · Moldova",
+    "hook": "About a billion dollars vanished from three banks.",
+    "tags": [
+      "Moldova",
+      "bank fraud",
+      "theft of the century",
+      "Ilan Shor",
+      "Banca de Economii",
+      "financial history",
+      "bank collapse",
+      "2014"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.12
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "2014-moldovan-bank-fraud-scandal",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "About **a billion dollars** vanished from three banks.",
+      "claims": [
+        "C01",
+        "C03"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Vanished · Moldova 2014",
+        "from": 1,
+        "to": 1,
+        "prefix": "$",
+        "suffix": "BN",
+        "decimals": 0,
+        "accent": "crimson",
+        "sublabel": "Three banks",
+        "rollSeconds": 0.3,
+        "sourceId": "S18",
+        "sourceLabel": "US Treasury; IMF"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "scale",
+      "beat": "context",
+      "narration": "Roughly *an eighth* of Moldova’s entire economy.",
+      "claims": [
+        "C04"
+      ],
+      "visual": {
+        "type": "pie",
+        "title": "Share of Moldova’s GDP",
+        "slices": [
+          {
+            "label": "The missing billion",
+            "value": 1,
+            "accent": "crimson"
+          },
+          {
+            "label": "Rest of the economy",
+            "value": 7,
+            "accent": "muted"
+          }
+        ],
+        "centerLabel": "≈ 1/8",
+        "sourceId": "S17",
+        "sourceLabel": "RFE/RL; Reuters; AP"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "nickname",
+      "beat": "context",
+      "narration": "Moldovans call it *the theft of the century*.",
+      "claims": [
+        "C23",
+        "C18"
+      ],
+      "visual": {
+        "type": "headlines",
+        "items": [
+          {
+            "text": "“The theft of the century”",
+            "label": "AS IT IS KNOWN IN MOLDOVA"
+          }
+        ],
+        "reconstruction": true
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-loans",
+      "beat": "escalation",
+      "narration": "Hundreds of loans flowed to at least seventy-seven linked companies.",
+      "claims": [
+        "C07"
+      ],
+      "visual": {
+        "type": "document",
+        "docType": "ledger",
+        "header": "Kroll investigation · summary",
+        "title": "Connected lending",
+        "lines": [
+          {
+            "text": "Hundreds of loans"
+          },
+          {
+            "text": "At least 77 linked companies",
+            "highlight": true,
+            "accent": "crimson"
+          },
+          {
+            "text": "Three banks"
+          }
+        ],
+        "reconstruction": true
+      },
+      "transition": {
+        "type": "ledger",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-algorithm",
+      "beat": "escalation",
+      "narration": "Money moved through chains of accounts within seconds. Investigators said it pointed to an algorithm.",
+      "claims": [
+        "C08"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "KROLL FINDING",
+        "title": "Transfers within seconds",
+        "body": "The timing “indicates the use of a complex algorithm”.",
+        "items": [],
+        "illustration": "quoteBoard"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-switch",
+      "beat": "turn",
+      "narration": "Then, in two days, one bank’s entire loan book was moved — using a **fake overdraft**.",
+      "claims": [
+        "C06"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2014-11-25",
+        "label": "25–26 November 2014",
+        "sublabel": "Loan book moved · fake overdraft",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-van",
+      "beat": "turn",
+      "narration": "Staff said the van carrying the loan files was stolen — then found burned.",
+      "claims": [
+        "C09"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "EXHIBIT · LOAN FILES",
+        "title": "The loan files",
+        "body": "According to bank staff interviewed by investigators.",
+        "items": [],
+        "illustration": "documents",
+        "stamp": "MISSING"
+      },
+      "transition": {
+        "type": "iris",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-bailout",
+      "beat": "consequences",
+      "narration": "The central bank covered it: about *14 billion lei* in emergency loans.",
+      "claims": [
+        "C11"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Emergency loans · National Bank of Moldova",
+        "from": 0,
+        "to": 14.1,
+        "prefix": "",
+        "suffix": "BN LEI",
+        "decimals": 1,
+        "accent": "gold",
+        "rollSeconds": 1.6,
+        "sourceId": "S04",
+        "sourceLabel": "National Bank of Moldova"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-verdict",
+      "beat": "consequences",
+      "narration": "Businessman Ilan Shor got *fifteen years* in absentia. He had already fled.",
+      "claims": [
+        "C18",
+        "C19"
+      ],
+      "visual": {
+        "type": "verdict",
+        "court": "Supreme Court of Justice, Moldova",
+        "date": "13 December 2024",
+        "defendant": "Ilan Shor",
+        "outcome": "15 YEARS",
+        "charges": [
+          "Fraud",
+          "Money laundering"
+        ],
+        "note": "Sentenced in absentia · upheld on final appeal"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "A decade later, barely **a fifth** of that bailout has been repaid.",
+      "claims": [
+        "C12",
+        "C11"
+      ],
+      "visual": {
+        "type": "barChart",
+        "title": "The bailout, October 2025",
+        "bars": [
+          {
+            "label": "Repaid",
+            "value": 2921,
+            "display": "2.9BN LEI",
+            "accent": "gold"
+          },
+          {
+            "label": "Still owed",
+            "value": 11201,
+            "display": "11.2BN LEI",
+            "accent": "crimson"
+          }
+        ],
+        "sourceId": "S26",
+        "sourceLabel": "Logos Press; National Bank of Moldova"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 003 · 2014",
+    "headline": "The Theft of the Century",
+    "figure": "$1BN",
+    "figureLabel": "Vanished from three banks",
+    "figureClaim": "C01",
+    "subject": "Moldova",
+    "date": "2014",
+    "illustration": "bankFacade",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

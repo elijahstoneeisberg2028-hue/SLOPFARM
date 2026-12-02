@@ -1,0 +1,430 @@
+{
+  "version": 1,
+  "episodeId": "moldova-bank-theft",
+  "updatedAt": "2026-12-01T16:35:25.760Z",
+  "titles": [
+    {
+      "id": "ti-9c8a5449",
+      "text": "The Theft of the Century",
+      "strategy": "label",
+      "claims": [],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.1,
+            "weight": 0.2,
+            "reason": "no mystery marker."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "0 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.5,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 0%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.88,
+            "weight": 0.15,
+            "reason": "24 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported."
+          }
+        ],
+        "total": 67,
+        "flags": [],
+        "explanation": "67/100 · best on channelPage (0.66): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.55,
+          "search": 0.24,
+          "browse": 0.55,
+          "channelPage": 0.66
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T16:32:05.681Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-1_60",
+      "kind": "frame",
+      "time": 1.6,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-1.60.jpg",
+      "centralVisual": "counter: Vanished · Moldova 2014",
+      "text": "$1BN",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen, shows the key figure $1BN.",
+      "claims": [
+        "C01",
+        "C03"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.43,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 12 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $1BN supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "5 word(s) shared with the hook."
+          }
+        ],
+        "total": 83,
+        "flags": [],
+        "explanation": "83/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.77,
+          "search": 0.72,
+          "browse": 0.72
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T16:35:22.358Z"
+    },
+    {
+      "id": "cv-10_03",
+      "kind": "frame",
+      "time": 10.03,
+      "sceneId": "the-loans",
+      "file": "lab/covers/cover-10.03.jpg",
+      "centralVisual": "document: Connected lending",
+      "text": "Kroll investigation · summary",
+      "strategy": "evidence",
+      "rationale": "After the last reveal (line 3) has settled, clear of transitions, 1-word caption on screen, shows 77 (supported).",
+      "claims": [
+        "C07"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.61,
+            "weight": 0.3,
+            "reason": "1 caption word(s), 16 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 77 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 86,
+        "flags": [],
+        "explanation": "86/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.81,
+          "search": 0.81,
+          "browse": 0.76
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T16:32:05.690Z"
+    },
+    {
+      "id": "cv-18_35",
+      "kind": "frame",
+      "time": 18.35,
+      "sceneId": "the-switch",
+      "file": "lab/covers/cover-18.35.jpg",
+      "centralVisual": "date: 25–26 November 2014",
+      "text": "2014-11-25",
+      "strategy": "scene",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen, shows 25 (supported).",
+      "claims": [
+        "C06"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.47,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 10 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 25 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 62,
+        "flags": [],
+        "explanation": "62/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.49,
+          "search": 0.73,
+          "browse": 0.48
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T16:32:05.690Z"
+    },
+    {
+      "id": "cv-23_85",
+      "kind": "frame",
+      "time": 23.85,
+      "sceneId": "the-van",
+      "file": "lab/covers/cover-23.85.jpg",
+      "centralVisual": "evidence: The loan files",
+      "text": "EXHIBIT · LOAN FILES",
+      "strategy": "scene",
+      "rationale": "After the last reveal (stamp MISSING) has settled, clear of transitions, 3-word caption on screen.",
+      "claims": [
+        "C09"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.38,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 15 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 49,
+        "flags": [],
+        "explanation": "49/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.45,
+          "search": 0.49,
+          "browse": 0.44
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T16:32:05.690Z"
+    },
+    {
+      "id": "cv-29_48",
+      "kind": "frame",
+      "time": 29.48,
+      "sceneId": "the-bailout",
+      "file": "lab/covers/cover-29.48.jpg",
+      "centralVisual": "counter: Emergency loans · National Bank of Moldova",
+      "text": "14.1BN LEI",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (counter lands) has settled, clear of transitions, 3-word caption on screen, shows 14 (supported).",
+      "claims": [
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.38,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 15 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 14 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 81,
+        "flags": [],
+        "explanation": "81/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.75,
+          "search": 0.69,
+          "browse": 0.69
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T16:32:05.690Z"
+    },
+    {
+      "id": "cv-39_65",
+      "kind": "frame",
+      "time": 39.65,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-39.65.jpg",
+      "centralVisual": "barChart: The bailout, October 2025",
+      "text": "The bailout, October 2025",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (bar Still owed) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C12",
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.7,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 17 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.65,
+            "weight": 0.25,
+            "reason": "Single focal point 65%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 17,
+        "flags": [
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: 11."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: 11.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.63,
+          "search": 0.35,
+          "browse": 0.68
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-01T16:32:05.690Z"
+    }
+  ],
+  "selection": {
+    "title": null,
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 42,
+    "closure": 0.7,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "visual-match",
+        "description": "End on a frame that echoes the opening visual (counter: Vanished · Moldova 2014) instead of barChart: The bailout, October 2025.",
+        "example": "barChart: The bailout, October 2025 → counter: Vanished · Moldova 2014"
+      }
+    ],
+    "verdict": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"About a billion dollars vanished from three banks.\"",
+      "Ending (payoff): \"A decade later, barely a fifth of that bailout has been repaid.\""
+    ]
+  }
+}

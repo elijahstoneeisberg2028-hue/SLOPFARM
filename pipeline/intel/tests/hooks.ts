@@ -11,6 +11,7 @@ import {BANNED_OPENERS, countWords, matchRules} from '../../../intel/text';
 import {checkTextSupport, extractNames} from '../../../intel/facts';
 import {usableClaims} from '../../../intel/context';
 import {HOOK_WEIGHTS, buildFactSheet, evaluateHook, generateHookCandidates, hookPrompt, rankHooks} from '../../../intel/hooks';
+import {generateTitles} from '../../../intel/titles';
 import {EPISODES} from '../../paths';
 import {loadStoryContext} from '../load';
 import {addHook, evaluateHookSet, generateHooks, importHooks, loadHookSet, selectHook, setHookStatus} from '../hooks';
@@ -166,5 +167,21 @@ export const run = async (check: Check): Promise<void> => {
 		const uh = generateHookCandidates(uctx);
 		check('hooks: no hook calls the $11.8bn exposure a loss', !uh.some((h) => /11\.8/.test(h.text) && /\blos(s|ses|t)\b/i.test(h.text)), uh.map((h) => h.text).join(' | '));
 		check('hooks: no hook pins UBS 2008 losses (>$50bn) or a collapse on the trader', !uh.some((h) => /\$?50 ?(bn|billion)|did not survive|collapsed/i.test(h.text)), uh.map((h) => h.text).join(' | '));
+	}
+
+	/* Regressions found on malaysia-1mdb: another person's prison sentence (Najib) must never be pinned on the
+	   protagonist (Jho Low, never tried), and a yacht's sale price is not a sale of the fund. */
+	if (fs.existsSync(path.join(EPISODES, 'malaysia-1mdb', 'episode.json'))) {
+		const mctx = loadStoryContext('malaysia-1mdb');
+		const mf = buildFactSheet(mctx);
+		check('hooks: someone else\'s sentence is not the protagonist\'s', mf.sentence === null, JSON.stringify(mf.sentence));
+		check('hooks: a sale of something bought with the money is not a sale of the institution', mf.sale === null, JSON.stringify(mf.sale));
+		const mt = generateTitles(mctx).map((t) => t.text);
+		check('titles: no title gives Jho Low a prison term or "sells" the fund', !mt.some((t) => /Low.*Prison|Sold for/i.test(t)), mt.join(' | '));
+	}
+	if (fs.existsSync(path.join(EPISODES, 'barings-leeson-v2', 'episode.json'))) {
+		const bf = buildFactSheet(loadStoryContext('barings-leeson-v2'));
+		check('hooks: active-voice sentence ("a court sentenced Leeson to …") still belongs to Leeson', bf.sentence?.claim === 'C28', JSON.stringify(bf.sentence));
+		check('hooks: "ING took control of Barings for £1" is still the institution\'s sale', bf.sale?.claim === 'C26', JSON.stringify(bf.sale));
 	}
 };
