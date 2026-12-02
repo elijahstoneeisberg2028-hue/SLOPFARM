@@ -1,0 +1,97 @@
+{
+  "episodeId": "stratton-oakmont",
+  "preparedAt": "2026-12-02T06:12:02.861Z",
+  "title": "The Real Wolf of Wall Street Owed $110 Million",
+  "titleSource": "selected",
+  "description": "The Real Wolf of Wall Street Owed $110 Million\n\nJordan Belfort, the real Wolf of Wall Street, was ordered to repay his victims $110 million. How his pump-and-dump worked, what he got, and how much prosecutors said he had paid back.\n\nSOURCES\n• Securities and Exchange Commission v. Steve Madden, CV 00 3632 (E.D.N.Y.) — Litigation Release No. 16600 — U.S. Securities and Exchange Commission (2000-06-20)\n  https://www.sec.gov/litigation/litreleases/lr16600.htm\n• United States v. Jordan Ross Belfort, 98-CR-0859 (E.D.N.Y.) — Memorandum & Order (Document 185), John Gleeson, U.S.D.J. — U.S. District Court for the Eastern District of New York (via govinfo.gov, U.S. Government Publishing Office) (2014-06-11)\n  https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_98-cr-00859/pdf/USCOURTS-nyed-1_98-cr-00859-0.pdf\n• Federal Bureau of Prisons Inmate Locator — Jordan Ross Belfort, register no. 56213-053 — Federal Bureau of Prisons (2026-12-01)\n  https://www.bop.gov/inmateloc/\n• Ex-'Wolf of Wall Street' says he's a changed man (AP) — Lincoln Daily News (Associated Press wire copy) (2013-11-11)\n  https://archives.lincolndailynews.com/2013/Nov/11/News/ent111113_C.shtml\n• Real 'Wolf of Wall Street' says he will give film royalties to victims — CNN Money (2013-12-31)\n  https://money.cnn.com/2013/12/31/news/economy/wolf-wall-street/\n• 'Wolf of Wall Street' Jordan Belfort Isn't Paying Debts, Prosecutors Say (Bloomberg) — Fortune (Bloomberg wire copy) (2018-05-16)\n  https://fortune.com/2018/05/16/wolf-of-wall-street-jordan-belfort/\n• Real 'Wolf of Wall Street' must still pay back nearly $100 million (AP) — CBS News (Associated Press) (2018-05-17)\n  https://www.cbsnews.com/news/real-wolf-of-wall-street-must-still-pay-back-nearly-100m/\n• Feds Want 'Wolf of Wall Street' to Pay Up — Courthouse News Service (2018-05-16)\n  https://www.courthousenews.com/feds-want-wolf-of-wall-street-to-pay-up/\n• Jordan Belfort, 'Wolf of Wall Street,' to surrender more profits to victims, judge rules — CNBC (Kate Rooney) (2018-12-04)\n  https://www.cnbc.com/2018/12/04/wolf-of-wall-street-belfort-to-surrender-more-profits-to-victims.html\n• The Wolf of Wall Street (2013) — title summary — Box Office Mojo (IMDbPro) (2026-12-01)\n  https://www.boxofficemojo.com/title/tt0993846/\n• The Wolf of Wall Street (2013) - Box Office — The Numbers (Nash Information Services) (2026-12-01)\n  https://www.the-numbers.com/movie/Wolf-of-Wall-Street-The\n\nSilhouettes are not likenesses. This channel is documentary storytelling, not investment advice.\n\n#WolfofWallStreet #JordanBelfort #StrattonOakmont #pumpanddump #stockfraud #pennystocks #financialhistory #truestory\n",
+  "tags": [
+    "Wolf of Wall Street",
+    "Jordan Belfort",
+    "Stratton Oakmont",
+    "pump and dump",
+    "stock fraud",
+    "penny stocks",
+    "financial history",
+    "true story"
+  ],
+  "language": "en-GB",
+  "video": "render/stratton-oakmont.mp4",
+  "captions": "subtitles/stratton-oakmont.srt",
+  "cover": {
+    "time": 1.6,
+    "file": "lab/covers/cover-1.60.jpg",
+    "optionId": "cv-1_60",
+    "selected": false
+  },
+  "thumbnail": {
+    "file": "thumbnail/thumbnail.jpg",
+    "optionId": null,
+    "overrides": null
+  },
+  "checklist": [
+    {
+      "id": "qc",
+      "label": "QC passed",
+      "ok": true,
+      "detail": "passed · 2026-12-02T05:50:48.711Z · 0 critical",
+      "fix": "Run `npm run it -- qc stratton-oakmont` and resolve every critical finding."
+    },
+    {
+      "id": "claims",
+      "label": "Cited claims approved by a human",
+      "ok": true,
+      "detail": "8/8 approved",
+      "fix": "Approve sources in Dashboard → Sources (research.json review.status)."
+    },
+    {
+      "id": "title",
+      "label": "Title selected",
+      "ok": true,
+      "detail": "\"The Real Wolf of Wall Street Owed $110 Million\"",
+      "fix": "npm run it -- package stratton-oakmont select title <optionId>"
+    },
+    {
+      "id": "title-accurate",
+      "label": "Title fully supported by research",
+      "ok": true,
+      "detail": "79/100 · best on channelPage (0.78): reads well next to the cover on the channel page.",
+      "fix": "Pick an eligible title; every fact must be backed by a verified claim."
+    },
+    {
+      "id": "cover",
+      "label": "Cover frame selected",
+      "ok": false,
+      "detail": "not selected — recommended 1.60 s (counter: Restitution ordered · 2003)",
+      "fix": "npm run it -- package stratton-oakmont select cover <optionId>"
+    },
+    {
+      "id": "thumbnail",
+      "label": "Thumbnail ready",
+      "ok": true,
+      "detail": "thumbnail/thumbnail.jpg",
+      "fix": "npm run it -- thumbnail stratton-oakmont"
+    },
+    {
+      "id": "loop",
+      "label": "Loop ending checked",
+      "ok": true,
+      "detail": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+      "fix": "Strengthen the final line from existing claims (see Packaging → Loop)."
+    },
+    {
+      "id": "video",
+      "label": "Master video rendered",
+      "ok": true,
+      "detail": "render/stratton-oakmont.mp4",
+      "fix": "npm run it -- render stratton-oakmont"
+    },
+    {
+      "id": "captions",
+      "label": "Caption file (SRT)",
+      "ok": true,
+      "detail": "subtitles/stratton-oakmont.srt",
+      "fix": "npm run it -- subtitles stratton-oakmont"
+    }
+  ],
+  "ready": false
+}

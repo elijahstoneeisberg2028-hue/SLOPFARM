@@ -299,7 +299,8 @@ export function buildFactSheet(ctx: StoryContext): FactSheet {
 	let sentence: FactSheet['sentence'] = null;
 	for (const c of claims.filter((x) => x.legalStage === 'sentence' || /\bsentenced\b/i.test(plainOf(x)))) {
 		const plain = plainOf(c);
-		const m = /\bsentenced\b(?:\s+\w+){0,3}?\s+to\s+([^,.;]+?\byears?)\b/i.exec(plain);
+		// "to 42 months (3½ years)" → "42 months": stop at brackets so a title never gets half a parenthesis.
+		const m = /\bsentenced\b(?:\s+\w+){0,3}?\s+to\s+([^,.;()]+?\b(?:years?|months?))\b/i.exec(plain);
 		// The sentence must belong to the protagonist: the nearest person named before "sentenced", in the
 		// same sentence, is the actor (never "Najib … sentenced" attached to Jho Low, or Leissner's term to Ng).
 		if (m && actor) {

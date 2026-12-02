@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "episodeId": "stratton-oakmont",
+  "updatedAt": "2026-12-02T05:50:44.377Z",
+  "titles": [
+    {
+      "id": "ti-08d0f2c6",
+      "text": "Jordan Belfort: Sentenced to 42 Months",
+      "strategy": "character",
+      "claims": [
+        "C08",
+        "C02"
+      ],
+      "source": "auto",
+      "rationale": "Character outcome; the sentence is a documented court outcome.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.45,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "6 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names belfort."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 0%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "38 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C02, C08)."
+          }
+        ],
+        "total": 85,
+        "flags": [],
+        "explanation": "85/100 · best on channelPage (0.81): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.73,
+          "search": 0.64,
+          "browse": 0.73,
+          "channelPage": 0.81
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:50:32.807Z"
+    },
+    {
+      "id": "ti-dbef1c0d",
+      "text": "The Real Wolf of Wall Street Owed $110 Million",
+      "strategy": "label",
+      "claims": [
+        "C14",
+        "C08"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s), clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "9 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.9,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 10%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "46 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C14, C08)."
+          }
+        ],
+        "total": 79,
+        "flags": [],
+        "explanation": "79/100 · best on channelPage (0.78): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.68,
+          "search": 0.34,
+          "browse": 0.7,
+          "channelPage": 0.78
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-02T05:43:46.889Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-1_60",
+      "kind": "frame",
+      "time": 1.6,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-1.60.jpg",
+      "centralVisual": "counter: Restitution ordered · 2003",
+      "text": "$110M",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 2-word caption on screen, shows $110M (supported).",
+      "claims": [
+        "C08"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.53,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 14 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $110M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "4 word(s) shared with the hook."
+          }
+        ],
+        "total": 86,
+        "flags": [],
+        "explanation": "86/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.81,
+          "search": 0.77,
+          "browse": 0.77
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:43:46.908Z"
+    },
+    {
+      "id": "cv-7_68",
+      "kind": "frame",
+      "time": 7.68,
+      "sceneId": "the-calls",
+      "file": "lab/covers/cover-7.68.jpg",
+      "centralVisual": "evidence: High-pressure cold calls",
+      "text": "THE BOILER ROOM",
+      "strategy": "scene",
+      "rationale": "After the last reveal (body) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C02"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.47,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 17 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 42,
+        "flags": [],
+        "explanation": "42/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.34,
+          "search": 0.53,
+          "browse": 0.48
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:46:38.643Z"
+    },
+    {
+      "id": "cv-15_03",
+      "kind": "frame",
+      "time": 15.03,
+      "sceneId": "the-trick",
+      "file": "lab/covers/cover-15.03.jpg",
+      "centralVisual": "kinetic",
+      "text": "1. Pump the price up",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 4) has settled, clear of transitions, 3-word caption on screen, shows 1, 2, 3 (supported).",
+      "claims": [
+        "C03"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.25,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 23 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 1, 2, 3 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 48,
+        "flags": [],
+        "explanation": "48/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.28,
+          "search": 0.63,
+          "browse": 0.43
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:46:38.643Z"
+    },
+    {
+      "id": "cv-25_61",
+      "kind": "frame",
+      "time": 25.61,
+      "sceneId": "the-film",
+      "file": "lab/covers/cover-25.61.jpg",
+      "centralVisual": "counter: The Wolf of Wall Street (2013)",
+      "text": "$390M",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, no caption on screen, shows $390M (supported).",
+      "claims": [
+        "C14"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.63,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 19 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $390M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 79,
+        "flags": [],
+        "explanation": "79/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.7,
+          "search": 0.82,
+          "browse": 0.82
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:46:38.643Z"
+    },
+    {
+      "id": "cv-31_35",
+      "kind": "frame",
+      "time": 31.35,
+      "sceneId": "the-payback",
+      "file": "lab/covers/cover-31.35.jpg",
+      "centralVisual": "barChart: What he owed vs what he repaid",
+      "text": "What he owed vs what he repaid",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (bar Repaid by 2018) has settled, clear of transitions, 2-word caption on screen, shows the key figure $12.8M.",
+      "claims": [
+        "C11",
+        "C08"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.4,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 20 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.65,
+            "weight": 0.25,
+            "reason": "Single focal point 65%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $110.4M, $12.8M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "3 word(s) shared with the hook."
+          }
+        ],
+        "total": 73,
+        "flags": [],
+        "explanation": "73/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.66,
+          "search": 0.7,
+          "browse": 0.53
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:46:38.643Z"
+    },
+    {
+      "id": "cv-39_11",
+      "kind": "frame",
+      "time": 39.11,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-39.11.jpg",
+      "centralVisual": "evidence: Motivational speaker & sales trainer",
+      "text": "TODAY",
+      "strategy": "scene",
+      "rationale": "After the last reveal (body) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C16"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.67,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 18 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 48,
+        "flags": [],
+        "explanation": "48/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.42,
+          "search": 0.63,
+          "browse": 0.58
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:46:38.643Z"
+    },
+    {
+      "id": "th-4a3ea5b7",
+      "kind": "thumbnail",
+      "thumbnail": {
+        "layout": "dossier",
+        "kicker": "Case 005 · The real Wolf",
+        "headline": "Jordan Belfort: Sentenced to 42 Months",
+        "figure": "$12.8M",
+        "figureLabel": "Repaid by 2018, prosecutors said",
+        "figureClaim": "C11"
+      },
+      "centralVisual": "dossier layout · $12.8M",
+      "text": "Jordan Belfort: Sentenced to 42 Months",
+      "strategy": "figure-dossier",
+      "rationale": "Dossier card: the documented figure $12.8M (C11) as the single focal point under the top title.",
+      "claims": [
+        "C08",
+        "C02",
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.5,
+            "weight": 0.3,
+            "reason": "Headline 38 characters, 6 words."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 42, $12.8M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 57,
+        "flags": [],
+        "explanation": "57/100 · thumbnail concept for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.41,
+          "search": 0.75,
+          "browse": 0.6
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:50:32.861Z"
+    },
+    {
+      "id": "th-6bb9061c",
+      "kind": "thumbnail",
+      "thumbnail": {
+        "layout": "headline",
+        "kicker": "Case 005 · The real Wolf",
+        "headline": "Jordan Belfort: Sentenced to 42 Months"
+      },
+      "centralVisual": "headline layout",
+      "text": "Jordan Belfort: Sentenced to 42 Months",
+      "strategy": "headline-only",
+      "rationale": "Headline card without a figure: one idea, largest type, best legibility at feed size.",
+      "claims": [
+        "C08",
+        "C02"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.5,
+            "weight": 0.3,
+            "reason": "Headline 38 characters, 6 words."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 42 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 63,
+        "flags": [],
+        "explanation": "63/100 · thumbnail concept for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.47,
+          "search": 0.75,
+          "browse": 0.7
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:50:32.861Z"
+    },
+    {
+      "id": "th-aed70ec5",
+      "kind": "thumbnail",
+      "thumbnail": {
+        "layout": "portrait",
+        "kicker": "Case 005 · The real Wolf",
+        "headline": "Jordan Belfort: Sentenced to 42 Months",
+        "subject": "Jordan Belfort"
+      },
+      "centralVisual": "portrait layout",
+      "text": "Jordan Belfort: Sentenced to 42 Months",
+      "strategy": "character",
+      "rationale": "Portrait layout around Jordan Belfort (silhouette, never a likeness).",
+      "claims": [
+        "C08",
+        "C02"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.5,
+            "weight": 0.3,
+            "reason": "Headline 38 characters, 6 words."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.9,
+            "weight": 0.25,
+            "reason": "Single focal point 90%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 42 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 63,
+        "flags": [],
+        "explanation": "63/100 · thumbnail concept for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.47,
+          "search": 0.75,
+          "browse": 0.7
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T05:50:32.861Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-dbef1c0d",
+      "by": "Elijah",
+      "at": "2026-12-02T05:50:44.377Z",
+      "reason": "Famous search term + the hook figure; all facts verified",
+      "override": true
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 42,
+    "closure": 0.7,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "visual-match",
+        "description": "End on a frame that echoes the opening visual (counter: Restitution ordered · 2003) instead of evidence: Motivational speaker & sales trainer.",
+        "example": "evidence: Motivational speaker & sales trainer → counter: Restitution ordered · 2003"
+      }
+    ],
+    "verdict": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"He owed his victims $110 million.\"",
+      "Ending (payoff): \"Today, he earns his living teaching people how to sell.\""
+    ]
+  },
+  "notes": "Thumbnail concepts are stored as overrides (not rendered): pipeline/render.ts renders thumbnails only from episode.json."
+}

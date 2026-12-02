@@ -1,0 +1,318 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "stratton-oakmont",
+  "caseNumber": "005",
+  "meta": {
+    "title": "The Real Wolf of Wall Street Owed $110 Million",
+    "description": "Jordan Belfort, the real Wolf of Wall Street, was ordered to repay his victims $110 million. How his pump-and-dump worked, what he got, and how much prosecutors said he had paid back.",
+    "subject": "Jordan Belfort and Stratton Oakmont",
+    "period": "1990s–2018",
+    "location": "Long Island · New York",
+    "hook": "He owed his victims $110 million.",
+    "tags": [
+      "Wolf of Wall Street",
+      "Jordan Belfort",
+      "Stratton Oakmont",
+      "pump and dump",
+      "stock fraud",
+      "penny stocks",
+      "financial history",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "stratton-oakmont",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "He owed his victims **$110 million**.",
+      "claims": [
+        "C08"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Restitution ordered · 2003",
+        "from": 110,
+        "to": 110,
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 0,
+        "accent": "crimson",
+        "sublabel": "To his victims",
+        "rollSeconds": 0.3,
+        "sourceId": "S04",
+        "sourceLabel": "US District Court, E.D.N.Y."
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "who",
+      "beat": "context",
+      "narration": "He’s the real *Wolf of Wall Street*: Jordan Belfort.",
+      "claims": [
+        "C14"
+      ],
+      "visual": {
+        "type": "person",
+        "name": "Jordan Belfort",
+        "role": "Stockbroker · Stratton Oakmont",
+        "detail": "Played by Leonardo DiCaprio in the 2013 film",
+        "facts": [
+          {
+            "k": "Firm",
+            "v": "Stratton Oakmont"
+          },
+          {
+            "k": "Base",
+            "v": "Long Island, New York"
+          }
+        ],
+        "silhouette": "male",
+        "caseNumber": "005"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-calls",
+      "beat": "escalation",
+      "narration": "His brokers cold-called ordinary people and pushed cheap *penny stocks*.",
+      "claims": [
+        "C02"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "THE BOILER ROOM",
+        "title": "High-pressure cold calls",
+        "body": "Brokers sold cheap penny stocks to ordinary investors at inflated prices.",
+        "items": [],
+        "illustration": "quoteBoard"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-trick",
+      "beat": "escalation",
+      "narration": "The trick: pump the price up, dump their own shares — and leave customers holding *worthless* stock.",
+      "claims": [
+        "C03"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "HOW A PUMP-AND-DUMP WORKS",
+        "lines": [
+          "1. *Pump* the price up",
+          "2. **Dump** their own shares",
+          "3. Customers left with stock",
+          "that turned out **worthless**"
+        ],
+        "style": "stack",
+        "align": "left"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-plea",
+      "beat": "turn",
+      "narration": "In 1999, he pleaded *guilty* to fraud.",
+      "claims": [
+        "C06"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "1999",
+        "label": "Pleaded guilty",
+        "sublabel": "Securities fraud · money laundering",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-sentence",
+      "beat": "turn",
+      "narration": "His sentence: **42 months**. He served about 22.",
+      "claims": [
+        "C08",
+        "C09"
+      ],
+      "visual": {
+        "type": "verdict",
+        "court": "US District Court, Eastern District of New York",
+        "date": "October 2003",
+        "defendant": "Jordan Belfort",
+        "outcome": "42 MONTHS",
+        "charges": [
+          "Securities fraud",
+          "Money laundering"
+        ],
+        "note": "Pleaded guilty 1999 · released April 2006"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-film",
+      "beat": "escalation",
+      "narration": "Then his story became a hit film: about **$390 million** worldwide.",
+      "claims": [
+        "C14"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "The Wolf of Wall Street (2013)",
+        "from": 0,
+        "to": 390,
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 0,
+        "accent": "gold",
+        "sublabel": "Worldwide box office, original release",
+        "rollSeconds": 1.2,
+        "sourceId": "S16",
+        "sourceLabel": "Box Office Mojo; The Numbers"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "the-payback",
+      "beat": "consequences",
+      "narration": "And that **$110 million**? By 2018, prosecutors said he had repaid just **$12.8 million**.",
+      "claims": [
+        "C11",
+        "C08"
+      ],
+      "visual": {
+        "type": "barChart",
+        "title": "What he owed vs what he repaid",
+        "bars": [
+          {
+            "label": "Ordered, 2003",
+            "value": 110.4,
+            "display": "$110.4M",
+            "accent": "muted"
+          },
+          {
+            "label": "Repaid by 2018",
+            "value": 12.8,
+            "display": "$12.8M",
+            "accent": "crimson"
+          }
+        ],
+        "sourceId": "S11",
+        "sourceLabel": "Prosecutors’ court papers via AP; CNBC"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "Today, he earns his living teaching people how to *sell*.",
+      "claims": [
+        "C16"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "TODAY",
+        "title": "Motivational speaker & sales trainer",
+        "body": "Jordan Belfort now earns his living on stage and as an author.",
+        "items": [],
+        "illustration": "silhouette"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 005 · The real Wolf",
+    "headline": "He Owed $110 Million",
+    "figure": "$12.8M",
+    "figureLabel": "Repaid by 2018, prosecutors said",
+    "figureClaim": "C11",
+    "subject": "Jordan Belfort",
+    "date": "1999",
+    "illustration": "banknotes",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

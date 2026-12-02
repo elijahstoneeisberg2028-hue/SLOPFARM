@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "stratton-oakmont",
+  "title": "The real Wolf of Wall Street",
+  "subject": "Jordan Belfort and Stratton Oakmont",
+  "date": "1999",
+  "year": 1999,
+  "category": "market-manipulation",
+  "secondaryCategories": [],
+  "summary": "Stockbroker Jordan Belfort's firm Stratton Oakmont ran pump-and-dump schemes in the 1990s; Belfort pleaded guilty to securities fraud and money laundering and was ordered to repay victims.",
+  "sources": [
+    {
+      "title": "https://www.sec.gov/",
+      "url": "https://www.sec.gov/",
+      "type": "regulator",
+      "reliability": "medium"
+    }
+  ],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-02T05:24:23.052Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "stakes": {
+      "score": 1.3,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "affected: victims"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "simplicity": {
+      "score": 1.7,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 20",
+        "capitalised names: 3"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "twist": {
+      "score": 2.2,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "twist markers: the real"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 1999"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "emotion": {
+      "score": 2.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "people: victims",
+        "legal: pleaded guilty"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "sourceQuality": {
+      "score": 2.1,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 1 (regulator×1)",
+        "legal record terms: pleaded guilty"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    },
+    "relevance": {
+      "score": 1.5,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 1999",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T05:24:23.053Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "stratton-oakmont",
+  "tags": [],
+  "createdAt": "2026-12-02T05:24:23.052Z",
+  "updatedAt": "2026-12-02T05:24:24.410Z"
+}

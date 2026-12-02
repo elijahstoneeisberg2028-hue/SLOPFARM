@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "episodeId": "stratton-oakmont",
+  "extractedAt": "2026-12-02T05:47:27.996Z",
+  "title": "The Real Wolf of Wall Street Owed $110 Million",
+  "category": "market-manipulation",
+  "hookText": "He owed his victims $110 million.",
+  "hookWords": 6,
+  "hookSeconds": 2.78,
+  "structure": "investigation",
+  "durationSeconds": 39.5667,
+  "durationFormat": "35-45",
+  "words": 91,
+  "wps": 2.74,
+  "sceneCount": 9,
+  "visualTypes": {
+    "counter": 2,
+    "person": 1,
+    "evidence": 2,
+    "kinetic": 1,
+    "date": 1,
+    "verdict": 1,
+    "barChart": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "loopStrategy": "none",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 84,
+  "opportunityScore": 33.8,
+  "storyId": "stratton-oakmont"
+}

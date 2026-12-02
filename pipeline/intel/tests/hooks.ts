@@ -184,4 +184,8 @@ export const run = async (check: Check): Promise<void> => {
 		check('hooks: active-voice sentence ("a court sentenced Leeson to …") still belongs to Leeson', bf.sentence?.claim === 'C28', JSON.stringify(bf.sentence));
 		check('hooks: "ING took control of Barings for £1" is still the institution\'s sale', bf.sale?.claim === 'C26', JSON.stringify(bf.sale));
 	}
+	if (fs.existsSync(path.join(EPISODES, 'stratton-oakmont', 'episode.json'))) {
+		const st = generateTitles(loadStoryContext('stratton-oakmont')).map((t) => t.text);
+		check('titles: sentence title is balanced and says "Sentenced to", never "in Prison"', st.some((t) => t === 'Jordan Belfort: Sentenced to 42 Months') && !st.some((t) => /in Prison|\([^)]*$/.test(t)), st.join(' | '));
+	}
 };

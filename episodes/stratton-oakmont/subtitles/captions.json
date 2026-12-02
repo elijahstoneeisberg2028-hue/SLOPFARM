@@ -1,0 +1,817 @@
+{
+  "episodeId": "stratton-oakmont",
+  "fps": 30,
+  "totalSeconds": 39.56666666666667,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1572,
+      "end": 1.2307000000000001,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.1572,
+          "end": 0.2147,
+          "emphasis": null
+        },
+        {
+          "text": "owed",
+          "start": 0.3105,
+          "end": 0.4447,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 0.4831,
+          "end": 0.5981,
+          "emphasis": null
+        },
+        {
+          "text": "victims",
+          "start": 0.6556,
+          "end": 1.0582,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.2307000000000001,
+      "end": 3.1333333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$110",
+          "start": 1.2307000000000001,
+          "end": 1.9209,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 2.055,
+          "end": 2.7835,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 3.3571999999999997,
+      "end": 4.3344,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He’s",
+          "start": 3.3571999999999997,
+          "end": 3.5105,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 3.6063,
+          "end": 3.6637999999999997,
+          "emphasis": null
+        },
+        {
+          "text": "real",
+          "start": 3.7211999999999996,
+          "end": 3.932,
+          "emphasis": null
+        },
+        {
+          "text": "Wolf",
+          "start": 4.047,
+          "end": 4.2386,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 4.3344,
+      "end": 5.2158999999999995,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 4.3344,
+          "end": 4.3727,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Wall",
+          "start": 4.4302,
+          "end": 4.6027,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Street:",
+          "start": 4.6793,
+          "end": 4.9093,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 5.2158999999999995,
+      "end": 6.466666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Jordan",
+          "start": 5.2158999999999995,
+          "end": 5.503299999999999,
+          "emphasis": null
+        },
+        {
+          "text": "Belfort.",
+          "start": 5.6183,
+          "end": 6.1356,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-calls",
+      "start": 6.690533333333334,
+      "end": 7.264833333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "His",
+          "start": 6.690533333333334,
+          "end": 6.786233333333334,
+          "emphasis": null
+        },
+        {
+          "text": "brokers",
+          "start": 6.862833333333334,
+          "end": 7.188233333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-calls",
+      "start": 7.264833333333334,
+      "end": 8.164633333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "cold-called",
+          "start": 7.264833333333334,
+          "end": 7.705133333333334,
+          "emphasis": null
+        },
+        {
+          "text": "ordinary",
+          "start": 7.820033333333334,
+          "end": 8.107133333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-calls",
+      "start": 8.164633333333335,
+      "end": 9.198433333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "people",
+          "start": 8.164633333333335,
+          "end": 8.432633333333333,
+          "emphasis": null
+        },
+        {
+          "text": "and",
+          "start": 8.700633333333334,
+          "end": 8.777233333333333,
+          "emphasis": null
+        },
+        {
+          "text": "pushed",
+          "start": 8.872933333333334,
+          "end": 9.102733333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-calls",
+      "start": 9.198433333333334,
+      "end": 10.433333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "cheap",
+          "start": 9.198433333333334,
+          "end": 9.409033333333333,
+          "emphasis": null
+        },
+        {
+          "text": "penny",
+          "start": 9.562133333333334,
+          "end": 9.772733333333335,
+          "emphasis": "gold"
+        },
+        {
+          "text": "stocks.",
+          "start": 9.830133333333334,
+          "end": 10.117333333333335,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-trick",
+      "start": 10.6572,
+      "end": 11.2881,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 10.6572,
+          "end": 10.7145,
+          "emphasis": null
+        },
+        {
+          "text": "trick:",
+          "start": 10.7719,
+          "end": 10.963099999999999,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-trick",
+      "start": 11.2881,
+      "end": 12.502899999999999,
+      "position": "lower",
+      "words": [
+        {
+          "text": "pump",
+          "start": 11.2881,
+          "end": 11.441099999999999,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 11.5367,
+          "end": 11.594,
+          "emphasis": null
+        },
+        {
+          "text": "price",
+          "start": 11.651399999999999,
+          "end": 11.880799999999999,
+          "emphasis": null
+        },
+        {
+          "text": "up,",
+          "start": 11.9956,
+          "end": 12.0529,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-trick",
+      "start": 12.530899999999999,
+      "end": 13.5252,
+      "position": "lower",
+      "words": [
+        {
+          "text": "dump",
+          "start": 12.530899999999999,
+          "end": 12.6648,
+          "emphasis": null
+        },
+        {
+          "text": "their",
+          "start": 12.779499999999999,
+          "end": 12.9133,
+          "emphasis": null
+        },
+        {
+          "text": "own",
+          "start": 13.0089,
+          "end": 13.0854,
+          "emphasis": null
+        },
+        {
+          "text": "shares",
+          "start": 13.181,
+          "end": 13.448699999999999,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-trick",
+      "start": 13.5252,
+      "end": 14.3473,
+      "position": "lower",
+      "words": [
+        {
+          "text": "and",
+          "start": 13.5252,
+          "end": 13.5825,
+          "emphasis": null
+        },
+        {
+          "text": "leave",
+          "start": 13.639899999999999,
+          "end": 13.8311,
+          "emphasis": null
+        },
+        {
+          "text": "customers",
+          "start": 13.8884,
+          "end": 14.29,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-trick",
+      "start": 14.3473,
+      "end": 15.666666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "holding",
+          "start": 14.3473,
+          "end": 14.614999999999998,
+          "emphasis": null
+        },
+        {
+          "text": "worthless",
+          "start": 14.6915,
+          "end": 15.1121,
+          "emphasis": "gold"
+        },
+        {
+          "text": "stock.",
+          "start": 15.1312,
+          "end": 15.3607,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-plea",
+      "start": 15.890433333333334,
+      "end": 17.328033333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "In",
+          "start": 15.890433333333334,
+          "end": 15.928833333333333,
+          "emphasis": null
+        },
+        {
+          "text": "1999,",
+          "start": 16.005533333333332,
+          "end": 16.963833333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-plea",
+      "start": 17.328033333333334,
+      "end": 17.845533333333336,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 17.328033333333334,
+          "end": 17.404733333333333,
+          "emphasis": null
+        },
+        {
+          "text": "pleaded",
+          "start": 17.481333333333335,
+          "end": 17.749733333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-plea",
+      "start": 17.845533333333336,
+      "end": 19,
+      "position": "lower",
+      "words": [
+        {
+          "text": "guilty",
+          "start": 17.845533333333336,
+          "end": 18.152233333333335,
+          "emphasis": "gold"
+        },
+        {
+          "text": "to",
+          "start": 18.228933333333334,
+          "end": 18.305533333333333,
+          "emphasis": null
+        },
+        {
+          "text": "fraud.",
+          "start": 18.382233333333335,
+          "end": 18.727233333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-sentence",
+      "start": 19.22386666666667,
+      "end": 20.19226666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "His",
+          "start": 19.22386666666667,
+          "end": 19.31986666666667,
+          "emphasis": null
+        },
+        {
+          "text": "sentence:",
+          "start": 19.377466666666667,
+          "end": 19.74226666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-sentence",
+      "start": 20.375866666666667,
+      "end": 21.585866666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "42",
+          "start": 20.375866666666667,
+          "end": 20.798266666666667,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "months.",
+          "start": 20.913466666666668,
+          "end": 21.182266666666667,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-sentence",
+      "start": 21.585866666666668,
+      "end": 23.366666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 21.585866666666668,
+          "end": 21.66276666666667,
+          "emphasis": null
+        },
+        {
+          "text": "served",
+          "start": 21.739766666666668,
+          "end": 21.990066666666667,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 22.047766666666668,
+          "end": 22.240266666666667,
+          "emphasis": null
+        },
+        {
+          "text": "22.",
+          "start": 22.31726666666667,
+          "end": 23.029466666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-film",
+      "start": 23.590533333333337,
+      "end": 24.278833333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 23.590533333333337,
+          "end": 23.724333333333334,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 23.800833333333333,
+          "end": 23.896433333333334,
+          "emphasis": null
+        },
+        {
+          "text": "story",
+          "start": 23.934633333333334,
+          "end": 24.221433333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-film",
+      "start": 24.278833333333335,
+      "end": 25.570033333333335,
+      "position": "lower",
+      "words": [
+        {
+          "text": "became",
+          "start": 24.278833333333335,
+          "end": 24.546433333333336,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 24.584733333333336,
+          "end": 24.603833333333334,
+          "emphasis": null
+        },
+        {
+          "text": "hit",
+          "start": 24.642033333333334,
+          "end": 24.795033333333336,
+          "emphasis": null
+        },
+        {
+          "text": "film:",
+          "start": 24.890633333333334,
+          "end": 25.120033333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-film",
+      "start": 25.731833333333334,
+      "end": 26.936333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "about",
+          "start": 25.731833333333334,
+          "end": 25.923033333333336,
+          "emphasis": null
+        },
+        {
+          "text": "$390",
+          "start": 25.980433333333334,
+          "end": 26.859833333333334,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-film",
+      "start": 26.936333333333334,
+      "end": 28.7,
+      "position": "lower",
+      "words": [
+        {
+          "text": "million",
+          "start": 26.936333333333334,
+          "end": 27.567233333333334,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "worldwide.",
+          "start": 27.643733333333337,
+          "end": 28.370233333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-payback",
+      "start": 28.923766666666666,
+      "end": 31.294566666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "And",
+          "start": 28.923766666666666,
+          "end": 28.981466666666666,
+          "emphasis": null
+        },
+        {
+          "text": "that",
+          "start": 29.039066666666667,
+          "end": 29.135066666666667,
+          "emphasis": null
+        },
+        {
+          "text": "$110",
+          "start": 29.307966666666665,
+          "end": 30.057066666666667,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million?",
+          "start": 30.133866666666666,
+          "end": 30.844566666666665,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-payback",
+      "start": 31.32176666666667,
+      "end": 32.392966666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "By",
+          "start": 31.32176666666667,
+          "end": 31.417466666666666,
+          "emphasis": null
+        },
+        {
+          "text": "2018,",
+          "start": 31.493966666666665,
+          "end": 32.10606666666666,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "the-payback",
+      "start": 32.392966666666666,
+      "end": 33.15806666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "prosecutors",
+          "start": 32.392966666666666,
+          "end": 32.90936666666667,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 32.94766666666667,
+          "end": 33.10066666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-payback",
+      "start": 33.15806666666667,
+      "end": 34.076166666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 33.15806666666667,
+          "end": 33.21536666666667,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 33.25366666666667,
+          "end": 33.33016666666667,
+          "emphasis": null
+        },
+        {
+          "text": "repaid",
+          "start": 33.387566666666665,
+          "end": 33.78926666666667,
+          "emphasis": null
+        },
+        {
+          "text": "just",
+          "start": 33.865766666666666,
+          "end": 34.037866666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "the-payback",
+      "start": 34.076166666666666,
+      "end": 35.9,
+      "position": "lower",
+      "words": [
+        {
+          "text": "$12.8",
+          "start": 34.076166666666666,
+          "end": 34.822066666666665,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 34.89866666666667,
+          "end": 35.58716666666667,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 36.12386666666667,
+      "end": 36.46906666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Today,",
+          "start": 36.12386666666667,
+          "end": 36.35396666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 36.46906666666667,
+      "end": 37.29366666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 36.46906666666667,
+          "end": 36.52656666666667,
+          "emphasis": null
+        },
+        {
+          "text": "earns",
+          "start": 36.64166666666667,
+          "end": 36.79506666666667,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 36.83336666666667,
+          "end": 36.94846666666667,
+          "emphasis": null
+        },
+        {
+          "text": "living",
+          "start": 37.00596666666667,
+          "end": 37.21696666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 37.29366666666667,
+      "end": 37.96486666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "teaching",
+          "start": 37.29366666666667,
+          "end": 37.58126666666667,
+          "emphasis": null
+        },
+        {
+          "text": "people",
+          "start": 37.65796666666667,
+          "end": 37.90726666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 37.96486666666667,
+      "end": 39.04766666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "how",
+          "start": 37.96486666666667,
+          "end": 38.06076666666667,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 38.13746666666667,
+          "end": 38.19496666666667,
+          "emphasis": null
+        },
+        {
+          "text": "sell.",
+          "start": 38.27166666666667,
+          "end": 38.59766666666667,
+          "emphasis": "gold"
+        }
+      ]
+    }
+  ]
+}

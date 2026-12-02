@@ -1,0 +1,91 @@
+{
+  "episodeId": "stratton-oakmont",
+  "renderedAt": "2026-12-02T05:49:31.521Z",
+  "kind": "master",
+  "output": "stratton-oakmont.mp4",
+  "renderSeconds": 123,
+  "bundleRenderSeconds": 119,
+  "frames": 1187,
+  "fps": 30,
+  "durationSeconds": 39.6,
+  "sizeMB": 11.51,
+  "captionPages": 33,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 3.43,
+      "narration": 2.9,
+      "transition": "push"
+    },
+    {
+      "id": "who",
+      "start": 3.13,
+      "duration": 3.63,
+      "narration": 3.03,
+      "transition": "wipe"
+    },
+    {
+      "id": "the-calls",
+      "start": 6.47,
+      "duration": 4.27,
+      "narration": 3.7,
+      "transition": "flash"
+    },
+    {
+      "id": "the-trick",
+      "start": 10.43,
+      "duration": 5.53,
+      "narration": 4.97,
+      "transition": "shutter"
+    },
+    {
+      "id": "the-plea",
+      "start": 15.67,
+      "duration": 3.63,
+      "narration": 3.03,
+      "transition": "flash"
+    },
+    {
+      "id": "the-sentence",
+      "start": 19,
+      "duration": 4.67,
+      "narration": 4.07,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "the-film",
+      "start": 23.37,
+      "duration": 5.63,
+      "narration": 5.03,
+      "transition": "push"
+    },
+    {
+      "id": "the-payback",
+      "start": 28.7,
+      "duration": 7.5,
+      "narration": 6.93,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "payoff",
+      "start": 35.9,
+      "duration": 3.67,
+      "narration": 2.73,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.61,
+      "truePeak": -6.31,
+      "lra": 2.1
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 1.8
+    }
+  }
+}

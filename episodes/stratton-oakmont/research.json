@@ -1,0 +1,648 @@
+{
+  "$schema": "../../schema/research.schema.json",
+  "episodeId": "stratton-oakmont",
+  "title": "The real Wolf of Wall Street",
+  "preparedBy": "Claude (AI research assistant). An independent fact-check (fresh eyes) was run on 2026-12-01: every cited source was re-downloaded and every evidence quote re-matched verbatim; numbers, dates, names and legal stages were rechecked, and C01, C04, C05, C11, C13 and C14 were corrected or downgraded. Human review is still required before publication: every claim's review status is pending and no claim is approved.",
+  "preparedOn": "2026-12-01",
+  "summary": "Jordan Belfort founded Stratton Oakmont, a Long Island brokerage, in 1989 according to a secondary source (FINRA records show the corporation itself was formed in 1986 under other names). At its height it employed about 1,000 people and sold penny stocks to the public through high-pressure cold calls from a 'boiler room'. The SEC describes the formula: Stratton controlled the shares of the companies it brought to market, then sold them to its own customers at 'artificially inflated prices created by the use of high-pressure sales tactics'; the AP sums it up as pump-and-dump. The SEC sued the firm, Belfort and others in 1992; in 1994 Belfort settled without admitting or denying, was barred from the securities industry and paid a $100,000 penalty. The NASD expelled Stratton by December 1996, and it shut down that year. In 1999 Belfort pleaded guilty to securities fraud and money laundering and became a cooperating witness; the judge says his testimony helped persuade other defendants to plead guilty. In October 2003 he was sentenced to 42 months in prison (press reports say 'four years' or '3 1/2 years') and ordered to pay $110,362,993.87 in restitution, plus 50% of his gross monthly income while on supervised release. Federal Bureau of Prisons records give an actual release date of 28 April 2006 (press: about 22 months served). Repayment lagged: prosecutors said he had paid $11.6 million by October 2013; in 2014 the judge wrote that he still owed 'over $100 million'; in 2018 the government said he had paid $12.8 million (mainly property given up at sentencing) and still owed about $97 million, while earning at least $9 million from speeches in 2013–2015. In November 2018 a judge allowed the government to garnish his whole stake in Delos Living. The 2013 Martin Scorsese film, based on his memoir and starring Leonardo DiCaprio as Belfort, grossed about $390 million worldwide on first release ($392.0 million per Box Office Mojo; $389.8 million per The Numbers); US prosecutors allege its producer, Red Granite, was funded with money stolen from 1MDB (Red Granite settled for $60 million without admitting wrongdoing). He now works as a motivational speaker and sales trainer. Twist: under federal law, the duty to pay restitution ends 20 years after release from prison. TMZ alone reported (citing unnamed sources) that Belfort's obligation expired on 28 April 2026, and Belfort told TMZ he had 'completed' his court-ordered restitution. No court record, DOJ statement or reputable news outlet confirming the expiry was found, so this is UNVERIFIED and not for narration. No official final total of what was repaid was found.",
+  "method": "We used primary and official sources where we could. These include an EDNY court opinion in United States v. Belfort, 98-CR-0859 (Judge Gleeson's Memorandum & Order of 11 June 2014, taken from govinfo.gov), a US Attorney's Office (EDNY) garnishment notice from 2018, two SEC orders on the NASD case against Stratton (1996 and 1998), SEC litigation releases in SEC v. Steve Madden (2000 and 2001), the Federal Bureau of Prisons inmate locator (an official record of his release date) and 18 U.S.C. § 3613(b) (via Cornell LII). We then used wire and major outlets: AP (2013, via Lincoln Daily News; 2018, via CBS News), Bloomberg (2018, via Fortune), CNBC (2018), CNN Money (2013, via a Wayback snapshot), and Courthouse News (2018). MoneyWeek (2019) is used only for the founding year and staff size, and Box Office Mojo only for grosses. TMZ (2026) is the only outlet that reports the 2026 end of the restitution obligation, so the claim relies instead on the BOP release date and the statute. We downloaded each page and converted it to text, then copied evidence quotes from that text, keeping the source's curly quotes and dashes. sec.gov was fetched with a declared user agent. We found no DOJ press release from 1999 or 2003; justice.gov's archives for those years are not online. A New York Times archive page from 1999 was not used, because a paywall bypass was refused. We did not retrieve the plea agreement, the judgment (ECF 135), the indictment or the trustee's reports, and PACER was not accessed. The court opinion is the source of the sentence and restitution amount, and of the fact that Belfort cooperated. The schema has no 'plea' stage, so guilty pleas are recorded as 'conviction', and this is explained in caveats (the 1MDB file does the same). Discrepancies are recorded on each claim. Two Red Granite / 1MDB sources are reused verbatim from episodes/malaysia-1mdb/research.json (its S03 and S13). INDEPENDENT FACT-CHECK (2026-12-01): all 18 sources were re-fetched (SEC with a declared user agent; CNN and the DOJ release via the same Wayback snapshots) and converted to text; every quoted evidence passage was matched verbatim against them, and all matched. Two sources were added: FINRA BrokerCheck's firm report on Stratton Oakmont (S19: corporation formed 23 Oct 1986; NASD expulsion 5 Dec 1996) and The Numbers (S20: a second box-office database). Searches for a court docket entry, DOJ release or wire/major-paper report confirming the April 2026 end of the restitution obligation found none (only TMZ and sites repeating it); CourtListener and PACER were not accessible, and govinfo.gov holds only the 2014 opinion for this case. C13 is therefore 'unverified' and must not be narrated. No court or DOJ figure for total investor losses was found.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "In the Matter of the Application of Stratton Oakmont, Inc. and Daniel M. Porush — Order Denying Stays in Part (Exchange Act Rel. No. 38026, Admin. Proc. File No. 3-9195)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/litigation/admin/3438026.txt",
+      "published": "1996-12-06",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Plain-text SEC order. Records the NASD sanctions (expulsion, $500,000 fine) imposed in a markup case. Gives the firm's address as 1979 Marcus Avenue, Lake Success, New York."
+    },
+    {
+      "id": "S02",
+      "title": "In the Matter of the Applications of Steven P. Sanders and Daniel M. Porush — Opinion of the Commission (Exchange Act Rel. No. 40600)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/litigation/opinions/3440600.txt",
+      "published": "1998-10-26",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Footnote 28 summarises the SEC's 1992 injunctive action and the March 1994 settlement with the firm, Belfort and Porush."
+    },
+    {
+      "id": "S03",
+      "title": "Securities and Exchange Commission v. Steve Madden, CV 00 3632 (E.D.N.Y.) — Litigation Release No. 16600",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/litigation/litreleases/lr16600.htm",
+      "published": "2000-06-20",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "This is the SEC's official description of how Stratton's IPO manipulations worked. The complaint is against Madden: these are allegations, and Madden later settled without admitting or denying them (LR-17014, 23 May 2001, https://www.sec.gov/litigation/litreleases/lr17014.htm, which repeats the same description)."
+    },
+    {
+      "id": "S04",
+      "title": "United States v. Jordan Ross Belfort, 98-CR-0859 (E.D.N.Y.) — Memorandum & Order (Document 185), John Gleeson, U.S.D.J.",
+      "publisher": "U.S. District Court for the Eastern District of New York (via govinfo.gov, U.S. Government Publishing Office)",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_98-cr-00859/pdf/USCOURTS-nyed-1_98-cr-00859-0.pdf",
+      "published": "2014-06-11",
+      "accessed": "2026-12-01",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "This is the sentencing judge's own summary of the case. In it he denies Inside Edition's request for the victim list. The text was extracted with pdftotext. It is the most authoritative retrieved source for the sentence (42 months, October 2003), the exact restitution figure and Belfort's cooperation."
+    },
+    {
+      "id": "S05",
+      "title": "United States v. Jordan Ross Belfort, Criminal Docket #CR-98-859 — Garnishment Hearing Result",
+      "publisher": "U.S. Attorney's Office, Eastern District of New York (U.S. Department of Justice)",
+      "url": "https://www.justice.gov/usao-edny/page/file/1047716/dl",
+      "published": "2018-11-30",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "This is a one-page PDF victim notice. It quotes the docket entry for Judge Ann M. Donnelly's order of 30 November 2018. The PDF itself is undated; the date used here is the date of the order."
+    },
+    {
+      "id": "S06",
+      "title": "Federal Bureau of Prisons Inmate Locator — Jordan Ross Belfort, register no. 56213-053",
+      "publisher": "Federal Bureau of Prisons",
+      "url": "https://www.bop.gov/inmateloc/",
+      "published": "2026-12-01",
+      "accessed": "2026-12-01",
+      "type": "data",
+      "reliability": "high",
+      "notes": "Name search 'Jordan Belfort'. The record was read from the locator's JSON endpoint (https://www.bop.gov/PublicInfo/execute/inmateloc?todo=query&output=json&nameFirst=Jordan&nameLast=Belfort) and shows 'actRelDate':'04/28/2006' and 'releaseCode':'R' (released). The last facility is listed as Long Beach (a residential reentry management office). The 'published' field gives the date the record was consulted."
+    },
+    {
+      "id": "S07",
+      "title": "18 U.S. Code § 3613 — Civil remedies for satisfaction of an unpaid fine",
+      "publisher": "Legal Information Institute, Cornell Law School (text of the U.S. Code)",
+      "url": "https://www.law.cornell.edu/uscode/text/18/3613",
+      "published": "2016-12-16",
+      "accessed": "2026-12-01",
+      "type": "reference",
+      "reliability": "high",
+      "notes": "Subsection (b) gives the 20-year limit on restitution liability. The restitution sentence was added by Pub. L. 114–324 (2016); the published date is that amendment's enactment date."
+    },
+    {
+      "id": "S08",
+      "title": "Ex-'Wolf of Wall Street' says he's a changed man (AP)",
+      "publisher": "Lincoln Daily News (Associated Press wire copy)",
+      "url": "https://archives.lincolndailynews.com/2013/Nov/11/News/ent111113_C.shtml",
+      "published": "2013-11-11",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "AP story (dateline NEW YORK). Gives the sentence as '3 1/2 years', which is close to the court's 42 months (S04)."
+    },
+    {
+      "id": "S09",
+      "title": "Real 'Wolf of Wall Street' says he will give film royalties to victims",
+      "publisher": "CNN Money",
+      "url": "https://money.cnn.com/2013/12/31/news/economy/wolf-wall-street/",
+      "published": "2013-12-31",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "The live page returned HTTP 503 to automated fetches, so it was read from the Wayback Machine snapshot web.archive.org/web/20240226040439. It gives 'roughly $250 million' for investor losses and 'four years' for the sentence."
+    },
+    {
+      "id": "S10",
+      "title": "'Wolf of Wall Street' Jordan Belfort Isn't Paying Debts, Prosecutors Say (Bloomberg)",
+      "publisher": "Fortune (Bloomberg wire copy)",
+      "url": "https://fortune.com/2018/05/16/wolf-of-wall-street-jordan-belfort/",
+      "published": "2018-05-16",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Author field: 'Bloomberg'. The same text appears in InvestmentNews. It reports prosecutors' court papers. The line 'Belfort was released from prison in April 2008' conflicts with the BOP record (S06: 28 April 2006)."
+    },
+    {
+      "id": "S11",
+      "title": "Real 'Wolf of Wall Street' must still pay back nearly $100 million (AP)",
+      "publisher": "CBS News (Associated Press)",
+      "url": "https://www.cbsnews.com/news/real-wolf-of-wall-street-must-still-pay-back-nearly-100m/",
+      "published": "2018-05-17",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high"
+    },
+    {
+      "id": "S12",
+      "title": "Feds Want 'Wolf of Wall Street' to Pay Up",
+      "publisher": "Courthouse News Service",
+      "url": "https://www.courthousenews.com/feds-want-wolf-of-wall-street-to-pay-up/",
+      "published": "2018-05-16",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "This is courtroom reporting from the EDNY garnishment hearing."
+    },
+    {
+      "id": "S13",
+      "title": "Jordan Belfort, 'Wolf of Wall Street,' to surrender more profits to victims, judge rules",
+      "publisher": "CNBC (Kate Rooney)",
+      "url": "https://www.cnbc.com/2018/12/04/wolf-of-wall-street-belfort-to-surrender-more-profits-to-victims.html",
+      "published": "2018-12-04",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Gives '42 months', matching the court (S04)."
+    },
+    {
+      "id": "S14",
+      "title": "Great frauds in history: Jordan Belfort and Stratton Oakmont",
+      "publisher": "MoneyWeek",
+      "url": "https://moneyweek.com/512249/great-frauds-in-history-jordan-belfort-and-stratton-oakmont",
+      "published": "2019-08-07",
+      "accessed": "2026-12-01",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "This is a retrospective feature with no sources cited. It is used only for the founding year (1989) and the staff size ('1,000 people'). Its sentence figure, 'a two-year jail sentence', is wrong: the court records 42 months (S04)."
+    },
+    {
+      "id": "S15",
+      "title": "'Wolf of Wall Street' Jordan Belfort Finally Free From Court-Ordered Restitution",
+      "publisher": "TMZ",
+      "url": "https://www.tmz.com/2026/07/13/jordan-belfort-done-with-court-ordered-restitution/",
+      "published": "2026-07-13",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "A tabloid report that relies on unnamed 'sources' and a statement from Belfort. Yahoo and AOL republished it. It is the only outlet found that reports the 2026 expiry; no wire service, major paper or court document confirming it was found. The 28 April 2026 date matches the BOP release date (S06) plus the 20-year limit in 18 U.S.C. § 3613(b) (S07)."
+    },
+    {
+      "id": "S16",
+      "title": "The Wolf of Wall Street (2013) — title summary",
+      "publisher": "Box Office Mojo (IMDbPro)",
+      "url": "https://www.boxofficemojo.com/title/tt0993846/",
+      "published": "2026-12-01",
+      "accessed": "2026-12-01",
+      "type": "data",
+      "reliability": "medium",
+      "notes": "Box-office database figures as of the access date. The original release (25 Dec 2013 – Sep 2014) grossed $392,000,694 worldwide; the total of $423,064,301 includes re-releases in 2022 and 2026. Paramount Pictures was the domestic distributor, and the budget is listed as $100,000,000."
+    },
+    {
+      "id": "S17",
+      "title": "Malaysian Financier Low Taek Jho, Also Known As “Jho Low,” and Former Banker Ng Chong Hwa, Also Known As “Roger Ng,” Indicted for Conspiring to Launder Billions of Dollars in Illegal Proceeds and to Pay Hundreds of Millions of Dollars in Bribes",
+      "publisher": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/malaysian-financier-low-taek-jho-also-known-jho-low-and-former-banker-ng-chong-hwa-also-known",
+      "published": "2018-11-01",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Reused from episodes/malaysia-1mdb/research.json (S03 there). It was read from the Wayback Machine snapshot web.archive.org/web/20241229180341. The quote was checked verbatim by that episode's fact-check."
+    },
+    {
+      "id": "S18",
+      "title": "'The Wolf of Wall Street' producers to pay $60 million to US in lawsuit settlement (Reuters)",
+      "publisher": "CNBC / Reuters",
+      "url": "https://www.cnbc.com/2018/03/07/the-wolf-of-wall-street-producers-pay-60-million-to-settle-us-lawsuit-linked-to-1mdb.html",
+      "published": "2018-03-07",
+      "accessed": "2026-12-01",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Reused from episodes/malaysia-1mdb/research.json (S13 there)."
+    },
+    {
+      "id": "S19",
+      "title": "BrokerCheck Report: Stratton Oakmont Inc. (CRD# 18692, SEC# 8-36919)",
+      "publisher": "FINRA (Financial Industry Regulatory Authority)",
+      "url": "https://files.brokercheck.finra.org/firm/firm_18692.pdf",
+      "published": "2007-06-28",
+      "accessed": "2026-12-01",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Added by the fact-check. 199-page regulatory report (Report# 559259, generated 28 June 2007). The firm profile says the corporation was formed in New York on 10/23/1986; BrokerCheck's search API lists its other names as Oakmont Securities Inc. and Valenoti Securities Inc. Disclosures record the NASD expulsion of 5 Dec 1996, and a separate NASD settlement decision of 29 June 1998 (unauthorized-trading complaint) that also expelled the firm; BrokerCheck's summary field 'expelledDate' shows that later date. It gives no staff count and no founding role for Belfort."
+    },
+    {
+      "id": "S20",
+      "title": "The Wolf of Wall Street (2013) - Box Office",
+      "publisher": "The Numbers (Nash Information Services)",
+      "url": "https://www.the-numbers.com/movie/Wolf-of-Wall-Street-The",
+      "published": "2026-12-01",
+      "accessed": "2026-12-01",
+      "type": "data",
+      "reliability": "medium",
+      "notes": "Added by the fact-check as a cross-check on S16. Domestic $116,949,183; international $272,866,953; worldwide $389,816,136; production budget $100,000,000."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "Jordan Belfort founded Stratton Oakmont in 1989 on Long Island, outside New York City; AP says he started it 'with a few desks and phones set up in a former Long Island auto shop'. The firm was based at 1979 Marcus Avenue, Lake Success, New York. During the 1990s it grew to about 1,000 employees.",
+      "category": "fact",
+      "historicalDate": "1989",
+      "value": 1000,
+      "unit": "people employed (approx., 1990s peak)",
+      "evidence": "MoneyWeek (2019): \"Stratton Oakmont was in trouble with the authorities almost from its founding in 1989, but it was not until 1996 that it was finally shut down.\" … \"During the 1990s Belfort's firm became extremely successful, employing 1,000 people and selling $1bn worth of shares.\" AP (2013): \"chronicles the boyish, fast-talking Belfort's antics as chairman of Stratton Oakmont Inc., the firm he started with a few desks and phones set up in a former Long Island auto shop.\" SEC (1996): \"STRATTON OAKMONT, INC.\" … \"1979 Marcus Avenue\" … \"Lake Success, New York 11042\". FINRA BrokerCheck (S19): \"This firm was formed in New York on 10/23/1986.\"",
+      "sourceIds": [
+        "S14",
+        "S08",
+        "S01",
+        "S19"
+      ],
+      "status": "disputed",
+      "confidence": "medium",
+      "discrepancy": "Founding year: MoneyWeek (secondary, unsourced) gives 1989 and says Belfort founded the firm 'initially as a franchise of Stratton Securities, though he would later buy out the parent firm'. FINRA's official record (S19) shows the corporation (CRD 18692) was formed in New York on 23 Oct 1986, with former names Oakmont Securities Inc. and Valenoti Securities Inc., so the legal entity predates 1989; when Belfort took control or renamed it was not found in an official source. No NYT, court or SEC source for 1989 was found. Staff size: MoneyWeek gives '1,000 people'; no official or contemporaneous source was found. Bloomberg (2013, not retrieved) and Wikipedia say 'more than 1,000 brokers', and Wikipedia's infobox gives 1,378 employees (see excluded). Founders: Wikipedia also names Danny Porush (and, in some versions, Kenny Greene or Brian Blake) as co-founders; FINRA disclosures name Belfort, Kenneth Greene and Daniel Porush as principals. Not used.",
+      "caveats": "Fact-check: downgraded to 'disputed'. The address (SEC) and the auto-shop start (AP) are solid; the year 1989 and the headcount rest only on MoneyWeek. Script: 'in the late 1980s' (or '1989, by most accounts') and 'about a thousand people', not 'a thousand brokers'. Belfort's title changed over time: AP calls him chairman, the SEC called him 'Stratton's President' (S03), and S02 says he was a director until March 1994.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C02",
+      "claim": "Stratton Oakmont was a 'boiler room': brokers made high-pressure cold calls to ordinary investors to sell them cheap penny stocks at inflated prices.",
+      "category": "fact",
+      "historicalDate": "1989-1996",
+      "evidence": "Bloomberg via Fortune (2018): \"For those who’ve forgotten, Belfort operated a penny-stock boiler room on New York’s Long Island called Stratton Oakmont Inc.\" AP (2013): \"Stratton Oakmont made a fortune by using deceptive, high-pressure tactics to peddle penny stocks at inflated prices.\" … \"She recalled that one of her clients, after being duped by a cold call from Stratton Oakmont, sold the family farm so he could invest.\" SEC (2000): \"Both firms were quintessential \"boiler rooms\" and the manipulations followed a standard formula.\" Court (2014): \"there is embarrassment at being identified as a victim of a boiler-room scam\".",
+      "sourceIds": [
+        "S10",
+        "S08",
+        "S03",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "The 'sold the family farm' anecdote is one victims' lawyer's recollection (Dianne Nygaard, reported by AP). If used, attribute it.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C03",
+      "claim": "HOW THE SCHEME WORKED (pump-and-dump). The SEC describes the formula: Stratton took control of the shares of the companies it brought to market, using secretly pre-arranged 'flippers'. It then made 'huge profits' by selling those shares to its own customers 'at artificially inflated prices created by the use of high-pressure sales tactics'. In AP's words, Belfort and others pumped the price up, then dumped their own shares before prices crashed, and investors were left with stocks that 'eventually turned out to be worthless' (CNBC).",
+      "category": "fact",
+      "historicalDate": "1991-1996",
+      "evidence": "SEC (2000): \"Stratton and Monroe gained control over the float of each stock by issuing allocations of IPO stock to persons with whom Stratton and Monroe had entered into secret agreements to serve as \"flippers.\"\" … \"Stratton and Monroe would then earn huge profits by selling the stock to their own customers at artificially inflated prices created by the use of high-pressure sales tactics.\" AP (2013): \"After artificially pumping the value up, Belfort and others would dump their own shares before prices crashed.\" CNBC (2018): \"Belfort pleaded guilty in 1999 to manipulating investors into buying stocks that eventually turned out to be worthless.\" Courthouse News (2018): \"Belfort, now 55, pleaded guilty to securities fraud and money laundering in 1999 after a pump-and-dump scheme that made him millions.\"",
+      "sourceIds": [
+        "S03",
+        "S08",
+        "S13",
+        "S12"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "The SEC wording comes from its complaint against Steve Madden. Those are allegations, which Madden settled without admitting or denying them (LR-17014). They cover 22 IPOs from 1991 to 1997 underwritten by Stratton and by Monroe Parker, a Stratton spin-off. Belfort himself pleaded guilty (C06), so describing the scheme in general terms is safe. 'Pump-and-dump' is the press's label; the SEC calls it 'manipulations'. The legal stage is 'conviction' because Belfort pleaded guilty; the schema has no separate 'plea' stage.",
+      "legalStage": "conviction",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C04",
+      "claim": "Investor losses and victims. Bloomberg reports Belfort 'was convicted of defrauding 1,513 investors out of more than $200 million'; CNN says investors lost 'roughly $250 million'. The court-ordered restitution was $110.4 million (C08). The judge called the victims 'more than a thousand individuals'.",
+      "category": "figure",
+      "historicalDate": "1989-1996",
+      "value": 200,
+      "unit": "USD million lost by investors (Bloomberg: 'more than')",
+      "evidence": "Bloomberg via Fortune (2018): \"He was convicted of defrauding 1,513 investors out of more than $200 million and sentenced to four years behind bars.\" CNN Money (2013): \"In all, investors lost roughly $250 million before the operation was shut down in 1996.\" Court (2014): \"That statute obligates me to consider the dignity and privacy of more than a thousand individuals who have already been victimized once as a result of Jordan Belfort.\" … \"I have obtained the list of victims from the government in connection with deciding this motion. It contains more than 1,300 names and many hundreds of addresses.\"",
+      "sourceIds": [
+        "S10",
+        "S09",
+        "S04"
+      ],
+      "status": "disputed",
+      "confidence": "medium",
+      "discrepancy": "Losses: 'more than $200 million' (Bloomberg 2018, via Fortune) vs 'roughly $250 million' (CNN Money 2013). Neither cites a court or DOJ document, and no official loss figure was found by the researcher or the fact-check. A flat 'about $200 million' appears only in Wikipedia and biography/aggregator sites, which give no traceable origin; no reliable source for 'about $200 million' was found (Bloomberg says 'more than'). The only court-documented money figure is the restitution order, $110,362,993.87 (C08). Victims: 1,513 (Bloomberg 2018; also MoneyWeek 2019 and TMZ 2026) vs the court's victim list of 'more than 1,300 names' (2014), with the judge also writing 'more than a thousand individuals'.",
+      "caveats": "Fact-check: kept 'disputed'; TMZ removed as a source (Bloomberg already gives 1,513). Best-sourced figures: 'more than a thousand victims' (court) and the $110.4 million restitution order (court). If a loss figure is used, say 'more than $200 million, according to Bloomberg'; do not say 'about $200 million' or '$250 million' as fact.",
+      "legalStage": "conviction",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C05",
+      "claim": "Regulators closed in. The SEC sued Stratton, Belfort, Porush and others on 2 November 1992. In March 1994 they settled without admitting or denying the allegations: the firm paid more than $2.5 million, and Belfort was barred from the securities industry for life and paid a $100,000 civil penalty. In a separate markup case, the NASD expelled Stratton Oakmont and fined it $500,000; Stratton's application for a stay was decided on 6 December 1996. The firm shut down in 1996.",
+      "category": "legal",
+      "historicalDate": "1992-11-02/1996-12-06",
+      "value": 100000,
+      "unit": "USD (Belfort's 1994 SEC civil penalty)",
+      "evidence": "SEC (1998): \"On November 2, 1992, this Commission filed an injunctive action against the Firm, Belfort, Porush, and other Firm personnel. On March 17, 1994, the Firm, Belfort, and Porush settled Commission proceedings, without admitting or denying the allegations.\" … \"the Firm agreed, among other things, to pay disgorgement, interest and a civil penalty of over $2.5 million\" … \"Belfort agreed to be permanently enjoined from further violations of the antifraud provisions of the securities laws, to pay a civil penalty of $100,000, and to be barred from association with any broker, dealer, investment company, investment adviser or municipal securities dealer.\" SEC (6 Dec 1996): \"The NASD censured Stratton, expelled it from NASD membership, fined the Firm $500,000, and ordered it to make restitution in the amount of $416,528.77, plus interest.\" CNN Money (2013): \"In all, investors lost roughly $250 million before the operation was shut down in 1996.\" FINRA BrokerCheck (S19): \"12/05/96 THE NASD EXPELLED STRATTON OAKMONT AND ORDERED\" … \"STRATTON WAS EXPELLED FROM THE NASD IN DECEMBER 1996.\"",
+      "sourceIds": [
+        "S02",
+        "S01",
+        "S09",
+        "S19"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "NASD expulsion date: 5 December 1996 per FINRA's official record (S19, quoting a Colorado order); the SEC's stay order is dated 6 December 1996. BrokerCheck's summary field 'expelledDate' shows 29 June 1998, which is a later, separate NASD settlement decision (unauthorized trading) that also expelled the firm; it is not the main expulsion. Say 'in December 1996'.",
+      "caveats": "The 1994 SEC case was a SETTLEMENT, with nothing admitted or denied. The NASD expulsion was a disciplinary FINDING about excessive and fraudulent markups on Master Glazier's Karate International warrants; it was not the criminal case. In the PERIOD 1994–1996, then, Belfort was already barred from the industry while the firm carried on. The SEC (S02) says he 'remained at the Firm as a director until March 1994'.",
+      "legalStage": "settlement",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C06",
+      "claim": "In 1999 Belfort pleaded guilty to securities fraud and money laundering. The court adds fraud in connection with numerous IPOs.",
+      "category": "legal",
+      "historicalDate": "1999",
+      "evidence": "Court (2014): \"After pleading guilty to securities fraud, money laundering, and fraud in connection with numerous initial public offerings, Belfort cooperated with the government.\" AP (2018): \"The Daily News reports Belfort pleaded guilty to securities fraud and money laundering in 1999.\" Courthouse News (2018): \"Belfort, now 55, pleaded guilty to securities fraud and money laundering in 1999 after a pump-and-dump scheme that made him millions.\" AP (2013): \"Belfort pleaded guilty in 1999 and agreed to become a government witness\".",
+      "sourceIds": [
+        "S04",
+        "S11",
+        "S12",
+        "S08"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The exact plea date was not retrieved. Search results mention a 'May 1999 plea agreement' and a New York Times report of 24 September 1999 (neither was retrieved). Use '1999'.",
+      "caveats": "GUILTY PLEA, so a conviction. The schema has no 'plea' stage, so legalStage is 'conviction'. The number of counts and the '34 companies' detail are not confirmed (see excluded).",
+      "legalStage": "conviction",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C07",
+      "claim": "Belfort cooperated with prosecutors. He testified twice before the sentencing judge, and the judge wrote that his cooperation 'played a crucial role' in persuading other defendants to plead guilty.",
+      "category": "fact",
+      "historicalDate": "1999-2003",
+      "evidence": "Court (2014): \"Belfort cooperated with the government. He testified before me twice and his cooperation played a crucial role in the decisions of a number of other defendants to plead guilty to charges arising out of the various fraudulent schemes Belfort engaged in.\" AP (2013): \"Belfort pleaded guilty in 1999 and agreed to become a government witness in a case against an accountant and other stock fraud defendants accused of cooking the firm's books and funneling money into a bogus holding company and overseas bank accounts.\" Courthouse News (2018): \"He spent 22 months in a California prison after agreeing to testify against other schemers\".",
+      "sourceIds": [
+        "S04",
+        "S08",
+        "S12"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "The claim that he 'wore a wire for the FBI' is popular but was not retrieved from a reliable source (see excluded).",
+      "legalStage": "conviction",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C08",
+      "claim": "In October 2003 Judge John Gleeson (EDNY) sentenced Belfort to 42 months (3½ years) in prison, followed by 3 years of supervised release. He ordered restitution of $110,362,993.87 (about $110.4 million) and directed Belfort to pay 50% of his gross monthly income to a court-appointed trustee for victims during supervised release.",
+      "category": "legal",
+      "historicalDate": "2003-10",
+      "value": 110362993.87,
+      "unit": "USD (restitution ordered)",
+      "evidence": "Court (2014): \"He was sentenced in October 2003 to a 42-month term of incarceration, which was followed by 3 years of supervised release. I also imposed an order of restitution in the amount of $110,362,993.87, and directed that Belfort pay 50% of his monthly gross income during his term of supervised release to a court-appointed trustee, who would remit the money to Belfort's victims.\" CNBC (2018): \"The judge sentenced him to 42 months in prison and ordered him to pay $110 million back to those investors.\" Bloomberg via Fortune (2018): \"At his sentencing in 2003, Belfort was ordered to pay $110.4 million in restitution and other penalties\". AP (2013): \"In 2003, after a broken marriage and a bout with drug addiction, Belfort was sentenced to 3 1/2 years behind bars and ordered to chip away at the $110 million restitution by giving 50 percent of his future earnings to the government.\"",
+      "sourceIds": [
+        "S04",
+        "S13",
+        "S10",
+        "S08"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Sentence length: 42 months (court S04; CNBC) = 3 1/2 years (AP 2013), vs 'four years' (Bloomberg via Fortune 2018; CNN 2013) vs 'two-year jail sentence' (MoneyWeek). The court is authoritative, so use 42 months / three and a half years. Sentencing date: 'October 2003' (court) vs '18 July 2003' (search-result snippets only, not retrieved). Restitution: $110,362,993.87 (court) is rounded to $110.4 million (Bloomberg) or $110 million (AP, CNBC).",
+      "caveats": "Bloomberg's '$110.4 million in restitution and other penalties' is close to the court's restitution figure. Say '$110 million in restitution'. Fact-check: the 42-month term, 3 years' supervised release, $110,362,993.87 and 50% of gross monthly income were confirmed verbatim in Judge Gleeson's Memorandum & Order (Doc 185, filed 11 June 2014). The judgment itself was not retrieved.",
+      "legalStage": "sentence",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C09",
+      "claim": "Belfort was released from federal custody on 28 April 2006 (Bureau of Prisons record), having served about 22 months in prison (press reports).",
+      "category": "date",
+      "historicalDate": "2006-04-28",
+      "value": 22,
+      "unit": "months served (press)",
+      "evidence": "Federal Bureau of Prisons inmate locator record: \"nameLast\":\"BELFORT\",\"nameFirst\":\"JORDAN\",\"nameMiddle\":\"ROSS\" … \"inmateNum\":\"56213-053\" … \"releaseCode\":\"R\" … \"actRelDate\":\"04/28/2006\". Courthouse News (2018): \"He spent 22 months in a California prison after agreeing to testify against other schemers\". CNN Money (2013): \"Belfort served 22 months of his sentence before being released.\"",
+      "sourceIds": [
+        "S06",
+        "S12",
+        "S09"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Bloomberg via Fortune (2018) says 'Belfort was released from prison in April 2008', which conflicts with the BOP's actual release date of 04/28/2006. The '22 months' figure comes from the press; the date he entered custody was not retrieved.",
+      "caveats": "The BOP's final facility code is a residential reentry (halfway-house) office in Long Beach, so the last part of his custody may have been served outside prison. Script: 'about 22 months behind bars' (attributed to press) or 'out by 2006'. Wikipedia names the prison as Taft, California; that is not confirmed here beyond Courthouse News's 'a California prison'. Fact-check: the BOP JSON record was re-fetched on 2026-12-01 and still shows 'actRelDate':'04/28/2006', release code R, register no. 56213-053.",
+      "legalStage": "sentence",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C10",
+      "claim": "Prosecutors said repayment lagged. In October 2013 they asked the court to declare Belfort in default, saying he had paid only $11.6 million of the roughly $110 million; they later withdrew the request to explore a settlement. In June 2014 the sentencing judge wrote that Belfort 'still owes over $100 million', and that his duty to pay 50% of his income had expired when his supervised release ended.",
+      "category": "figure",
+      "historicalDate": "2013-10/2014-06-11",
+      "value": 11.6,
+      "unit": "USD million paid by Oct 2013 (prosecutors)",
+      "evidence": "AP (2013): \"In early October, prosecutors asked a federal judge in Brooklyn to find Belfort in default, saying he paid only $11.6 million of the $110 million he owes as restitution for a securities fraud and money laundering conviction. They have since withdrawn the request to see if a settlement can be worked out\" … \"Book sales resulted in payments of about $700,000 from 2007 to 2009, court papers say.\" CNN Money (2013): \"As of October, Belfort had contributed only about $11.6 million to the victim fund, according to federal prosecutors .\" Court (2014): \"Belfort's court-ordered obligation to pay 50% of his gross income each month to his victims (to whom he still owes over $100 million) expired years ago when his term of supervised release ended.\"",
+      "sourceIds": [
+        "S08",
+        "S09",
+        "S04"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The amount paid was $11.6 million in October 2013 (prosecutors, via AP and CNN), then $12.8 million (2018 court documents, C11) or 'about $13 million' (AP 2018). Belfort's lawyers argued at the time that his 50% obligation had ended with probation (AP 2013).",
+      "caveats": "Attribution (fact-check): the $11.6 million figure is the prosecutors' (EDNY), stated in their October 2013 default motion and reported by AP (11 Nov 2013) and CNN Money (31 Dec 2013); the motion was later withdrawn. 'Still owes over $100 million' is Judge John Gleeson's own wording in his Memorandum & Order of 11 June 2014 (Doc 185, 98-CR-0859), a parenthetical in a ruling on Inside Edition's request for the victim list, not a formal accounting. The 2013 figure covers payments up to October 2013 only.",
+      "legalStage": "accusation",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C11",
+      "claim": "In 2018 prosecutors said in court papers that Belfort had paid $12.8 million, mainly from property he gave up at sentencing, and still owed about $97 million. Bloomberg, summarising those papers, reported that he earned at least $9 million from speaking engagements in 2013–2015 'but pocketed it all'. At the May 2018 hearing, Judge Ann Donnelly remarked: 'It seems like he has some spare change lying around.' By 30 November 2018, court documents still put repayment at $12.8 million (CNBC).",
+      "category": "figure",
+      "historicalDate": "2018-05-16",
+      "value": 12.8,
+      "unit": "USD million paid (government, 2018)",
+      "evidence": "Bloomberg via Fortune (2018): \"At his sentencing in 2003, Belfort was ordered to pay $110.4 million in restitution and other penalties, but the government says he still owes about $97 million.\" … \"Prosecutors say in court papers that Belfort paid about $700,000 to victims between 2007 to 2009, and nothing in 2010; he has also paid $12.8 million, mainly from property he relinquished at sentencing, they say.\" … \"“It seems like he has some spare change lying around,” Donnelly said\" … \"Prosecutors say Belfort earned at least $9 million in speaking engagements between 2013 and 2015 but pocketed it all.\" AP (2018): \"Belfort has so far paid off about $13 million of an owed $110 million in restitution.\" CNBC (2018): \"As of November 30, Belfort had only repaid a fraction of that amount — $12.8 million, according to court documents.\"",
+      "sourceIds": [
+        "S10",
+        "S11",
+        "S13"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Bloomberg: 'Belfort and his lawyer, Sharon Cohen Levin, dispute the government’s numbers and what he must pay.' Amount paid: $12.8 million (court documents, Bloomberg and CNBC) vs 'about $13 million' (AP). The two statements of the 2007–09 payments differ slightly ('about $700,000' in both, plus 'nothing in 2010').",
+      "caveats": "The amounts are the GOVERNMENT's figures in a contested garnishment proceeding, and Belfort disputed them. Fact-check: 'pocketed it all' is Bloomberg's paraphrase of the prosecutors' court papers, not a verbatim quote from the government; do not put it on screen as a prosecutors' quote. The $9 million speaking income is a prosecution allegation: 'prosecutors said'. Donnelly's 'spare change' line is quoted by Bloomberg only. Possible HOOK: 'ordered to repay $110 million; by 2018 prosecutors said he'd paid $12.8 million'.",
+      "legalStage": "accusation",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C12",
+      "claim": "On 30 November 2018 Judge Ann M. Donnelly (EDNY) granted the government's application to garnish Belfort's membership interests in Delos Living LLC, and rejected his claims of exemption. CNBC reported that the order covered 100% of his stake, against his argument that only 25% could be taken.",
+      "category": "legal",
+      "historicalDate": "2018-11-30",
+      "evidence": "US Attorney's Office EDNY: \"ORDER as to Jordan Ross Belfort posted on the Court's docketing system on 11/30/18: ORDER as to Jordan Ross Belfort. The government's application for a writ of continuing garnishment of the defendant's membership interests in Delos Living, LLC, is granted, and the defendant's claims of exemption is denied. Ordered by Judge Ann M. Donnelly on 11/30/2018.\" CNBC (2018): \"As part of the government’s $110 million restitution order against Belfort, of which the judge said he has only paid a \"fraction,\" the government is garnishing 100 percent of his equity interest in wellness company Delos Living.\"",
+      "sourceIds": [
+        "S05",
+        "S13"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "The value of the Delos stake, and what (if anything) it yielded for victims, was not found. Belfort's lawyer said it might be of 'no value' or 'extraordinary value' (Bloomberg, S10).",
+      "legalStage": "finding",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C13",
+      "claim": "UNVERIFIED — NOT FOR NARRATION. TMZ alone reported, citing unnamed sources, that Belfort's obligation to pay restitution 'expired on April 28, 2026', and Belfort told TMZ he had 'completed' his court-ordered restitution. The date matches 18 U.S.C. § 3613(b) (liability ends 20 years after release) applied to his BOP release date of 28 April 2006, but that is a legal inference, not a documented fact. TMZ says the trustee paid 'a much lower amount' than the nine-figure order to 1,513 victims; the last official figure found (2018) is $12.8 million repaid of $110.4 million.",
+      "category": "interpretation",
+      "historicalDate": "2026-04-28",
+      "evidence": "18 U.S.C. § 3613(b): \"The liability to pay restitution shall terminate on the date that is the later of 20 years from the entry of judgment or 20 years after the release from imprisonment of the person ordered to pay restitution.\" BOP record: \"actRelDate\":\"04/28/2006\". TMZ (13 July 2026): \"According to sources, Jordan's legal obligation to continue making restitution payments expired on April 28, 2026 ... bringing to a close more than two decades of court supervision tied to the case.\" … \"Today, I can finally say that I completed my court-ordered restitution.\" … \"While the restitution obligation was originally set at a 9-figure sum, the court-appointed trustee ultimately distributed a much lower amount to 1,513 victims of the fraud before Jordan's payment obligation expired.\" CNBC (2018): \"As of November 30, Belfort had only repaid a fraction of that amount — $12.8 million, according to court documents.\"",
+      "sourceIds": [
+        "S07",
+        "S06",
+        "S15",
+        "S13"
+      ],
+      "status": "unverified",
+      "confidence": "low",
+      "discrepancy": "Belfort says he 'completed' his restitution, while TMZ says the trustee paid 'a much lower amount' than ordered. Some aggregator sites claim he 'completed $110 million' (El-Balad); others estimate $13.5–$13.75 million repaid, or 12.5 cents on the dollar (Celebrity Net Worth). None is official (see excluded). Fact-check (2026-12-01): searches of DOJ, govinfo.gov (holds only the 2014 opinion), CNBC, Fortune, Bloomberg and the general web found no court order, docket entry, DOJ statement, or wire/major-paper report (Reuters, AP, NYT, Bloomberg, Business Insider, Fortune) confirming the expiry or a final total; every report found traces back to TMZ (republished by Yahoo and AOL). CourtListener and PACER could not be accessed.",
+      "caveats": "Fact-check: downgraded from 'interpretation' (medium) to 'unverified' (low). The sole report is a tabloid relying on unnamed sources; the statute-plus-release-date calculation is an inference, and whether § 3613(b)'s restitution sentence (added 2016) governs this 2003 judgment, or whether any tolling applies, was not checked against case law. Do NOT narrate the expiry, the 'not paid off, it expired' twist, or any 2026 repayment total. Usable alternative (C11): 'By 2018, prosecutors said he'd paid back $12.8 million of $110 million.' To make this usable, confirm it from the EDNY docket (PACER 1:98-cr-00859) or a DOJ/wire report.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C14",
+      "claim": "The Wolf of Wall Street, directed by Martin Scorsese and based on Belfort's memoir, was released on 25 December 2013 with Leonardo DiCaprio as Belfort. On its original release it grossed about $390 million worldwide ($392.0 million per Box Office Mojo; $389.8 million per The Numbers; Box Office Mojo's $423.1 million includes later re-releases), on a listed budget of $100 million.",
+      "category": "figure",
+      "historicalDate": "2013-12-25",
+      "value": 392,
+      "unit": "USD million worldwide gross (original release)",
+      "evidence": "Box Office Mojo: \"Earliest Release Date Wed Dec 25, 2013\" … \"Original Release Dec 25-Sep 25, 2014 50 areas $116,900,694 $275,100,000 $392,000,694\" … \"Worldwide\" \"$423,064,301\" … \"Budget $100,000,000\". CNBC (2018): \"Belfort, depicted by Leonardo DiCaprio in the Martin Scorsese-directed film\". Bloomberg via Fortune (2018): \"His brash behavior was glorified on screen by Leonardo DiCaprio in the movie based on Belfort’s memoir. The 2013 film made about $100 million and helped start Belfort’s second career as a motivational speaker.\" CNN Money (2013): \"\"The Wolf of Wall Street\" opened on Christmas and made $34.3 million during its first five days in theaters, after costing more than $100 million to make.\" The Numbers: \"Worldwide Box Office\" \"$389,816,136\" … \"Production Budget: $100,000,000\".",
+      "sourceIds": [
+        "S16",
+        "S13",
+        "S10",
+        "S09",
+        "S20"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Worldwide: $392,000,694 on original release (Box Office Mojo) vs $389,816,136 (The Numbers); $423.1 million including the 2022 and 2026 re-releases (Box Office Mojo). Domestic: $116,900,694 (BOM) vs $116,949,183 (The Numbers). Bloomberg's 'about $100 million' is the US (domestic) gross; InvestmentNews's version of the same story says 'in the U.S. alone'.",
+      "caveats": "Box-office databases are industry estimates, not audited studio figures, and they differ by about $2 million. Script: 'nearly $400 million worldwide' or 'about $390 million'; do not say '$392 million' as exact.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "C15",
+      "claim": "LINK TO CASE 004 (1MDB). US prosecutors allege that the film was partly paid for with money stolen from Malaysia's 1MDB fund, via Red Granite Pictures (co-founded by the Malaysian prime minister's stepson). In 2018 Red Granite paid the US $60 million to settle, without admitting wrongdoing.",
+      "category": "fact",
+      "historicalDate": "2018-03-07",
+      "value": 60,
+      "unit": "USD million (Red Granite settlement)",
+      "evidence": "DOJ (2018): \"As alleged, the bond proceeds transferred to Malaysian Official #1’s close relative were later used by the relative’s U.S. motion picture company to assist in the production of the film “The Wolf of Wall Street.”\" Reuters/CNBC (7 March 2018): \"The company behind the 2013 film, \"The Wolf of Wall Street\", agreed to pay the United States government $60 million to settle a civil lawsuit that sought to seize assets allegedly bought with money stolen from a Malaysian state fund.\" … \"The film's producer, Red Granite Pictures, co-founded by the Malaysian prime minister's stepson\" … \"The settlement also stipulates that the payment should not be construed as \"an admission of wrongdoing or liability on the part of Red Granite\".\"",
+      "sourceIds": [
+        "S17",
+        "S18"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "The funding is the DOJ's ALLEGATION, and Red Granite SETTLED without admitting wrongdoing. Belfort, Scorsese and DiCaprio were not accused of anything in the 1MDB case. Do not imply that they were. The quotes are copied from episodes/malaysia-1mdb/research.json C05, where a fact-check found them verbatim.",
+      "legalStage": "settlement",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C16",
+      "claim": "Belfort now earns his living as a motivational speaker and sales trainer, and as an author.",
+      "category": "fact",
+      "historicalDate": "2013-2026",
+      "evidence": "CNN Money (2013): \"Belfort currently earns a living doing sales training and motivational speeches about his rise and fall.\" Courthouse News (2018): \"has since built a career on giving advice about sales, both as an author and motivational speaker.\" Bloomberg via Fortune (2018): \"He was scheduled to be in Lithuania giving a motivational speech.\" AP (2013): \"The new Belfort is a business consultant who claims he would never tell a lie\".",
+      "sourceIds": [
+        "S09",
+        "S12",
+        "S10",
+        "S08"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "caveats": "The most recent reputable source retrieved for his occupation is from 2018. TMZ (2026, S15) confirms he is still giving public statements but does not describe his work. Script: 'he became a motivational speaker'. CNN reports his claimed fee ('as much as $50,000 a day', from Bloomberg Businessweek) as his own claim; do not state it as fact.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "Elijah (owner, approved in chat)",
+        "date": "2026-12-02"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "claim": "Stratton Oakmont employed more than 1,000 brokers (or 1,378 employees).",
+      "reason": "'More than 1,000 brokers' comes from Bloomberg 2013 (HTTP 403, not retrieved) and Wikipedia; 1,378 is from Wikipedia's infobox only. The retrieved secondary source (MoneyWeek) says '1,000 people'. Use 'about a thousand people'.",
+      "sourceIds": [
+        "S14"
+      ]
+    },
+    {
+      "claim": "Belfort and Porush admitted manipulating the stock of at least 34 companies, pleading guilty to 10 counts.",
+      "reason": "The figures appear in MoneyWeek (34 companies, no source given) and Wikipedia (which cites the NYT, 24 Sept 1999). The NYT article and the plea record were not retrieved.",
+      "sourceIds": [
+        "S14"
+      ]
+    },
+    {
+      "claim": "Belfort was sentenced on 18 July 2003 to four years.",
+      "reason": "The date was seen only in search snippets. The sentencing judge's own opinion says 'sentenced in October 2003 to a 42-month term' (C08).",
+      "sourceIds": [
+        "S04"
+      ]
+    },
+    {
+      "claim": "Victims got back about $13.75 million (12.5 cents on the dollar) / Belfort repaid the full $110 million by 2026.",
+      "reason": "These are estimates or assertions by Celebrity Net Worth and an aggregator (El-Balad), seen in search results with no court or trustee figure behind them. The last documented figure is $12.8 million (court documents, Nov 2018).",
+      "sourceIds": [
+        "S13",
+        "S15"
+      ]
+    },
+    {
+      "claim": "Belfort sold the film rights for $940,500 (or $1 million).",
+      "reason": "Seen in search results (Radar Online, Fox Business headline) only; the pages were not retrieved. Not needed for the Short.",
+      "sourceIds": []
+    },
+    {
+      "claim": "Belfort wore a wire for the FBI and served his time at Taft Correctional Institution, California.",
+      "reason": "Popular details (Wikipedia) not confirmed by a retrieved source; Courthouse News says only 'a California prison' and that he agreed 'to testify against other schemers'.",
+      "sourceIds": [
+        "S12"
+      ]
+    },
+    {
+      "claim": "Lifestyle details from the film (Quaaludes, the 166-foot yacht, the sinking, dwarf-tossing).",
+      "reason": "Some appear in AP (2013) or in Belfort's own Facebook post (quoted by CNN), but they rest on Belfort's memoir and are not needed for a facts-and-money Short. Avoid presenting film scenes as documented fact.",
+      "sourceIds": [
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "claim": "Investors lost about $200 million (flat figure).",
+      "reason": "Fact-check: 'about/approximately $200 million' appears only in Wikipedia and biography/aggregator sites with no traceable court or DOJ origin. The nearest reliable source, Bloomberg (2018), says 'more than $200 million'; CNN (2013) says 'roughly $250 million'. Use C04's attributed wording or the court's $110.4 million restitution figure.",
+      "sourceIds": [
+        "S10",
+        "S09"
+      ]
+    }
+  ],
+  "data": []
+}

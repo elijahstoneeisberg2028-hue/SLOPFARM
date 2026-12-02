@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "episodeId": "stratton-oakmont",
+  "generatedAt": "2026-12-02T05:47:27.976Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 39.5667,
+  "words": 91,
+  "wps": 2.74,
+  "hook": {
+    "text": "He owed his victims $110 million.",
+    "seconds": 2.78,
+    "firstVisual": "counter: Restitution ordered · 2003",
+    "strategy": null,
+    "score": 61
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 3.4333,
+        "inferred": false
+      },
+      {
+        "sceneId": "who",
+        "role": "context",
+        "start": 3.1333,
+        "end": 6.7667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-calls",
+        "role": "escalation",
+        "start": 6.4667,
+        "end": 10.7333,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-trick",
+        "role": "escalation",
+        "start": 10.4333,
+        "end": 15.9667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-plea",
+        "role": "turn",
+        "start": 15.6667,
+        "end": 19.3,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-sentence",
+        "role": "turn",
+        "start": 19,
+        "end": 23.6667,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-film",
+        "role": "escalation",
+        "start": 23.3667,
+        "end": 29,
+        "inferred": false
+      },
+      {
+        "sceneId": "the-payback",
+        "role": "consequence",
+        "start": 28.7,
+        "end": 36.2,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 35.9,
+        "end": 39.5667,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 88% of transitions."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "He owed his victims $110 million.",
+      "start": 0.157,
+      "end": 2.784,
+      "words": 6,
+      "syllables": 13,
+      "wps": 2.28,
+      "numbers": [
+        "$110 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 1,
+      "text": "He’s the real Wolf of Wall Street: Jordan Belfort.",
+      "start": 3.357,
+      "end": 6.136,
+      "words": 9,
+      "syllables": 11,
+      "wps": 3.24,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Wolf of Wall Street",
+        "Jordan Belfort"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-calls",
+      "index": 2,
+      "text": "His brokers cold-called ordinary people and pushed cheap penny stocks.",
+      "start": 6.691,
+      "end": 10.117,
+      "words": 10,
+      "syllables": 18,
+      "wps": 2.92,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-trick",
+      "index": 3,
+      "text": "The trick: pump the price up, dump their own shares — and leave customers holding worthless stock.",
+      "start": 10.657,
+      "end": 15.361,
+      "words": 16,
+      "syllables": 20,
+      "wps": 3.4,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.1
+    },
+    {
+      "sceneId": "the-plea",
+      "index": 4,
+      "text": "In 1999, he pleaded guilty to fraud.",
+      "start": 15.89,
+      "end": 18.727,
+      "words": 7,
+      "syllables": 14,
+      "wps": 2.47,
+      "numbers": [],
+      "dates": [
+        "1999"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-sentence",
+      "index": 5,
+      "text": "His sentence: 42 months.",
+      "start": 19.224,
+      "end": 21.182,
+      "words": 4,
+      "syllables": 7,
+      "wps": 2.04,
+      "numbers": [
+        "42"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-sentence",
+      "index": 6,
+      "text": "He served about 22.",
+      "start": 21.586,
+      "end": 23.03,
+      "words": 4,
+      "syllables": 7,
+      "wps": 2.77,
+      "numbers": [
+        "22"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "the-film",
+      "index": 7,
+      "text": "Then his story became a hit film: about $390 million worldwide.",
+      "start": 23.591,
+      "end": 28.37,
+      "words": 11,
+      "syllables": 23,
+      "wps": 2.3,
+      "numbers": [
+        "$390 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.14
+    },
+    {
+      "sceneId": "the-payback",
+      "index": 8,
+      "text": "And that $110 million?",
+      "start": 28.924,
+      "end": 30.845,
+      "words": 4,
+      "syllables": 10,
+      "wps": 2.08,
+      "numbers": [
+        "$110 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 1
+    },
+    {
+      "sceneId": "the-payback",
+      "index": 9,
+      "text": "By 2018, prosecutors said he had repaid just $12.8 million.",
+      "start": 31.322,
+      "end": 35.587,
+      "words": 10,
+      "syllables": 22,
+      "wps": 2.34,
+      "numbers": [
+        "$12.8 million"
+      ],
+      "dates": [
+        "2018"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.17
+    },
+    {
+      "sceneId": "payoff",
+      "index": 10,
+      "text": "Today, he earns his living teaching people how to sell.",
+      "start": 36.124,
+      "end": 38.598,
+      "words": 10,
+      "syllables": 14,
+      "wps": 4.04,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.17
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did it come to this — \"He owed his victims $110 million\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.157,
+          "text": "He owed his victims $110 million."
+        },
+        "resolved": null,
+        "evidence": [
+          "outcome-first hook (million) leaves \"how?\" open"
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "And that $110 million?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "the-payback",
+          "t": 28.924,
+          "text": "And that $110 million?"
+        },
+        "resolved": null,
+        "evidence": []
+      }
+    ],
+    "openAtEnd": 2
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 5,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 3,
+      "numbers": 2,
+      "names": 0
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 0,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 39.57,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 39.6,
+    "estimatedSeconds": 41.9,
+    "essentialBeats": 7,
+    "rationale": [
+      "8 narrated scene(s) introduce new verified claims → 7.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+      "Actual length 39.6 s is under 55–60 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 41.9 s vs narration 39.6 s (-2.3 s)."
+    ]
+  },
+  "scores": {
+    "overall": 84,
+    "opening": 79,
+    "momentum": 100,
+    "clarity": 100,
+    "curiosity": 56,
+    "payoff": 100,
+    "pacing": 75
+  },
+  "findings": [
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "39.6 s against a recommended 55–60 s for 7 essential beat(s).",
+      "evidence": [
+        "8 narrated scene(s) introduce new verified claims → 7.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+        "Actual length 39.6 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 41.9 s vs narration 39.6 s (-2.3 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 2.8 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.784
+      ],
+      "evidence": [
+        "He owed his victims $110 million."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How did it come to this — \"He owed his victims $110 million\"?",
+      "sceneId": "cold-open",
+      "at": [
+        0.157,
+        0.157
+      ],
+      "evidence": [
+        "He owed his victims $110 million."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: And that $110 million?",
+      "sceneId": "the-payback",
+      "at": [
+        28.924,
+        28.924
+      ],
+      "evidence": [
+        "And that $110 million?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    }
+  ]
+}

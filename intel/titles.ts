@@ -226,7 +226,8 @@ export function generateTitles(ctx: StoryContext, opts?: {hooks?: Hook[]}): Titl
 	add(role && inst && collapseClaim, `The ${role} Who Broke ${inst}`, 'consequence', [collapseClaim, ...(actor?.claims.slice(0, 1) ?? [])], 'Consequence label in the channel style.');
 	const nobody = actor ? usable.find((c) => /\b(nobody|no one)\b/i.test(c.claim) && new RegExp(`\\b${actor.surname}\\b`, 'i').test(c.claim)) : undefined;
 	add(nobody && actor, `Why Was Nobody Checking ${actor?.surname}?`, 'question', [nobody?.id], 'Question built on a documented interpretation claim.');
-	add(fs.sentence && actor, `${actor?.name}: ${titleCase(fs.sentence?.phrase ?? '')} in Prison`, 'character', [fs.sentence?.claim], 'Character outcome; the sentence is a documented court outcome.');
+	// "Sentenced to", not "… in Prison": the sentence is documented, time actually served often differs.
+	add(fs.sentence && actor, `${actor?.name}: Sentenced to ${titleCase(fs.sentence?.phrase ?? '')}`, 'character', [fs.sentence?.claim], 'Character outcome; the sentence is a documented court outcome.');
 
 	// The episode's own title and short eligible hooks are candidates too.
 	const meta = stripMarkup(ctx.episode.meta.title ?? '').trim();

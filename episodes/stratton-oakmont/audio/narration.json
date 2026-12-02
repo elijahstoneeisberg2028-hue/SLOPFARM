@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "episodeId": "stratton-oakmont",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-02T05:47:27.947Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 2.8763,
+      "hash": "7f64f6e8691fa92d",
+      "source": "chatterbox",
+      "text": "He owed his victims $110 million.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0572,
+          "end": 0.1147,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "owed",
+          "start": 0.2105,
+          "end": 0.3447,
+          "charStart": 3,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 0.3831,
+          "end": 0.4981,
+          "charStart": 8,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "victims",
+          "start": 0.5556,
+          "end": 0.9582,
+          "charStart": 12,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "$110",
+          "start": 1.1307,
+          "end": 1.8209,
+          "charStart": 20,
+          "charEnd": 24,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 1.955,
+          "end": 2.6835,
+          "charStart": 25,
+          "charEnd": 33,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "He owed his victims one hundred and ten million dollars.",
+          "cer": 0.065,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "file": "audio/narration/who.wav",
+      "duration": 3.0289,
+      "hash": "bc347a482773d8e6",
+      "source": "chatterbox",
+      "text": "He’s the real Wolf of Wall Street: Jordan Belfort.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He’s",
+          "start": 0.0572,
+          "end": 0.2105,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.3063,
+          "end": 0.3638,
+          "charStart": 5,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "real",
+          "start": 0.4212,
+          "end": 0.632,
+          "charStart": 9,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "Wolf",
+          "start": 0.747,
+          "end": 0.9386,
+          "charStart": 14,
+          "charEnd": 18,
+          "emphasis": "gold"
+        },
+        {
+          "text": "of",
+          "start": 1.0344,
+          "end": 1.0727,
+          "charStart": 19,
+          "charEnd": 21,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Wall",
+          "start": 1.1302,
+          "end": 1.3027,
+          "charStart": 22,
+          "charEnd": 26,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Street:",
+          "start": 1.3793,
+          "end": 1.6093,
+          "charStart": 27,
+          "charEnd": 34,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Jordan",
+          "start": 1.9159,
+          "end": 2.2033,
+          "charStart": 35,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "Belfort.",
+          "start": 2.3183,
+          "end": 2.8356,
+          "charStart": 42,
+          "charEnd": 50,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "He's the real Wolf of Wall Street, Jordan Bell-fort.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-calls",
+      "file": "audio/narration/the-calls.wav",
+      "duration": 3.6753,
+      "hash": "d472fa00aa358d9e",
+      "source": "chatterbox",
+      "text": "His brokers cold-called ordinary people and pushed cheap penny stocks.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "His",
+          "start": 0.0572,
+          "end": 0.1529,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "brokers",
+          "start": 0.2295,
+          "end": 0.5549,
+          "charStart": 4,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "cold-called",
+          "start": 0.6315,
+          "end": 1.0718,
+          "charStart": 12,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "ordinary",
+          "start": 1.1867,
+          "end": 1.4738,
+          "charStart": 24,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "people",
+          "start": 1.5313,
+          "end": 1.7993,
+          "charStart": 33,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "and",
+          "start": 2.0673,
+          "end": 2.1439,
+          "charStart": 40,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "pushed",
+          "start": 2.2396,
+          "end": 2.4694,
+          "charStart": 44,
+          "charEnd": 50,
+          "emphasis": null
+        },
+        {
+          "text": "cheap",
+          "start": 2.5651,
+          "end": 2.7757,
+          "charStart": 51,
+          "charEnd": 56,
+          "emphasis": null
+        },
+        {
+          "text": "penny",
+          "start": 2.9288,
+          "end": 3.1394,
+          "charStart": 57,
+          "charEnd": 62,
+          "emphasis": "gold"
+        },
+        {
+          "text": "stocks.",
+          "start": 3.1968,
+          "end": 3.484,
+          "charStart": 63,
+          "charEnd": 70,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "His brokers cold-called ordinary people and pushed cheap penny stocks.",
+          "cer": 0.102,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-trick",
+      "file": "audio/narration/the-trick.wav",
+      "duration": 4.9482,
+      "hash": "1fc59f6b9fd56ae7",
+      "source": "chatterbox",
+      "text": "The trick: pump the price up, dump their own shares — and leave customers holding worthless stock.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0572,
+          "end": 0.1145,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "trick:",
+          "start": 0.1719,
+          "end": 0.3631,
+          "charStart": 4,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "pump",
+          "start": 0.6881,
+          "end": 0.8411,
+          "charStart": 11,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.9367,
+          "end": 0.994,
+          "charStart": 16,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "price",
+          "start": 1.0514,
+          "end": 1.2808,
+          "charStart": 20,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "up,",
+          "start": 1.3956,
+          "end": 1.4529,
+          "charStart": 26,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "dump",
+          "start": 1.9309,
+          "end": 2.0648,
+          "charStart": 30,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "their",
+          "start": 2.1795,
+          "end": 2.3133,
+          "charStart": 35,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "own",
+          "start": 2.4089,
+          "end": 2.4854,
+          "charStart": 41,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "shares",
+          "start": 2.581,
+          "end": 2.8487,
+          "charStart": 45,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "—",
+          "start": 2.8487,
+          "end": 2.8487,
+          "charStart": 52,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "and",
+          "start": 2.9252,
+          "end": 2.9825,
+          "charStart": 54,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "leave",
+          "start": 3.0399,
+          "end": 3.2311,
+          "charStart": 58,
+          "charEnd": 63,
+          "emphasis": null
+        },
+        {
+          "text": "customers",
+          "start": 3.2884,
+          "end": 3.69,
+          "charStart": 64,
+          "charEnd": 73,
+          "emphasis": null
+        },
+        {
+          "text": "holding",
+          "start": 3.7473,
+          "end": 4.015,
+          "charStart": 74,
+          "charEnd": 81,
+          "emphasis": null
+        },
+        {
+          "text": "worthless",
+          "start": 4.0915,
+          "end": 4.5121,
+          "charStart": 82,
+          "charEnd": 91,
+          "emphasis": "gold"
+        },
+        {
+          "text": "stock.",
+          "start": 4.5312,
+          "end": 4.7607,
+          "charStart": 92,
+          "charEnd": 98,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "The trick, pump the price up, dump their own shares and leave customers holding worthless stock.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-plea",
+      "file": "audio/narration/the-plea.wav",
+      "duration": 3.0271,
+      "hash": "a00d746b4df39924",
+      "source": "chatterbox",
+      "text": "In 1999, he pleaded guilty to fraud.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0571,
+          "end": 0.0955,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "1999,",
+          "start": 0.1722,
+          "end": 1.1305,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 1.4947,
+          "end": 1.5714,
+          "charStart": 9,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "pleaded",
+          "start": 1.648,
+          "end": 1.9164,
+          "charStart": 12,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "guilty",
+          "start": 2.0122,
+          "end": 2.3189,
+          "charStart": 20,
+          "charEnd": 26,
+          "emphasis": "gold"
+        },
+        {
+          "text": "to",
+          "start": 2.3956,
+          "end": 2.4722,
+          "charStart": 27,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "fraud.",
+          "start": 2.5489,
+          "end": 2.8939,
+          "charStart": 30,
+          "charEnd": 36,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "In nineteen ninety-nine, he pleaded guilty to fraud.",
+          "cer": 0.143,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-sentence",
+      "file": "audio/narration/the-sentence.wav",
+      "duration": 4.0593,
+      "hash": "e772a184878ae6ae",
+      "source": "chatterbox",
+      "text": "His sentence: 42 months. He served about 22.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "His",
+          "start": 0.0572,
+          "end": 0.1532,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "sentence:",
+          "start": 0.2108,
+          "end": 0.5756,
+          "charStart": 4,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "42",
+          "start": 1.2092,
+          "end": 1.6316,
+          "charStart": 14,
+          "charEnd": 16,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "months.",
+          "start": 1.7468,
+          "end": 2.0156,
+          "charStart": 17,
+          "charEnd": 24,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "He",
+          "start": 2.4192,
+          "end": 2.4961,
+          "charStart": 25,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "served",
+          "start": 2.5731,
+          "end": 2.8234,
+          "charStart": 28,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 2.8811,
+          "end": 3.0736,
+          "charStart": 35,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "22.",
+          "start": 3.1506,
+          "end": 3.8628,
+          "charStart": 41,
+          "charEnd": 44,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "His sentence, forty-two months.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "He served about twenty-two.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-film",
+      "file": "audio/narration/the-film.wav",
+      "duration": 5.03,
+      "hash": "783cd0ab1a56fbc3",
+      "source": "chatterbox",
+      "text": "Then his story became a hit film: about $390 million worldwide.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.0572,
+          "end": 0.191,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 0.2675,
+          "end": 0.3631,
+          "charStart": 5,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "story",
+          "start": 0.4013,
+          "end": 0.6881,
+          "charStart": 9,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "became",
+          "start": 0.7455,
+          "end": 1.0131,
+          "charStart": 15,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.0514,
+          "end": 1.0705,
+          "charStart": 22,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "hit",
+          "start": 1.1087,
+          "end": 1.2617,
+          "charStart": 24,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "film:",
+          "start": 1.3573,
+          "end": 1.5867,
+          "charStart": 28,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 2.1985,
+          "end": 2.3897,
+          "charStart": 34,
+          "charEnd": 39,
+          "emphasis": null
+        },
+        {
+          "text": "$390",
+          "start": 2.4471,
+          "end": 3.3265,
+          "charStart": 40,
+          "charEnd": 44,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 3.403,
+          "end": 4.0339,
+          "charStart": 45,
+          "charEnd": 52,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "worldwide.",
+          "start": 4.1104,
+          "end": 4.8369,
+          "charStart": 53,
+          "charEnd": 63,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then his story became a hit film, about three hundred and ninety million dollars worldwide.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "the-payback",
+      "file": "audio/narration/the-payback.wav",
+      "duration": 6.913,
+      "hash": "8f4a3c3f6098cd94",
+      "source": "chatterbox",
+      "text": "And that $110 million? By 2018, prosecutors said he had repaid just $12.8 million.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "And",
+          "start": 0.0571,
+          "end": 0.1148,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "that",
+          "start": 0.1724,
+          "end": 0.2684,
+          "charStart": 4,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "$110",
+          "start": 0.4413,
+          "end": 1.1904,
+          "charStart": 9,
+          "charEnd": 13,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million?",
+          "start": 1.2672,
+          "end": 1.9779,
+          "charStart": 14,
+          "charEnd": 22,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "By",
+          "start": 2.4551,
+          "end": 2.5508,
+          "charStart": 23,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "2018,",
+          "start": 2.6273,
+          "end": 3.2394,
+          "charStart": 26,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "prosecutors",
+          "start": 3.5263,
+          "end": 4.0427,
+          "charStart": 32,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 4.081,
+          "end": 4.234,
+          "charStart": 44,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 4.2914,
+          "end": 4.3487,
+          "charStart": 49,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 4.387,
+          "end": 4.4635,
+          "charStart": 52,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "repaid",
+          "start": 4.5209,
+          "end": 4.9226,
+          "charStart": 56,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "just",
+          "start": 4.9991,
+          "end": 5.1712,
+          "charStart": 63,
+          "charEnd": 67,
+          "emphasis": null
+        },
+        {
+          "text": "$12.8",
+          "start": 5.2095,
+          "end": 5.9554,
+          "charStart": 68,
+          "charEnd": 73,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 6.032,
+          "end": 6.7205,
+          "charStart": 74,
+          "charEnd": 82,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "And that one hundred and ten million dollars?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "By twenty eighteen, prosecutors said he had repaid just twelve point eight million dollars.",
+          "cer": 0.013,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 2.7237,
+      "hash": "c7f83e90e747c6a5",
+      "source": "chatterbox",
+      "text": "Today, he earns his living teaching people how to sell.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Today,",
+          "start": 0.0572,
+          "end": 0.2873,
+          "charStart": 0,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.4024,
+          "end": 0.4599,
+          "charStart": 7,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "earns",
+          "start": 0.575,
+          "end": 0.7284,
+          "charStart": 10,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 0.7667,
+          "end": 0.8818,
+          "charStart": 16,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "living",
+          "start": 0.9393,
+          "end": 1.1503,
+          "charStart": 20,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "teaching",
+          "start": 1.227,
+          "end": 1.5146,
+          "charStart": 27,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "people",
+          "start": 1.5913,
+          "end": 1.8406,
+          "charStart": 36,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "how",
+          "start": 1.8982,
+          "end": 1.9941,
+          "charStart": 43,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 2.0708,
+          "end": 2.1283,
+          "charStart": 47,
+          "charEnd": 49,
+          "emphasis": null
+        },
+        {
+          "text": "sell.",
+          "start": 2.205,
+          "end": 2.531,
+          "charStart": 50,
+          "charEnd": 55,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Today, he earns his living teaching people how to sell.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

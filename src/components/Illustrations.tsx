@@ -122,10 +122,10 @@ const TradingPit: React.FC<IllProps> = ({width, height, delay = 0}) => {
 					{...dash(2400, prog(frame, delay + r * 4, 30))}
 				/>
 			))}
-			{/* overhead board */}
+			{/* overhead board — generic labels: an illustration must never pair a real market symbol with invented prices */}
 			<g opacity={p}>
 				<rect x={110} y={40} width={580} height={120} fill="#0b0b0c" stroke={color.gold} strokeWidth={2} />
-				{['NK225', 'JGB', 'EYEN'].map((sym, i) => {
+				{['BID', 'ASK', 'LAST'].map((sym, i) => {
 					const v = (19000 - frame * 3 * (i + 1) + random(`pit${i}${Math.floor(frame / 8)}`) * 40).toFixed(0);
 					return (
 						<g key={sym}>
