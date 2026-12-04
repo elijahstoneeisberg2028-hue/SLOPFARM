@@ -1,0 +1,306 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "qatar-jet",
+  "caseNumber": "010",
+  "meta": {
+    "title": "The $400 Million Jet Qatar Offered Trump",
+    "description": "In May 2025, Qatar’s ruling family offered a Boeing 747-8 for President Trump to use as Air Force One. Trump called it a gift to the Defense Department, “free of charge”, and said it would later go to his presidential library; the White House now says no final decision has been made. The Pentagon accepted it, the Air Force estimated the refit at “probably less than $400 million”, partly paid from leftover nuclear-missile programme funds, and the jet first flew as Air Force One in July 2026. The $400 million figure is the list price of a new 747-8. Documentary, not investment advice.",
+    "subject": "The Qatari Boeing 747-8 accepted for use as Air Force One",
+    "period": "May 2025 – November 2026",
+    "location": "Washington, D.C. · Doha",
+    "hook": "Qatar’s royal family offered Trump a $400 million jet.",
+    "tags": [
+      "Trump",
+      "Air Force One",
+      "Qatar",
+      "Qatar jet",
+      "Trump Qatar plane",
+      "Boeing 747",
+      "Pentagon",
+      "politics and money",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "qatar-jet-trump",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "Qatar’s royals offered Trump a **$400 million** jet.",
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "QATAR · MAY 2025",
+        "lines": [
+          "A **$400M** jet",
+          "*for Trump*"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "gift",
+      "beat": "escalation",
+      "narration": "He called it a *gift* to the military. Free of charge.",
+      "claims": [
+        "C04",
+        "C05"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "…the Defense Department is getting a GIFT, FREE OF CHARGE, of a 747 aircraft…",
+        "attribution": "Donald Trump",
+        "context": "Truth Social, 11 May 2025",
+        "claimId": "C04"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "stupid",
+      "beat": "escalation",
+      "narration": "Saying no, he said, would make him *“a stupid person.”*",
+      "claims": [
+        "C05"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "I could be a stupid person and say, “No, we don’t want a free, very expensive airplane.”",
+        "attribution": "President Donald Trump",
+        "context": "White House, 12 May 2025",
+        "claimId": "C05"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "library",
+      "beat": "turn",
+      "narration": "And after his presidency? *“It’ll go to my library.”*",
+      "claims": [
+        "C06",
+        "C14"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "It’ll go to my library.",
+        "attribution": "President Donald Trump, May 2025",
+        "context": "White House, Aug 2026: “No final decision has been made yet”",
+        "claimId": "C06"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "critics",
+      "beat": "escalation",
+      "narration": "Even Republicans objected. Ted Cruz warned of *espionage* problems.",
+      "claims": [
+        "C11"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "I also think the plane poses significant espionage and surveillance problems.",
+        "attribution": "Sen. Ted Cruz (R-Texas)",
+        "context": "May 2025",
+        "claimId": "C11"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "accepted",
+      "beat": "escalation",
+      "narration": "The Pentagon accepted it anyway.",
+      "claims": [
+        "C08"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2025-05-21",
+        "label": "21 May 2025",
+        "sublabel": "Defense Secretary Pete Hegseth accepts the jet",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "cost",
+      "beat": "turn",
+      "narration": "The catch? Refitting the free jet: up to **$400 million**.",
+      "claims": [
+        "C12"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Air Force estimate to refit the jet",
+        "from": 0,
+        "to": 400,
+        "prefix": "Up to $",
+        "suffix": "M",
+        "decimals": 0,
+        "accent": "crimson",
+        "sublabel": "“Probably less than $400 million” · Air Force Secretary, June 2025",
+        "rollSeconds": 1,
+        "sourceId": "S14",
+        "sourceLabel": "Reuters"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "missiles",
+      "beat": "escalation",
+      "narration": "Some of the money came from a *nuclear missile* program.",
+      "claims": [
+        "C13"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "PAID PARTLY FROM",
+        "lines": [
+          "**Nuclear missile**",
+          "funds",
+          "*Sentinel ICBM leftovers*"
+        ],
+        "style": "stack",
+        "align": "left"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "flight",
+      "beat": "escalation",
+      "narration": "In July 2026, it finally flew him as Air Force One.",
+      "claims": [
+        "C15"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2026-07-01",
+        "label": "1 July 2026",
+        "sublabel": "First flight as Air Force One",
+        "style": "stamp",
+        "accent": "gold"
+      },
+      "transition": {
+        "type": "iris",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "His verdict? *“When they give you a 747, you say two words: thank you.”*",
+      "claims": [
+        "C17"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "TRUMP · OCTOBER 2026",
+        "lines": [
+          "“Two words:”",
+          "**“Thank you.”**"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 010 · 2025",
+    "headline": "The “Free” Jet",
+    "figure": "$400M",
+    "figureLabel": "List price of a new 747-8",
+    "figureClaim": "C02",
+    "subject": "Qatar · Air Force One",
+    "date": "2025",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

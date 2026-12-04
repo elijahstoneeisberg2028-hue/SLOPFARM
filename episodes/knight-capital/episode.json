@@ -2,7 +2,7 @@
   "$schema": "../../schema/episode.schema.json",
   "schemaVersion": 1,
   "id": "knight-capital",
-  "caseNumber": "010",
+  "caseNumber": "016",
   "meta": {
     "title": "Knight Capital's 45-minute meltdown",
     "description": "One or two sentences for the YouTube description: what happened, who, when, and why it matters.",

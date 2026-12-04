@@ -1,0 +1,1864 @@
+{
+  "episodeId": "huang-senate",
+  "checkedAt": "2026-12-03T18:14:26.757Z",
+  "passed": true,
+  "summary": {
+    "pass": 25,
+    "warn": 3,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (1 warnings)"
+    },
+    {
+      "group": "Inputs",
+      "name": "Validation warning",
+      "status": "warn",
+      "detail": "scene 3 \"woman\": claim C02 is an ALLEGATION — narration must not present it as proven."
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "warn",
+      "detail": "8 claims cited; not fully verified: C02 (allegation)"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "pass",
+      "detail": "all cited claims approved"
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C02, C07, C08, C09 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "pass",
+      "detail": "46.80 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "119/119 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "41 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "15 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "13.15 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 2.0 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "46.90 s vs timeline 46.80 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.5 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000025333707080] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 3.62,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "who",
+      "time": 9.11,
+      "file": "render\\frames\\02-who.jpg"
+    },
+    {
+      "scene": "woman",
+      "time": 14.82,
+      "file": "render\\frames\\03-woman.jpg"
+    },
+    {
+      "scene": "never",
+      "time": 19.62,
+      "file": "render\\frames\\04-never.jpg"
+    },
+    {
+      "scene": "warren",
+      "time": 23.87,
+      "file": "render\\frames\\05-warren.jpg"
+    },
+    {
+      "scene": "denial",
+      "time": 27.05,
+      "file": "render\\frames\\06-denial.jpg"
+    },
+    {
+      "scene": "smuggled",
+      "time": 30.49,
+      "file": "render\\frames\\07-smuggled.jpg"
+    },
+    {
+      "scene": "scott",
+      "time": 35.16,
+      "file": "render\\frames\\08-scott.jpg"
+    },
+    {
+      "scene": "elvis",
+      "time": 39.34,
+      "file": "render\\frames\\09-elvis.jpg"
+    },
+    {
+      "scene": "payoff",
+      "time": 44.42,
+      "file": "render\\frames\\10-payoff.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "pass",
+          "detail": "46.80 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "119/119 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "41 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "15 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "13.15 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 2.0 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "46.90 s vs timeline 46.80 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.5 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000025333707080] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000025333707080] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (1 warnings)"
+        },
+        {
+          "group": "Inputs",
+          "name": "Validation warning",
+          "status": "warn",
+          "detail": "scene 3 \"woman\": claim C02 is an ALLEGATION — narration must not present it as proven."
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "warn",
+          "detail": "8 claims cited; not fully verified: C02 (allegation)"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "pass",
+          "detail": "all cited claims approved"
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C02, C07, C08, C09 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "$4 trillion ← C12"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.claim-status",
+          "category": "research",
+          "severity": "major",
+          "message": "Cited claims not verified/interpretation: C02 (allegation).",
+          "evidence": [],
+          "suggestion": "Verify these claims or stop citing them.",
+          "subjective": false
+        },
+        {
+          "rule": "research.inputs.validation-warning",
+          "category": "research",
+          "severity": "minor",
+          "message": "Validation warning: scene 3 \"woman\": claim C02 is an ALLEGATION — narration must not present it as proven.",
+          "evidence": [],
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C02, C07, C08, C09 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "warn",
+          "detail": "64/100 · hook ends 2.8 s (high-energy window met) · \"Nvidia’s CEO just got grilled under oath.\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 10 role spans · Investigation: roles follow the investigation order in 67% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "warn",
+          "detail": "35/100 · 6 loop(s), 6 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "warn",
+          "detail": "46.8 s vs recommended 55–60 s (55-60)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "curiosity.none",
+          "category": "story",
+          "severity": "major",
+          "message": "No open question in the first 8 s — nothing makes the viewer wait for an answer.",
+          "at": [
+            0,
+            8
+          ],
+          "evidence": [],
+          "suggestion": "Withhold the how/why: state the outcome, not the mechanism.",
+          "subjective": true
+        },
+        {
+          "rule": "hook.slow",
+          "category": "story",
+          "severity": "minor",
+          "message": "The hook sentence ends at 2.8 s — after the High energy hook window of 2.5 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            2.802
+          ],
+          "evidence": [
+            "Nvidia’s CEO just got grilled under oath."
+          ],
+          "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+          "subjective": false
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: So why was he there?",
+          "sceneId": "who",
+          "at": [
+            9.734,
+            9.734
+          ],
+          "evidence": [
+            "So why was he there?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: How can both be true — \"He says: “I never provided sensitive or confidential inform…\"?",
+          "sceneId": "never",
+          "at": [
+            17.09,
+            17.09
+          ],
+          "evidence": [
+            "He says: “I never provided sensitive or confidential information to her.”"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: His answer?",
+          "sceneId": "denial",
+          "at": [
+            25.557,
+            25.557
+          ],
+          "evidence": [
+            "His answer?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: What happens after \"“It was not a lie.”\"?",
+          "sceneId": "denial",
+          "at": [
+            26.577,
+            26.577
+          ],
+          "evidence": [
+            "“It was not a lie.”"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: How can both be true — \"But he did concede that computers containing Nvidia chips a…\"?",
+          "sceneId": "smuggled",
+          "at": [
+            28.024,
+            28.024
+          ],
+          "evidence": [
+            "But he did concede that computers containing Nvidia chips are being smuggled."
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: What lies behind \"“The cleanup crew, or the cover-up crew.”\"?",
+          "sceneId": "scott",
+          "at": [
+            34.24,
+            34.24
+          ],
+          "evidence": [
+            "“The cleanup crew, or the cover-up crew.”"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "73/100 (narration basis, high-energy)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "95/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "87/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "warn",
+          "detail": "65/100 · 3.08 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "pass",
+          "detail": "new information throughout"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "length.mismatch",
+          "category": "retention",
+          "severity": "minor",
+          "message": "46.8 s against a recommended 55–60 s for 7 essential beat(s).",
+          "evidence": [
+            "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+            "8 distinct names exceed the comfortable 5 → +1.5 beat(s) of orientation.",
+            "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+            "Actual length 46.8 s is under 55–60 s — room for one more beat or slower delivery.",
+            "Word-rate estimate 47.5 s vs narration 46.8 s (-0.7 s)."
+          ],
+          "suggestion": "There is room for one more documented beat.",
+          "subjective": true
+        },
+        {
+          "rule": "pacing.wps",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Rushed sentence: 5.28 words/s.",
+          "sceneId": "who",
+          "at": [
+            9.734,
+            10.681
+          ],
+          "evidence": [
+            "So why was he there?"
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "redundancy.visual",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Narration repeats the on-screen text \"I never provided sensitive or confidential information to her.\" word for word.",
+          "sceneId": "never",
+          "at": [
+            17.09,
+            20.689
+          ],
+          "evidence": [
+            "He says: “I never provided sensitive or confidential information to her.”"
+          ],
+          "suggestion": "Let the screen show it and the voice add something new.",
+          "subjective": true
+        },
+        {
+          "rule": "pacing.wps",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Rushed sentence: 5.62 words/s.",
+          "sceneId": "denial",
+          "at": [
+            26.577,
+            27.466
+          ],
+          "evidence": [
+            "“It was not a lie.”"
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "redundancy.visual",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Narration repeats the on-screen text \"It was not a lie.\" word for word.",
+          "sceneId": "denial",
+          "at": [
+            26.577,
+            27.466
+          ],
+          "evidence": [
+            "“It was not a lie.”"
+          ],
+          "suggestion": "Let the screen show it and the voice add something new.",
+          "subjective": true
+        },
+        {
+          "rule": "sentence.passive",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Passive voice — say who did what.",
+          "sceneId": "smuggled",
+          "at": [
+            28.024,
+            31.527
+          ],
+          "evidence": [
+            "But he did concede that computers containing Nvidia chips are being smuggled."
+          ],
+          "subjective": true
+        },
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "scott",
+          "at": [
+            32.057,
+            33.844
+          ],
+          "evidence": [
+            "But he did concede that computers containing Nvidia chips are being smuggled.",
+            "Republicans piled on too."
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        },
+        {
+          "rule": "redundancy.visual",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Narration repeats the on-screen text \"Elvis is still alive?”\" word for word.",
+          "sceneId": "elvis",
+          "at": [
+            37.124,
+            40.208
+          ],
+          "evidence": [
+            "And Senator Kennedy: “Do you think Elvis is still alive?”"
+          ],
+          "suggestion": "Let the screen show it and the voice add something new.",
+          "subjective": true
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "warn",
+          "detail": "both basis · 2.99 changes / 10 s · longest static 5.2 s · 4 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "6/41 pages above 20 chars/s (max 24.6)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "warn",
+          "detail": "3 page(s) under 0.5 s · one-word pages 2%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 41 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "major",
+          "message": "5.2 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "woman",
+          "at": [
+            11.8,
+            17
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.repeat-adjacent",
+          "category": "visual",
+          "severity": "major",
+          "message": "5 consecutive scenes use the \"quote\" visual (High energy allows 1).",
+          "sceneId": "never",
+          "at": [
+            16.8667,
+            37.2
+          ],
+          "evidence": [
+            "never",
+            "warren",
+            "denial",
+            "smuggled",
+            "scott"
+          ],
+          "suggestion": "Change the visual type of the middle scene, or merge the scenes into one visual with in-scene reveals.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.repeat-overall",
+          "category": "visual",
+          "severity": "minor",
+          "message": "The \"quote\" visual is used in 5 of 10 scenes.",
+          "evidence": [
+            "never",
+            "warren",
+            "denial",
+            "smuggled",
+            "scott"
+          ],
+          "suggestion": "Vary the visual vocabulary: charts, documents, maps, timelines and kinetic type each tell a different part of the story.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"cold-open\" holds for 5.5 s (High energy max 5 s); its own animation settles after 1.6 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            5.5333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "3.1 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "cold-open",
+          "at": [
+            1.2,
+            4.3
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"who\" holds for 5.5 s (High energy max 5 s); its own animation settles after 0.6 s.",
+          "sceneId": "who",
+          "at": [
+            5.5333,
+            11
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"woman\" holds for 5.9 s (High energy max 5 s); its own animation settles after 0.6 s.",
+          "sceneId": "woman",
+          "at": [
+            11,
+            16.8667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.narration-mismatch",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Narration in \"woman\" states place \"U.S.\" that the evidence visual cannot show.",
+          "sceneId": "woman",
+          "at": [
+            11.1667,
+            16.732
+          ],
+          "evidence": [
+            "Questions about a businesswoman some U.S. officials reportedly suspect of ties to Chinese intelligence."
+          ],
+          "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 23.4 chars/s (limit 20).",
+          "sceneId": "woman",
+          "at": [
+            11.22,
+            11.95
+          ],
+          "evidence": [
+            "Questions about a"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+          "sceneId": "never",
+          "at": [
+            17.09,
+            17.53
+          ],
+          "evidence": [
+            "He says:"
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 24.6 chars/s (limit 20).",
+          "sceneId": "never",
+          "at": [
+            17.53,
+            17.86
+          ],
+          "evidence": [
+            "“I never"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.33 s (minimum 0.5 s).",
+          "sceneId": "never",
+          "at": [
+            17.53,
+            17.86
+          ],
+          "evidence": [
+            "“I never"
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "visual.text-heavy",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"warren\" shows 28 words of on-screen text in 4.3 s, on top of the captions.",
+          "sceneId": "warren",
+          "at": [
+            21,
+            25.3333
+          ],
+          "evidence": [],
+          "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.31 s (minimum 0.5 s).",
+          "sceneId": "warren",
+          "at": [
+            22.31,
+            22.62
+          ],
+          "evidence": [
+            "“Mr."
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 20 chars/s (limit 20).",
+          "sceneId": "smuggled",
+          "at": [
+            28.02,
+            28.92
+          ],
+          "evidence": [
+            "But he did concede"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 22.2 chars/s (limit 20).",
+          "sceneId": "smuggled",
+          "at": [
+            28.92,
+            29.56
+          ],
+          "evidence": [
+            "that computers"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"scott\" holds for 5.1 s (High energy max 5 s); its own animation settles after 0.6 s.",
+          "sceneId": "scott",
+          "at": [
+            31.8333,
+            36.9
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.text-heavy",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"scott\" shows 31 words of on-screen text in 5.1 s, on top of the captions.",
+          "sceneId": "scott",
+          "at": [
+            31.8333,
+            36.9
+          ],
+          "evidence": [],
+          "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.repeat-adjacent",
+          "category": "visual",
+          "severity": "minor",
+          "message": "2 consecutive scenes use the \"kinetic\" visual (High energy allows 1).",
+          "sceneId": "elvis",
+          "at": [
+            36.9,
+            46.8
+          ],
+          "evidence": [
+            "elvis",
+            "payoff"
+          ],
+          "suggestion": "Change the visual type of the middle scene, or merge the scenes into one visual with in-scene reveals.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 24.2 chars/s (limit 20).",
+          "sceneId": "elvis",
+          "at": [
+            38.52,
+            39.31
+          ],
+          "evidence": [
+            "“Do you think Elvis"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"payoff\" holds for 6.3 s (High energy max 5 s); its own animation settles after 1.6 s.",
+          "sceneId": "payoff",
+          "at": [
+            40.5333,
+            46.8
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 21.1 chars/s (limit 20).",
+          "sceneId": "payoff",
+          "at": [
+            41.47,
+            42.56
+          ],
+          "evidence": [
+            "he turned down Warren’s"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "3.2 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "payoff",
+          "at": [
+            42.3,
+            45.5
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        }
+      ]
+    },
+    "packaging": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "recommended: \"Nvidia’s CEO Under Oath: “Do You Think Elvis Is Still Alive?”\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "pass",
+          "detail": "shared with hook: nvidia, ceo, oath · with payoff: oath"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "No natural loop (51/100), and none is needed — the story closes on its own (closure 70%). Do not force one."
+        }
+      ],
+      "findings": []
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 10 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000025333707080] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.claim-status",
+      "category": "research",
+      "severity": "major",
+      "message": "Cited claims not verified/interpretation: C02 (allegation).",
+      "evidence": [],
+      "suggestion": "Verify these claims or stop citing them.",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.none",
+      "category": "story",
+      "severity": "major",
+      "message": "No open question in the first 8 s — nothing makes the viewer wait for an answer.",
+      "at": [
+        0,
+        8
+      ],
+      "evidence": [],
+      "suggestion": "Withhold the how/why: state the outcome, not the mechanism.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "major",
+      "message": "5.2 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "woman",
+      "at": [
+        11.8,
+        17
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.repeat-adjacent",
+      "category": "visual",
+      "severity": "major",
+      "message": "5 consecutive scenes use the \"quote\" visual (High energy allows 1).",
+      "sceneId": "never",
+      "at": [
+        16.8667,
+        37.2
+      ],
+      "evidence": [
+        "never",
+        "warren",
+        "denial",
+        "smuggled",
+        "scott"
+      ],
+      "suggestion": "Change the visual type of the middle scene, or merge the scenes into one visual with in-scene reveals.",
+      "subjective": false
+    },
+    {
+      "rule": "research.inputs.validation-warning",
+      "category": "research",
+      "severity": "minor",
+      "message": "Validation warning: scene 3 \"woman\": claim C02 is an ALLEGATION — narration must not present it as proven.",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 2.8 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.802
+      ],
+      "evidence": [
+        "Nvidia’s CEO just got grilled under oath."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: So why was he there?",
+      "sceneId": "who",
+      "at": [
+        9.734,
+        9.734
+      ],
+      "evidence": [
+        "So why was he there?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"He says: “I never provided sensitive or confidential inform…\"?",
+      "sceneId": "never",
+      "at": [
+        17.09,
+        17.09
+      ],
+      "evidence": [
+        "He says: “I never provided sensitive or confidential information to her.”"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: His answer?",
+      "sceneId": "denial",
+      "at": [
+        25.557,
+        25.557
+      ],
+      "evidence": [
+        "His answer?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: What happens after \"“It was not a lie.”\"?",
+      "sceneId": "denial",
+      "at": [
+        26.577,
+        26.577
+      ],
+      "evidence": [
+        "“It was not a lie.”"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"But he did concede that computers containing Nvidia chips a…\"?",
+      "sceneId": "smuggled",
+      "at": [
+        28.024,
+        28.024
+      ],
+      "evidence": [
+        "But he did concede that computers containing Nvidia chips are being smuggled."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: What lies behind \"“The cleanup crew, or the cover-up crew.”\"?",
+      "sceneId": "scott",
+      "at": [
+        34.24,
+        34.24
+      ],
+      "evidence": [
+        "“The cleanup crew, or the cover-up crew.”"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "46.8 s against a recommended 55–60 s for 7 essential beat(s).",
+      "evidence": [
+        "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "8 distinct names exceed the comfortable 5 → +1.5 beat(s) of orientation.",
+        "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+        "Actual length 46.8 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 47.5 s vs narration 46.8 s (-0.7 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 5.28 words/s.",
+      "sceneId": "who",
+      "at": [
+        9.734,
+        10.681
+      ],
+      "evidence": [
+        "So why was he there?"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"I never provided sensitive or confidential information to her.\" word for word.",
+      "sceneId": "never",
+      "at": [
+        17.09,
+        20.689
+      ],
+      "evidence": [
+        "He says: “I never provided sensitive or confidential information to her.”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 5.62 words/s.",
+      "sceneId": "denial",
+      "at": [
+        26.577,
+        27.466
+      ],
+      "evidence": [
+        "“It was not a lie.”"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"It was not a lie.\" word for word.",
+      "sceneId": "denial",
+      "at": [
+        26.577,
+        27.466
+      ],
+      "evidence": [
+        "“It was not a lie.”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "smuggled",
+      "at": [
+        28.024,
+        31.527
+      ],
+      "evidence": [
+        "But he did concede that computers containing Nvidia chips are being smuggled."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "scott",
+      "at": [
+        32.057,
+        33.844
+      ],
+      "evidence": [
+        "But he did concede that computers containing Nvidia chips are being smuggled.",
+        "Republicans piled on too."
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Elvis is still alive?”\" word for word.",
+      "sceneId": "elvis",
+      "at": [
+        37.124,
+        40.208
+      ],
+      "evidence": [
+        "And Senator Kennedy: “Do you think Elvis is still alive?”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.repeat-overall",
+      "category": "visual",
+      "severity": "minor",
+      "message": "The \"quote\" visual is used in 5 of 10 scenes.",
+      "evidence": [
+        "never",
+        "warren",
+        "denial",
+        "smuggled",
+        "scott"
+      ],
+      "suggestion": "Vary the visual vocabulary: charts, documents, maps, timelines and kinetic type each tell a different part of the story.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"cold-open\" holds for 5.5 s (High energy max 5 s); its own animation settles after 1.6 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        5.5333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "3.1 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "cold-open",
+      "at": [
+        1.2,
+        4.3
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"who\" holds for 5.5 s (High energy max 5 s); its own animation settles after 0.6 s.",
+      "sceneId": "who",
+      "at": [
+        5.5333,
+        11
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"woman\" holds for 5.9 s (High energy max 5 s); its own animation settles after 0.6 s.",
+      "sceneId": "woman",
+      "at": [
+        11,
+        16.8667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.narration-mismatch",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Narration in \"woman\" states place \"U.S.\" that the evidence visual cannot show.",
+      "sceneId": "woman",
+      "at": [
+        11.1667,
+        16.732
+      ],
+      "evidence": [
+        "Questions about a businesswoman some U.S. officials reportedly suspect of ties to Chinese intelligence."
+      ],
+      "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 23.4 chars/s (limit 20).",
+      "sceneId": "woman",
+      "at": [
+        11.22,
+        11.95
+      ],
+      "evidence": [
+        "Questions about a"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+      "sceneId": "never",
+      "at": [
+        17.09,
+        17.53
+      ],
+      "evidence": [
+        "He says:"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 24.6 chars/s (limit 20).",
+      "sceneId": "never",
+      "at": [
+        17.53,
+        17.86
+      ],
+      "evidence": [
+        "“I never"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.33 s (minimum 0.5 s).",
+      "sceneId": "never",
+      "at": [
+        17.53,
+        17.86
+      ],
+      "evidence": [
+        "“I never"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"warren\" shows 28 words of on-screen text in 4.3 s, on top of the captions.",
+      "sceneId": "warren",
+      "at": [
+        21,
+        25.3333
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.31 s (minimum 0.5 s).",
+      "sceneId": "warren",
+      "at": [
+        22.31,
+        22.62
+      ],
+      "evidence": [
+        "“Mr."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 20 chars/s (limit 20).",
+      "sceneId": "smuggled",
+      "at": [
+        28.02,
+        28.92
+      ],
+      "evidence": [
+        "But he did concede"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 22.2 chars/s (limit 20).",
+      "sceneId": "smuggled",
+      "at": [
+        28.92,
+        29.56
+      ],
+      "evidence": [
+        "that computers"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"scott\" holds for 5.1 s (High energy max 5 s); its own animation settles after 0.6 s.",
+      "sceneId": "scott",
+      "at": [
+        31.8333,
+        36.9
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.text-heavy",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"scott\" shows 31 words of on-screen text in 5.1 s, on top of the captions.",
+      "sceneId": "scott",
+      "at": [
+        31.8333,
+        36.9
+      ],
+      "evidence": [],
+      "suggestion": "Cut on-screen text to the figure or phrase the narration lands on; let captions carry the rest.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.repeat-adjacent",
+      "category": "visual",
+      "severity": "minor",
+      "message": "2 consecutive scenes use the \"kinetic\" visual (High energy allows 1).",
+      "sceneId": "elvis",
+      "at": [
+        36.9,
+        46.8
+      ],
+      "evidence": [
+        "elvis",
+        "payoff"
+      ],
+      "suggestion": "Change the visual type of the middle scene, or merge the scenes into one visual with in-scene reveals.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 24.2 chars/s (limit 20).",
+      "sceneId": "elvis",
+      "at": [
+        38.52,
+        39.31
+      ],
+      "evidence": [
+        "“Do you think Elvis"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"payoff\" holds for 6.3 s (High energy max 5 s); its own animation settles after 1.6 s.",
+      "sceneId": "payoff",
+      "at": [
+        40.5333,
+        46.8
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 21.1 chars/s (limit 20).",
+      "sceneId": "payoff",
+      "at": [
+        41.47,
+        42.56
+      ],
+      "evidence": [
+        "he turned down Warren’s"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "3.2 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "payoff",
+      "at": [
+        42.3,
+        45.5
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    }
+  ]
+}

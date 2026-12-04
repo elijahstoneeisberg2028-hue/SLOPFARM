@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "episodeId": "adidas-yeezy",
+  "updatedAt": "2026-12-04T07:55:57.415Z",
+  "titles": [
+    {
+      "id": "ti-86d94a13",
+      "text": "Adidas Sold €1.4 Billion of Kanye’s Leftover Yeezys",
+      "strategy": "label",
+      "claims": [
+        "C16",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.42,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 3 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "8 words, 3 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.9,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 10%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.97,
+            "weight": 0.15,
+            "reason": "51 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C16, C01)."
+          }
+        ],
+        "total": 72,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "51 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "72/100 · best on channelPage (0.68): reads well next to the cover on the channel page. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.57,
+          "search": 0.34,
+          "browse": 0.59,
+          "channelPage": 0.68
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-04T07:55:31.830Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-6_58",
+      "kind": "frame",
+      "time": 6.58,
+      "sceneId": "statement",
+      "file": "lab/covers/cover-6.58.jpg",
+      "centralVisual": "quote",
+      "text": "Ye’s recent comments and actions have been unacceptable, hateful and dangerous…",
+      "strategy": "scene",
+      "rationale": "After the last reveal (attribution) has settled, clear of transitions, 1-word caption on screen.",
+      "claims": [
+        "C05"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.5,
+            "weight": 0.3,
+            "reason": "1 caption word(s), 20 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 57,
+        "flags": [],
+        "explanation": "57/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.56,
+          "search": 0.55,
+          "browse": 0.6
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-04T07:55:31.853Z"
+    },
+    {
+      "id": "cv-12_84",
+      "kind": "frame",
+      "time": 12.84,
+      "sceneId": "at-risk",
+      "file": "lab/covers/cover-12.84.jpg",
+      "centralVisual": "counter: Sales at risk if the Yeezys went unsold",
+      "text": "€1.2B",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 3-word caption on screen, shows €1.2B, $1.3 billion (supported).",
+      "claims": [
+        "C06"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.3,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 20 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) €1.2B, $1.3 billion supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 79,
+        "flags": [],
+        "explanation": "79/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.72,
+          "search": 0.65,
+          "browse": 0.65
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-04T07:55:31.853Z"
+    },
+    {
+      "id": "cv-19_42",
+      "kind": "frame",
+      "time": 19.42,
+      "sceneId": "burn",
+      "file": "lab/covers/cover-19.42.jpg",
+      "centralVisual": "kinetic",
+      "text": "Destroy them all?",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, 5-word caption on screen.",
+      "claims": [
+        "C07"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.27,
+            "weight": 0.3,
+            "reason": "5 caption word(s), 11 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 45,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "5 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "45/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.44,
+          "search": 0.44,
+          "browse": 0.44
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-04T07:55:31.853Z"
+    },
+    {
+      "id": "cv-27_45",
+      "kind": "frame",
+      "time": 27.45,
+      "sceneId": "gone",
+      "file": "lab/covers/cover-27.45.jpg",
+      "centralVisual": "quote",
+      "text": "…not one Yeezy shoe left in our inventory",
+      "strategy": "scene",
+      "rationale": "After the last reveal (attribution) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C12",
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.42,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 19 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 65,
+        "flags": [],
+        "explanation": "65/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.68,
+          "search": 0.51,
+          "browse": 0.56
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-04T07:55:31.853Z"
+    },
+    {
+      "id": "cv-38_52",
+      "kind": "frame",
+      "time": 38.52,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-38.52.jpg",
+      "centralVisual": "kinetic",
+      "text": "Feared losing: €1.2B",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, no caption on screen, shows the key figure €1.4 billion.",
+      "claims": [
+        "C16",
+        "C10",
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 1,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 8 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) €1.2B, €1.4B supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 90,
+        "flags": [],
+        "explanation": "90/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.88,
+          "search": 1,
+          "browse": 0.8
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-04T07:55:31.853Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-86d94a13",
+      "by": "Elijah",
+      "at": "2026-12-04T07:55:57.415Z",
+      "reason": "Owner auto-approved; supported by C16, C01",
+      "override": false
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 51,
+    "closure": 1,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a kinetic visual — match their framing so the replay cut is invisible.",
+        "example": "kinetic → kinetic"
+      }
+    ],
+    "verdict": "No natural loop (51/100), and none is needed — the story closes on its own (closure 100%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"Adidas cut ties with Kanye West.\"",
+      "Ending (payoff): \"Over two years, it sold the shoes for about €1.4 billion.\""
+    ]
+  }
+}

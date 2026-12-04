@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "episodeId": "huang-senate",
+  "generatedAt": "2026-12-03T17:38:52.711Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 3.98,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "cut",
+      "description": "Open on the kinetic visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C01",
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 3.881,
+      "duration": 1.12,
+      "technique": "highlight",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"repeatedly\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"repeatedly\"; 2.3 s since the last change (High energy 1–3 s).",
+      "trigger": "repeatedly",
+      "claims": [
+        "C01",
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-1",
+      "sceneId": "who",
+      "start": -0.167,
+      "duration": 3.36,
+      "technique": "symbol",
+      "visualType": "person",
+      "change": "transition",
+      "description": "Open on the person visual (push).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C01",
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-2",
+      "sceneId": "who",
+      "start": 3.19,
+      "duration": 1.48,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "cut",
+      "description": "Cut to a counter insert on \"$4\".",
+      "rationale": "money — \"$4 trillion\"; 2.7 s since the last change (High energy 1–3 s).",
+      "trigger": "$4",
+      "params": {
+        "to": 4,
+        "prefix": "$",
+        "suffix": "T",
+        "label": "Jensen Huang, boss of a company worth almost $4 trillion"
+      },
+      "claims": [
+        "C01",
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-3",
+      "sceneId": "who",
+      "start": 4.667,
+      "duration": 1.37,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"So\".",
+      "rationale": "cause — \"So\"; 1.5 s since the last change (High energy 1–3 s).",
+      "trigger": "So",
+      "claims": [
+        "C01",
+        "C12"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "woman-1",
+      "sceneId": "woman",
+      "start": -0.167,
+      "duration": 1.99,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (wipe).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "woman-2",
+      "sceneId": "woman",
+      "start": 1.819,
+      "duration": 1.65,
+      "technique": "map",
+      "visualType": "map",
+      "change": "cut",
+      "description": "Cut to a map insert on \"U.S\".",
+      "rationale": "place — \"U.S.\"; 1.4 s since the last change (High energy 1–3 s).",
+      "trigger": "U.S",
+      "params": {
+        "highlight": [
+          "U.S."
+        ],
+        "title": "Questions about a businesswoman some U"
+      },
+      "claims": [
+        "C01"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "woman-3",
+      "sceneId": "woman",
+      "start": 3.472,
+      "duration": 1.96,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"suspect\".",
+      "rationale": "Fills a 3.6 s gap (High energy max 3 s).",
+      "trigger": "suspect",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "never-1",
+      "sceneId": "never",
+      "start": -0.167,
+      "duration": 1.93,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "never-2",
+      "sceneId": "never",
+      "start": 1.764,
+      "duration": 1.06,
+      "technique": "highlight",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"or\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"or\"; 1.4 s since the last change (High energy 1–3 s).",
+      "trigger": "or",
+      "claims": [
+        "C05"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "never-3",
+      "sceneId": "never",
+      "start": 2.822,
+      "duration": 1.18,
+      "technique": "reveal",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"information\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"information\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "information",
+      "claims": [
+        "C05"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "warren-1",
+      "sceneId": "warren",
+      "start": -0.167,
+      "duration": 2.53,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (flash).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "warren-2",
+      "sceneId": "warren",
+      "start": 2.362,
+      "duration": 1.18,
+      "technique": "highlight",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"lied\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"lied\"; 1.3 s since the last change (High energy 1–3 s).",
+      "trigger": "lied",
+      "claims": [
+        "C07"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "warren-3",
+      "sceneId": "warren",
+      "start": 3.543,
+      "duration": 0.46,
+      "technique": "camera",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"people\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"people\"; 1.2 s since the last change (High energy 1–3 s).",
+      "trigger": "people",
+      "claims": [
+        "C07"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "denial-1",
+      "sceneId": "denial",
+      "start": -0.167,
+      "duration": 2.58,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "denial-2",
+      "sceneId": "denial",
+      "start": 2.41,
+      "duration": 0.46,
+      "technique": "highlight",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"lie\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"lie\"; 1.2 s since the last change (High energy 1–3 s).",
+      "trigger": "lie",
+      "claims": [
+        "C07"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "smuggled-1",
+      "sceneId": "smuggled",
+      "start": -0.167,
+      "duration": 2.59,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (shutter).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "smuggled-2",
+      "sceneId": "smuggled",
+      "start": 2.419,
+      "duration": 1.41,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"Nvidia\".",
+      "rationale": "Fills a 3.4 s gap (High energy max 3 s).",
+      "trigger": "Nvidia",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "smuggled-3",
+      "sceneId": "smuggled",
+      "start": 3.83,
+      "duration": 0.54,
+      "technique": "reveal",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"smuggled\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"smuggled\"; 3.4 s since the last change (High energy 1–3 s).",
+      "trigger": "smuggled",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "scott-1",
+      "sceneId": "scott",
+      "start": -0.167,
+      "duration": 3.22,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (shutter).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "scott-2",
+      "sceneId": "scott",
+      "start": 3.052,
+      "duration": 1.21,
+      "technique": "highlight",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"the\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"the\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "the",
+      "claims": [
+        "C08"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "elvis-1",
+      "sceneId": "elvis",
+      "start": -0.167,
+      "duration": 2.81,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "elvis-2",
+      "sceneId": "elvis",
+      "start": 2.645,
+      "duration": 1.02,
+      "technique": "reveal",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"is\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"is\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "is",
+      "claims": [
+        "C08"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 3.05,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (push).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C14",
+        "C01"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-2",
+      "sceneId": "payoff",
+      "start": 2.886,
+      "duration": 3.45,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"testify\".",
+      "rationale": "Fills a 3.4 s gap (High energy max 3 s).",
+      "trigger": "testify",
+      "claims": [
+        "C14",
+        "C01"
+      ],
+      "priority": "core"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "who",
+      "current": "person",
+      "suggested": "counter",
+      "reason": "Narration states money \"$4 trillion\" that the person visual cannot show. Supported by C01, C12.",
+      "params": {
+        "type": "counter",
+        "to": 4,
+        "prefix": "$",
+        "suffix": "T",
+        "label": "Jensen Huang, boss of a company worth almost $4 trillion"
+      }
+    },
+    {
+      "sceneId": "woman",
+      "current": "evidence",
+      "suggested": "map",
+      "reason": "Narration states place \"U.S.\" that the evidence visual cannot show. Supported by C01.",
+      "params": {
+        "type": "map",
+        "highlight": [
+          "U.S."
+        ],
+        "title": "Questions about a businesswoman some U"
+      }
+    },
+    {
+      "sceneId": "warren",
+      "current": "quote",
+      "suggested": "kinetic",
+      "reason": "Repeats the previous scene's quote visual. Supported by C07.",
+      "params": {
+        "type": "kinetic",
+        "lines": [
+          "Elizabeth Warren",
+          "“Mr."
+        ],
+        "style": "impact"
+      }
+    },
+    {
+      "sceneId": "denial",
+      "current": "quote",
+      "suggested": "kinetic",
+      "reason": "Repeats the previous scene's quote visual. Supported by C07.",
+      "params": {
+        "type": "kinetic",
+        "lines": [
+          "“It was not a lie.”"
+        ],
+        "style": "impact"
+      }
+    },
+    {
+      "sceneId": "smuggled",
+      "current": "quote",
+      "suggested": "kinetic",
+      "reason": "Repeats the previous scene's quote visual. Supported by C09.",
+      "params": {
+        "type": "kinetic",
+        "lines": [
+          "But he did concede that computers containing Nvidia chips are being smuggled."
+        ],
+        "style": "impact"
+      }
+    },
+    {
+      "sceneId": "scott",
+      "current": "quote",
+      "suggested": "kinetic",
+      "reason": "Repeats the previous scene's quote visual. Supported by C08.",
+      "params": {
+        "type": "kinetic",
+        "lines": [
+          "“The cleanup crew",
+          "or the cover-up crew.”"
+        ],
+        "style": "impact"
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 9,
+    "maxRepeat": 1,
+    "avgShotSeconds": 1.9,
+    "changesPer10s": 5.26
+  },
+  "findings": []
+}

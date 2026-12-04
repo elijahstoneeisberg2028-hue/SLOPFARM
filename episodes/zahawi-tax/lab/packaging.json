@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "episodeId": "zahawi-tax",
+  "updatedAt": "2026-12-03T06:41:58.737Z",
+  "titles": [
+    {
+      "id": "ti-ca9b8ba0",
+      "text": "Nadhim Zahawi and the Fall of HMRC",
+      "strategy": "label",
+      "claims": [
+        "C02",
+        "C11",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "Plain label: the search terms people actually type.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.22,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "0 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "7 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "Names hmrc, zahawi."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.75,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 25%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "34 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C02)."
+          }
+        ],
+        "total": 76,
+        "flags": [],
+        "explanation": "76/100 · best on search (0.84): carries the search terms hmrc, zahawi.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.61,
+          "search": 0.84,
+          "browse": 0.61,
+          "channelPage": 0.73
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T05:55:17.575Z"
+    },
+    {
+      "id": "ti-db64d4ea",
+      "text": "The Chairman Who Broke HMRC",
+      "strategy": "consequence",
+      "claims": [
+        "C11",
+        "C02"
+      ],
+      "source": "auto",
+      "rationale": "Consequence label in the channel style.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.37,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.4,
+            "weight": 0.15,
+            "reason": "0 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "5 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "Names hmrc."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.8,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 20%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.94,
+            "weight": 0.15,
+            "reason": "27 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C02)."
+          }
+        ],
+        "total": 72,
+        "flags": [],
+        "explanation": "72/100 · best on channelPage (0.77): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.69,
+          "search": 0.46,
+          "browse": 0.69,
+          "channelPage": 0.77
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T05:55:17.575Z"
+    },
+    {
+      "id": "ti-ba1367af",
+      "text": "Nadhim Zahawi’s Nearly £5m Tax Bill",
+      "strategy": "label",
+      "claims": [
+        "C01",
+        "C15"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.18,
+            "weight": 0.2,
+            "reason": "no mystery marker."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 3 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "6 words, 3 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names zahawi."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.75,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 25%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "35 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C15)."
+          }
+        ],
+        "total": 74,
+        "flags": [],
+        "explanation": "74/100 · best on channelPage (0.65): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.59,
+          "search": 0.64,
+          "browse": 0.52,
+          "channelPage": 0.65
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-03T05:55:17.575Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-2_08",
+      "kind": "frame",
+      "time": 2.08,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-2.08.jpg",
+      "centralVisual": "kinetic",
+      "text": "Nearly £5M to the taxman",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, 2-word caption on screen, shows the key figure £5M.",
+      "claims": [
+        "C15",
+        "C04"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.56,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 13 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) £5M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "7 word(s) shared with the hook."
+          }
+        ],
+        "total": 77,
+        "flags": [],
+        "explanation": "77/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.7,
+          "search": 0.78,
+          "browse": 0.58
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T05:55:17.610Z"
+    },
+    {
+      "id": "cv-8_17",
+      "kind": "frame",
+      "time": 8.17,
+      "sceneId": "who",
+      "file": "lab/covers/cover-8.17.jpg",
+      "centralVisual": "person: Nadhim Zahawi",
+      "text": "Nadhim Zahawi",
+      "strategy": "character",
+      "rationale": "After the last reveal (detail) has settled, clear of transitions, 1-word caption on screen, shows 011 (supported).",
+      "claims": [
+        "C02",
+        "C07"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.61,
+            "weight": 0.3,
+            "reason": "1 caption word(s), 16 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.85,
+            "weight": 0.25,
+            "reason": "Single focal point 85%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 011 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 65,
+        "flags": [],
+        "explanation": "65/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.5,
+          "search": 0.81,
+          "browse": 0.73
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T06:41:34.527Z"
+    },
+    {
+      "id": "cv-19_25",
+      "kind": "frame",
+      "time": 19.25,
+      "sceneId": "careless",
+      "file": "lab/covers/cover-19.25.jpg",
+      "centralVisual": "quote",
+      "text": "They concluded that this was a “careless and not deliberate” error.",
+      "strategy": "scene",
+      "rationale": "After the last reveal (attribution) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C09"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.4,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 20 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 44,
+        "flags": [],
+        "explanation": "44/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.37,
+          "search": 0.5,
+          "browse": 0.55
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T06:41:34.527Z"
+    },
+    {
+      "id": "cv-25_53",
+      "kind": "frame",
+      "time": 25.53,
+      "sceneId": "sacked",
+      "file": "lab/covers/cover-25.53.jpg",
+      "centralVisual": "date: 29 January 2023",
+      "text": "2023-01-29",
+      "strategy": "scene",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C12"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.6,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 11 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 45,
+        "flags": [],
+        "explanation": "45/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.39,
+          "search": 0.6,
+          "browse": 0.55
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T06:41:34.527Z"
+    },
+    {
+      "id": "cv-30_75",
+      "kind": "frame",
+      "time": 30.75,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-30.75.jpg",
+      "centralVisual": "kinetic",
+      "text": "“Smears”?",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C04",
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.93,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 10 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 78,
+        "flags": [],
+        "explanation": "78/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.85,
+          "search": 0.77,
+          "browse": 0.77
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T06:41:34.527Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-ba1367af",
+      "by": "Elijah",
+      "at": "2026-12-03T06:41:58.736Z",
+      "reason": "Accurate: name + his own confirmed figure, 35 chars. Auto titles are false/defamatory",
+      "override": true
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 42,
+    "closure": 0.7,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "callback",
+        "description": "The ending does not restate \"£5m\"; the opening's documented fact can be called back visually (on-screen figure), without adding a spoken fact.",
+        "example": "C15: On 12 May 2024, on BBC One's Sunday with Laura Kuenssberg, Zahawi for the first time confirmed the total he paid: 'As it has been reported, the total payment was just shy of £5m.' Asked 'Is that what you paid, nearly £5m?', he said 'Absolutely.' He said HMRC found it was 'non deliberate and a careless mistake' and apologised for not being 'more explicit' in his ministerial declaration."
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a kinetic visual — match their framing so the replay cut is invisible.",
+        "example": "kinetic → kinetic"
+      }
+    ],
+    "verdict": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"He paid the taxman nearly £5m.\"",
+      "Ending (payoff): \"The ethics adviser called his statement “untrue.”\""
+    ]
+  }
+}

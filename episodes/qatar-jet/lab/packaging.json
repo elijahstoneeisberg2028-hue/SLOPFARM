@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "episodeId": "qatar-jet",
+  "updatedAt": "2026-12-02T20:19:25.106Z",
+  "titles": [
+    {
+      "id": "ti-8de0d1d9",
+      "text": "The $400 Million Jet Qatar Offered Trump",
+      "strategy": "label",
+      "claims": [
+        "C02",
+        "C01"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.3,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.65,
+            "weight": 0.15,
+            "reason": "1 number(s), 1 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.9,
+            "weight": 0.15,
+            "reason": "7 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "Names trump."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.89,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 11%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "40 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C02, C01)."
+          }
+        ],
+        "total": 76,
+        "flags": [],
+        "explanation": "76/100 · best on channelPage (0.71): reads well next to the cover on the channel page.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.65,
+          "search": 0.56,
+          "browse": 0.6,
+          "channelPage": 0.71
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-02T20:19:00.198Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-2_08",
+      "kind": "frame",
+      "time": 2.08,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-2.08.jpg",
+      "centralVisual": "kinetic",
+      "text": "A $400M jet",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, 4-word caption on screen, shows the key figure $400M.",
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.32,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 9 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $400M supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "7 word(s) shared with the hook."
+          }
+        ],
+        "total": 67,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "67/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.61,
+          "search": 0.66,
+          "browse": 0.46
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T20:19:00.221Z"
+    },
+    {
+      "id": "cv-8_35",
+      "kind": "frame",
+      "time": 8.35,
+      "sceneId": "stupid",
+      "file": "lab/covers/cover-8.35.jpg",
+      "centralVisual": "quote",
+      "text": "I could be a stupid person and say, “No, we don’t want a free, very expensive ai",
+      "strategy": "scene",
+      "rationale": "After the last reveal (attribution) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C05"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.29,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 25 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 51,
+        "flags": [],
+        "explanation": "51/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.48,
+          "search": 0.44,
+          "browse": 0.49
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T20:19:00.221Z"
+    },
+    {
+      "id": "cv-14_98",
+      "kind": "frame",
+      "time": 14.98,
+      "sceneId": "critics",
+      "file": "lab/covers/cover-14.98.jpg",
+      "centralVisual": "quote",
+      "text": "I also think the plane poses significant espionage and surveillance problems.",
+      "strategy": "scene",
+      "rationale": "After the last reveal (attribution) has settled, clear of transitions, 1-word caption on screen.",
+      "claims": [
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.58,
+            "weight": 0.3,
+            "reason": "1 caption word(s), 17 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 50,
+        "flags": [],
+        "explanation": "50/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.44,
+          "search": 0.59,
+          "browse": 0.64
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T20:19:00.221Z"
+    },
+    {
+      "id": "cv-21_98",
+      "kind": "frame",
+      "time": 21.98,
+      "sceneId": "cost",
+      "file": "lab/covers/cover-21.98.jpg",
+      "centralVisual": "counter: Air Force estimate to refit the jet",
+      "text": "Up to $400M",
+      "strategy": "key-figure",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, 4-word caption on screen, shows the key figure $400M.",
+      "claims": [
+        "C12"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.13,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 26 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Single focal point 100%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $400M, $400 million supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "3 word(s) shared with the hook."
+          }
+        ],
+        "total": 71,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "71/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.65,
+          "search": 0.57,
+          "browse": 0.57
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T20:19:00.221Z"
+    },
+    {
+      "id": "cv-29_16",
+      "kind": "frame",
+      "time": 29.16,
+      "sceneId": "flight",
+      "file": "lab/covers/cover-29.16.jpg",
+      "centralVisual": "date: 1 July 2026",
+      "text": "2026-07-01",
+      "strategy": "scene",
+      "rationale": "After the last reveal (sublabel) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C15"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.93,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 10 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 55,
+        "flags": [],
+        "explanation": "55/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.52,
+          "search": 0.77,
+          "browse": 0.72
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T20:19:00.221Z"
+    },
+    {
+      "id": "cv-36_98",
+      "kind": "frame",
+      "time": 36.98,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-36.98.jpg",
+      "centralVisual": "kinetic",
+      "text": "“Two words:”",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C17"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 1,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 8 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 70,
+        "flags": [],
+        "explanation": "70/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.73,
+          "search": 0.8,
+          "browse": 0.8
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-02T20:19:00.221Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-8de0d1d9",
+      "by": "Elijah",
+      "at": "2026-12-02T20:19:25.105Z",
+      "reason": "Malaysia formula: big number + Qatar + Trump; accurate (offered, not gave)",
+      "override": false
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 42,
+    "closure": 0.7,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "callback",
+        "description": "The ending does not restate \"$400 million\"; the opening's documented fact can be called back visually (on-screen figure), without adding a spoken fact.",
+        "example": "C02: The jet was widely valued at about $400 million, but that figure is roughly the price of a NEW Boeing 747-8; the Qatari plane was more than a decade old, and Reuters reported analysts at Cirium saying a second-hand 747-8 might fetch about a quarter of that."
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a kinetic visual — match their framing so the replay cut is invisible.",
+        "example": "kinetic → kinetic"
+      }
+    ],
+    "verdict": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"Qatar’s royals offered Trump a $400 million jet.\"",
+      "Ending (payoff): \"“When they give you a 747, you say two words: thank you.”\""
+    ]
+  }
+}

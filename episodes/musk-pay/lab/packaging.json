@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "episodeId": "musk-pay",
+  "updatedAt": "2026-12-03T21:47:49.650Z",
+  "titles": [
+    {
+      "id": "ti-2f1f8802",
+      "text": "Nine Tesla Shares vs Elon Musk’s $56 Billion Pay",
+      "strategy": "label",
+      "claims": [
+        "C01",
+        "C03"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.3,
+            "weight": 0.2,
+            "reason": "no mystery marker, clear stakes."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.85,
+            "weight": 0.15,
+            "reason": "1 number(s), 3 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.75,
+            "weight": 0.15,
+            "reason": "9 words, 3 names."
+          },
+          {
+            "criterion": "relevance",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "Names musk, tesla."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 0.92,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 8%."
+          },
+          {
+            "criterion": "length",
+            "value": 1,
+            "weight": 0.15,
+            "reason": "48 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C01, C03)."
+          }
+        ],
+        "total": 79,
+        "flags": [],
+        "explanation": "79/100 · best on search (0.94): carries the search terms musk, tesla.",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.55,
+          "search": 0.94,
+          "browse": 0.53,
+          "channelPage": 0.64
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-03T21:33:37.024Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-3_42",
+      "kind": "frame",
+      "time": 3.42,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-3.42.jpg",
+      "centralVisual": "kinetic",
+      "text": "9 shares",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 3) has settled, clear of transitions, 4-word caption on screen.",
+      "claims": [
+        "C04",
+        "C03"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.32,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 9 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "10 word(s) shared with the hook."
+          }
+        ],
+        "total": 12,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          },
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: 9."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: 9.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.61,
+          "search": 0.16,
+          "browse": 0.46
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T21:30:40.647Z"
+    },
+    {
+      "id": "cv-13_82",
+      "kind": "frame",
+      "time": 13.82,
+      "sceneId": "unfathomable",
+      "file": "lab/covers/cover-13.82.jpg",
+      "centralVisual": "kinetic",
+      "text": "“An unfathomable",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 3) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C05",
+        "C04"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.53,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 14 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 56,
+        "flags": [],
+        "explanation": "56/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.54,
+          "search": 0.57,
+          "browse": 0.57
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T21:33:37.047Z"
+    },
+    {
+      "id": "cv-21_22",
+      "kind": "frame",
+      "time": 21.22,
+      "sceneId": "trillion",
+      "file": "lab/covers/cover-21.22.jpg",
+      "centralVisual": "kinetic",
+      "text": "Up to $1 TRILLION",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, 4-word caption on screen, shows $1 (supported).",
+      "claims": [
+        "C15",
+        "C14"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.27,
+            "weight": 0.3,
+            "reason": "4 caption word(s), 14 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $1 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 0,
+            "weight": 0.2,
+            "reason": "0 word(s) shared with the hook."
+          }
+        ],
+        "total": 45,
+        "flags": [
+          {
+            "rule": "cover.caption",
+            "severity": "minor",
+            "message": "4 caption words on the frame compete with the visual."
+          }
+        ],
+        "explanation": "45/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.29,
+          "search": 0.63,
+          "browse": 0.43
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T21:33:37.047Z"
+    },
+    {
+      "id": "cv-29_78",
+      "kind": "frame",
+      "time": 29.78,
+      "sceneId": "exercised",
+      "file": "lab/covers/cover-29.78.jpg",
+      "centralVisual": "evidence: 303,960,630 options exercised",
+      "text": "SEC FILING · 16 JUNE 2026",
+      "strategy": "scene",
+      "rationale": "After the last reveal (body) has settled, clear of transitions, 2-word caption on screen, shows 303,960,630, 4 (supported).",
+      "claims": [
+        "C11"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.53,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 14 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.5,
+            "weight": 0.25,
+            "reason": "Single focal point 50%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) 303,960,630, 4 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 73,
+        "flags": [],
+        "explanation": "73/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.66,
+          "search": 0.77,
+          "browse": 0.52
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T21:33:37.047Z"
+    },
+    {
+      "id": "cv-34_98",
+      "kind": "frame",
+      "time": 34.98,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-34.98.jpg",
+      "centralVisual": "kinetic",
+      "text": "Nine shares.",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, no caption on screen, shows $1 (supported).",
+      "claims": [
+        "C10",
+        "C04"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 1,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 8 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 1,
+            "weight": 0.25,
+            "reason": "Figure(s) $1 supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 90,
+        "flags": [],
+        "explanation": "90/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.88,
+          "search": 1,
+          "browse": 0.8
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T21:33:37.047Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-2f1f8802",
+      "by": "Elijah",
+      "at": "2026-12-03T21:47:49.649Z",
+      "reason": "Owner-approved; nine shares vs $56B contrast, facts supported",
+      "override": false
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 42,
+    "closure": 0.7,
+    "recontextualization": 0,
+    "transition": 0.6,
+    "irritationRisk": "high",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "Do not force a loop: the ending and opening share too little, and a forced bridge line would irritate on replay."
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a kinetic visual — match their framing so the replay cut is invisible.",
+        "example": "kinetic → kinetic"
+      }
+    ],
+    "verdict": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"He owned just nine Tesla shares.\"",
+      "Ending (payoff): \"One dollar in damages.\""
+    ]
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "version": 1,
+  "episodeId": "adidas-yeezy",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-04T07:53:43.156Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 4.8585,
+      "hash": "f7221c35930ca66b",
+      "source": "chatterbox",
+      "text": "Adidas cut ties with Kanye West. So what happens to a mountain of his shoes?",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Adidas",
+          "start": 0.0572,
+          "end": 0.422,
+          "charStart": 0,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "cut",
+          "start": 0.4988,
+          "end": 0.6524,
+          "charStart": 7,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "ties",
+          "start": 0.7485,
+          "end": 1.0941,
+          "charStart": 11,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "with",
+          "start": 1.1709,
+          "end": 1.2861,
+          "charStart": 16,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "Kanye",
+          "start": 1.3629,
+          "end": 1.651,
+          "charStart": 21,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "West.",
+          "start": 1.7662,
+          "end": 2.0542,
+          "charStart": 27,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "So",
+          "start": 2.4494,
+          "end": 2.5454,
+          "charStart": 33,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "what",
+          "start": 2.6605,
+          "end": 2.7947,
+          "charStart": 36,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "happens",
+          "start": 2.8715,
+          "end": 3.1976,
+          "charStart": 41,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 3.2935,
+          "end": 3.3702,
+          "charStart": 49,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 3.4853,
+          "end": 3.5045,
+          "charStart": 52,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "mountain",
+          "start": 3.6388,
+          "end": 4.0224,
+          "charStart": 54,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 4.0608,
+          "end": 4.0992,
+          "charStart": 63,
+          "charEnd": 65,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 4.1567,
+          "end": 4.2334,
+          "charStart": 66,
+          "charEnd": 69,
+          "emphasis": null
+        },
+        {
+          "text": "shoes?",
+          "start": 4.3102,
+          "end": 4.6555,
+          "charStart": 70,
+          "charEnd": 76,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Adidas cut ties with Kanye West.",
+          "cer": 0.115,
+          "attempts": 1
+        },
+        {
+          "text": "So what happens to a mountain of his shoes?",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "statement",
+      "file": "audio/narration/statement.wav",
+      "duration": 3.5025,
+      "hash": "b65ab25137c70ec8",
+      "source": "chatterbox",
+      "text": "It called his comments “unacceptable, hateful and dangerous.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "It",
+          "start": 0.0572,
+          "end": 0.0955,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 0.1721,
+          "end": 0.3827,
+          "charStart": 3,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 0.421,
+          "end": 0.5167,
+          "charStart": 10,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "comments",
+          "start": 0.5933,
+          "end": 0.9189,
+          "charStart": 14,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "“unacceptable,",
+          "start": 1.0529,
+          "end": 1.6274,
+          "charStart": 23,
+          "charEnd": 37,
+          "emphasis": "gold"
+        },
+        {
+          "text": "hateful",
+          "start": 2.0104,
+          "end": 2.3551,
+          "charStart": 38,
+          "charEnd": 45,
+          "emphasis": "gold"
+        },
+        {
+          "text": "and",
+          "start": 2.6615,
+          "end": 2.7381,
+          "charStart": 46,
+          "charEnd": 49,
+          "emphasis": "gold"
+        },
+        {
+          "text": "dangerous.”",
+          "start": 2.8338,
+          "end": 3.3126,
+          "charStart": 50,
+          "charEnd": 61,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "It called his comments unacceptable, hateful and dangerous.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "at-risk",
+      "file": "audio/narration/at-risk.wav",
+      "duration": 8.1323,
+      "hash": "e56fb0f775ec16c7",
+      "source": "chatterbox",
+      "text": "Adidas warned the unsold Yeezy shoes could cost it €1.2 billion in sales. About $1.3 billion.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Adidas",
+          "start": 0.0571,
+          "end": 0.3821,
+          "charStart": 0,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "warned",
+          "start": 0.4777,
+          "end": 0.7644,
+          "charStart": 7,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.8408,
+          "end": 0.9364,
+          "charStart": 14,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "unsold",
+          "start": 1.0129,
+          "end": 1.4143,
+          "charStart": 18,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "Yeezy",
+          "start": 1.5098,
+          "end": 1.8157,
+          "charStart": 25,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "shoes",
+          "start": 1.8921,
+          "end": 2.1215,
+          "charStart": 31,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "could",
+          "start": 2.2171,
+          "end": 2.3509,
+          "charStart": 37,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "cost",
+          "start": 2.4082,
+          "end": 2.5994,
+          "charStart": 43,
+          "charEnd": 47,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 2.6758,
+          "end": 2.7141,
+          "charStart": 48,
+          "charEnd": 50,
+          "emphasis": null
+        },
+        {
+          "text": "€1.2",
+          "start": 2.8479,
+          "end": 3.5169,
+          "charStart": 51,
+          "charEnd": 55,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 3.7271,
+          "end": 4.4917,
+          "charStart": 56,
+          "charEnd": 63,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "in",
+          "start": 4.5682,
+          "end": 4.6064,
+          "charStart": 64,
+          "charEnd": 66,
+          "emphasis": null
+        },
+        {
+          "text": "sales.",
+          "start": 4.7211,
+          "end": 5.0842,
+          "charStart": 67,
+          "charEnd": 73,
+          "emphasis": null
+        },
+        {
+          "text": "About",
+          "start": 5.4853,
+          "end": 5.7346,
+          "charStart": 74,
+          "charEnd": 79,
+          "emphasis": null
+        },
+        {
+          "text": "$1.3",
+          "start": 5.9839,
+          "end": 6.8468,
+          "charStart": 80,
+          "charEnd": 84,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 7.0962,
+          "end": 7.9399,
+          "charStart": 85,
+          "charEnd": 93,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Adidas warned the unsold Yeezy shoes could cost it one point two billion euros in sales.",
+          "cer": 0.056,
+          "attempts": 1
+        },
+        {
+          "text": "About one point three billion dollars.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "burn",
+      "file": "audio/narration/burn.wav",
+      "duration": 3.1923,
+      "hash": "049d23ef8c56b0aa",
+      "source": "chatterbox",
+      "text": "Destroy them all? The new boss said no.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Destroy",
+          "start": 0.0572,
+          "end": 0.463,
+          "charStart": 0,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "them",
+          "start": 0.5596,
+          "end": 0.6755,
+          "charStart": 8,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "all?",
+          "start": 0.7915,
+          "end": 1.0234,
+          "charStart": 13,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "The",
+          "start": 1.5004,
+          "end": 1.5581,
+          "charStart": 18,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "new",
+          "start": 1.6158,
+          "end": 1.7121,
+          "charStart": 22,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "boss",
+          "start": 1.7891,
+          "end": 2.0778,
+          "charStart": 26,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 2.3665,
+          "end": 2.5398,
+          "charStart": 31,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "no.",
+          "start": 2.6552,
+          "end": 3.0017,
+          "charStart": 36,
+          "charEnd": 39,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Destroy them all?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "The new boss said no.",
+          "cer": 0.062,
+          "attempts": 3
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "sell",
+      "file": "audio/narration/sell.wav",
+      "duration": 4.8397,
+      "hash": "3d33f3dec18b3d43",
+      "source": "chatterbox",
+      "text": "Instead, Adidas sold them in batches. And gave part of the money to groups fighting hate.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Instead,",
+          "start": 0.0572,
+          "end": 0.4026,
+          "charStart": 0,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "Adidas",
+          "start": 0.7673,
+          "end": 1.1512,
+          "charStart": 9,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "sold",
+          "start": 1.1896,
+          "end": 1.4007,
+          "charStart": 16,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "them",
+          "start": 1.4391,
+          "end": 1.535,
+          "charStart": 21,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 1.5734,
+          "end": 1.6118,
+          "charStart": 26,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "batches.",
+          "start": 1.6886,
+          "end": 2.1108,
+          "charStart": 29,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "And",
+          "start": 2.5165,
+          "end": 2.574,
+          "charStart": 38,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "gave",
+          "start": 2.6316,
+          "end": 2.8236,
+          "charStart": 42,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "part",
+          "start": 2.9004,
+          "end": 3.0923,
+          "charStart": 47,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 3.1307,
+          "end": 3.1691,
+          "charStart": 52,
+          "charEnd": 54,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 3.2267,
+          "end": 3.2843,
+          "charStart": 55,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "money",
+          "start": 3.3419,
+          "end": 3.5338,
+          "charStart": 59,
+          "charEnd": 64,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 3.5914,
+          "end": 3.6682,
+          "charStart": 65,
+          "charEnd": 67,
+          "emphasis": null
+        },
+        {
+          "text": "groups",
+          "start": 3.7258,
+          "end": 3.9945,
+          "charStart": 68,
+          "charEnd": 74,
+          "emphasis": null
+        },
+        {
+          "text": "fighting",
+          "start": 4.0713,
+          "end": 4.3592,
+          "charStart": 75,
+          "charEnd": 83,
+          "emphasis": null
+        },
+        {
+          "text": "hate.",
+          "start": 4.4168,
+          "end": 4.6471,
+          "charStart": 84,
+          "charEnd": 89,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Instead, Adidas sold them in batches.",
+          "cer": 0.067,
+          "attempts": 1
+        },
+        {
+          "text": "And gave part of the money to groups fighting hate.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "gone",
+      "file": "audio/narration/gone.wav",
+      "duration": 3.4286,
+      "hash": "eafe8f7c1adc02e0",
+      "source": "chatterbox",
+      "text": "By 2025? “Not one Yeezy shoe left.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "By",
+          "start": 0.0572,
+          "end": 0.1535,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "2025?",
+          "start": 0.2499,
+          "end": 1.252,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "“Not",
+          "start": 1.7399,
+          "end": 1.8746,
+          "charStart": 9,
+          "charEnd": 13,
+          "emphasis": "gold"
+        },
+        {
+          "text": "one",
+          "start": 2.1054,
+          "end": 2.2209,
+          "charStart": 14,
+          "charEnd": 17,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Yeezy",
+          "start": 2.3363,
+          "end": 2.6826,
+          "charStart": 18,
+          "charEnd": 23,
+          "emphasis": "gold"
+        },
+        {
+          "text": "shoe",
+          "start": 2.7596,
+          "end": 2.9328,
+          "charStart": 24,
+          "charEnd": 28,
+          "emphasis": "gold"
+        },
+        {
+          "text": "left.”",
+          "start": 3.0097,
+          "end": 3.2406,
+          "charStart": 29,
+          "charEnd": 35,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "By twenty twenty-five?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Not one Yeezy shoe left.",
+          "cer": 0.105,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 8.3311,
+      "hash": "92955e22927bf11c",
+      "source": "chatterbox",
+      "text": "Adidas feared losing €1.2 billion in sales. Over two years, it sold the shoes for about €1.4 billion.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Adidas",
+          "start": 0.0572,
+          "end": 0.459,
+          "charStart": 0,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "feared",
+          "start": 0.5356,
+          "end": 0.8035,
+          "charStart": 7,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "losing",
+          "start": 0.9184,
+          "end": 1.2437,
+          "charStart": 14,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "€1.2",
+          "start": 1.4159,
+          "end": 2.1049,
+          "charStart": 21,
+          "charEnd": 25,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 2.2389,
+          "end": 2.9852,
+          "charStart": 26,
+          "charEnd": 33,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "in",
+          "start": 3.0809,
+          "end": 3.1192,
+          "charStart": 34,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "sales.",
+          "start": 3.2532,
+          "end": 3.6359,
+          "charStart": 37,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "Over",
+          "start": 4.0461,
+          "end": 4.1608,
+          "charStart": 44,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "two",
+          "start": 4.2182,
+          "end": 4.333,
+          "charStart": 49,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "years,",
+          "start": 4.4095,
+          "end": 4.6582,
+          "charStart": 53,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 5.0026,
+          "end": 5.0599,
+          "charStart": 60,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "sold",
+          "start": 5.1365,
+          "end": 5.3278,
+          "charStart": 63,
+          "charEnd": 67,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 5.3852,
+          "end": 5.4426,
+          "charStart": 68,
+          "charEnd": 71,
+          "emphasis": null
+        },
+        {
+          "text": "shoes",
+          "start": 5.4999,
+          "end": 5.7678,
+          "charStart": 72,
+          "charEnd": 77,
+          "emphasis": null
+        },
+        {
+          "text": "for",
+          "start": 5.8634,
+          "end": 5.9591,
+          "charStart": 78,
+          "charEnd": 81,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 6.0356,
+          "end": 6.2269,
+          "charStart": 82,
+          "charEnd": 87,
+          "emphasis": null
+        },
+        {
+          "text": "€1.4",
+          "start": 6.3799,
+          "end": 7.1643,
+          "charStart": 88,
+          "charEnd": 92,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 7.279,
+          "end": 8.1399,
+          "charStart": 93,
+          "charEnd": 101,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Adidas feared losing one point two billion euros in sales.",
+          "cer": 0.125,
+          "attempts": 3
+        },
+        {
+          "text": "Over two years, it sold the shoes for about one point four billion euros.",
+          "cer": 0.086,
+          "attempts": 2
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    }
+  ]
+}

@@ -1,0 +1,991 @@
+{
+  "version": 1,
+  "episodeId": "qatar-jet",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-02T20:17:09.754Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 3.2951,
+      "hash": "bfbd4843407bda6d",
+      "source": "chatterbox",
+      "text": "Qatar’s royals offered Trump a $400 million jet.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Qatar’s",
+          "start": 0.0572,
+          "end": 0.4595,
+          "charStart": 0,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "royals",
+          "start": 0.5744,
+          "end": 0.9384,
+          "charStart": 8,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "offered",
+          "start": 1.1874,
+          "end": 1.3981,
+          "charStart": 15,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "Trump",
+          "start": 1.4364,
+          "end": 1.628,
+          "charStart": 23,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.7621,
+          "end": 1.7813,
+          "charStart": 29,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "$400",
+          "start": 1.8579,
+          "end": 2.2793,
+          "charStart": 31,
+          "charEnd": 35,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 2.356,
+          "end": 2.8732,
+          "charStart": 36,
+          "charEnd": 43,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "jet.",
+          "start": 2.8923,
+          "end": 3.1031,
+          "charStart": 44,
+          "charEnd": 48,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Qatar's royals offered Trump a four hundred million dollars jet.",
+          "cer": 0.038,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "file": "audio/narration/gift.wav",
+      "duration": 3.019,
+      "hash": "251299dac81ac098",
+      "source": "chatterbox",
+      "text": "He called it a gift to the military. Free of charge.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0572,
+          "end": 0.1149,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 0.1918,
+          "end": 0.3648,
+          "charStart": 3,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 0.4225,
+          "end": 0.4609,
+          "charStart": 10,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 0.5186,
+          "end": 0.5378,
+          "charStart": 13,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "gift",
+          "start": 0.6147,
+          "end": 0.8647,
+          "charStart": 15,
+          "charEnd": 19,
+          "emphasis": "gold"
+        },
+        {
+          "text": "to",
+          "start": 1.1723,
+          "end": 1.2299,
+          "charStart": 20,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 1.2876,
+          "end": 1.3453,
+          "charStart": 23,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "military.",
+          "start": 1.3837,
+          "end": 1.8067,
+          "charStart": 27,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "Free",
+          "start": 2.2038,
+          "end": 2.359,
+          "charStart": 37,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 2.3978,
+          "end": 2.4366,
+          "charStart": 42,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "charge.",
+          "start": 2.5143,
+          "end": 2.8248,
+          "charStart": 45,
+          "charEnd": 52,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "He called it a gift to the military.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Free of charge.",
+          "cer": 0.083,
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "id": "stupid",
+      "file": "audio/narration/stupid.wav",
+      "duration": 2.9374,
+      "hash": "857287a14718c7d0",
+      "source": "chatterbox",
+      "text": "Saying no, he said, would make him “a stupid person.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Saying",
+          "start": 0.0572,
+          "end": 0.3447,
+          "charStart": 0,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "no,",
+          "start": 0.4213,
+          "end": 0.5172,
+          "charStart": 7,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.6322,
+          "end": 0.7088,
+          "charStart": 11,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "said,",
+          "start": 0.7855,
+          "end": 0.9771,
+          "charStart": 14,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "would",
+          "start": 1.3796,
+          "end": 1.5138,
+          "charStart": 20,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "make",
+          "start": 1.5713,
+          "end": 1.7054,
+          "charStart": 26,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 1.7438,
+          "end": 1.8396,
+          "charStart": 31,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "“a",
+          "start": 1.8779,
+          "end": 1.8971,
+          "charStart": 35,
+          "charEnd": 37,
+          "emphasis": "gold"
+        },
+        {
+          "text": "stupid",
+          "start": 1.9546,
+          "end": 2.2804,
+          "charStart": 38,
+          "charEnd": 44,
+          "emphasis": "gold"
+        },
+        {
+          "text": "person.”",
+          "start": 2.3379,
+          "end": 2.7404,
+          "charStart": 45,
+          "charEnd": 53,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Saying no, he said, would make him a stupid person.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "file": "audio/narration/library.wav",
+      "duration": 3.097,
+      "hash": "09b2e80b8cab75be",
+      "source": "chatterbox",
+      "text": "And after his presidency? “It’ll go to my library.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "And",
+          "start": 0.0572,
+          "end": 0.1343,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "after",
+          "start": 0.2307,
+          "end": 0.4043,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 0.4621,
+          "end": 0.5585,
+          "charStart": 10,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "presidency?",
+          "start": 0.6549,
+          "end": 1.2913,
+          "charStart": 14,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "“It’ll",
+          "start": 1.7678,
+          "end": 1.9414,
+          "charStart": 26,
+          "charEnd": 32,
+          "emphasis": "gold"
+        },
+        {
+          "text": "go",
+          "start": 1.9799,
+          "end": 2.0378,
+          "charStart": 33,
+          "charEnd": 35,
+          "emphasis": "gold"
+        },
+        {
+          "text": "to",
+          "start": 2.0957,
+          "end": 2.1535,
+          "charStart": 36,
+          "charEnd": 38,
+          "emphasis": "gold"
+        },
+        {
+          "text": "my",
+          "start": 2.2307,
+          "end": 2.2886,
+          "charStart": 39,
+          "charEnd": 41,
+          "emphasis": "gold"
+        },
+        {
+          "text": "library.”",
+          "start": 2.385,
+          "end": 2.9058,
+          "charStart": 42,
+          "charEnd": 51,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "And after his presidency?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "It'll go to my library.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "critics",
+      "file": "audio/narration/critics.wav",
+      "duration": 4.1894,
+      "hash": "0f9bba729514bd29",
+      "source": "chatterbox",
+      "text": "Even Republicans objected. Ted Cruz warned of espionage problems.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Even",
+          "start": 0.0572,
+          "end": 0.2112,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "Republicans",
+          "start": 0.2882,
+          "end": 0.8465,
+          "charStart": 5,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "objected.",
+          "start": 0.9043,
+          "end": 1.4241,
+          "charStart": 17,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "Ted",
+          "start": 1.8247,
+          "end": 1.9974,
+          "charStart": 27,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "Cruz",
+          "start": 2.0741,
+          "end": 2.3236,
+          "charStart": 31,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "warned",
+          "start": 2.4388,
+          "end": 2.7458,
+          "charStart": 36,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 2.8226,
+          "end": 2.861,
+          "charStart": 43,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "espionage",
+          "start": 2.9377,
+          "end": 3.4943,
+          "charStart": 46,
+          "charEnd": 55,
+          "emphasis": "gold"
+        },
+        {
+          "text": "problems.",
+          "start": 3.571,
+          "end": 3.9932,
+          "charStart": 56,
+          "charEnd": 65,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Even Republicans objected.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Ted Cruz warned of espionage problems.",
+          "cer": 0.125,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "accepted",
+      "file": "audio/narration/accepted.wav",
+      "duration": 1.6605,
+      "hash": "5e2f4ea1a37323ba",
+      "source": "chatterbox",
+      "text": "The Pentagon accepted it anyway.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0385,
+          "end": 0.1155,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "Pentagon",
+          "start": 0.1541,
+          "end": 0.5199,
+          "charStart": 4,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "accepted",
+          "start": 0.597,
+          "end": 0.9628,
+          "charStart": 13,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 1.0399,
+          "end": 1.0784,
+          "charStart": 22,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "anyway.",
+          "start": 1.1747,
+          "end": 1.4635,
+          "charStart": 25,
+          "charEnd": 32,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "The Pentagon accepted it anyway.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "file": "audio/narration/cost.wav",
+      "duration": 4.2034,
+      "hash": "761532e346858c14",
+      "source": "chatterbox",
+      "text": "The catch? Refitting the free jet: up to $400 million.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0572,
+          "end": 0.1353,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "catch?",
+          "start": 0.1744,
+          "end": 0.4284,
+          "charStart": 4,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "Refitting",
+          "start": 0.9039,
+          "end": 1.3252,
+          "charStart": 11,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 1.3827,
+          "end": 1.4401,
+          "charStart": 21,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "free",
+          "start": 1.4784,
+          "end": 1.6317,
+          "charStart": 25,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "jet:",
+          "start": 1.7083,
+          "end": 1.919,
+          "charStart": 30,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "up",
+          "start": 2.3403,
+          "end": 2.3978,
+          "charStart": 35,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 2.4552,
+          "end": 2.5318,
+          "charStart": 38,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "$400",
+          "start": 2.6468,
+          "end": 3.2022,
+          "charStart": 41,
+          "charEnd": 45,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 3.2788,
+          "end": 4.0066,
+          "charStart": 46,
+          "charEnd": 54,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "The catch?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Refitting the free jet, up to four hundred million dollars.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "missiles",
+      "file": "audio/narration/missiles.wav",
+      "duration": 2.4005,
+      "hash": "6f23fa9a5234da00",
+      "source": "chatterbox",
+      "text": "Some of the money came from a nuclear missile program.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Some",
+          "start": 0.0572,
+          "end": 0.1915,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 0.249,
+          "end": 0.2874,
+          "charStart": 5,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.345,
+          "end": 0.4026,
+          "charStart": 8,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "money",
+          "start": 0.4409,
+          "end": 0.6328,
+          "charStart": 12,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "came",
+          "start": 0.6904,
+          "end": 0.8823,
+          "charStart": 18,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "from",
+          "start": 0.9398,
+          "end": 1.0358,
+          "charStart": 23,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.0933,
+          "end": 1.1125,
+          "charStart": 28,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "nuclear",
+          "start": 1.1893,
+          "end": 1.4963,
+          "charStart": 30,
+          "charEnd": 37,
+          "emphasis": "gold"
+        },
+        {
+          "text": "missile",
+          "start": 1.5347,
+          "end": 1.7841,
+          "charStart": 38,
+          "charEnd": 45,
+          "emphasis": "gold"
+        },
+        {
+          "text": "program.",
+          "start": 1.8225,
+          "end": 2.2063,
+          "charStart": 46,
+          "charEnd": 54,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Some of the money came from a nuclear missile program.",
+          "cer": 0.068,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "file": "audio/narration/flight.wav",
+      "duration": 4.1524,
+      "hash": "92fc520b605c2b2a",
+      "source": "chatterbox",
+      "text": "In July 2026, it finally flew him as Air Force One.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0572,
+          "end": 0.0954,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "July",
+          "start": 0.172,
+          "end": 0.4207,
+          "charStart": 3,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "2026,",
+          "start": 0.5546,
+          "end": 1.32,
+          "charStart": 8,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 1.894,
+          "end": 1.9513,
+          "charStart": 14,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "finally",
+          "start": 2.047,
+          "end": 2.3723,
+          "charStart": 17,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "flew",
+          "start": 2.4488,
+          "end": 2.621,
+          "charStart": 25,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 2.6975,
+          "end": 2.8315,
+          "charStart": 30,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "as",
+          "start": 3.0611,
+          "end": 3.1185,
+          "charStart": 34,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "Air",
+          "start": 3.2333,
+          "end": 3.3098,
+          "charStart": 37,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "Force",
+          "start": 3.3481,
+          "end": 3.5777,
+          "charStart": 41,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "One.",
+          "start": 3.769,
+          "end": 3.9603,
+          "charStart": 47,
+          "charEnd": 51,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "In July twenty twenty-six, it finally flew him as Air Force One.",
+          "cer": 0.08,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 4.8517,
+      "hash": "49c3f591d3eb0005",
+      "source": "chatterbox",
+      "text": "His verdict? “When they give you a 747, you say two words: thank you.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "His",
+          "start": 0.0571,
+          "end": 0.174,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "verdict?",
+          "start": 0.2519,
+          "end": 0.5829,
+          "charStart": 4,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "“When",
+          "start": 1.0621,
+          "end": 1.1579,
+          "charStart": 13,
+          "charEnd": 18,
+          "emphasis": "gold"
+        },
+        {
+          "text": "they",
+          "start": 1.2153,
+          "end": 1.2919,
+          "charStart": 19,
+          "charEnd": 23,
+          "emphasis": "gold"
+        },
+        {
+          "text": "give",
+          "start": 1.3493,
+          "end": 1.4641,
+          "charStart": 24,
+          "charEnd": 28,
+          "emphasis": "gold"
+        },
+        {
+          "text": "you",
+          "start": 1.5024,
+          "end": 1.5599,
+          "charStart": 29,
+          "charEnd": 32,
+          "emphasis": "gold"
+        },
+        {
+          "text": "a",
+          "start": 1.6173,
+          "end": 1.6364,
+          "charStart": 33,
+          "charEnd": 34,
+          "emphasis": "gold"
+        },
+        {
+          "text": "747,",
+          "start": 1.6938,
+          "end": 2.517,
+          "charStart": 35,
+          "charEnd": 39,
+          "emphasis": "gold"
+        },
+        {
+          "text": "you",
+          "start": 2.8615,
+          "end": 2.9381,
+          "charStart": 40,
+          "charEnd": 43,
+          "emphasis": "gold"
+        },
+        {
+          "text": "say",
+          "start": 3.0338,
+          "end": 3.1678,
+          "charStart": 44,
+          "charEnd": 47,
+          "emphasis": "gold"
+        },
+        {
+          "text": "two",
+          "start": 3.2635,
+          "end": 3.3975,
+          "charStart": 48,
+          "charEnd": 51,
+          "emphasis": "gold"
+        },
+        {
+          "text": "words:",
+          "start": 3.4741,
+          "end": 3.7612,
+          "charStart": 52,
+          "charEnd": 58,
+          "emphasis": "gold"
+        },
+        {
+          "text": "thank",
+          "start": 4.2206,
+          "end": 4.3929,
+          "charStart": 59,
+          "charEnd": 64,
+          "emphasis": "gold"
+        },
+        {
+          "text": "you.”",
+          "start": 4.4695,
+          "end": 4.6609,
+          "charStart": 65,
+          "charEnd": 70,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "His verdict?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "When they give you a seven-forty-seven, you say two words, thank you.",
+          "cer": 0.019,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

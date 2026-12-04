@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "id": "huang-senate-hearing",
+  "title": "Jensen Huang before the Senate",
+  "subject": "Nvidia CEO Jensen Huang's public Senate Banking Committee testimony on chip sales to China",
+  "date": "2026",
+  "year": 2026,
+  "category": "other",
+  "secondaryCategories": [],
+  "summary": "On 3 December 2026 Nvidia CEO Jensen Huang testified publicly before the US Senate Banking Committee for the first time, questioned about Nvidia chip sales to China, export controls, and his relationship with a woman US officials have described as a suspected Chinese asset; he denied sharing confidential information.",
+  "sources": [],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-03T16:48:54.761Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 1,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "stakes": {
+      "score": 0.5,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "simplicity": {
+      "score": 0.3,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease -16",
+        "capitalised names: 6"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2026"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "magnitude": {
+      "score": 0.5,
+      "rationale": "No money figure stated in the material yet.",
+      "evidence": [
+        "no figure found"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "uniqueness": {
+      "score": 2.5,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "markers: first",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "sourceQuality": {
+      "score": 0,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 0"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2026",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:48:54.762Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "huang-senate",
+  "tags": [],
+  "createdAt": "2026-12-03T16:48:54.761Z",
+  "updatedAt": "2026-12-03T16:48:56.081Z"
+}

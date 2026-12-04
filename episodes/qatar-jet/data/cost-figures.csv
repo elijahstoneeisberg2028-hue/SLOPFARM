@@ -1,0 +1,7 @@
+label,value_usd,source_id,note
+"Widely reported value (approx. new 747-8 list price)",400000000,S09,"Reuters: '$400 million list price'; not an appraisal of this used jet"
+"Cirium: possible second-hand 747-8 value (a quarter of $400m)",100000000,S09,"Computed: Reuters reports Cirium said a second-hand 747-8 'might fetch a quarter of that'"
+"Air Force retrofit estimate (upper bound)",400000000,S14,"Meink, 5 Jun 2025: 'probably less than $400 million'"
+"Experts' retrofit estimate (lower bound of 'over $1 billion')",1000000000,S10,"Three aviation experts to NBC News, May 2025; not an official figure"
+"NYT-reported Sentinel transfer to a classified project",934000000,S17,"Share used for the jet unknown (Forbes relaying NYT)"
+"Boeing VC-25B fixed-price contract for two new Air Force One jets",3900000000,S22,"Fixed-price contract; Boeing has taken billions in charges"

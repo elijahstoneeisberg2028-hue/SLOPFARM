@@ -1,0 +1,806 @@
+{
+  "version": 1,
+  "episodeId": "huang-senate",
+  "generatedAt": "2026-12-03T17:39:07.214Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 46.8,
+  "words": 119,
+  "wps": 3.08,
+  "hook": {
+    "text": "Nvidia’s CEO just got grilled under oath.",
+    "seconds": 2.8,
+    "firstVisual": "kinetic",
+    "strategy": null,
+    "score": 52
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 5.8333,
+        "inferred": false
+      },
+      {
+        "sceneId": "who",
+        "role": "escalation",
+        "start": 5.5333,
+        "end": 11.3,
+        "inferred": false
+      },
+      {
+        "sceneId": "woman",
+        "role": "context",
+        "start": 11,
+        "end": 17.1667,
+        "inferred": false
+      },
+      {
+        "sceneId": "never",
+        "role": "escalation",
+        "start": 16.8667,
+        "end": 21.3,
+        "inferred": false
+      },
+      {
+        "sceneId": "warren",
+        "role": "turn",
+        "start": 21,
+        "end": 25.6333,
+        "inferred": false
+      },
+      {
+        "sceneId": "denial",
+        "role": "escalation",
+        "start": 25.3333,
+        "end": 28.1,
+        "inferred": false
+      },
+      {
+        "sceneId": "smuggled",
+        "role": "turn",
+        "start": 27.8,
+        "end": 32.1333,
+        "inferred": false
+      },
+      {
+        "sceneId": "scott",
+        "role": "escalation",
+        "start": 31.8333,
+        "end": 37.2,
+        "inferred": false
+      },
+      {
+        "sceneId": "elvis",
+        "role": "escalation",
+        "start": 36.9,
+        "end": 40.8333,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 40.5333,
+        "end": 46.8,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 67% of transitions.",
+      "No scene plays the consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "Nvidia’s CEO just got grilled under oath.",
+      "start": 0.157,
+      "end": 2.802,
+      "words": 7,
+      "syllables": 13,
+      "wps": 2.65,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cold-open",
+      "index": 1,
+      "text": "One senator says he repeatedly lied.",
+      "start": 3.201,
+      "end": 5.198,
+      "words": 6,
+      "syllables": 11,
+      "wps": 3,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 2,
+      "text": "Jensen Huang, boss of a company worth almost $4 trillion.",
+      "start": 5.757,
+      "end": 9.337,
+      "words": 10,
+      "syllables": 18,
+      "wps": 2.79,
+      "numbers": [
+        "$4 trillion"
+      ],
+      "dates": [],
+      "names": [
+        "Jensen Huang"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 3,
+      "text": "So why was he there?",
+      "start": 9.734,
+      "end": 10.681,
+      "words": 5,
+      "syllables": 5,
+      "wps": 5.28,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "woman",
+      "index": 4,
+      "text": "Questions about a businesswoman some U.S. officials reportedly suspect of ties to Chinese intelligence.",
+      "start": 11.224,
+      "end": 16.537,
+      "words": 14,
+      "syllables": 32,
+      "wps": 2.64,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "U.S.",
+        "Chinese"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "never",
+      "index": 5,
+      "text": "He says: “I never provided sensitive or confidential information to her.”",
+      "start": 17.09,
+      "end": 20.689,
+      "words": 11,
+      "syllables": 22,
+      "wps": 3.06,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.17
+    },
+    {
+      "sceneId": "warren",
+      "index": 6,
+      "text": "Elizabeth Warren: “Mr. Huang has repeatedly lied to the American people.”",
+      "start": 21.224,
+      "end": 24.994,
+      "words": 11,
+      "syllables": 23,
+      "wps": 2.92,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Elizabeth Warren",
+        "Huang",
+        "American"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 4,
+      "repetition": 0.38
+    },
+    {
+      "sceneId": "denial",
+      "index": 7,
+      "text": "His answer?",
+      "start": 25.557,
+      "end": 26.102,
+      "words": 2,
+      "syllables": 3,
+      "wps": 3.67,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "denial",
+      "index": 8,
+      "text": "“It was not a lie.”",
+      "start": 26.577,
+      "end": 27.466,
+      "words": 5,
+      "syllables": 5,
+      "wps": 5.62,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "smuggled",
+      "index": 9,
+      "text": "But he did concede that computers containing Nvidia chips are being smuggled.",
+      "start": 28.024,
+      "end": 31.527,
+      "words": 12,
+      "syllables": 21,
+      "wps": 3.43,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Nvidia"
+      ],
+      "orgs": [],
+      "passive": true,
+      "newInfo": 2,
+      "repetition": 0.17
+    },
+    {
+      "sceneId": "scott",
+      "index": 10,
+      "text": "Republicans piled on too.",
+      "start": 32.057,
+      "end": 33.844,
+      "words": 4,
+      "syllables": 8,
+      "wps": 2.24,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "scott",
+      "index": 11,
+      "text": "“The cleanup crew, or the cover-up crew.”",
+      "start": 34.24,
+      "end": 36.562,
+      "words": 7,
+      "syllables": 10,
+      "wps": 3.01,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "elvis",
+      "index": 12,
+      "text": "And Senator Kennedy: “Do you think Elvis is still alive?”",
+      "start": 37.124,
+      "end": 40.208,
+      "words": 10,
+      "syllables": 16,
+      "wps": 3.24,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Senator Kennedy",
+        "Elvis"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 4,
+      "repetition": 0.2
+    },
+    {
+      "sceneId": "payoff",
+      "index": 13,
+      "text": "In June, he turned down Warren’s invitation to testify.",
+      "start": 40.757,
+      "end": 43.879,
+      "words": 9,
+      "syllables": 15,
+      "wps": 2.88,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Warren"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.2
+    },
+    {
+      "sceneId": "payoff",
+      "index": 14,
+      "text": "This time, he was under oath.",
+      "start": 44.256,
+      "end": 45.833,
+      "words": 6,
+      "syllables": 7,
+      "wps": 3.8,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.5
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "So why was he there?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "who",
+          "t": 9.734,
+          "text": "So why was he there?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L2",
+        "question": "How can both be true — \"He says: “I never provided sensitive or confidential inform…\"?",
+        "kind": "contradiction",
+        "opened": {
+          "sceneId": "never",
+          "t": 17.09,
+          "text": "He says: “I never provided sensitive or confidential information to her.”"
+        },
+        "resolved": null,
+        "evidence": [
+          "contrast marker: never"
+        ]
+      },
+      {
+        "id": "L3",
+        "question": "His answer?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "denial",
+          "t": 25.557,
+          "text": "His answer?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L4",
+        "question": "What happens after \"“It was not a lie.”\"?",
+        "kind": "withheld-outcome",
+        "opened": {
+          "sceneId": "denial",
+          "t": 26.577,
+          "text": "“It was not a lie.”"
+        },
+        "resolved": null,
+        "evidence": [
+          "short negated beat: \"“It was not a lie.”\""
+        ]
+      },
+      {
+        "id": "L5",
+        "question": "How can both be true — \"But he did concede that computers containing Nvidia chips a…\"?",
+        "kind": "contradiction",
+        "opened": {
+          "sceneId": "smuggled",
+          "t": 28.024,
+          "text": "But he did concede that computers containing Nvidia chips are being smuggled."
+        },
+        "resolved": null,
+        "evidence": [
+          "contrast marker: but"
+        ]
+      },
+      {
+        "id": "L6",
+        "question": "What lies behind \"“The cleanup crew, or the cover-up crew.”\"?",
+        "kind": "mystery",
+        "opened": {
+          "sceneId": "scott",
+          "t": 34.24,
+          "text": "“The cleanup crew, or the cover-up crew.”"
+        },
+        "resolved": null,
+        "evidence": [
+          "mystery marker: cover-up"
+        ]
+      }
+    ],
+    "openAtEnd": 6
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 1
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 4,
+      "numbers": 0,
+      "names": 3
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 40,
+      "newInfo": 4,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 40,
+      "t1": 45,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 45,
+      "t1": 46.8,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 46.8,
+    "estimatedSeconds": 47.5,
+    "essentialBeats": 7,
+    "rationale": [
+      "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "8 distinct names exceed the comfortable 5 → +1.5 beat(s) of orientation.",
+      "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+      "Actual length 46.8 s is under 55–60 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 47.5 s vs narration 46.8 s (-0.7 s)."
+    ]
+  },
+  "scores": {
+    "overall": 73,
+    "opening": 64,
+    "momentum": 95,
+    "clarity": 87,
+    "curiosity": 35,
+    "payoff": 100,
+    "pacing": 65
+  },
+  "findings": [
+    {
+      "rule": "curiosity.none",
+      "category": "story",
+      "severity": "major",
+      "message": "No open question in the first 8 s — nothing makes the viewer wait for an answer.",
+      "at": [
+        0,
+        8
+      ],
+      "evidence": [],
+      "suggestion": "Withhold the how/why: state the outcome, not the mechanism.",
+      "subjective": true
+    },
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "46.8 s against a recommended 55–60 s for 7 essential beat(s).",
+      "evidence": [
+        "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "8 distinct names exceed the comfortable 5 → +1.5 beat(s) of orientation.",
+        "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+        "Actual length 46.8 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 47.5 s vs narration 46.8 s (-0.7 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 2.8 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.802
+      ],
+      "evidence": [
+        "Nvidia’s CEO just got grilled under oath."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: So why was he there?",
+      "sceneId": "who",
+      "at": [
+        9.734,
+        9.734
+      ],
+      "evidence": [
+        "So why was he there?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 5.28 words/s.",
+      "sceneId": "who",
+      "at": [
+        9.734,
+        10.681
+      ],
+      "evidence": [
+        "So why was he there?"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"He says: “I never provided sensitive or confidential inform…\"?",
+      "sceneId": "never",
+      "at": [
+        17.09,
+        17.09
+      ],
+      "evidence": [
+        "He says: “I never provided sensitive or confidential information to her.”"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"I never provided sensitive or confidential information to her.\" word for word.",
+      "sceneId": "never",
+      "at": [
+        17.09,
+        20.689
+      ],
+      "evidence": [
+        "He says: “I never provided sensitive or confidential information to her.”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: His answer?",
+      "sceneId": "denial",
+      "at": [
+        25.557,
+        25.557
+      ],
+      "evidence": [
+        "His answer?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: What happens after \"“It was not a lie.”\"?",
+      "sceneId": "denial",
+      "at": [
+        26.577,
+        26.577
+      ],
+      "evidence": [
+        "“It was not a lie.”"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 5.62 words/s.",
+      "sceneId": "denial",
+      "at": [
+        26.577,
+        27.466
+      ],
+      "evidence": [
+        "“It was not a lie.”"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"It was not a lie.\" word for word.",
+      "sceneId": "denial",
+      "at": [
+        26.577,
+        27.466
+      ],
+      "evidence": [
+        "“It was not a lie.”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"But he did concede that computers containing Nvidia chips a…\"?",
+      "sceneId": "smuggled",
+      "at": [
+        28.024,
+        28.024
+      ],
+      "evidence": [
+        "But he did concede that computers containing Nvidia chips are being smuggled."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "sentence.passive",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Passive voice — say who did what.",
+      "sceneId": "smuggled",
+      "at": [
+        28.024,
+        31.527
+      ],
+      "evidence": [
+        "But he did concede that computers containing Nvidia chips are being smuggled."
+      ],
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "scott",
+      "at": [
+        32.057,
+        33.844
+      ],
+      "evidence": [
+        "But he did concede that computers containing Nvidia chips are being smuggled.",
+        "Republicans piled on too."
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: What lies behind \"“The cleanup crew, or the cover-up crew.”\"?",
+      "sceneId": "scott",
+      "at": [
+        34.24,
+        34.24
+      ],
+      "evidence": [
+        "“The cleanup crew, or the cover-up crew.”"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Elvis is still alive?”\" word for word.",
+      "sceneId": "elvis",
+      "at": [
+        37.124,
+        40.208
+      ],
+      "evidence": [
+        "And Senator Kennedy: “Do you think Elvis is still alive?”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    }
+  ]
+}

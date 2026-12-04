@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "episodeId": "huang-senate",
+  "updatedAt": "2026-12-03T18:14:41.191Z",
+  "titles": [
+    {
+      "id": "ti-a74810fe",
+      "text": "Nvidia’s CEO Under Oath: “Do You Think Elvis Is Still Alive?”",
+      "strategy": "label",
+      "claims": [
+        "C08"
+      ],
+      "source": "auto",
+      "rationale": "The episode title as written in episode.json.",
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "curiosity",
+            "value": 0.3,
+            "weight": 0.2,
+            "reason": "1 mystery/contrast marker(s)."
+          },
+          {
+            "criterion": "specificity",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "0 number(s), 2 name(s)."
+          },
+          {
+            "criterion": "clarity",
+            "value": 0.74,
+            "weight": 0.15,
+            "reason": "11 words."
+          },
+          {
+            "criterion": "relevance",
+            "value": 0.6,
+            "weight": 0.15,
+            "reason": "Names none of the episode's key entities."
+          },
+          {
+            "criterion": "uniqueness",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Max word overlap with other titles 0%."
+          },
+          {
+            "criterion": "length",
+            "value": 0.67,
+            "weight": 0.15,
+            "reason": "61 characters (ideal 30–50, max 70)."
+          },
+          {
+            "criterion": "accuracy",
+            "value": 1,
+            "weight": 0.1,
+            "reason": "Every fact is supported (C08)."
+          }
+        ],
+        "total": 62,
+        "flags": [
+          {
+            "rule": "title.long",
+            "severity": "minor",
+            "message": "61 characters — feeds truncate after about 50."
+          }
+        ],
+        "explanation": "62/100 · best on channelPage (0.57): reads well next to the cover on the channel page. 1 flag(s).",
+        "eligible": true,
+        "surfaces": {
+          "shortsFeed": 0.39,
+          "search": 0.24,
+          "browse": 0.52,
+          "channelPage": 0.57
+        }
+      },
+      "status": "selected",
+      "createdAt": "2026-12-03T17:11:40.194Z"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cv-2_08",
+      "kind": "frame",
+      "time": 2.08,
+      "sceneId": "cold-open",
+      "file": "lab/covers/cover-2.08.jpg",
+      "centralVisual": "kinetic",
+      "text": "Nvidia’s CEO",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, 3-word caption on screen.",
+      "claims": [
+        "C01",
+        "C07"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.48,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 9 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "10 word(s) shared with the hook."
+          }
+        ],
+        "total": 64,
+        "flags": [],
+        "explanation": "64/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.67,
+          "search": 0.54,
+          "browse": 0.54
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T17:11:40.209Z"
+    },
+    {
+      "id": "cv-7_98",
+      "kind": "frame",
+      "time": 7.98,
+      "sceneId": "who",
+      "file": "lab/covers/cover-7.98.jpg",
+      "centralVisual": "person: Jensen Huang",
+      "text": "Jensen Huang",
+      "strategy": "character",
+      "rationale": "After the last reveal (detail) has settled, clear of transitions, 3-word caption on screen.",
+      "claims": [
+        "C01",
+        "C12"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.38,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 15 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.85,
+            "weight": 0.25,
+            "reason": "Single focal point 85%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0,
+            "weight": 0.25,
+            "reason": "Figure not supported."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 23,
+        "flags": [
+          {
+            "rule": "cover.figure-unsupported",
+            "severity": "critical",
+            "message": "On-cover figure(s) not supported by a usable claim: 012."
+          }
+        ],
+        "explanation": "Ineligible: On-cover figure(s) not supported by a usable claim: 012.",
+        "eligible": false,
+        "surfaces": {
+          "channelPage": 0.71,
+          "search": 0.19,
+          "browse": 0.62
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T17:35:31.202Z"
+    },
+    {
+      "id": "cv-22_48",
+      "kind": "frame",
+      "time": 22.48,
+      "sceneId": "warren",
+      "file": "lab/covers/cover-22.48.jpg",
+      "centralVisual": "quote",
+      "text": "…Mr. Huang has repeatedly lied to the American people, lied to his investors, an",
+      "strategy": "scene",
+      "rationale": "After the last reveal (attribution) has settled, clear of transitions, 1-word caption on screen.",
+      "claims": [
+        "C07"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.33,
+            "weight": 0.3,
+            "reason": "1 caption word(s), 29 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 1,
+            "weight": 0.2,
+            "reason": "2 word(s) shared with the hook."
+          }
+        ],
+        "total": 62,
+        "flags": [],
+        "explanation": "62/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.64,
+          "search": 0.47,
+          "browse": 0.52
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T17:35:31.202Z"
+    },
+    {
+      "id": "cv-29_28",
+      "kind": "frame",
+      "time": 29.28,
+      "sceneId": "smuggled",
+      "file": "lab/covers/cover-29.28.jpg",
+      "centralVisual": "quote",
+      "text": "Regretfully, I do believe that computers are being smuggled with our chips in it",
+      "strategy": "scene",
+      "rationale": "After the last reveal (attribution) has settled, clear of transitions, 2-word caption on screen.",
+      "claims": [
+        "C09"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.36,
+            "weight": 0.3,
+            "reason": "2 caption word(s), 22 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.7,
+            "weight": 0.25,
+            "reason": "Single focal point 70%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 53,
+        "flags": [],
+        "explanation": "53/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.5,
+          "search": 0.48,
+          "browse": 0.53
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T17:41:16.252Z"
+    },
+    {
+      "id": "cv-39_38",
+      "kind": "frame",
+      "time": 39.38,
+      "sceneId": "elvis",
+      "file": "lab/covers/cover-39.38.jpg",
+      "centralVisual": "kinetic",
+      "text": "“Do you think",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, 3-word caption on screen.",
+      "claims": [
+        "C08"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.45,
+            "weight": 0.3,
+            "reason": "3 caption word(s), 11 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 54,
+        "flags": [],
+        "explanation": "54/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.51,
+          "search": 0.53,
+          "browse": 0.53
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T17:41:16.252Z"
+    },
+    {
+      "id": "cv-46_35",
+      "kind": "frame",
+      "time": 46.35,
+      "sceneId": "payoff",
+      "file": "lab/covers/cover-46.35.jpg",
+      "centralVisual": "kinetic",
+      "text": "June: “I am unable to attend”",
+      "strategy": "scene",
+      "rationale": "After the last reveal (line 2) has settled, clear of transitions, no caption on screen.",
+      "claims": [
+        "C14",
+        "C01"
+      ],
+      "evaluation": {
+        "criteria": [
+          {
+            "criterion": "legibility",
+            "value": 0.8,
+            "weight": 0.3,
+            "reason": "0 caption word(s), 14 on-screen word(s)."
+          },
+          {
+            "criterion": "focus",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "Single focal point 60%."
+          },
+          {
+            "criterion": "figure",
+            "value": 0.6,
+            "weight": 0.25,
+            "reason": "No figure on the cover."
+          },
+          {
+            "criterion": "hook",
+            "value": 0.5,
+            "weight": 0.2,
+            "reason": "1 word(s) shared with the hook."
+          }
+        ],
+        "total": 64,
+        "flags": [],
+        "explanation": "64/100 · cover frame for the channel page, search and browse (the Shorts feed shows the video's first frames instead).",
+        "eligible": true,
+        "surfaces": {
+          "channelPage": 0.65,
+          "search": 0.7,
+          "browse": 0.7
+        }
+      },
+      "status": "candidate",
+      "createdAt": "2026-12-03T17:41:16.252Z"
+    }
+  ],
+  "selection": {
+    "title": {
+      "id": "ti-a74810fe",
+      "by": "Elijah",
+      "at": "2026-12-03T18:14:41.190Z",
+      "reason": "Owner-approved; quote title, all facts supported",
+      "override": false
+    },
+    "cover": null,
+    "thumbnail": null
+  },
+  "loop": {
+    "score": 51,
+    "closure": 0.7,
+    "recontextualization": 0.17,
+    "transition": 0.7,
+    "irritationRisk": "medium",
+    "natural": false,
+    "strategies": [
+      {
+        "kind": "none",
+        "description": "A loop is possible but not natural yet; the story closes on its own — only loop if the edit makes the bridge invisible."
+      },
+      {
+        "kind": "echo",
+        "description": "The ending already repeats \"oath\" from the opening — keep that word in the final line so the replay lands on it.",
+        "example": "\"…This time, he was under oath.\" → \"Nvidia’s CEO just got grilled under…\""
+      },
+      {
+        "kind": "visual-match",
+        "description": "Opening and ending share a kinetic visual — match their framing so the replay cut is invisible.",
+        "example": "kinetic → kinetic"
+      }
+    ],
+    "verdict": "No natural loop (51/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+    "evidence": [
+      "Opening (cold-open): \"Nvidia’s CEO just got grilled under oath.\"",
+      "Ending (payoff): \"This time, he was under oath.\"",
+      "Shared terms: oath.",
+      "The ending adds: time."
+    ]
+  }
+}

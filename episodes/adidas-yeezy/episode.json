@@ -1,0 +1,251 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "adidas-yeezy",
+  "caseNumber": "015",
+  "meta": {
+    "title": "Adidas Sold €1.4 Billion of Kanye’s Leftover Yeezys",
+    "description": "On 25 October 2022 adidas ended its Yeezy partnership with Ye (Kanye West), calling his comments and actions “unacceptable, hateful and dangerous”. In February 2023 it warned that not selling the leftover Yeezy stock would lower revenue by around €1.2 billion (roughly $1.3 billion at the time) and operating profit by around €500 million. Instead, CEO Bjørn Gulden chose to sell the shoes in batches and donate part of the proceeds to organisations fighting hate, including the Anti-Defamation League. adidas reported around €750 million of Yeezy revenue in 2023 and around €650 million in 2024; by March 2025 its CFO said there was “not one Yeezy shoe left in our inventory”. adidas and Ye settled their legal disputes in 2024. Documentary, not investment advice.",
+    "subject": "adidas and the leftover Yeezy inventory",
+    "period": "2022 – 2025",
+    "location": "Herzogenaurach, Germany",
+    "hook": "Adidas cut ties with Kanye West. So what happens to a mountain of his shoes?",
+    "tags": [
+      "Kanye West",
+      "Ye",
+      "Yeezy",
+      "Adidas",
+      "Adidas Yeezy",
+      "sneakers",
+      "business story",
+      "money",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "adidas-yeezy",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "Adidas cut ties with Kanye West. So what happens to a mountain of his shoes?",
+      "claims": [
+        "C04",
+        "C06"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "ADIDAS · YEEZY · 2022",
+        "lines": [
+          "Adidas vs **Kanye**",
+          "*a mountain of shoes*"
+        ],
+        "style": "impact",
+        "align": "center",
+        "scale": 1.6,
+        "instant": true
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "statement",
+      "beat": "escalation",
+      "narration": "It called his comments *“unacceptable, hateful and dangerous.”*",
+      "claims": [
+        "C05"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "Ye’s recent comments and actions have been unacceptable, hateful and dangerous…",
+        "attribution": "adidas",
+        "context": "Statement ending the partnership · 25 October 2022",
+        "claimId": "C05"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "at-risk",
+      "beat": "turn",
+      "narration": "Adidas warned the unsold Yeezy shoes could cost it **€1.2 billion** in sales. About **$1.3 billion**.",
+      "claims": [
+        "C06"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Sales at risk if the Yeezys went unsold",
+        "from": 0,
+        "to": 1.2,
+        "prefix": "€",
+        "suffix": "B",
+        "decimals": 1,
+        "accent": "crimson",
+        "sublabel": "≈ $1.3 billion · adidas warning, February 2023",
+        "rollSeconds": 1,
+        "sourceId": "S03",
+        "sourceLabel": "adidas"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "burn",
+      "beat": "turn",
+      "narration": "Destroy them all? The new boss said *no*.",
+      "claims": [
+        "C07"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "ADIDAS CEO BJØRN GULDEN · MAY 2023",
+        "lines": [
+          "Destroy them all?",
+          "**No.**"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "sell",
+      "beat": "escalation",
+      "narration": "Instead, Adidas sold them in batches. And gave part of the money to groups fighting hate.",
+      "claims": [
+        "C08",
+        "C09"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "FROM JUNE 2023",
+        "title": "Sold in batches",
+        "body": "Donations to the Anti-Defamation League and other groups",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "gone",
+      "beat": "escalation",
+      "narration": "By 2025? *“Not one Yeezy shoe left.”*",
+      "claims": [
+        "C12",
+        "C11"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "…not one Yeezy shoe left in our inventory",
+        "attribution": "Harm Ohlmeyer, adidas finance chief",
+        "context": "Earnings call · 5 March 2025",
+        "claimId": "C12"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "Adidas feared losing **€1.2 billion** in sales. Over two years, it sold the shoes for about **€1.4 billion**.",
+      "claims": [
+        "C16",
+        "C10",
+        "C11"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "ADIDAS · 2023–2024",
+        "lines": [
+          "Feared losing: €1.2B",
+          "Sold: **€1.4B**"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 015 · 2022",
+    "headline": "Kanye’s Leftover Shoes",
+    "figure": "€1.4 billion",
+    "figureLabel": "Yeezy sales, 2023–2024 · adidas",
+    "figureClaim": "C16",
+    "subject": "adidas · Yeezy",
+    "date": "2023",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

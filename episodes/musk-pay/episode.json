@@ -1,0 +1,270 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "musk-pay",
+  "caseNumber": "014",
+  "meta": {
+    "title": "Nine Tesla Shares vs Elon Musk’s $56 Billion Pay",
+    "description": "In January 2024 a Delaware judge rescinded Elon Musk’s 2018 Tesla pay package — a stock-option award Tesla valued at up to $55.8 billion — after a suit by shareholder Richard Tornetta (Reuters: “an investor with nine Tesla shares”). Tesla moved to Texas, and in November 2025 shareholders approved a new award that Reuters estimated could be worth up to about $1 trillion if every target is hit. In December 2025 the Delaware Supreme Court reversed the rescission remedy, reinstated the 2018 award and awarded $1 in nominal damages; the plaintiff’s lawyers are to be paid on an hourly basis. Musk exercised the options in June 2026 (SEC Form 4). A civil case about the board’s duties; no one was accused of a crime. Documentary, not investment advice.",
+    "subject": "Elon Musk’s Tesla pay packages and Tornetta v. Musk",
+    "period": "2018 – 2026",
+    "location": "Delaware · Austin, Texas",
+    "hook": "He owned just nine Tesla shares. Then he took on Elon Musk’s $56 billion pay.",
+    "tags": [
+      "Elon Musk",
+      "Tesla",
+      "Musk pay package",
+      "$56 billion",
+      "trillion dollar pay",
+      "Delaware court",
+      "Tornetta v Musk",
+      "money",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "musk-pay-trillion",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "He owned just *nine* Tesla shares. Then he took on Elon Musk’s **$56 billion** pay.",
+      "claims": [
+        "C04",
+        "C03"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "TESLA · ELON MUSK",
+        "lines": [
+          "**9** shares",
+          "*vs*",
+          "**$56 BILLION**"
+        ],
+        "style": "impact",
+        "align": "center",
+        "scale": 1.6,
+        "instant": true
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "judge",
+      "beat": "escalation",
+      "narration": "The judge asked: *“Was the richest person in the world overpaid?”*",
+      "claims": [
+        "C05"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "Was the richest person in the world overpaid?",
+        "attribution": "Chancellor Kathaleen McCormick, Delaware Court of Chancery",
+        "context": "Opinion, 30 January 2024",
+        "claimId": "C05"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "unfathomable",
+      "beat": "turn",
+      "narration": "Her answer? *“An unfathomable sum.”* And she cancelled the pay.",
+      "claims": [
+        "C05",
+        "C04"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "THE JUDGE, ON THE PAY PLAN · JAN 2024",
+        "lines": [
+          "“An **unfathomable**",
+          "sum”",
+          "*Pay cancelled.*"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "delaware",
+      "beat": "escalation",
+      "narration": "Musk fired back: *“Never incorporate your company in the state of Delaware.”*",
+      "claims": [
+        "C06",
+        "C07"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "Never incorporate your company in the state of Delaware",
+        "attribution": "Elon Musk, on X",
+        "context": "30 January 2024 · Tesla moved to Texas that June",
+        "claimId": "C06"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "trillion",
+      "beat": "turn",
+      "narration": "So shareholders approved a new deal. Worth up to **$1 trillion**.",
+      "claims": [
+        "C15",
+        "C14"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "NOVEMBER 2025 · REUTERS ESTIMATE",
+        "lines": [
+          "Up to **$1 TRILLION**",
+          "*if every target is hit*"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "twist",
+      "beat": "turn",
+      "narration": "Then the plot twist. A higher court gave him the **$56 billion** *back*.",
+      "claims": [
+        "C10",
+        "C03"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "December 2025",
+        "label": "DELAWARE SUPREME COURT",
+        "sublabel": "Reinstates the 2018 pay package",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "exercised",
+      "beat": "escalation",
+      "narration": "This June, he exercised every option.",
+      "claims": [
+        "C11"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "SEC FILING · 16 JUNE 2026",
+        "title": "303,960,630 options exercised",
+        "body": "Elon Musk · Form 4",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "And the man with nine shares? *One dollar* in damages.",
+      "claims": [
+        "C10",
+        "C04"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "DAMAGES AWARDED · DEC 2025",
+        "lines": [
+          "Nine shares.",
+          "**$1.**"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 014 · 2024",
+    "headline": "9 Shares vs Elon Musk",
+    "figure": "$56 billion",
+    "figureLabel": "Tesla’s 2018 maximum value · $55.8bn",
+    "figureClaim": "C03",
+    "subject": "Elon Musk",
+    "date": "2024",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

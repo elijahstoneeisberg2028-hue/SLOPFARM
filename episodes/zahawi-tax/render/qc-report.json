@@ -1,0 +1,1150 @@
+{
+  "episodeId": "zahawi-tax",
+  "checkedAt": "2026-12-03T06:41:39.873Z",
+  "passed": true,
+  "summary": {
+    "pass": 24,
+    "warn": 4,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (1 warnings)"
+    },
+    {
+      "group": "Inputs",
+      "name": "Validation warning",
+      "status": "warn",
+      "detail": "Estimated runtime 35 s is short for the 40–65 s target."
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "pass",
+      "detail": "9 claims cited; all verified or labelled interpretation"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "warn",
+      "detail": "9 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C02, C04, C06, C09, C11, C12, C15 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "warn",
+      "detail": "31.20 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "77/77 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "26 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "13 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "8.17 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 1.9 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "31.30 s vs timeline 31.20 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.5 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "8 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000145ccda70c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 3.1,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "who",
+      "time": 8.21,
+      "file": "render\\frames\\02-who.jpg"
+    },
+    {
+      "scene": "investigation",
+      "time": 12.38,
+      "file": "render\\frames\\03-investigation.jpg"
+    },
+    {
+      "scene": "agreed",
+      "time": 16.27,
+      "file": "render\\frames\\04-agreed.jpg"
+    },
+    {
+      "scene": "careless",
+      "time": 19.42,
+      "file": "render\\frames\\05-careless.jpg"
+    },
+    {
+      "scene": "undeclared",
+      "time": 22.7,
+      "file": "render\\frames\\06-undeclared.jpg"
+    },
+    {
+      "scene": "sacked",
+      "time": 25.61,
+      "file": "render\\frames\\07-sacked.jpg"
+    },
+    {
+      "scene": "payoff",
+      "time": 29.35,
+      "file": "render\\frames\\08-payoff.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "warn",
+          "detail": "31.20 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "77/77 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "26 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "13 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "8.17 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 1.9 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "31.30 s vs timeline 31.20 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.5 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "8 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000145ccda70c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.timeline.runtime-target",
+          "category": "technical",
+          "severity": "major",
+          "message": "Runtime target: 31.20 s (target 40–65 s)",
+          "evidence": [],
+          "subjective": false
+        },
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 8 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000145ccda70c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (1 warnings)"
+        },
+        {
+          "group": "Inputs",
+          "name": "Validation warning",
+          "status": "warn",
+          "detail": "Estimated runtime 35 s is short for the 40–65 s target."
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "pass",
+          "detail": "9 claims cited; all verified or labelled interpretation"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "warn",
+          "detail": "9 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C02, C04, C06, C09, C11, C12, C15 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "£5M ← C15"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.review-pending",
+          "category": "research",
+          "severity": "major",
+          "message": "9 cited claim(s) await human source review: C02, C03, C04, C06, C07, C09, C11, C12, C15.",
+          "evidence": [],
+          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+          "subjective": false
+        },
+        {
+          "rule": "research.inputs.validation-warning",
+          "category": "research",
+          "severity": "minor",
+          "message": "Validation warning: Estimated runtime 35 s is short for the 40–65 s target.",
+          "evidence": [],
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C02, C04, C06, C09, C11, C12, C15 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "pass",
+          "detail": "80/100 · hook ends 2.6 s (high-energy window met) · \"He paid the taxman nearly £5m.\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 8 role spans · Investigation: roles follow the investigation order in 71% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "warn",
+          "detail": "55/100 · 4 loop(s), 4 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "warn",
+          "detail": "31.2 s vs recommended 45–55 s (45-55)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "hook.slow",
+          "category": "story",
+          "severity": "minor",
+          "message": "The hook sentence ends at 2.6 s — after the High energy hook window of 2.5 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            2.554
+          ],
+          "evidence": [
+            "He paid the taxman nearly £5m."
+          ],
+          "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+          "subjective": false
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: The twist?",
+          "sceneId": "who",
+          "at": [
+            4.924,
+            4.924
+          ],
+          "evidence": [
+            "The twist?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: How can both be true — \"While he was Chancellor, he agreed to pay up\"?",
+          "sceneId": "agreed",
+          "at": [
+            13.724,
+            13.724
+          ],
+          "evidence": [
+            "While he was Chancellor, he agreed to pay up."
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: How can both be true — \"But when he got his next government jobs, he didn’t declare…\"?",
+          "sceneId": "undeclared",
+          "at": [
+            20.424,
+            20.424
+          ],
+          "evidence": [
+            "But when he got his next government jobs, he didn’t declare it."
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "info",
+          "message": "Loop never closed: And those “smears”?",
+          "sceneId": "payoff",
+          "at": [
+            26.557,
+            26.557
+          ],
+          "evidence": [
+            "And those “smears”?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "83/100 (narration basis, high-energy)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "90/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "pass",
+          "detail": "75/100 · 3.19 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "pass",
+          "detail": "new information throughout"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "length.mismatch",
+          "category": "retention",
+          "severity": "minor",
+          "message": "31.2 s against a recommended 45–55 s for 6 essential beat(s).",
+          "evidence": [
+            "7 narrated scene(s) introduce new verified claims → 6 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+            "6 essential beat(s) fit 45–55 s (up to 6) — the shortest format that delivers the story: A full arc with context, escalation, turn and consequence.",
+            "Actual length 31.2 s is under 45–55 s — room for one more beat or slower delivery.",
+            "Word-rate estimate 32.5 s vs narration 31.2 s (-1.3 s)."
+          ],
+          "suggestion": "There is room for one more documented beat.",
+          "subjective": true
+        },
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "who",
+          "at": [
+            4.924,
+            5.352
+          ],
+          "evidence": [
+            "After calling the reports smears.",
+            "The twist?"
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        },
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "payoff",
+          "at": [
+            26.557,
+            27.293
+          ],
+          "evidence": [
+            "So Rishi Sunak sacked him.",
+            "And those “smears”?"
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "pass",
+          "detail": "both basis · 4.15 changes / 10 s · longest static 3 s · 5 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "6/26 pages above 20 chars/s (max 26)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "warn",
+          "detail": "1 page(s) under 0.5 s · one-word pages 4%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 26 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 26 chars/s (limit 20).",
+          "sceneId": "cold-open",
+          "at": [
+            2.96,
+            3.46
+          ],
+          "evidence": [
+            "After calling"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 20.8 chars/s (limit 20).",
+          "sceneId": "who",
+          "at": [
+            5.84,
+            6.6
+          ],
+          "evidence": [
+            "He was in charge"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 22 chars/s (limit 20).",
+          "sceneId": "investigation",
+          "at": [
+            10.29,
+            11.15
+          ],
+          "evidence": [
+            "The taxman had been"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 21.6 chars/s (limit 20).",
+          "sceneId": "agreed",
+          "at": [
+            13.72,
+            14.84
+          ],
+          "evidence": [
+            "While he was Chancellor,"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 24.2 chars/s (limit 20).",
+          "sceneId": "undeclared",
+          "at": [
+            20.42,
+            21.21
+          ],
+          "evidence": [
+            "But when he got his"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 22.7 chars/s (limit 20).",
+          "sceneId": "payoff",
+          "at": [
+            27.77,
+            28.21
+          ],
+          "evidence": [
+            "The ethics"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"who\" holds for 5.4 s (High energy max 5 s); its own animation settles after 0.6 s.",
+          "sceneId": "who",
+          "at": [
+            4.7,
+            10.0667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+          "sceneId": "payoff",
+          "at": [
+            27.77,
+            28.21
+          ],
+          "evidence": [
+            "The ethics"
+          ],
+          "subjective": false
+        }
+      ]
+    },
+    "packaging": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "selected: \"Nadhim Zahawi’s Nearly £5m Tax Bill\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "pass",
+          "detail": "shared with hook: nearly, £5m · with payoff: —"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one."
+        }
+      ],
+      "findings": []
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.timeline.runtime-target",
+      "category": "technical",
+      "severity": "major",
+      "message": "Runtime target: 31.20 s (target 40–65 s)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 8 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000145ccda70c0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.review-pending",
+      "category": "research",
+      "severity": "major",
+      "message": "9 cited claim(s) await human source review: C02, C03, C04, C06, C07, C09, C11, C12, C15.",
+      "evidence": [],
+      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 26 chars/s (limit 20).",
+      "sceneId": "cold-open",
+      "at": [
+        2.96,
+        3.46
+      ],
+      "evidence": [
+        "After calling"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 20.8 chars/s (limit 20).",
+      "sceneId": "who",
+      "at": [
+        5.84,
+        6.6
+      ],
+      "evidence": [
+        "He was in charge"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 22 chars/s (limit 20).",
+      "sceneId": "investigation",
+      "at": [
+        10.29,
+        11.15
+      ],
+      "evidence": [
+        "The taxman had been"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 21.6 chars/s (limit 20).",
+      "sceneId": "agreed",
+      "at": [
+        13.72,
+        14.84
+      ],
+      "evidence": [
+        "While he was Chancellor,"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 24.2 chars/s (limit 20).",
+      "sceneId": "undeclared",
+      "at": [
+        20.42,
+        21.21
+      ],
+      "evidence": [
+        "But when he got his"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 22.7 chars/s (limit 20).",
+      "sceneId": "payoff",
+      "at": [
+        27.77,
+        28.21
+      ],
+      "evidence": [
+        "The ethics"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "research.inputs.validation-warning",
+      "category": "research",
+      "severity": "minor",
+      "message": "Validation warning: Estimated runtime 35 s is short for the 40–65 s target.",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 2.6 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.554
+      ],
+      "evidence": [
+        "He paid the taxman nearly £5m."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: The twist?",
+      "sceneId": "who",
+      "at": [
+        4.924,
+        4.924
+      ],
+      "evidence": [
+        "The twist?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"While he was Chancellor, he agreed to pay up\"?",
+      "sceneId": "agreed",
+      "at": [
+        13.724,
+        13.724
+      ],
+      "evidence": [
+        "While he was Chancellor, he agreed to pay up."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"But when he got his next government jobs, he didn’t declare…\"?",
+      "sceneId": "undeclared",
+      "at": [
+        20.424,
+        20.424
+      ],
+      "evidence": [
+        "But when he got his next government jobs, he didn’t declare it."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "31.2 s against a recommended 45–55 s for 6 essential beat(s).",
+      "evidence": [
+        "7 narrated scene(s) introduce new verified claims → 6 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "6 essential beat(s) fit 45–55 s (up to 6) — the shortest format that delivers the story: A full arc with context, escalation, turn and consequence.",
+        "Actual length 31.2 s is under 45–55 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 32.5 s vs narration 31.2 s (-1.3 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "who",
+      "at": [
+        4.924,
+        5.352
+      ],
+      "evidence": [
+        "After calling the reports smears.",
+        "The twist?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        26.557,
+        27.293
+      ],
+      "evidence": [
+        "So Rishi Sunak sacked him.",
+        "And those “smears”?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"who\" holds for 5.4 s (High energy max 5 s); its own animation settles after 0.6 s.",
+      "sceneId": "who",
+      "at": [
+        4.7,
+        10.0667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+      "sceneId": "payoff",
+      "at": [
+        27.77,
+        28.21
+      ],
+      "evidence": [
+        "The ethics"
+      ],
+      "subjective": false
+    }
+  ]
+}

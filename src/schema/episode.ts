@@ -307,6 +307,8 @@ export const KineticVisual = z.object({
 	style: z.enum(['stack', 'typewriter', 'impact', 'reveal']).default('stack'),
 	align: z.enum(['left', 'center']).default('left'),
 	kicker: z.string().optional(),
+	scale: z.number().min(0.6).max(2).default(1).describe('Text size multiplier (1 = 92 px). Use ~1.5–1.7 on a cold-open card so frame 0 reads at feed size.'),
+	instant: z.boolean().default(false).describe('Show every line from frame 0 instead of revealing them one by one. Use on a cold-open card whose hook only works whole ("9 shares vs $56 BILLION").'),
 });
 
 export const IllustrationVisual = z.object({

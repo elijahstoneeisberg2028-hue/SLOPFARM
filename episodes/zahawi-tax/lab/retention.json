@@ -1,0 +1,580 @@
+{
+  "version": 1,
+  "episodeId": "zahawi-tax",
+  "generatedAt": "2026-12-03T06:39:57.648Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 31.2,
+  "words": 77,
+  "wps": 3.19,
+  "hook": {
+    "text": "He paid the taxman nearly £5m.",
+    "seconds": 2.55,
+    "firstVisual": "kinetic",
+    "strategy": null,
+    "score": 61
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 5,
+        "inferred": false
+      },
+      {
+        "sceneId": "who",
+        "role": "escalation",
+        "start": 4.7,
+        "end": 10.3667,
+        "inferred": false
+      },
+      {
+        "sceneId": "investigation",
+        "role": "turn",
+        "start": 10.0667,
+        "end": 13.8,
+        "inferred": false
+      },
+      {
+        "sceneId": "agreed",
+        "role": "escalation",
+        "start": 13.5,
+        "end": 17.9667,
+        "inferred": false
+      },
+      {
+        "sceneId": "careless",
+        "role": "context",
+        "start": 17.6667,
+        "end": 20.5,
+        "inferred": false
+      },
+      {
+        "sceneId": "undeclared",
+        "role": "escalation",
+        "start": 20.2,
+        "end": 24.2333,
+        "inferred": false
+      },
+      {
+        "sceneId": "sacked",
+        "role": "escalation",
+        "start": 23.9333,
+        "end": 26.6333,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 26.3333,
+        "end": 31.2,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 71% of transitions.",
+      "No scene plays the consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "He paid the taxman nearly £5m.",
+      "start": 0.157,
+      "end": 2.554,
+      "words": 6,
+      "syllables": 11,
+      "wps": 2.5,
+      "numbers": [
+        "£5m"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cold-open",
+      "index": 1,
+      "text": "After calling the reports smears.",
+      "start": 2.959,
+      "end": 4.344,
+      "words": 5,
+      "syllables": 8,
+      "wps": 3.61,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 2,
+      "text": "The twist?",
+      "start": 4.924,
+      "end": 5.352,
+      "words": 2,
+      "syllables": 2,
+      "wps": 4.67,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 3,
+      "text": "He was in charge of Britain’s taxes.",
+      "start": 5.836,
+      "end": 7.699,
+      "words": 7,
+      "syllables": 8,
+      "wps": 3.76,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Britain"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 4,
+      "text": "Chancellor Nadhim Zahawi.",
+      "start": 8.095,
+      "end": 9.749,
+      "words": 3,
+      "syllables": 8,
+      "wps": 1.81,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Chancellor Nadhim Zahawi"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "investigation",
+      "index": 5,
+      "text": "The taxman had been investigating him since 2021.",
+      "start": 10.291,
+      "end": 13.241,
+      "words": 8,
+      "syllables": 17,
+      "wps": 2.71,
+      "numbers": [],
+      "dates": [
+        "2021"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "agreed",
+      "index": 6,
+      "text": "While he was Chancellor, he agreed to pay up.",
+      "start": 13.724,
+      "end": 15.969,
+      "words": 9,
+      "syllables": 13,
+      "wps": 4.01,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Chancellor"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "agreed",
+      "index": 7,
+      "text": "Including a penalty.",
+      "start": 16.365,
+      "end": 17.35,
+      "words": 3,
+      "syllables": 7,
+      "wps": 3.05,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "careless",
+      "index": 8,
+      "text": "He said it was careless, not deliberate.",
+      "start": 17.891,
+      "end": 19.849,
+      "words": 7,
+      "syllables": 12,
+      "wps": 3.58,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "undeclared",
+      "index": 9,
+      "text": "But when he got his next government jobs, he didn’t declare it.",
+      "start": 20.424,
+      "end": 23.622,
+      "words": 12,
+      "syllables": 15,
+      "wps": 3.75,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "sacked",
+      "index": 10,
+      "text": "So Rishi Sunak sacked him.",
+      "start": 24.157,
+      "end": 26.021,
+      "words": 5,
+      "syllables": 7,
+      "wps": 2.68,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Rishi Sunak"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "payoff",
+      "index": 11,
+      "text": "And those “smears”?",
+      "start": 26.557,
+      "end": 27.293,
+      "words": 3,
+      "syllables": 3,
+      "wps": 4.08,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 1
+    },
+    {
+      "sceneId": "payoff",
+      "index": 12,
+      "text": "The ethics adviser called his statement “untrue.”",
+      "start": 27.773,
+      "end": 30.228,
+      "words": 7,
+      "syllables": 14,
+      "wps": 2.85,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.2
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "The twist?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "who",
+          "t": 4.924,
+          "text": "The twist?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L2",
+        "question": "How can both be true — \"While he was Chancellor, he agreed to pay up\"?",
+        "kind": "contradiction",
+        "opened": {
+          "sceneId": "agreed",
+          "t": 13.724,
+          "text": "While he was Chancellor, he agreed to pay up."
+        },
+        "resolved": null,
+        "evidence": [
+          "contrast marker: while"
+        ]
+      },
+      {
+        "id": "L3",
+        "question": "How can both be true — \"But when he got his next government jobs, he didn’t declare…\"?",
+        "kind": "contradiction",
+        "opened": {
+          "sceneId": "undeclared",
+          "t": 20.424,
+          "text": "But when he got his next government jobs, he didn’t declare it."
+        },
+        "resolved": null,
+        "evidence": [
+          "contrast marker: but"
+        ]
+      },
+      {
+        "id": "L4",
+        "question": "And those “smears”?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "payoff",
+          "t": 26.557,
+          "text": "And those “smears”?"
+        },
+        "resolved": null,
+        "evidence": []
+      }
+    ],
+    "openAtEnd": 4
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 4,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 30,
+      "t1": 31.2,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "45-55",
+    "recommendedSeconds": [
+      45,
+      55
+    ],
+    "actualSeconds": 31.2,
+    "estimatedSeconds": 32.5,
+    "essentialBeats": 6,
+    "rationale": [
+      "7 narrated scene(s) introduce new verified claims → 6 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "6 essential beat(s) fit 45–55 s (up to 6) — the shortest format that delivers the story: A full arc with context, escalation, turn and consequence.",
+      "Actual length 31.2 s is under 45–55 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 32.5 s vs narration 31.2 s (-1.3 s)."
+    ]
+  },
+  "scores": {
+    "overall": 83,
+    "opening": 80,
+    "momentum": 90,
+    "clarity": 100,
+    "curiosity": 55,
+    "payoff": 100,
+    "pacing": 75
+  },
+  "findings": [
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "31.2 s against a recommended 45–55 s for 6 essential beat(s).",
+      "evidence": [
+        "7 narrated scene(s) introduce new verified claims → 6 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "6 essential beat(s) fit 45–55 s (up to 6) — the shortest format that delivers the story: A full arc with context, escalation, turn and consequence.",
+        "Actual length 31.2 s is under 45–55 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 32.5 s vs narration 31.2 s (-1.3 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 2.6 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        2.554
+      ],
+      "evidence": [
+        "He paid the taxman nearly £5m."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: The twist?",
+      "sceneId": "who",
+      "at": [
+        4.924,
+        4.924
+      ],
+      "evidence": [
+        "The twist?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "who",
+      "at": [
+        4.924,
+        5.352
+      ],
+      "evidence": [
+        "After calling the reports smears.",
+        "The twist?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"While he was Chancellor, he agreed to pay up\"?",
+      "sceneId": "agreed",
+      "at": [
+        13.724,
+        13.724
+      ],
+      "evidence": [
+        "While he was Chancellor, he agreed to pay up."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"But when he got his next government jobs, he didn’t declare…\"?",
+      "sceneId": "undeclared",
+      "at": [
+        20.424,
+        20.424
+      ],
+      "evidence": [
+        "But when he got his next government jobs, he didn’t declare it."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        26.557,
+        27.293
+      ],
+      "evidence": [
+        "So Rishi Sunak sacked him.",
+        "And those “smears”?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "info",
+      "message": "Loop never closed: And those “smears”?",
+      "sceneId": "payoff",
+      "at": [
+        26.557,
+        26.557
+      ],
+      "evidence": [
+        "And those “smears”?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    }
+  ]
+}

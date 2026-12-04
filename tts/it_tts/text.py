@@ -62,7 +62,7 @@ def display_tokens(text: str) -> list[Tok]:
 def split_sentences(toks: list[Tok]) -> list[Sentence]:
     out: list[Sentence] = []
     cur: list[Tok] = []
-    for t in toks:
+    for idx, t in enumerate(toks):
         pm = PAUSE_RE.fullmatch(t.text)
         if pm:
             if cur:
@@ -73,7 +73,10 @@ def split_sentences(toks: list[Tok]) -> list[Sentence]:
             continue
         cur.append(t)
         core_trail = t.text.rstrip("\"”’)]")
-        if core_trail and core_trail[-1] in ".!?" and t.text.lower() not in NOT_SENTENCE_END:
+        key = t.text.lstrip("\"“‘([«*_").lower()  # '“Mr.' (inside a quote) is still an abbreviation
+        nxt = toks[idx + 1].text.lstrip("\"“‘([«*_") if idx + 1 < len(toks) else ""
+        abbrev = key in NOT_SENTENCE_END and (key != "no." or nxt[:1].isdigit())  # "said no." ends a sentence
+        if core_trail and core_trail[-1] in ".!?" and not abbrev:
             out.append(Sentence(cur))
             cur = []
     if cur:

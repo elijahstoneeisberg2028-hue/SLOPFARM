@@ -1,0 +1,683 @@
+{
+  "version": 1,
+  "episodeId": "kushner-saudi",
+  "generatedAt": "2026-12-03T17:36:04.762Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 45.6333,
+  "words": 111,
+  "wps": 2.93,
+  "hook": {
+    "text": "Saudi Arabia promised Trump’s son-in-law $2 billion.",
+    "seconds": 3.55,
+    "firstVisual": "kinetic",
+    "strategy": null,
+    "score": 68
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 6.2,
+        "inferred": false
+      },
+      {
+        "sceneId": "who",
+        "role": "escalation",
+        "start": 5.9,
+        "end": 11.9333,
+        "inferred": false
+      },
+      {
+        "sceneId": "panel",
+        "role": "turn",
+        "start": 11.6333,
+        "end": 16,
+        "inferred": false
+      },
+      {
+        "sceneId": "fee",
+        "role": "escalation",
+        "start": 15.7,
+        "end": 18.6,
+        "inferred": false
+      },
+      {
+        "sceneId": "vote",
+        "role": "escalation",
+        "start": 18.3,
+        "end": 21.4,
+        "inferred": false
+      },
+      {
+        "sceneId": "approved",
+        "role": "turn",
+        "start": 21.1,
+        "end": 26.9333,
+        "inferred": false
+      },
+      {
+        "sceneId": "fees",
+        "role": "escalation",
+        "start": 26.6333,
+        "end": 33.1,
+        "inferred": false
+      },
+      {
+        "sceneId": "penny",
+        "role": "escalation",
+        "start": 32.8,
+        "end": 37.9,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 37.6,
+        "end": 45.6333,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 75% of transitions.",
+      "No scene plays the context, consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "Saudi Arabia promised Trump’s son-in-law $2 billion.",
+      "start": 0.157,
+      "end": 3.546,
+      "words": 7,
+      "syllables": 17,
+      "wps": 2.07,
+      "numbers": [
+        "$2 billion"
+      ],
+      "dates": [],
+      "names": [
+        "Saudi Arabia",
+        "Trump"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 4,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cold-open",
+      "index": 1,
+      "text": "Its own advisers said no.",
+      "start": 3.946,
+      "end": 5.562,
+      "words": 5,
+      "syllables": 7,
+      "wps": 3.09,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 2,
+      "text": "Jared Kushner.",
+      "start": 6.124,
+      "end": 6.917,
+      "words": 2,
+      "syllables": 3,
+      "wps": 2.52,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Jared Kushner"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "who",
+      "index": 3,
+      "text": "About six months after leaving the White House, he’d started an investment fund.",
+      "start": 7.322,
+      "end": 11.32,
+      "words": 13,
+      "syllables": 18,
+      "wps": 3.25,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "White House"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "panel",
+      "index": 4,
+      "text": "The Saudi fund’s own screening panel flagged “the inexperience” of his management.",
+      "start": 11.857,
+      "end": 15.361,
+      "words": 12,
+      "syllables": 21,
+      "wps": 3.42,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Saudi"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.29
+    },
+    {
+      "sceneId": "fee",
+      "index": 5,
+      "text": "His fee?",
+      "start": 15.924,
+      "end": 16.526,
+      "words": 2,
+      "syllables": 2,
+      "wps": 3.32,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "fee",
+      "index": 6,
+      "text": "It “seems excessive.”",
+      "start": 17.008,
+      "end": 17.974,
+      "words": 3,
+      "syllables": 5,
+      "wps": 3.11,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "vote",
+      "index": 7,
+      "text": "Every member at the meeting said they were not in favor.",
+      "start": 18.524,
+      "end": 20.769,
+      "words": 11,
+      "syllables": 16,
+      "wps": 4.9,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "approved",
+      "index": 8,
+      "text": "Days later, the board, led by Crown Prince Mohammed bin Salman, approved it anyway.",
+      "start": 21.324,
+      "end": 26.313,
+      "words": 14,
+      "syllables": 20,
+      "wps": 2.81,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Crown Prince Mohammed",
+        "Salman"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "fees",
+      "index": 9,
+      "text": "By 2024, the Saudi fees hit $87 million, Senator Ron Wyden said.",
+      "start": 26.857,
+      "end": 32.533,
+      "words": 12,
+      "syllables": 26,
+      "wps": 2.11,
+      "numbers": [
+        "$87 million"
+      ],
+      "dates": [
+        "2024"
+      ],
+      "names": [
+        "Saudi",
+        "Senator Ron Wyden"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 4,
+      "repetition": 0.3
+    },
+    {
+      "sceneId": "penny",
+      "index": 10,
+      "text": "Earnings paid back to clients by then?",
+      "start": 33.024,
+      "end": 35.116,
+      "words": 7,
+      "syllables": 8,
+      "wps": 3.35,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "penny",
+      "index": 11,
+      "text": "Not a penny, Wyden said.",
+      "start": 35.598,
+      "end": 37.252,
+      "words": 5,
+      "syllables": 7,
+      "wps": 3.02,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Wyden"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.67
+    },
+    {
+      "sceneId": "payoff",
+      "index": 12,
+      "text": "Kushner’s answer to critics?",
+      "start": 37.824,
+      "end": 39.343,
+      "words": 4,
+      "syllables": 7,
+      "wps": 2.63,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Kushner"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.33
+    },
+    {
+      "sceneId": "payoff",
+      "index": 13,
+      "text": "“What people call conflicts of interests, Steve and I call experience and trusted relationships.”",
+      "start": 39.817,
+      "end": 44.654,
+      "words": 14,
+      "syllables": 23,
+      "wps": 2.89,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Steve"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did it come to this — \"Saudi Arabia promised Trump’s son-in-law $2 billion\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.157,
+          "text": "Saudi Arabia promised Trump’s son-in-law $2 billion."
+        },
+        "resolved": null,
+        "evidence": [
+          "outcome-first hook (billion) leaves \"how?\" open"
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "His fee?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "fee",
+          "t": 15.924,
+          "text": "His fee?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L3",
+        "question": "Earnings paid back to clients by then?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "penny",
+          "t": 33.024,
+          "text": "Earnings paid back to clients by then?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L4",
+        "question": "Kushner’s answer to critics?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "payoff",
+          "t": 37.824,
+          "text": "Kushner’s answer to critics?"
+        },
+        "resolved": null,
+        "evidence": []
+      }
+    ],
+    "openAtEnd": 4
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 4,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 40,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 3
+    },
+    {
+      "t0": 40,
+      "t1": 45,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 45,
+      "t1": 45.63,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 45.6,
+    "estimatedSeconds": 44.8,
+    "essentialBeats": 7,
+    "rationale": [
+      "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "9 distinct names exceed the comfortable 5 → +2 beat(s) of orientation.",
+      "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+      "Actual length 45.6 s is under 55–60 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 44.8 s vs narration 45.6 s (+0.8 s)."
+    ]
+  },
+  "scores": {
+    "overall": 80,
+    "opening": 79,
+    "momentum": 85,
+    "clarity": 93,
+    "curiosity": 55,
+    "payoff": 100,
+    "pacing": 70
+  },
+  "findings": [
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "45.6 s against a recommended 55–60 s for 7 essential beat(s).",
+      "evidence": [
+        "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "9 distinct names exceed the comfortable 5 → +2 beat(s) of orientation.",
+        "7 essential beat(s) fit 55–60 s (up to 7) — the shortest format that delivers the story: The longest Short — only for stories with several essential beats.",
+        "Actual length 45.6 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 44.8 s vs narration 45.6 s (+0.8 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 3.5 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        3.546
+      ],
+      "evidence": [
+        "Saudi Arabia promised Trump’s son-in-law $2 billion."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How did it come to this — \"Saudi Arabia promised Trump’s son-in-law $2 billion\"?",
+      "sceneId": "cold-open",
+      "at": [
+        0.157,
+        0.157
+      ],
+      "evidence": [
+        "Saudi Arabia promised Trump’s son-in-law $2 billion."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: His fee?",
+      "sceneId": "fee",
+      "at": [
+        15.924,
+        15.924
+      ],
+      "evidence": [
+        "His fee?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.9 words/s.",
+      "sceneId": "vote",
+      "at": [
+        18.524,
+        20.769
+      ],
+      "evidence": [
+        "Every member at the meeting said they were not in favor."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: Earnings paid back to clients by then?",
+      "sceneId": "penny",
+      "at": [
+        33.024,
+        33.024
+      ],
+      "evidence": [
+        "Earnings paid back to clients by then?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Earnings paid back to clients:\" word for word.",
+      "sceneId": "penny",
+      "at": [
+        33.024,
+        35.116
+      ],
+      "evidence": [
+        "Earnings paid back to clients by then?"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "deadzone",
+      "category": "retention",
+      "severity": "minor",
+      "message": "4.7 s without new information (limit 4.5 s for High energy).",
+      "at": [
+        35.12,
+        39.82
+      ],
+      "evidence": [],
+      "suggestion": "Add a new fact, number or reveal inside this stretch, or cut it.",
+      "subjective": false
+    },
+    {
+      "rule": "repetition",
+      "category": "retention",
+      "severity": "minor",
+      "message": "67% of this sentence's key words were already said.",
+      "sceneId": "penny",
+      "at": [
+        35.598,
+        37.252
+      ],
+      "evidence": [
+        "Not a penny, Wyden said."
+      ],
+      "suggestion": "Replace the repeated idea with a new fact or cut it.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: Kushner’s answer to critics?",
+      "sceneId": "payoff",
+      "at": [
+        37.824,
+        37.824
+      ],
+      "evidence": [
+        "Kushner’s answer to critics?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        37.824,
+        39.343
+      ],
+      "evidence": [
+        "Not a penny, Wyden said.",
+        "Kushner’s answer to critics?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    }
+  ]
+}

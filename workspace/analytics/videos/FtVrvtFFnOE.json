@@ -3,7 +3,36 @@
   "videoId": "FtVrvtFFnOE",
   "episodeId": "stratton-oakmont",
   "title": "The Real Wolf of Wall Street Owed $110 Million",
+  "publishedAt": "2026-12-02",
+  "durationSeconds": 40,
   "url": "https://www.youtube.com/shorts/FtVrvtFFnOE",
-  "snapshots": [],
-  "updatedAt": "2026-12-02T06:12:18.408Z"
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-02T19:43:53.959Z",
+      "periodStart": "2005-02-14",
+      "periodEnd": "2026-12-02",
+      "views": 0,
+      "engagedViews": 0,
+      "avgViewDuration": 0,
+      "avgPctViewed": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "watchTimeHours": 0,
+      "source": "api"
+    },
+    {
+      "capturedAt": "2026-12-03T16:36:08.004Z",
+      "views": 268,
+      "viewedPct": 50,
+      "avgViewDuration": 18,
+      "avgPctViewed": 47.38,
+      "watchTimeHours": 0.7421,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261203T083607-1cadb1c770-Table data.csv"
+    }
+  ],
+  "updatedAt": "2026-12-03T16:36:08.016Z"
 }

@@ -1,0 +1,896 @@
+{
+  "version": 1,
+  "episodeId": "musk-pay",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-03T21:35:32.385Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 5.5193,
+      "hash": "dfffd96318363013",
+      "source": "chatterbox",
+      "text": "He owned just nine Tesla shares. Then he took on Elon Musk’s $56 billion pay.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0384,
+          "end": 0.0961,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "owned",
+          "start": 0.1922,
+          "end": 0.3267,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "just",
+          "start": 0.3843,
+          "end": 0.5573,
+          "charStart": 9,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "nine",
+          "start": 0.711,
+          "end": 0.9608,
+          "charStart": 14,
+          "charEnd": 18,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Tesla",
+          "start": 1.0569,
+          "end": 1.3836,
+          "charStart": 19,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "shares.",
+          "start": 1.4604,
+          "end": 1.8255,
+          "charStart": 25,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "Then",
+          "start": 2.2273,
+          "end": 2.323,
+          "charStart": 33,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 2.3805,
+          "end": 2.438,
+          "charStart": 38,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "took",
+          "start": 2.4954,
+          "end": 2.6295,
+          "charStart": 41,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 2.7253,
+          "end": 2.7827,
+          "charStart": 46,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "Elon",
+          "start": 2.9359,
+          "end": 3.2041,
+          "charStart": 49,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "Musk’s",
+          "start": 3.2807,
+          "end": 3.568,
+          "charStart": 54,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "$56",
+          "start": 3.6637,
+          "end": 4.1617,
+          "charStart": 61,
+          "charEnd": 64,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 4.3341,
+          "end": 4.947,
+          "charStart": 65,
+          "charEnd": 72,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "pay.",
+          "start": 5.0044,
+          "end": 5.33,
+          "charStart": 73,
+          "charEnd": 77,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "He owned just nine Tesla shares.",
+          "cer": 0.038,
+          "attempts": 2
+        },
+        {
+          "text": "Then he took on Elon Musk's fifty-six billion dollar pay.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "judge",
+      "file": "audio/narration/judge.wav",
+      "duration": 3.7164,
+      "hash": "94f1b70e3f332c45",
+      "source": "chatterbox",
+      "text": "The judge asked: “Was the richest person in the world overpaid?”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0383,
+          "end": 0.1149,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "judge",
+          "start": 0.1723,
+          "end": 0.4212,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "asked:",
+          "start": 0.5935,
+          "end": 0.8041,
+          "charStart": 10,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "“Was",
+          "start": 1.2444,
+          "end": 1.3401,
+          "charStart": 17,
+          "charEnd": 21,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 1.3975,
+          "end": 1.4741,
+          "charStart": 22,
+          "charEnd": 25,
+          "emphasis": "gold"
+        },
+        {
+          "text": "richest",
+          "start": 1.5315,
+          "end": 1.7996,
+          "charStart": 26,
+          "charEnd": 33,
+          "emphasis": "gold"
+        },
+        {
+          "text": "person",
+          "start": 1.8761,
+          "end": 2.1825,
+          "charStart": 34,
+          "charEnd": 40,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 2.2399,
+          "end": 2.2782,
+          "charStart": 41,
+          "charEnd": 43,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 2.3165,
+          "end": 2.393,
+          "charStart": 44,
+          "charEnd": 47,
+          "emphasis": "gold"
+        },
+        {
+          "text": "world",
+          "start": 2.4313,
+          "end": 2.6802,
+          "charStart": 48,
+          "charEnd": 53,
+          "emphasis": "gold"
+        },
+        {
+          "text": "overpaid?”",
+          "start": 2.9291,
+          "end": 3.5226,
+          "charStart": 54,
+          "charEnd": 64,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "The judge asked, Was the richest person in the world overpaid?",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "unfathomable",
+      "file": "audio/narration/unfathomable.wav",
+      "duration": 4.5246,
+      "hash": "5c8214103bdaeab3",
+      "source": "chatterbox",
+      "text": "Her answer? “An unfathomable sum.” And she cancelled the pay.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Her",
+          "start": 0.0572,
+          "end": 0.193,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "answer?",
+          "start": 0.29,
+          "end": 0.6782,
+          "charStart": 4,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "“An",
+          "start": 1.1575,
+          "end": 1.196,
+          "charStart": 12,
+          "charEnd": 15,
+          "emphasis": "gold"
+        },
+        {
+          "text": "unfathomable",
+          "start": 1.3118,
+          "end": 1.929,
+          "charStart": 16,
+          "charEnd": 28,
+          "emphasis": "gold"
+        },
+        {
+          "text": "sum.”",
+          "start": 2.0062,
+          "end": 2.2955,
+          "charStart": 29,
+          "charEnd": 34,
+          "emphasis": "gold"
+        },
+        {
+          "text": "And",
+          "start": 2.6974,
+          "end": 2.7935,
+          "charStart": 35,
+          "charEnd": 38,
+          "emphasis": null
+        },
+        {
+          "text": "she",
+          "start": 2.8897,
+          "end": 3.0051,
+          "charStart": 39,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "cancelled",
+          "start": 3.082,
+          "end": 3.5628,
+          "charStart": 43,
+          "charEnd": 52,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 3.8706,
+          "end": 3.9475,
+          "charStart": 53,
+          "charEnd": 56,
+          "emphasis": null
+        },
+        {
+          "text": "pay.",
+          "start": 4.0052,
+          "end": 4.3321,
+          "charStart": 57,
+          "charEnd": 61,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Her answer?",
+          "cer": 0,
+          "attempts": 2
+        },
+        {
+          "text": "An unfathomable sum.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "And she cancelled the pay.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "delaware",
+      "file": "audio/narration/delaware.wav",
+      "duration": 4.2278,
+      "hash": "c2863d28c83ef635",
+      "source": "chatterbox",
+      "text": "Musk fired back: “Never incorporate your company in the state of Delaware.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Musk",
+          "start": 0.0572,
+          "end": 0.3059,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "fired",
+          "start": 0.4589,
+          "end": 0.7842,
+          "charStart": 5,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "back:",
+          "start": 0.8416,
+          "end": 1.0329,
+          "charStart": 11,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "“Never",
+          "start": 1.492,
+          "end": 1.7216,
+          "charStart": 17,
+          "charEnd": 23,
+          "emphasis": "gold"
+        },
+        {
+          "text": "incorporate",
+          "start": 1.8173,
+          "end": 2.3338,
+          "charStart": 24,
+          "charEnd": 35,
+          "emphasis": "gold"
+        },
+        {
+          "text": "your",
+          "start": 2.3721,
+          "end": 2.4869,
+          "charStart": 36,
+          "charEnd": 40,
+          "emphasis": "gold"
+        },
+        {
+          "text": "company",
+          "start": 2.5825,
+          "end": 2.9078,
+          "charStart": 41,
+          "charEnd": 48,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 2.9652,
+          "end": 3.0034,
+          "charStart": 49,
+          "charEnd": 51,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 3.0608,
+          "end": 3.1182,
+          "charStart": 52,
+          "charEnd": 55,
+          "emphasis": "gold"
+        },
+        {
+          "text": "state",
+          "start": 3.1756,
+          "end": 3.3861,
+          "charStart": 56,
+          "charEnd": 61,
+          "emphasis": "gold"
+        },
+        {
+          "text": "of",
+          "start": 3.4052,
+          "end": 3.4434,
+          "charStart": 62,
+          "charEnd": 64,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Delaware.”",
+          "start": 3.52,
+          "end": 4.0365,
+          "charStart": 65,
+          "charEnd": 75,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Musk fired back, Never incorporate your company in the state of Delaware.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "trillion",
+      "file": "audio/narration/trillion.wav",
+      "duration": 4.5282,
+      "hash": "0d426235068e5d7e",
+      "source": "chatterbox",
+      "text": "So shareholders approved a new deal. Worth up to $1 trillion.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "So",
+          "start": 0.0572,
+          "end": 0.1724,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "shareholders",
+          "start": 0.2876,
+          "end": 0.8638,
+          "charStart": 3,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "approved",
+          "start": 0.9406,
+          "end": 1.3439,
+          "charStart": 16,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.4207,
+          "end": 1.4399,
+          "charStart": 25,
+          "charEnd": 26,
+          "emphasis": null
+        },
+        {
+          "text": "new",
+          "start": 1.5168,
+          "end": 1.632,
+          "charStart": 27,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "deal.",
+          "start": 1.6896,
+          "end": 2.0353,
+          "charStart": 31,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "Worth",
+          "start": 2.4349,
+          "end": 2.6462,
+          "charStart": 37,
+          "charEnd": 42,
+          "emphasis": null
+        },
+        {
+          "text": "up",
+          "start": 2.7422,
+          "end": 2.7999,
+          "charStart": 43,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 2.8575,
+          "end": 2.9151,
+          "charStart": 46,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "$1",
+          "start": 3.1264,
+          "end": 3.2225,
+          "charStart": 49,
+          "charEnd": 51,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "trillion.",
+          "start": 3.3954,
+          "end": 4.3367,
+          "charStart": 52,
+          "charEnd": 61,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "So shareholders approved a new deal.",
+          "cer": 0.067,
+          "attempts": 2
+        },
+        {
+          "text": "Worth up to one trillion dollars.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "twist",
+      "file": "audio/narration/twist.wav",
+      "duration": 4.307,
+      "hash": "36c19a0e393d306f",
+      "source": "chatterbox",
+      "text": "Then the plot twist. A higher court gave him the $56 billion back.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Then",
+          "start": 0.0572,
+          "end": 0.154,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.212,
+          "end": 0.2895,
+          "charStart": 5,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "plot",
+          "start": 0.3282,
+          "end": 0.4831,
+          "charStart": 9,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "twist.",
+          "start": 0.5605,
+          "end": 0.8316,
+          "charStart": 14,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "A",
+          "start": 1.2267,
+          "end": 1.2458,
+          "charStart": 21,
+          "charEnd": 22,
+          "emphasis": null
+        },
+        {
+          "text": "higher",
+          "start": 1.3033,
+          "end": 1.5332,
+          "charStart": 23,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "court",
+          "start": 1.6099,
+          "end": 1.8207,
+          "charStart": 30,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "gave",
+          "start": 1.9548,
+          "end": 2.1464,
+          "charStart": 36,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 2.1847,
+          "end": 2.2614,
+          "charStart": 41,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 2.338,
+          "end": 2.3955,
+          "charStart": 45,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "$56",
+          "start": 2.4722,
+          "end": 2.9895,
+          "charStart": 49,
+          "charEnd": 52,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 3.162,
+          "end": 3.8518,
+          "charStart": 53,
+          "charEnd": 60,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "back.",
+          "start": 3.9285,
+          "end": 4.1201,
+          "charStart": 61,
+          "charEnd": 66,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Then the plot twist.",
+          "cer": 0.062,
+          "attempts": 1
+        },
+        {
+          "text": "A higher court gave him the fifty-six billion dollars back.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "exercised",
+      "file": "audio/narration/exercised.wav",
+      "duration": 2.377,
+      "hash": "5f8f8a5399e52305",
+      "source": "chatterbox",
+      "text": "This June, he exercised every option.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "This",
+          "start": 0.0572,
+          "end": 0.2107,
+          "charStart": 0,
+          "charEnd": 4,
+          "emphasis": null
+        },
+        {
+          "text": "June,",
+          "start": 0.3259,
+          "end": 0.5946,
+          "charStart": 5,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.6905,
+          "end": 0.7865,
+          "charStart": 11,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "exercised",
+          "start": 0.8825,
+          "end": 1.4007,
+          "charStart": 14,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "every",
+          "start": 1.5734,
+          "end": 1.7462,
+          "charStart": 24,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "option.",
+          "start": 1.8805,
+          "end": 2.1876,
+          "charStart": 30,
+          "charEnd": 37,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "This June, he exercised every option.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 3.2583,
+      "hash": "b33ebccce0732db1",
+      "source": "chatterbox",
+      "text": "And the man with nine shares? One dollar in damages.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "And",
+          "start": 0.0572,
+          "end": 0.1341,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.1919,
+          "end": 0.2496,
+          "charStart": 4,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "man",
+          "start": 0.2881,
+          "end": 0.4229,
+          "charStart": 8,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "with",
+          "start": 0.4999,
+          "end": 0.6153,
+          "charStart": 12,
+          "charEnd": 16,
+          "emphasis": null
+        },
+        {
+          "text": "nine",
+          "start": 0.7116,
+          "end": 0.9426,
+          "charStart": 17,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "shares?",
+          "start": 1.0388,
+          "end": 1.4623,
+          "charStart": 22,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "One",
+          "start": 1.9509,
+          "end": 2.0473,
+          "charStart": 30,
+          "charEnd": 33,
+          "emphasis": "gold"
+        },
+        {
+          "text": "dollar",
+          "start": 2.1244,
+          "end": 2.4136,
+          "charStart": 34,
+          "charEnd": 40,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 2.4715,
+          "end": 2.5101,
+          "charStart": 41,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "damages.",
+          "start": 2.5872,
+          "end": 3.0693,
+          "charStart": 44,
+          "charEnd": 52,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "And the man with nine shares?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "One dollar in damages.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ],
+      "textRules": "339c493e84c6d50ba3d4fd9ebda553f190186198"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "episodeId": "adidas-yeezy",
+  "extractedAt": "2026-12-04T07:53:43.220Z",
+  "title": "Adidas Sold €1.4 Billion of Kanye’s Leftover Yeezys",
+  "category": "other",
+  "hookText": "Adidas cut ties with Kanye West.",
+  "hookWords": 6,
+  "hookSeconds": 2.15,
+  "structure": "investigation",
+  "durationSeconds": 38.9667,
+  "durationFormat": "35-45",
+  "words": 88,
+  "wps": 2.75,
+  "sceneCount": 7,
+  "visualTypes": {
+    "kinetic": 3,
+    "quote": 2,
+    "counter": 1,
+    "evidence": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "loopStrategy": "none",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 84,
+  "opportunityScore": 34.9,
+  "storyId": "adidas-yeezy"
+}

@@ -1,0 +1,986 @@
+{
+  "$schema": "../../schema/research.schema.json",
+  "episodeId": "zahawi-tax",
+  "title": "The Chancellor's tax bill",
+  "preparedBy": "Claude (AI research assistant), first-pass research on 2026-12-02. Source pages were downloaded and converted to plain text, and every evidence snippet was machine-checked as a verbatim match (ignoring whitespace and straight/curly quote differences) against that text before this file was written. NEEDS HUMAN REVIEW before publication: every claim's review status is pending and no claim is approved. At first-pass stage no independent fact-check had been done (see the note at the end). Living UK public figure, never charged: English defamation law applies; read every caveat and the excluded list. INDEPENDENT FACT-CHECK: done on 2 Dec 2026 by an independent fact-check subagent (Claude, fresh eyes, not the first-pass researcher). All 33 source URLs were re-downloaded; every evidence snippet was re-matched verbatim against the fetched text; Magnus's letter (HTML and PDF), Sunak's letter and the Hurst v SRA judgment were read in full; dates, weekdays, job titles and figures were re-checked. Corrections: C01 (evidence strengthened), C02, C08, C09 and C13 (wording), plus new caveats/discrepancies throughout and new excluded items; sources S34-S37 added. The fact-check approves nothing: every review.status is still pending and a human must approve each claim before publication. legalStage stays \"none\" throughout.",
+  "preparedOn": "2026-12-02",
+  "summary": "Nadhim Zahawi, who co-founded YouGov in 2000 (founder shares held by Balshore Investments, a Gibraltar company that YouGov described as 'a family trust of Nadhim Zahawi'; he says he was never a beneficiary), was the subject of an HMRC investigation that began in April 2021. On 10 July 2022, five days after Boris Johnson made him Chancellor of the Exchequer, he called reports that HMRC and others were 'looking into' him 'clearly smears' and said 'I am not aware of this'; his solicitors told newspapers that any suggestion of tax avoidance or evasion was 'false and defamatory'. According to the ethics adviser's report, HMRC determined that tax was owed and applied a penalty in the category 'lack of reasonable care'; the matter was resolved in principle in August 2022, while Zahawi was still Chancellor (5 July to 6 September 2022), and a settlement agreement was signed in September 2022. In January 2023 the Sun on Sunday reported a 'seven-figure' settlement and the Guardian reported a penalty within an estimated £5m bill (reportedly about £3.7m of tax plus a 30% penalty, £4.8m, plus interest); his spokesperson, referring to the total amount paid, said he did 'not recognise this amount' and HMRC does not comment on identifiable taxpayers. On 21 January 2023 Zahawi said HMRC had concluded it was 'a \"careless and not deliberate\" error' over the allocation of founder shares to his father and that he chose to 'pay what they said was due'. On 29 January 2023 Sir Laurie Magnus found that Zahawi failed to declare the investigation and its outcome when appointed to government posts, that these omissions 'constitute a serious failure to meet the standards set out in the Ministerial Code', and that he was slow to correct 'an untrue public statement'. The same day Rishi Sunak, citing 'a serious breach of the Ministerial Code', removed him from government (he was Minister without Portfolio and Conservative Party chairman). Zahawi did not apologise for the tax matter in his reply. He announced on 9 May 2024 that he would stand down as an MP, and on 12 May 2024 confirmed for the first time that 'the total payment was just shy of £5m'. On 12 January 2026 he joined Reform UK. There was no criminal case: HMRC classified the error as careless, not deliberate, and the HMRC settlement was a civil tax settlement, not a court case.",
+  "method": "Primary/official sources first: Sir Laurie Magnus's letter to the PM (S01, read in full on GOV.UK and checked against the PDF), Sunak's letter (S02), GOV.UK records of Zahawi's offices, the Chancellor's role and HMRC's status (S03-S05), the HMRC Compliance Handbook (S06) and the High Court judgment in Hurst v SRA [2026] EWHC 85 (Admin) (S26), which quotes the July 2022 legal correspondence verbatim. Zahawi's own words: the 10 July 2022 statement as quoted verbatim by Magnus; the 21 January 2023 statement (text via LBC, cross-checked with Sky and The National); his 29 January 2023 reply (full text via the i); his May 2024 BBC interview (via CoventryLive, Guardian and Independent). Then wire services and major outlets: PA (via The Scotsman and Shropshire Star), Sky News, The Guardian, The Independent and The Telegraph (via Yahoo syndication), LBC, ITV (via STV), Law Society Gazette. Dan Neidle's Tax Policy Associates posts (S22-S25) are used only for his own estimate (£3.7m), his own actions and dates, attributed as a commentator's analysis. ACCESS LIMITS: BBC pages could not be located (web search blocks bbc.co.uk; guessed URLs 404), so no claim relies on BBC directly; hansard.parliament.uk and committees.parliament.uk returned HTTP 403 (PMQs and the 26 Jan 2023 PAC transcript not opened; quotes are from PA/Sky/LBC); itv.com timed out (ITV content read via STV); theguardian.com could not be reached directly (Guardian stories read via Yahoo syndication and an inkl excerpt); the Sun on Sunday original, Zahawi's X/Twitter posts, YouGov's annual reports and the Times were not opened. CORRECTIONS TO THE BRIEF: (1) Magnus's finding was 'a serious failure to meet the standards set out in the Ministerial Code'; 'serious breach' is Sunak's phrase. (2) Under Sunak, Zahawi was Minister without Portfolio and party chairman; Chancellor of the Duchy of Lancaster was under Truss. (3) The Sun on Sunday reported the settlement; the Guardian reported the penalty. (4) The lawyers' letters said 'false and defamatory', not 'smears'; 'smears' was Zahawi's own word. (5) Zahawi DID eventually confirm the approximate total ('just shy of £5m', May 2024) but never the penalty amount. (6) The disciplinary finding against his solicitor was set aside by the High Court on 20 Jan 2026. Legal stage: there was no criminal case, charge or court settlement; the schema has no value for an HMRC civil tax settlement or a Ministerial Code finding, so every claim uses legalStage 'none' and the caveats explain the exact status. INDEPENDENT FACT-CHECK (2 Dec 2026): every URL re-fetched and every evidence snippet re-matched verbatim (all matched; four near-misses were only HTML tag boundaries). committees.parliament.uk still returned HTTP 403 (PAC transcript not opened) and no BBC primary for the May 2024 interview was found; the Evening Standard (S34) was added as a second outlet for \"just shy of £5m\". Later developments were searched through 2 Dec 2026 (Wikipedia articles on Zahawi, Reform UK and 2026 in UK politics; Scotsman topic page; web search): none found beyond the January 2026 defection.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Letter from Sir Laurie Magnus to the Prime Minister, 29 January 2023",
+      "publisher": "Prime Minister's Office, 10 Downing Street (GOV.UK)",
+      "author": "Sir Laurie Magnus CBE",
+      "url": "https://www.gov.uk/government/publications/advice-from-the-independent-adviser-on-ministers-interests-january-2023/letter-from-sir-laurie-magnus-to-the-prime-minister-29-january-2023--2",
+      "published": "2023-01-29",
+      "accessed": "2026-12-02",
+      "type": "official",
+      "reliability": "high",
+      "notes": "The Independent Adviser on Ministers' Interests' full report (23 paragraphs). PRIMARY SOURCE for the findings. Read in full on GOV.UK (HTML) and cross-checked against the 4-page PDF (https://assets.publishing.service.gov.uk/media/63d6278dd3bf7f2524509915/Letter_from_Sir_Laurie_Magnus_to_the_Prime_Minister__29_January_2023.pdf); wording identical. Collection page: https://www.gov.uk/government/publications/advice-from-the-independent-adviser-on-ministers-interests-january-2023. IMPORTANT: the word 'breach' does not appear anywhere in Magnus's letter; his key conclusion is 'a serious failure to meet the standards set out in the Ministerial Code'. It quotes Zahawi's 10 July 2022 statement verbatim (para 17). Taxpayer confidentiality: Magnus gives no amounts."
+    },
+    {
+      "id": "S02",
+      "title": "Letter from the Prime Minister to the Rt Hon Nadhim Zahawi, 29 January 2023",
+      "publisher": "Prime Minister's Office, 10 Downing Street (GOV.UK)",
+      "author": "Rishi Sunak",
+      "url": "https://www.gov.uk/government/publications/advice-from-the-independent-adviser-on-ministers-interests-january-2023/letter-from-the-prime-minister-to-the-rt-hon-nadhim-zahawi-29-january-2023",
+      "published": "2023-01-29",
+      "accessed": "2026-12-02",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Sunak's sacking letter, read in full on GOV.UK. Source of the phrase 'serious breach of the Ministerial Code'. Removes Zahawi 'from your position in His Majesty's Government' (he was Minister without Portfolio) and refers to him 'as the Conservative Party Chairman'."
+    },
+    {
+      "id": "S03",
+      "title": "Nadhim Zahawi (biography)",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/government/people/nadhim-zahawi",
+      "published": "2023",
+      "accessed": "2026-12-02",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Official list of offices and dates: Education Secretary from 15 Sep 2021; Chancellor 5 Jul to 6 Sep 2022; Chancellor of the Duchy of Lancaster 6 Sep to 25 Oct 2022; Minister without Portfolio 25 Oct 2022 to 29 Jan 2023. Page has no publication date; year given is the last office."
+    },
+    {
+      "id": "S04",
+      "title": "Chancellor of the Exchequer (ministerial role)",
+      "publisher": "GOV.UK / HM Treasury",
+      "url": "https://www.gov.uk/government/ministers/chancellor-of-the-exchequer",
+      "published": "2026",
+      "accessed": "2026-12-02",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Role description as published today (generic, not specific to 2022)."
+    },
+    {
+      "id": "S05",
+      "title": "About us: HM Revenue & Customs",
+      "publisher": "GOV.UK / HMRC",
+      "url": "https://www.gov.uk/government/organisations/hm-revenue-customs/about",
+      "published": "2026-04-01",
+      "accessed": "2026-12-02",
+      "type": "official",
+      "reliability": "high",
+      "notes": "HMRC describes itself as a non-ministerial department that reports to Parliament through a Treasury minister. Page last updated 1 Apr 2026; the constitutional position (CRCA 2005) was the same in 2022. Use to avoid saying the Chancellor 'ran' HMRC."
+    },
+    {
+      "id": "S06",
+      "title": "CH82120 - Penalties for Inaccuracies: Calculating the penalty: Amount of Penalty - introduction (HMRC Compliance Handbook)",
+      "publisher": "HMRC internal manual (GOV.UK)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/compliance-handbook/ch82120",
+      "published": "2026",
+      "accessed": "2026-12-02",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Standard maximum penalty for a careless inaccuracy is 30% of potential lost revenue for onshore matters; higher maxima can apply to offshore matters. Context only: it shows the reported 30% would be the standard maximum for 'careless', NOT that HMRC charged 30%. Magnus (S01, footnote) cites the related page CH81140 for the definition of carelessness."
+    },
+    {
+      "id": "S07",
+      "title": "Nadhim Zahawi 'agreed on penalty' to settle tax bill worth millions",
+      "publisher": "The Guardian (via Yahoo News UK syndication)",
+      "author": "Anna Isaac",
+      "url": "https://uk.news.yahoo.com/nadhim-zahawi-agreed-penalty-settle-123521965.html",
+      "published": "2023-01-20",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "The Guardian's report that a penalty was paid; Yahoo copy dated 'Fri, 20 January 2023 at 12:35 pm UTC'. ORIGIN of the '30% penalty on £3.7m = £4.8m' figure, which is attributed to 'It is understood' and 'Experts estimate'; not confirmed by HMRC or Zahawi at the time. Spokesperson: Zahawi 'does not recognise this amount'. theguardian.com itself could not be reached by the research tools. FACT-CHECK 2 Dec 2026: the spokesperson's \"does not recognise this amount\" was said \"In reference to the total amount paid to HMRC\" (i.e. the estimated ~£5m total), not specifically the penalty. The article also says he \"agreed to pay millions to HMRC in December\", which conflicts with Magnus (in principle Aug 2022, signed Sep 2022)."
+    },
+    {
+      "id": "S08",
+      "title": "Former chancellor Nadhim Zahawi 'pays millions to settle tax row' after investigation",
+      "publisher": "The Independent (via Yahoo News UK syndication)",
+      "author": "Adam Forrest",
+      "url": "https://uk.news.yahoo.com/ex-chancelllor-nadhim-zahawi-pays-135750470.html",
+      "published": "2023-01-15",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Canonical URL: https://www.independent.co.uk/news/uk/politics/nadhim-zahawi-tax-hmrc-investigation-b2262565.html. Relays the Sun on Sunday's scoop ('seven-figure' sum); the Sun on Sunday article itself was NOT opened. Contains HMRC's 'We cannot comment on identifiable taxpayers.' Also mentions an NCA inquiry ('Operation Catalufa') which is NOT used (see excluded)."
+    },
+    {
+      "id": "S09",
+      "title": "Nadhim Zahawi says tax error was found to be 'careless and not deliberate' after calls for his sacking",
+      "publisher": "Sky News (via Yahoo News UK syndication)",
+      "url": "https://uk.news.yahoo.com/nadhim-zahawi-says-tax-error-134600521.html",
+      "published": "2023-01-21",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Sky News report of Zahawi's 21 Jan 2023 statement ('Updated Sat, 21 January 2023 at 1:46 pm UTC'). Also quotes Sunak at PMQs (18 Jan 2023) and Labour's response."
+    },
+    {
+      "id": "S10",
+      "title": "Zahawi brushes off calls to resign over 'million pound tax fine', claiming his error was 'careless, not deliberate'",
+      "publisher": "LBC",
+      "author": "Kit Heren",
+      "url": "https://www.lbc.co.uk/news/nadhim-zahawi-tax-careless-not-deliberate/",
+      "published": "2023-01-21",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Carries the fullest text of Zahawi's 21 Jan 2023 statement found (the statement itself was posted on X/Twitter, which was not opened). Dated '21 Jan 2023, 14:21'. The headline's 'million pound tax fine' is LBC's phrase, not a confirmed figure."
+    },
+    {
+      "id": "S11",
+      "title": "Former UK chancellor Nadhim Zahawi says tax error was 'careless, not deliberate'",
+      "publisher": "The National (Abu Dhabi)",
+      "author": "Nicky Harley",
+      "url": "https://www.thenationalnews.com/world/uk-news/2023/01/21/nadhim-zahawi-iraqi-born-british-politician-says-tax-error-was-careless-not-deliberate",
+      "published": "2023-01-21",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Notes that Zahawi 'did not speak about any penalty'. Source for YouGov's 2009 annual report describing Balshore as the 'family trust of Nadhim Zahawi' (the annual report itself was not opened)."
+    },
+    {
+      "id": "S12",
+      "title": "No penalties for 'innocent' tax errors, says HMRC boss as he is quizzed on Nadhim Zahawi tax affair",
+      "publisher": "PA Media (via The Scotsman)",
+      "author": "Dominic McGrath and Patrick Daly",
+      "url": "https://www.scotsman.com/news/politics/no-penalties-for-innocent-tax-errors-says-hmrc-boss-as-he-is-quizzed-on-nadhim-zahawi-tax-affair-4002234",
+      "published": "2023-01-26",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "PA wire story, 'Published 26th Jan 2023, 12:42 GMT'. Quotes HMRC chief executive Jim Harra at the Public Accounts Committee. The official transcript (https://committees.parliament.uk/oralevidence/12919/html, 'Managing tax compliance', 26 Jan 2023) returned HTTP 403 to the research tools and was NOT opened."
+    },
+    {
+      "id": "S13",
+      "title": "Nadhim Zahawi resignation letter in full as sacked minister hits out at media coverage",
+      "publisher": "i (inews.co.uk)",
+      "author": "Nick Duffy",
+      "url": "https://inews.co.uk/news/politics/nadhim-zahawi-resignation-letter-in-full-as-sacked-minister-hits-out-at-media-coverage-of-tax-row-2114719",
+      "published": "2023-01-29",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Full text of Zahawi's reply letter to Sunak (posted by Zahawi on Twitter, 29 Jan 2023; the tweet itself not opened). Note: it was a reply to being sacked, not a resignation, despite the headline."
+    },
+    {
+      "id": "S14",
+      "title": "Rishi Sunak sacks Nadhim Zahawi as Tory chairman after multi-million pound tax row",
+      "publisher": "LBC",
+      "author": "Will Taylor",
+      "url": "https://lbc.co.uk/news/nadhim-zahawi-sacked-tory-chairman",
+      "published": "2023-01-29",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Dated 29 Jan 2023, 09:02. Quotes Zahawi's reply letter and Magnus's report."
+    },
+    {
+      "id": "S15",
+      "title": "Rishi Sunak sacks Nadhim Zahawi after tax probe finds 'serious breach' of rules",
+      "publisher": "The Independent (via Yahoo News UK syndication)",
+      "author": "Adam Forrest",
+      "url": "https://uk.news.yahoo.com/rishi-sunak-sacks-nadhim-zahawi-090900595.html",
+      "published": "2023-01-29",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Canonical URL: https://www.independent.co.uk/news/uk/politics/nadhim-zahawi-sacked-rishi-sunak-b2271353.html. Used mainly to RECORD discrepancies: it says Magnus judged Zahawi 'to have broken ministerial rules seven times' (Magnus's letter does not count breaches) and calls the penalty a '£1m fine' (never confirmed). Also reports Stephen Massey as interim party chair. FACT-CHECK 2 Dec 2026: also says Zahawi \"had been fined £1m by HMRC while chancellor\" - neither the amount nor the payment timing is confirmed."
+    },
+    {
+      "id": "S16",
+      "title": "Nadhim Zahawi sacked as Tory party chair over tax affairs",
+      "publisher": "The Guardian (via Yahoo News UK syndication)",
+      "author": "Pippa Crerar",
+      "url": "https://uk.news.yahoo.com/nadhim-zahawi-sacked-tory-party-091258613.html",
+      "published": "2023-01-29",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Says Zahawi's reply 'did not apologise or explicitly mention the findings'. ERRORS/CHARACTERISATIONS: attributes 'serious breach' to Magnus (it is Sunak's phrase) and says the settlement was 'for tax avoidance' (HMRC's category was 'lack of reasonable care'). Do not rely on it for either."
+    },
+    {
+      "id": "S17",
+      "title": "Sacked ex-Tory chair Nadhim Zahawi apologises for tax bill scandal but says actions were 'careless, not deliberate'",
+      "publisher": "Sky News (via Yahoo News UK syndication)",
+      "url": "https://uk.news.yahoo.com/sacked-ex-tory-chair-nadhim-153900009.html",
+      "published": "2023-02-24",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Zahawi's first apology (to the BBC, 24 Feb 2023). States he 'has not disclosed the size of the settlement or whether he paid a fine' (as of Feb 2023)."
+    },
+    {
+      "id": "S18",
+      "title": "Former Conservative chancellor Nadhim Zahawi to stand down as an MP at the next election",
+      "publisher": "The Scotsman",
+      "author": "Rachel Amery",
+      "url": "https://www.scotsman.com/news/politics/former-conservative-chancellor-nadhim-zahawi-to-stand-down-as-an-mp-at-the-next-election-4621396",
+      "published": "2024-05-09",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "'Published 9th May 2024, 08:34 GMT'."
+    },
+    {
+      "id": "S19",
+      "title": "Nadhim Zahawi tells BBC's Laura Kuenssberg 'I am sorry' over £5m HMRC settlement row",
+      "publisher": "Coventry Telegraph / CoventryLive (Reach) (via Yahoo News UK syndication)",
+      "author": "Claire Harrison",
+      "url": "https://uk.news.yahoo.com/nadhim-zahawi-tells-bbcs-laura-120230806.html",
+      "published": "2024-05-12",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Canonical URL: https://www.coventrytelegraph.net/news/local-news/nadhim-zahawi-tells-bbcs-laura-29154438. The only retrieved source with a near-verbatim transcript of the exchange in which Zahawi confirmed the total ('just shy of £5m' ... 'Absolutely'). The BBC programme/transcript itself was NOT opened; wording differs slightly between outlets (see C15). FACT-CHECK 2 Dec 2026: \"just shy of £5m\" is corroborated by the Evening Standard (S34: \"just shy of £5 million\"); the \"Absolutely\" exchange is in this source only."
+    },
+    {
+      "id": "S20",
+      "title": "Nadhim Zahawi admits he paid nearly £5m to HMRC after 'careless mistake'",
+      "publisher": "The Guardian (via inkl; paywalled excerpt)",
+      "author": "Kiran Stacey",
+      "url": "https://inkl.com/news/nadhim-zahawi-admits-he-paid-nearly-5m-to-hmrc-after-careless-mistake",
+      "published": "2024-05-12",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Only the first paragraphs were readable (inkl paywall). Establishes that May 2024 was the first time Zahawi admitted the figure."
+    },
+    {
+      "id": "S21",
+      "title": "Nadhim Zahawi apologises for 'misdemeanour' over £5m HMRC settlement",
+      "publisher": "The Independent (via Yahoo News Canada syndication)",
+      "author": "Archie Mitchell",
+      "url": "https://ca.news.yahoo.com/nadhim-zahawi-apologises-misdemeanour-over-102045479.html",
+      "published": "2024-05-12",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Canonical URL: https://www.independent.co.uk/news/uk/politics/nadhim-zahawi-tax-settlement-tory-mp-b2543661.html. The Independent was itself a party to the July 2022 legal-threat dispute, so its account of the threats is its own. Its 'penalty of more than £1m' is the paper's figure, not Zahawi's. Quotes his May 2024 explanation of 'smears' and his stand-down letter."
+    },
+    {
+      "id": "S22",
+      "title": "Did Nadhim Zahawi use an offshore trust to avoid almost £4m of capital gains tax?",
+      "publisher": "Tax Policy Associates (Dan Neidle)",
+      "url": "https://taxpolicy.org.uk/2022/07/10/zahawi/",
+      "published": "2022-07-10",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Dan Neidle's original analysis (written 10 Jul 2022, amended to 16 Jul 2022). ORIGIN of the '£3.7m' tax estimate, which is his calculation from public filings, stated by him as an estimate. Contains his opinions (tax avoidance; later 'lies'); these are allegations by a commentator, NOT findings, and must not be narrated as fact."
+    },
+    {
+      "id": "S23",
+      "title": "Nadhim Zahawi - the whole story",
+      "publisher": "Tax Policy Associates (Dan Neidle)",
+      "url": "https://taxpolicy.org.uk/zahawi_story",
+      "published": "2023-01-19",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Neidle's dated timeline (written 19 Jan 2023, not updated; he says himself it predates the penalty and Magnus findings). Used only for dates of his own actions (publishing the lawyers' letters on 22 Jul 2022) and for attributing the Sun on Sunday scoop. His characterisations ('lie', 'cover up') are his opinions."
+    },
+    {
+      "id": "S24",
+      "title": "Did Zahawi evade tax? (tax avoidance/evasion explainer, 20 Jan 2023)",
+      "publisher": "Tax Policy Associates (Dan Neidle)",
+      "url": "https://taxpolicy.org.uk/2023/01/20/zahawi_evasion/",
+      "published": "2023-01-20",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Page title not cleanly captured; the URL slug is 'zahawi_evasion'. Useful fairness line: even Neidle wrote 'It's misleading to say he avoided or evaded tax'. Updated at 1pm on 20 Jan 2023 to reflect the Guardian's penalty report."
+    },
+    {
+      "id": "S25",
+      "title": "The Zahawi libel story isn't over - his lawyer is appealing",
+      "publisher": "Tax Policy Associates (Dan Neidle)",
+      "url": "https://taxpolicy.org.uk/2025/08/05/zahawi-libel-appeal-hurst/",
+      "published": "2025-08-05",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "low",
+      "notes": "Neidle's account of the SDT case against Zahawi's solicitor. SUPERSEDED: the appeal was allowed on 20 Jan 2026 (S26). Contains Neidle's opinion that Zahawi 'lied'; not to be narrated."
+    },
+    {
+      "id": "S26",
+      "title": "Hurst v Solicitors Regulation Authority [2026] EWHC 85 (Admin), approved judgment",
+      "publisher": "High Court of Justice, King's Bench Division, Administrative Court (Judiciary of England and Wales)",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/01/082-Hurst-v-SRA-002.pdf",
+      "published": "2026-01-20",
+      "accessed": "2026-12-02",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Mrs Justice Collins Rice; handed down 20 Jan 2026. Quotes the July 2022 correspondence verbatim. The judgment uses a backtick (`) as an opening quotation mark in the PDF text; evidence below renders it as a single quote. Allowed Mr Hurst's appeal and set aside the Tribunal's orders and findings. Zahawi was not a party."
+    },
+    {
+      "id": "S27",
+      "title": "Zahawi solicitor Ashley Hurst overturns SDT's conviction over 'without prejudice' email",
+      "publisher": "Law Society Gazette",
+      "author": "Bianca Castro",
+      "url": "https://www.lawgazette.co.uk/news/zahawi-solicitor-overturns-sdts-conviction-over-without-prejudice-email/5125635.article",
+      "published": "2026-01-20",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "'2026-01-20T12:31'. Second source for the appeal outcome."
+    },
+    {
+      "id": "S28",
+      "title": "Osborne Clarke solicitor fined £50,000 by SDT - which says correspondence was not a SLAPP",
+      "publisher": "Law Society Gazette",
+      "author": "Bianca Castro",
+      "url": "https://lawgazette.co.uk/news/zahawi-solicitor-fined-50k-but-tribunal-dismisses-slapp-framing/5121881.article",
+      "published": "2024-12-20",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "The December 2024 tribunal decision (later set aside on appeal, S26/S27)."
+    },
+    {
+      "id": "S29",
+      "title": "Ex-Conservative chancellor Nadhim Zahawi defects to Reform UK",
+      "publisher": "ITV News (via STV News)",
+      "url": "https://news.stv.tv/world/ex-conservative-chancellor-nadhim-zahawi-defects-to-reform-uk",
+      "published": "2026-01-12",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "ITV News copy on STV, 'Jan 12th, 2026 at 12:09', updated 19:41. The itv.com original (https://www.itv.com/news/2026-01-12/ex-conservative-chancellor-nadhim-zahawi-defects-to-reform-uk) timed out. Contains a disputed claim from 'Tory sources' that Zahawi sought a peerage (denied by sources close to him) - not used. Its line that he admitted 'paying a nearly £5 million settlement to HMRC while he was serving as chancellor' is ITV's summary. FACT-CHECK 2 Dec 2026: Zahawi replied to the old-tweet question: \"Good on you for digging out a tweet from 11 years ago\" (PA, S30, dates the tweet to 2015). ITV's \"paying ... while he was serving as chancellor\" overstates the evidence: only the in-principle agreement (Aug 2022) is confirmed as falling in his Chancellorship."
+    },
+    {
+      "id": "S30",
+      "title": "Ex-Tory chancellor Nadhim Zahawi defects to Reform UK",
+      "publisher": "PA Media (via Shropshire Star)",
+      "author": "David Lynch",
+      "url": "https://www.shropshirestar.com/uk-news/2026/01/12/ex-tory-chancellor-nadhim-zahawi-defects-to-reform-uk",
+      "published": "2026-01-13",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "PA wire, 'Published 13th Jan 2026, 11:55 GMT' (the press conference was on Monday 12 Jan 2026). Calls him 'The former MP and minister'. FACT-CHECK 2 Dec 2026: also reports he let his Conservative membership lapse in December 2025, that he \"insisted he had not been promised a job in a future Farage-led government\", and dates the Farage tweet to 2015."
+    },
+    {
+      "id": "S31",
+      "title": "Nadhim Zahawi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nadhim_Zahawi",
+      "published": "2026-11-17",
+      "accessed": "2026-12-02",
+      "type": "reference",
+      "reliability": "low",
+      "notes": "Last edited 17 Nov 2026. Used ONLY as a check that no later development (after the January 2026 Reform UK defection) is recorded, and for his successor in Stratford-on-Avon (Manuela Perteghella). Not used for any narrated fact on its own. FACT-CHECK 2 Dec 2026: re-opened; \"last edited on 17 November 2026\" confirmed; still records only the January 2026 defection (no Reform role or candidacy)."
+    },
+    {
+      "id": "S32",
+      "title": "Nadhim Zahawi sacked as Tory chairman for 'serious breach' of ministerial code",
+      "publisher": "The Telegraph (via Yahoo News UK syndication)",
+      "author": "Dominic Penna",
+      "url": "https://uk.news.yahoo.com/nadhim-zahawi-sacked-tory-chairman-090850113.html",
+      "published": "2023-01-29",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "'Sun, 29 January 2023 at 9:08 am UTC'. Quotes Magnus's report and notes he was 'dismissive' of the 'smears' claim. FACT-CHECK 2 Dec 2026: note that its first line attributes \"serious breach of the Ministerial Code\" to the ethics adviser (\"after his ethics adviser found ...\"); that phrase is Sunak's (S02), not Magnus's."
+    },
+    {
+      "id": "S33",
+      "title": "'Serious breach of the ministerial code': Read Rishi Sunak's letter to Nadhim Zahawi in full",
+      "publisher": "The Independent (via Yahoo News UK syndication)",
+      "author": "Rich Booth and Matt Mathers",
+      "url": "https://uk.news.yahoo.com/serious-breach-ministerial-code-read-092442973.html",
+      "published": "2023-01-29",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Reproduces Sunak's letter (matches S02). Used only to record its characterisation that Zahawi's 'careless not deliberate' claim was 'refuted' by HMRC's chief executive (an overstatement; see C10)."
+    },
+    {
+      "id": "S34",
+      "title": "Zahawi: I'm sorry for not being more explicit over tax settlement declaration",
+      "publisher": "Evening Standard (via inkl; paywalled excerpt)",
+      "author": "Sam Hall",
+      "url": "https://www.inkl.com/news/zahawi-i-m-sorry-for-not-being-more-explicit-over-tax-settlement-declaration",
+      "published": "2024-05-12",
+      "accessed": "2026-12-02",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Added by the independent fact-check. datePublished 2024-05-12T10:39Z. Only the first two paragraphs are readable. Second, independent outlet for the wording \"just shy of £5 million\" (CoventryLive, S19, has \"just shy of £5m\")."
+    },
+    {
+      "id": "S35",
+      "title": "Is Zia Yusuf saying Nadhim Zahawi can't stand for Parliament?",
+      "publisher": "The New World",
+      "url": "https://www.thenewworld.co.uk/rats-in-a-sack-is-zia-yusuf-saying-nadhim-zahawi-cant-stand-for-parliament/",
+      "published": "2026-09-04",
+      "accessed": "2026-12-02",
+      "type": "secondary",
+      "reliability": "low",
+      "notes": "Added by the independent fact-check. Opinion column (datePublished 2026-09-03T23:00Z, i.e. 4 Sep 2026 UK time). Used ONLY to show he was still described as a Reform figure in September 2026; it names no Reform role or candidacy for him. Its commentary about Zia Yusuf is not used."
+    },
+    {
+      "id": "S36",
+      "title": "Reform UK",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reform_UK",
+      "published": "2026",
+      "accessed": "2026-12-02",
+      "type": "reference",
+      "reliability": "low",
+      "notes": "Added by the independent fact-check. Checked for any later Zahawi role: the only mention is that he joined on 12 January 2026. Not used for any narrated fact on its own."
+    },
+    {
+      "id": "S37",
+      "title": "2026 in United Kingdom politics and government",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_in_United_Kingdom_politics_and_government",
+      "published": "2026",
+      "accessed": "2026-12-02",
+      "type": "reference",
+      "reliability": "low",
+      "notes": "Added by the independent fact-check to resolve the earlier \"3 January\" search-summary discrepancy: the timeline lists the defection under 12 January (citing BBC News, 12 Jan 2026). The 3 January entry is about Venezuela, not Zahawi."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "Nadhim Zahawi co-founded the polling company YouGov in 2000. Founder shares that, on his account, went to his father were held by Balshore Investments, a company incorporated in Gibraltar, which YouGov described as 'a family trust of Nadhim Zahawi'. Zahawi has said he never had an interest in Balshore and was not a beneficiary of it.",
+      "category": "fact",
+      "historicalDate": "2000",
+      "evidence": "Guardian (S07): \"Zahawi founded YouGov in 2000, and Balshore had sold its stake in the business by 2018.\" … \"YouGov has described Balshore Investments as \"a family trust of Nadhim Zahawi\".\" … \"The former chancellor has insisted \"he does not have, and never has had, an interest in Balshore Investments and he is not a beneficiary\".\" Tax Policy Associates (S22): \"The remaining 42.5% were held by Balshore Investments Limited, a company incorporated in Gibraltar.\" The National (S11): \"YouGov’s 2009 annual report showed more than 10 per cent of shares were held by Balshore.\" … \"The report described the company as the “family trust of Nadhim Zahawi”, then an executive director of the polling firm.\" Zahawi's statement of 21 Jan 2023, via LBC (S10): \"When we set it up, I didn't have the money or the expertise to go it alone. So I asked my father to help. In the process, he took founder shares in the business in exchange for some capital and his invaluable guidance.\" High Court judgment quoting Zahawi's solicitor's 16 July 2022 email (S26): \"We have been following your blog in relation to our client's tax affairs and have serious concerns about your latest direct allegation of dishonesty against our client in relation to our client's explanation of his father's interest in YouGov through Balshore investments.\" Tax Policy Associates (S22): \"Zahawi and Stephan Shakespeare founded YouGov in 2000.\"",
+      "sourceIds": [
+        "S07",
+        "S22",
+        "S11",
+        "S10",
+        "S09",
+        "S17",
+        "S26"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Descriptions of Balshore vary: 'a Gibraltar-registered family trust' (Guardian, S07; Sky, S09), 'a company registered offshore in Gibraltar and linked to Mr Zahawi's family' (Sky, Feb 2023, S17), 'a company incorporated in Gibraltar' (Neidle, S22, from YouGov's first Companies House return). YouGov's wording is 'a family trust' (as quoted by the Guardian) vs 'the family trust' (as quoted by The National from the 2009 annual report). Zahawi's explanation (father took founder shares for capital and guidance) was disputed at the time by Neidle and reportedly by The Times (not opened); this is not settled and is not narrated.",
+      "caveats": "Safest wording: 'a Gibraltar company linked to his family'. Do NOT say 'his offshore trust' or that he owned/benefited from it: Zahawi denies being a beneficiary and, in his account, HMRC 'agreed ... that I am not the beneficiary of Balshore Investments' (C09). The YouGov annual report was not opened; the 'family trust' phrase rests on the Guardian and The National. Neidle's 42.5% is from YouGov's first Companies House return as he reports it. FACT-CHECK 2 Dec 2026: the link \"his father's shares were held through Balshore\" is Zahawi's own side's account (his solicitor's 16 Jul 2022 email refers to \"his father's interest in YouGov through Balshore investments\", S26); it is not an HMRC or court finding. Keep \"on his account\". YouGov founded 2000 confirmed by S07 and S22 (Zahawi's own statement said \"Twenty-two years ago, I co-founded\" in Jan 2023).",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C02",
+      "claim": "Zahawi's offices: Education Secretary from 15 September 2021; Chancellor of the Exchequer from 5 July to 6 September 2022 (under Boris Johnson); Chancellor of the Duchy of Lancaster from 6 September to 25 October 2022 (under Liz Truss); Minister without Portfolio from 25 October 2022 to 29 January 2023 (under Rishi Sunak), while also Conservative Party chairman. GOV.UK describes the Chancellor as the government's chief financial minister, responsible for growing the economy, raising revenue through taxation or borrowing and controlling public spending; the ethics adviser described the Chancellor as having 'responsibility for the UK tax system'; HMRC is a non-ministerial department that reports to Parliament through a Treasury minister.",
+      "category": "date",
+      "historicalDate": "2022-07-05",
+      "evidence": "GOV.UK biography (S03): \"He was previously Minister without Portfolio in the Cabinet Office from 25 October 2022 to 29 January 2023\" … \"He was previously Chancellor of the Duchy of Lancaster, Minister for Intergovernmental Relations and Minister for Equalities from 6 September to 25 October 2022.\" … \"He was previously Chancellor of the Exchequer between 5 July 2022 and 6 September 2022.\" … \"He was previously Secretary of State for Education from 15 September 2021 to July 2022.\" PM's letter (S02): \"And as the Conservative Party Chairman, you have undertaken significant restructuring to Conservative Campaign Headquarters\" GOV.UK Chancellor role (S04): \"The Chancellor of the Exchequer is the government’s chief financial minister and is responsible for growing the UK economy, raising revenue through taxation or borrowing and for controlling public spending.\" HMRC (S05): \"We are a non-ministerial Department established by the Commissioners for Revenue and Customs Act (CRCA) 2005\" … \"We report to Parliament through our Treasury minister who oversees our spending.\" ITV News (S29): \"Zahawi served as chancellor in Boris Johnson’s Cabinet and as Chancellor of the Duchy of Lancaster during Liz Truss’s short premiership\" Magnus (S01): \"the Chancellor of the Exchequer, who has responsibility for the UK tax system\"",
+      "sourceIds": [
+        "S03",
+        "S02",
+        "S04",
+        "S05",
+        "S29",
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The research brief said he was Chancellor of the Duchy of Lancaster under Sunak; the official record (S03) shows CDL was under Truss (6 Sep to 25 Oct 2022) and under Sunak he was Minister without Portfolio (plus party chairman). Chancellor tenure was 63 days (5 Jul to 6 Sep 2022). FACT-CHECK 2 Dec 2026: claim text previously shortened the GOV.UK description to \"raising revenue through taxation\"; corrected to the full wording (\"taxation or borrowing\"). The GOV.UK role page is today's description, not a 2022 snapshot.",
+      "caveats": "Do NOT say he 'ran HMRC' or that HMRC was 'his own department': HMRC is non-ministerial (S05). Safe: 'the Chancellor, the minister responsible for the UK tax system' (Magnus's phrase, S01) or 'Britain's finance minister'. 'Conservative Party chairman' is a party post; his government post under Sunak was Minister without Portfolio.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C03",
+      "claim": "HMRC's dealings with Zahawi over his tax affairs began in April 2021, before he became Education Secretary, and included a June 2021 meeting he attended with his advisers. Zahawi told the ethics adviser he thought he was merely answering queries until an HMRC letter reached him on 15 July 2022; the adviser concluded that someone in his position 'should have understood at the outset that they were under investigation by HMRC and that this was a serious matter'.",
+      "category": "date",
+      "historicalDate": "2021-04",
+      "evidence": "Magnus, para 8 (S01): \"This commenced in April 2021 and included a meeting which he and his advisers attended with them in June 2021.\" … \"Mr Zahawi has told me that he had formed the impression that he and his advisers were merely being asked certain queries by HMRC concerning his tax affairs, and that this impression persisted until he received a letter from HMRC on 15th July 2022 (dated 13th July).\" … \"I consider that an individual subject to the HMRC process faced by Mr Zahawi should have understood at the outset that they were under investigation by HMRC and that this was a serious matter.\" Magnus, para 11 (S01): \"Given the nature of the investigation by HMRC, which started prior to his appointment as Secretary of State for Education on 15th September, 2021\"",
+      "sourceIds": [
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "What prompted HMRC's inquiry is not public (taxpayer confidentiality, S01). Zahawi's own 21 Jan 2023 statement dated the questions to 'when I was being appointed chancellor of the exchequer' (S10), which Magnus's timeline contradicts; Magnus also records Zahawi's view that he thought he was only answering queries. Safe narration: 'HMRC had been looking at his tax affairs since April 2021.'",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C04",
+      "claim": "On 10 July 2022, five days after becoming Chancellor and while he was running for the Conservative leadership, Zahawi responded to media reports with a statement calling them 'clearly smears': 'These smears have falsely claimed that the Serious Fraud Office, the National Crime Agency, and HMRC are looking into me. Let me be absolutely clear. I am not aware of this. I have not been told that this is the case.' He added: 'I've always declared my financial interests and paid my taxes in the UK.' The ethics adviser later called this 'an untrue public statement' that Zahawi had been slow to correct.",
+      "category": "quote",
+      "historicalDate": "2022-07-10",
+      "evidence": "Magnus, para 17, quoting the statement (S01): \"On 10th July 2022, following media speculation, Mr Zahawi made a public statement. He said:\" … \"There have been news stories over the last few days which are inaccurate, unfair and are clearly smears. It’s very sad that such smears should be circulated and sadder still that they have been published.\" … \"These smears have falsely claimed that the Serious Fraud Office, the National Crime Agency, and HMRC are looking into me. Let me be absolutely clear. I am not aware of this. I have not been told that this is the case.\" … \"I’ve always declared my financial interests and paid my taxes in the UK. If there are questions, of course, I will answer any questions HMRC has of me.\" Magnus, paras 18 and 20 (S01): \"Mr Zahawi has told me that at the time of this statement, he was under the impression that he was answering HMRC’s queries, but that he was not under investigation.\" … \"Mr Zahawi did not correct the record until 21st January 2023\" … \"I consider that this delay in correcting an untrue public statement is inconsistent with the requirement for openness.\" Independent, 15 Jan 2023 (S08): \"In summer last year, when Mr Zahawi was chancellor and while he was running for the Tory leadership\" Independent, 12 May 2024 (S21): \"He said the \"smears\" he was referring to were in relation to the involvement of the NCA in his case.\" … \"I have never had any dealings with them ever, or any investigations from them,\" Magnus, para 19 (S01): \"it does include a general duty to be accurate in statements to ensure a false impression is not given or maintained.\"",
+      "sourceIds": [
+        "S01",
+        "S08",
+        "S21",
+        "S07",
+        "S32",
+        "S31"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Where/how the statement was made is not stated by Magnus ('made a public statement'). Media summaries vary ('dismissed the story as a \"smear\"', S15; 'described such reports as \"smears\"', S07). In May 2024 Zahawi said the 'smears' he meant were about NCA involvement (S21); the statement as quoted by Magnus also names HMRC.",
+      "caveats": "Magnus's finding is about the HMRC part: he considered Zahawi 'should have understood' he was under investigation (C03). Nothing retrieved confirms any SFO or NCA investigation of Zahawi, and he denies any NCA dealings (S21): do NOT say the SFO or NCA investigated him. Fair narration: 'In July 2022 he called reports that HMRC was looking into him \"smears\". The ethics adviser later called his statement untrue.' Include that Zahawi said he believed he was only answering queries if space allows. 5 Jul + 5 days = 10 Jul. FACT-CHECK 2 Dec 2026: quote confirmed verbatim in Magnus para 17 (\"...are clearly smears\"). Magnus did NOT find that Zahawi knowingly lied or acted dishonestly: he recorded Zahawi's account that he believed he was only answering queries (para 18) and judged that someone in his position \"should have understood\" he was under investigation. Magnus does not say which sentence was untrue; his reasoning (paras 18-20) concerns the HMRC investigation. Safe: \"The ethics adviser later called it an untrue public statement.\" Never: \"Magnus found he lied.\" Leadership: Wikipedia (S31) dates his candidacy declaration to 9 July 2022 and his elimination to 13 July 2022, so he was a candidate on 10 July; S08 also says the matter arose \"while he was running for the Tory leadership\".",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C05",
+      "claim": "In July 2022, while Zahawi was Chancellor, his solicitor at Osborne Clarke, Ashley Hurst, wrote to national newspapers (12 July) saying any suggestion that Zahawi had engaged in tax avoidance or evasion was 'false and defamatory', and on 16 July emailed the tax commentator Dan Neidle, under the heading 'Confidential & Without Prejudice', asking him to retract his allegation that Zahawi had lied and saying he was 'not entitled to publish it or refer to it'. Neidle published the correspondence on 22 July 2022. Zahawi did not sue.",
+      "category": "fact",
+      "historicalDate": "2022-07-16",
+      "evidence": "High Court judgment, Hurst v SRA, paras 1 and 3 (S26): \"Mr Ashley Hurst is a partner at leading international law firm Osborne Clarke LLP\" … \"Mr Zahawi instructed Osborne Clarke over that latter allegation\" ibid., para 7 (S26): \"Mr Hurst had written letters (headed `Private and Confidential') to a number of national newspapers on 12th July 2022 stating that any suggestion Mr Zahawi had engaged in tax avoidance or tax evasion was `false and defamatory'.\" ibid., paras 11-12, quoting the 16 July 2022 email (S26): \"About an hour and a half later, Mr Hurst sent Mr Neidle a substantial email, headed `Confidential & Without Prejudice'.\" … \"Any allegation that our client has evaded or avoided tax is strongly rejected.\" … \"Our client wants to give you the opportunity to retract your allegation of lies in relation to our client.\" … \"you are not entitled to publish it or refer to it other than for the purposes of seeking legal advice. That would be a serious matter as you know.\" ibid., para 123 (S26): \"I allow Mr Hurst's appeal, and set aside the orders of the Tribunal and the decision and determinations on which they were based.\" Tax Policy Associates timeline (S23): \"22 July 2022: I publish the Osborne Clarke letters, and explain why legally I am entitled to.\" Independent, 12 May 2024 (S21): \"Mr Zahawi did not sue\" Law Gazette, 20 Dec 2024 (S28): \"Osborne Clarke solicitor fined £50,000 by SDT - which says correspondence was not a SLAPP\" Law Gazette, 20 Jan 2026 (S27): \"A solicitor who was fined £50,000 over the alleged misuse of a ‘without prejudice’ email header has had the decision and sanction against him overturned on appeal.\" ibid., para 15, quoting the 19 July 2022 letter (S26): \"Please also do not misrepresent the nature of this letter. It is not a threat to sue for libel.\"",
+      "sourceIds": [
+        "S26",
+        "S23",
+        "S21",
+        "S28",
+        "S27",
+        "S25"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The research brief asked whether the lawyers' letters called the claims 'smears'. They did not in any text retrieved: the letters said 'false and defamatory' (12 Jul) and 'strongly rejected' (16 Jul). 'Smears' was Zahawi's own word in his 10 July statement (C04). Tribunal date: the judgment says December 2024 (S26); Law Gazette dated its report 20 Dec 2024 (S28); one search result (Legal Cheek, not opened) said December 2023. The Independent says Zahawi threatened it too and would '\"one hundred per cent take legal action\"' (S21) - that is the paper's own account.",
+      "caveats": "Zahawi was not a party to the disciplinary case; it concerned his solicitor. The Solicitors Disciplinary Tribunal fined Mr Hurst £50,000 in December 2024 (and said it was not a SLAPP case), but on 20 January 2026 the High Court allowed his appeal and SET ASIDE the Tribunal's orders and findings (S26, S27). So do NOT say the lawyer was found guilty of misconduct or of a 'SLAPP'. Neidle's allegation that Zahawi 'lied' is a commentator's opinion and must not be repeated as fact. legalStage 'none': no defamation claim was issued. Safe narration: 'His lawyers called claims about his tax affairs \"false and defamatory\".' FACT-CHECK 2 Dec 2026: dates confirmed in the judgment (12 Jul letters to newspapers; email on Saturday 16 Jul; publication 22 Jul). The follow-up letter of 19 Jul 2022 said \"It is not a threat to sue for libel\", while the 16 Jul email recommended Neidle seek advice from a libel lawyer. Do not narrate \"he threatened to sue Neidle\" as fact; \"his lawyers demanded a retraction\" is safe. The judge also noted Zahawi \"did, however, object to being called a liar\" (para 115).",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C06",
+      "claim": "HMRC's investigation 'resulted in a determination that tax was owed and that a penalty should be applied, falling into the HMRC category of \"lack of reasonable care\"'. According to the ethics adviser, Zahawi and HMRC confirmed the matter was resolved in principle in August 2022, with a settlement agreement signed in September 2022.",
+      "category": "legal",
+      "historicalDate": "2022-08",
+      "evidence": "Magnus, para 4 (S01): \"The matter under review concerns the fact that Mr Zahawi was the subject of an HMRC investigation that resulted in a determination that tax was owed and that a penalty should be applied, falling into the HMRC category of “lack of reasonable care”. Mr Zahawi and HMRC have confirmed to me that this matter was resolved in principle in August 2022 with a settlement agreement signed in September 2022.\" Magnus, paras 5 and 12 (S01): \"The technical detail of HMRC’s investigation and their determination is outside my scope.\" … \"Following an in-principle agreement in August 2022, in September 2022 Mr Zahawi and HMRC reached a final settlement of his tax investigation.\" … \"the settlement included a penalty applied on the basis of “carelessness” which, in this context, according to the HMRC Compliance Handbook, indicates an individual’s failure to take “reasonable care” in relation to their tax affairs.\" HMRC Compliance Handbook CH82120 (S06): \"The standard maximum penalty due for onshore matters is as shown in the following table.\" … \"Giving an inaccurate return or other document Careless 30% of PLR\" … \"Higher maximum penalties may apply when offshore matters are involved\"",
+      "sourceIds": [
+        "S01",
+        "S06",
+        "S07",
+        "S10"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Timing: Magnus (official, confirmed by HMRC and Zahawi) says in principle August 2022, signed September 2022. The Guardian (S07, 20 Jan 2023) said he 'agreed to pay millions to HMRC in December after a settlement' and 'reached a settlement towards the end of last year' - superseded by Magnus (payment timing is not stated by Magnus). Zahawi's statement (S10) said the matter 'was resolved prior to my appointments as chancellor of the duchy of Lancaster' (6 Sep 2022); Magnus does not say whether the September signing came before or after 6 September.",
+      "caveats": "LEGAL STAGE: a settlement with HMRC is a civil/administrative tax settlement (a contractual agreement with the tax authority), NOT a court case and NOT a court settlement; there was no prosecution and no criminal charge, and nothing retrieved indicates a criminal investigation. legalStage is therefore 'none'. HMRC's category was carelessness ('lack of reasonable care'), not deliberate behaviour: never say 'tax evasion' or 'fraud'. Magnus gives no amounts. The 30% in CH82120 is the statutory maximum for a careless onshore inaccuracy and is context only; it does not prove what HMRC charged. FACT-CHECK 2 Dec 2026: para 4 wording confirmed verbatim in both the GOV.UK HTML and the PDF.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C07",
+      "claim": "Zahawi was Chancellor of the Exchequer, the minister with 'responsibility for the UK tax system', when his own HMRC investigation was resolved in principle in August 2022. The ethics adviser said a penalty on a minister's tax affairs was a relevant interest that could give rise to a conflict, 'particularly so in the case of HM Treasury Ministers and the Chancellor of the Exchequer'.",
+      "category": "fact",
+      "historicalDate": "2022-08",
+      "evidence": "Magnus, para 13 (S01): \"The subsequent fact that the investigation concluded with a penalty in relation to the tax affairs of a Minister also requires declaration and discussion. It is a relevant interest which could give rise to a conflict, and particularly so in the case of HM Treasury Ministers and the Chancellor of the Exchequer, who has responsibility for the UK tax system.\" Magnus, para 4 (S01): \"this matter was resolved in principle in August 2022 with a settlement agreement signed in September 2022\" GOV.UK biography (S03): \"He was previously Chancellor of the Exchequer between 5 July 2022 and 6 September 2022.\" Sky News (S09): \"Mr Zahawi was chancellor between July and September last year, in the closing days of Boris Johnson's premiership.\" CoventryLive, 12 May 2024 (reporting his BBC interview) (S19): \"The MP added that he did not push back on it, especially as he was Chancellor, and it would have been a 'total abuse of power'.\" Magnus, para 13 (S01): \"As a result of my inquiries, I conclude that Mr Zahawi failed to update his declaration of interest form appropriately after this settlement was agreed in principle in August 2022.\" Magnus, para 10 (S01): \"After his appointment as Chancellor on 5th July 2022, Mr Zahawi completed a declaration of interests form which contained no reference to the HMRC investigation.\" Independent, 29 Jan 2023 (S15): \"he had been fined £1m by HMRC while chancellor\"",
+      "sourceIds": [
+        "S01",
+        "S03",
+        "S09",
+        "S19",
+        "S29",
+        "S15"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "This is the strongest ironic fact and is built from two official facts: August 2022 (in-principle settlement, S01) falls inside 5 Jul to 6 Sep 2022 (Chancellor, S03). Say 'agreed in principle while he was Chancellor'; do NOT say the final agreement was signed while he was Chancellor (signed September 2022; Magnus does not say whether before or after 6 Sep). There is NO evidence he used his office to influence HMRC; HMRC is non-ministerial (C02). Zahawi's own account (May 2024, paraphrased by CoventryLive) is that he did not push back because, as Chancellor, that would have been 'a total abuse of power' - only the four quoted words are his. Safe narration: 'He agreed his own settlement with HMRC while he was Chancellor - the minister responsible for the UK's tax system.' ITV (S29) summarises it as 'paying a nearly £5 million settlement to HMRC while he was serving as chancellor'. FACT-CHECK 2 Dec 2026: timing CONFIRMED from two official facts: Magnus (para 4, confirmed to him by HMRC and Zahawi; para 13 \"agreed in principle in August 2022\") and GOV.UK (Chancellor 5 Jul to 6 Sep 2022). Magnus's exact description of the role is \"the Chancellor of the Exchequer, who has responsibility for the UK tax system\" (para 13), written about why a penalty is a relevant interest; it is NOT a finding that Zahawi had any involvement in his own case. When the money was PAID is not public: ITV's \"paying ... while he was serving as chancellor\" (S29) and The Independent's \"fined £1m by HMRC while chancellor\" (S15) go beyond the evidence. Magnus also found that he did not update his declaration form after the August 2022 in-principle agreement (para 13) - i.e. while Chancellor.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C08",
+      "claim": "In January 2023 the Sun on Sunday reported that Zahawi had paid a 'seven-figure' sum to settle a tax dispute, and the Guardian then reported that he had paid a penalty as part of an estimated £5m bill. It said experts estimated the tax at about £3.7m and that HMRC was 'understood' to have applied a 30% penalty, 'bringing the total due to £4.8m', and more than £5m with interest. His spokesperson, referring to the total amount paid to HMRC, said he did 'not recognise this amount'; HMRC said it could not comment on identifiable taxpayers. The penalty amount has never been officially confirmed.",
+      "category": "figure",
+      "historicalDate": "2023-01-20",
+      "value": 4800000,
+      "unit": "GBP, REPORTED estimate (Guardian): ~£3.7m estimated tax + 30% penalty, excluding interest; never confirmed by HMRC; Zahawi later confirmed only a total of 'just shy of £5m' (C15)",
+      "evidence": "Independent, 15 Jan 2023 (S08): \"The Tory chair gave HMRC a \"seven-figure\" sum to settle a tax row related to Gibraltar-registered Balshore Investments – used to hold shares in the YouGov polling company he co-founded – according to The Sun on Sunday.\" … \"A spokesperson for HMRC said: \"We cannot comment on identifiable taxpayers.\"\" Guardian, 20 Jan 2023 (S07): \"The Guardian has now been told that the former chancellor paid a penalty imposed by HMRC – part of an estimated £5m tax bill.\" … \"Experts estimate the tax due was about £3.7m based on the capital gains tax incurred by the sale of multiple tranches of shares in YouGov worth more than £20m, which led to transfers of money to Zahawi.\" … \"It is understood HMRC applied a 30% penalty to the £3.7m, bringing the total due to £4.8m. Combined with interest charges that HMRC also applies to taxes owed, this is believed to have taken the final settlement to more than £5m.\" … \"Asked repeatedly about the penalty, Zahawi's spokesperson did not deny one had been paid.\" … \"Nadhim Zahawi does not recognise this amount\" Tax Policy Associates, 10 Jul 2022 (S22): \"If Zahawi had held the shares directly, he would have paid about £3.7m of capital gains tax when they were sold in 2017.\" … \"Total tax: around £3.7m.\" Tax Policy Associates, 20 Jan 2023 (S24): \"UPDATE at 1pm: the Guardian is reporting that Zahawi paid 30% penalties.\" Sky News, 24 Feb 2023 (S17): \"has not disclosed the size of the settlement or whether he paid a fine.\" Guardian, 20 Jan 2023 (S07): \"In reference to the total amount paid to HMRC, the spokesperson said: \"Nadhim Zahawi does not recognise this amount\"",
+      "sourceIds": [
+        "S08",
+        "S07",
+        "S22",
+        "S24",
+        "S17",
+        "S09",
+        "S10",
+        "S15",
+        "S21",
+        "S23"
+      ],
+      "status": "disputed",
+      "confidence": "medium",
+      "discrepancy": "Figures differ by source and scope: 'seven-figure' (Sun on Sunday via S08); 'an estimated £5m' (Guardian, S07); '£4.8m' = £3.7m + 30% (Guardian 'It is understood', S07; repeated as 'more than £4.8m' by Sky S09 and LBC S10); 'more than £5m' with interest (S07); penalty '£1m' / 'more than £1m' (Independent, S15, S21; LBC headline 'million pound tax fine', S10). 30% of £3.7m = £1.11m (computed). The £3.7m tax figure originated as Dan Neidle's July 2022 estimate (S22) and is described by the Guardian as an expert estimate; HMRC never confirmed tax, penalty or interest amounts. The brief said the Sun on Sunday 'reported the penalty'; in fact the Sun on Sunday (14/15 Jan 2023) reported the seven-figure settlement and the Guardian (20 Jan 2023) reported the penalty. Sun on Sunday print date 15 Jan 2023 (Neidle, S23); one search snippet said it was online on 14 Jan. Zahawi's camp disputed the amount in January 2023 ('does not recognise this amount'); in May 2024 he confirmed a total of 'just shy of £5m' (C15) but never the breakdown. FACT-CHECK 2 Dec 2026: the \"does not recognise this amount\" denial referred to the TOTAL paid (the Guardian's estimated ~£5m), not specifically to the penalty; in May 2024 Zahawi himself confirmed a total \"just shy of £5m\" (C15). The Guardian also said he \"agreed to pay millions to HMRC in December\", superseded by Magnus (in principle Aug 2022, signed Sep 2022).",
+      "caveats": "Status 'disputed' because the penalty size and the £3.7m/30% breakdown are reported estimates that were denied at the time ('does not recognise this amount') and never confirmed. What IS confirmed: a penalty was applied (Magnus, C06) and the total was 'just shy of £5m' (Zahawi, May 2024, C15). Narrate: 'nearly £5 million, including a penalty'. If the penalty size is used at all, say 'reportedly around £1 million' and never 'a £1m fine' as fact. The Sun on Sunday article itself was not opened.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C09",
+      "claim": "On Saturday 21 January 2023 Zahawi issued a statement saying HMRC had agreed his father was entitled to founder shares in YouGov but 'disagreed about the exact allocation', and had concluded 'that this was a \"careless and not deliberate\" error'; he 'chose to settle the matter and pay what they said was due'. He said HMRC agreed he had never set up an offshore structure and was not the beneficiary of Balshore, and that the matter was resolved before his later appointments. The statement did not explicitly mention a penalty or give any amount, although the ethics adviser later wrote that it had 'intimated' that the settlement included a penalty.",
+      "category": "quote",
+      "historicalDate": "2023-01-21",
+      "evidence": "Zahawi's statement, via LBC (S10): \"Following discussions with HMRC, they agreed that my father was entitled to founder shares in YouGov, though they disagreed about the exact allocation. They concluded that this was a 'careless and not deliberate' error.\" … \"So that I could focus on my life as a public servant, I chose to settle the matter and pay what they said was due, which was the right thing to do.\" … \"Additionally, HMRC agreed with my accountants that I have never set up an offshore structure, including Balshore Investments, and that I am not the beneficiary of Balshore Investments.\" … \"This matter was resolved prior to my appointments as chancellor of the duchy of Lancaster and subsequently chairman of the party I love so much. When I was appointed by the Prime Minister, all my tax affairs were up to date.\" Sky News (S09): \"The Tory chairman and cabinet member released a statement saying he wanted to \"address some of the confusion\" about his finances.\" The National (S11): \"Mr Zahawi did not speak about any penalty\" Magnus, para 12 (S01): \"As Mr Zahawi has intimated in his public statement of 21st January 2023, the settlement included a penalty applied on the basis of “carelessness”\"",
+      "sourceIds": [
+        "S10",
+        "S09",
+        "S11",
+        "S01",
+        "S16"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The quoted phrase appears as 'careless and not deliberate' in the statement text (S09, S10, S11), but as 'careless but not deliberate' in the Guardian (S16) and 'careless not deliberate' in The Independent (S33); use 'careless and not deliberate'. The statement was posted on social media; the original post was not opened (text taken from LBC, cross-checked with Sky and The National). His timeline ('when I was being appointed chancellor of the exchequer, questions were being raised') is contradicted by Magnus (HMRC dealings from April 2021, C03).",
+      "caveats": "This is Zahawi's account of HMRC's conclusions; HMRC did not comment publicly on him (S08). Magnus confirms the HMRC category was 'lack of reasonable care' / carelessness and that a penalty applied (C06). This is the key fairness line: whenever the settlement is narrated, include 'HMRC found it careless, not deliberate'. 21 Jan 2023 was a Saturday. Safe on screen: “careless and not deliberate”. FACT-CHECK 2 Dec 2026: \"careless and not deliberate\" confirmed verbatim in the statement text carried by LBC, Sky and The National (all 21 Jan 2023). It is Zahawi's report of HMRC's conclusion; Magnus independently confirms HMRC's category (\"lack of reasonable care\"/\"carelessness\"), not the words \"not deliberate\".",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C10",
+      "claim": "On 26 January 2023 HMRC's chief executive Jim Harra, who stressed he could not comment on individual cases, told the Public Accounts Committee: 'There are no penalties for innocent errors in your tax affairs', adding that a penalty could apply where an error was the result of carelessness.",
+      "category": "quote",
+      "historicalDate": "2023-01-26",
+      "evidence": "PA via The Scotsman (S12): \"Mr Harra was at pains to stress that he could not comment on individual cases, but did tell MPs that penalties were not applied for what he termed “innocent” tax mistakes.\" … \"There are no penalties for innocent errors in your tax affairs. So if you take reasonable care, but nevertheless make a mistake, whilst you will be liable for the tax and for interest if it’s paid late, you would not be liable for a penalty.\" … \"But if your error was as a result of carelessness, then legislation says that a penalty could apply in those circumstances.\"",
+      "sourceIds": [
+        "S12",
+        "S33"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "The Independent (S33) said Zahawi's 'careless not deliberate' claim was 'refuted by the tax authority's chief executive'. That overstates it: Harra spoke generally, said he could not discuss individuals, and his words (careless errors can attract penalties) are consistent with Zahawi's account of a careless error plus a penalty. A search result placed this at the Treasury Committee on 24 Jan; PA says it was the Public Accounts Committee on Thursday 26 Jan 2023.",
+      "caveats": "Confidence medium only because the official PAC transcript (committees.parliament.uk/oralevidence/12919) could not be opened (HTTP 403); the quote is from the PA wire. Use only as general context ('HMRC doesn't fine innocent mistakes'), never as HMRC commenting on Zahawi. FACT-CHECK 2 Dec 2026: PA text re-confirmed (26 Jan 2023 was a Thursday, matching PA's \"On Thursday\"); the PAC transcript still returned HTTP 403.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C11",
+      "claim": "On 29 January 2023 Sir Laurie Magnus, the Independent Adviser on Ministers' Interests, reported to Rishi Sunak that Zahawi had failed to declare the HMRC investigation before July 2022 and had failed to disclose its outcome, a penalty, when appointed to the Truss and Sunak governments. He concluded: 'Taken together, I consider that these omissions constitute a serious failure to meet the standards set out in the Ministerial Code.' He also found the delay in correcting 'an untrue public statement' was 'inconsistent with the requirement for openness', and that Zahawi had shown 'insufficient regard' for the Code.",
+      "category": "quote",
+      "historicalDate": "2023-01-29",
+      "evidence": "Magnus, para 11 (S01): \"Mr Zahawi failed to meet the requirement (at paragraph 7.3 of the Ministerial Code) to declare any interests which might be thought to give rise to a conflict.\" para 14 (S01): \"in the appointments process for the governments formed in September 2022 and October 2022, Mr Zahawi failed to disclose relevant information - in this case the nature of the investigation and its outcome in a penalty - at the time of his appointment, including to Cabinet Office officials who support that process. Without knowledge of that information, the Cabinet Office was not in a position to inform the appointing Prime Minister.\" para 15 (S01): \"Taken together, I consider that these omissions constitute a serious failure to meet the standards set out in the Ministerial Code.\" para 20 (S01): \"I consider that this delay in correcting an untrue public statement is inconsistent with the requirement for openness.\" para 23 (S01): \"I consider that Mr Zahawi, in holding the high privilege of being a Minister of the Crown, has shown insufficient regard for the General Principles of the Ministerial Code and the requirements in particular, under the seven Principles of Public Life, to be honest, open and an exemplary leader through his own behaviour.\" … \"Mr Zahawi’s conduct as a Minister has fallen below the high standards that, as Prime Minister, you rightly expect from those who serve in your government.\" para 3 (S01): \"I should acknowledge that the Minister without Portfolio has provided his full and open cooperation in assisting with my inquiries.\" para 13 (S01): \"As a result of my inquiries, I conclude that Mr Zahawi failed to update his declaration of interest form appropriately after this settlement was agreed in principle in August 2022.\"",
+      "sourceIds": [
+        "S01",
+        "S15",
+        "S16",
+        "S32",
+        "S17"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Magnus's letter never uses the word 'breach'. 'Serious breach of the Ministerial Code' is Sunak's phrase (C12). Several outlets attribute 'serious breach' to Magnus (Guardian S16: Magnus 'concluded that Zahawi had made a \"serious breach\"'; Sky S17). The Independent (S15) says Magnus found rules broken 'seven times'; the letter does not number breaches. Magnus refers to the HMRC 'investigation' and its 'outcome in a penalty'; he does not use 'tax avoidance' (contrast Guardian S16). FACT-CHECK 2 Dec 2026: The Telegraph (S32) also attributes \"serious breach of the Ministerial Code\" to the ethics adviser; that is wrong - the phrase is only in Sunak's letter (S02). Confirmed by reading the full letter: the word \"breach\" does not appear.",
+      "caveats": "This is an ethics assessment under the (non-statutory) Ministerial Code, not a legal or court finding, so legalStage is 'none'. Magnus explicitly did not review HMRC's tax determination ('outside my scope', S01 para 5) and praised Zahawi's cooperation (para 3). On screen, quote Magnus as 'serious failure' and Sunak as 'serious breach'; do not mix them. Safe juxtaposition for a script: 'In July 2022 he said he had always declared his financial interests. The ethics adviser found he had failed to declare the HMRC investigation.'",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C12",
+      "claim": "The same day, Sunday 29 January 2023, Rishi Sunak wrote to Zahawi: 'it is clear that there has been a serious breach of the Ministerial Code. As a result, I have informed you of my decision to remove you from your position in His Majesty's Government.' Zahawi was Minister without Portfolio and Conservative Party chairman; he remained an MP.",
+      "category": "quote",
+      "historicalDate": "2023-01-29",
+      "evidence": "PM's letter (S02): \"Following the completion of the Independent Adviser’s investigation – the findings of which he has shared with us both – it is clear that there has been a serious breach of the Ministerial Code. As a result, I have informed you of my decision to remove you from your position in His Majesty’s Government.\" … \"When I became Prime Minister last year, I pledged that the Government I lead would have integrity, professionalism and accountability at every level.\" … \"I know I will be able to count on your support from the backbenches\" Guardian (S16): \"who acted within hours of receiving Magnus's report on Sunday morning\" Independent (S15): \"Stephen Massey, the party's chief executive, has stepped in as interim chair.\" Sky News, 21 Jan 2023 (Sunak at PMQs, 18 Jan) (S09): \"has already addressed this matter in full and there's nothing more that I can add\" PA via The Scotsman, 26 Jan 2023 (S12): \"Mr Sunak acknowledged on Wednesday that he had not been given the full picture about the Tory chairman’s financial matters when he told MPs last week that Mr Zahawi had given a “full” account.\"",
+      "sourceIds": [
+        "S02",
+        "S16",
+        "S15",
+        "S14",
+        "S32",
+        "S09",
+        "S12"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Media say he was 'sacked as Tory chairman' (S14, S16, S32); Sunak's letter formally removes him 'from your position in His Majesty's Government' (his government post was Minister without Portfolio), and the party chairmanship passed to an interim chair (S15). Both are accurate descriptions of the same sacking.",
+      "caveats": "Sunak's letter also praised Zahawi's oversight of the Covid-19 vaccine programme. Safe narration: 'Rishi Sunak sacked him, citing a \"serious breach of the Ministerial Code\".' Sunak initially defended him at PMQs on 18 Jan 2023 and later said he had not been given the full picture (S09, S12). The Hansard record of PMQs was not opened (hansard.parliament.uk returned HTTP 403). FACT-CHECK 2 Dec 2026: key line confirmed verbatim in the GOV.UK letter: \"it is clear that there has been a serious breach of the Ministerial Code. As a result, I have informed you of my decision to remove you from your position in His Majesty's Government.\" 29 Jan 2023 was a Sunday.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C13",
+      "claim": "In his reply letter on 29 January 2023 Zahawi did not apologise for the tax matter or explicitly mention the ethics findings. He criticised 'the conduct from some of the fourth estate', citing the headline 'The Noose Tightens', said 'I am sorry to my family for the toll this has taken on them', and offered Sunak his support 'from the backbenches in the coming years'. On 24 February 2023 he told the BBC that 'if the paperwork wasn't correctly filled in' he took 'full responsibility' and apologised.",
+      "category": "quote",
+      "historicalDate": "2023-01-29",
+      "evidence": "Zahawi's reply, full text via i (S13): \"Thank you for your kind words. It has been, after being blessed with my loving family, the privilege of my life to serve in successive Governments and make what I believe to have been a tangible difference to the country I love.\" … \"I am concerned, however, about the conduct from some of the fourth estate in recent weeks. In a week when a Member of Parliament was physically assaulted, I fail to see how one headline on this issue The Noose Tightens’ reflects legitimate scrutiny of public officials. I am sorry to my family for the toll this has taken on them.\" … \"You can be assured of my support from the backbenches in the coming years.\" Guardian (S16): \"In his own letter to the prime minister, Zahawi did not apologise or explicitly mention the findings of the ethics inquiry into his tax affairs\" Sky News, 24 Feb 2023 (S17): \"if the paperwork wasn't correctly filled in then I accept that and take full responsibility for that and I apologise for that\"",
+      "sourceIds": [
+        "S13",
+        "S16",
+        "S14",
+        "S17"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "The i's text shows the headline with an unmatched closing quote ('The Noose Tightens’'); LBC (S14) renders it \"The Noose Tightens\". The Guardian (S16) says the headline was on a piece in The Independent.",
+      "caveats": "The letter was a reply to being sacked, not a resignation letter (despite the i headline). 'The Noose Tightens' was a newspaper headline he objected to, not his words about himself; if quoted, make that clear. FACT-CHECK 2 Dec 2026: \"explicitly\" added to match the Guardian's wording (\"did not apologise or explicitly mention the findings\"). The i reports the headline he objected to was on The Independent's website (\"Zahawi Tax Storm: the noose tightens\").",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C14",
+      "claim": "On 9 May 2024 Zahawi announced he would stand down as MP for Stratford-on-Avon at the next general election, writing 'my mistakes have been mine'. He is now a former MP.",
+      "category": "date",
+      "historicalDate": "2024-05-09",
+      "evidence": "The Scotsman (S18): \"Former chancellor Nadhim Zahawi is to stand down as an MP at the next election.\" … \"Mr Zahawi, who was sacked as Conservative Party chairman in January last year after failing to disclose a HMRC investigation into his tax affairs, said “my mistakes have been mine” in announcing his decision.\" Independent (S21): \"In his resignation letter, he said: \"My mistakes have been mine, and my successes have come from working with, and leading, amazing people.\"\" PA, Jan 2026 (S30): \"The former MP and minister\" Wikipedia (S31): \"Succeeded byManuela Perteghella\"",
+      "sourceIds": [
+        "S18",
+        "S21",
+        "S30",
+        "S31"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "He stood down; he did not lose a vote. The successor's name (Liberal Democrat Manuela Perteghella, per Wikipedia) and the 4 July 2024 election date were not checked against an official result and are not needed for narration. Any suggestion about why he stood down (commentators have speculated) is not used. FACT-CHECK 2 Dec 2026: 9 May 2024 was a Thursday, matching The Independent's \"said on Thursday that he intends to step down\".",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C15",
+      "claim": "On 12 May 2024, on BBC One's Sunday with Laura Kuenssberg, Zahawi for the first time confirmed the total he paid: 'As it has been reported, the total payment was just shy of £5m.' Asked 'Is that what you paid, nearly £5m?', he said 'Absolutely.' He said HMRC found it was 'non deliberate and a careless mistake' and apologised for not being 'more explicit' in his ministerial declaration.",
+      "category": "quote",
+      "historicalDate": "2024-05-12",
+      "value": 5000000,
+      "unit": "GBP, approximate total paid to HMRC as confirmed by Zahawi ('just shy of £5m'); breakdown (tax, penalty, interest) never confirmed",
+      "evidence": "CoventryLive via Yahoo (S19): \"As it has been reported, the total payment was just shy of £5m.\" … \"Is that what you paid, nearly £5m?\" … \"to which he said: \"Absolutely.\"\" … \"HMRC found that it was non deliberate and a careless mistake.\" … \"I am sorry that when I had my settlement with the HMRC two years, I should have probably been more explicit in the details in the ministerial declaration as to how the settlement was arrived at. That was my own mistake.\" Guardian (S20): \"Nadhim Zahawi has admitted for the first time he paid nearly £5m to the tax authority to settle his tax affairs, having previously denied the figure involved and claimed he was being “smeared” by journalists who revealed the issue.\" Independent (S21): \"Nadhim Zahawi has apologised for his handling of an HMRC investigation into his tax affairs, and confirmed he paid the taxman £5m to settle the case.\" … \"I should have been much clearer in my declarations as a minister that I was under investigation by HMRC and had reached a settlement with HMRC for a non-deliberate and careless offence, but nevertheless a misdemeanour.\" Evening Standard, 12 May 2024 (S34): \"The outgoing MP for Stratford-on-Avon said the total payment he made to HMRC was “just shy of £5 million”.\"",
+      "sourceIds": [
+        "S19",
+        "S20",
+        "S21",
+        "S34"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Wording of the apology differs between outlets (CoventryLive: 'with the HMRC two years, I should have probably been more explicit'; Guardian photo caption: 'with HMRC two years ago, I should have probably been more explicit in the details, in the ministerial declaration'; Independent: 'I should have been much clearer in my declarations as a minister'), so the BBC transcript should be checked before quoting the apology on screen. The total is put as 'just shy of £5m' (Zahawi, S19), 'nearly £5m' / 'just under £5m' (Guardian, S20) and '£5m' (Independent headline/lede, S21). The Independent's 'penalty of more than £1m' is its own figure, not Zahawi's.",
+      "caveats": "This is the confirmation the brief asked about: Zahawi did not confirm any figure in January 2023 (his spokesperson said he did 'not recognise this amount', C08), and as of February 2023 had not disclosed it (S17); he confirmed the approximate TOTAL in May 2024, but never the size of the penalty. The BBC programme/transcript itself was not opened. Safest on-screen figure: 'nearly £5 million' (attributed: 'he later confirmed'). FACT-CHECK 2 Dec 2026: \"just shy of £5m\" is now confirmed in two independent outlets (CoventryLive S19 \"just shy of £5m\"; Evening Standard S34 \"just shy of £5 million\"), both 12 May 2024, BBC One's Sunday with Laura Kuenssberg. \"Absolutely.\" (answering \"Is that what you paid, nearly £5m?\") appears only in CoventryLive's transcript; the Guardian and The Independent report the confirmation but not that word. Confidence lowered to medium for that reason: check the BBC broadcast (iPlayer) before putting \"Absolutely\" on screen as a quote; \"just shy of £5m\" is safe, attributed to Zahawi, May 2024.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat: approve and make public (2 Dec 2026)"
+      }
+    },
+    {
+      "id": "C16",
+      "claim": "On Monday 12 January 2026 Zahawi joined Reform UK, announced at a press conference in central London where he appeared alongside Nigel Farage. He said Britain 'really does need Nigel Farage as prime minister', although in a 2015 tweet he had said he 'would be frightened to live in a country run by' Farage. Farage defended him over the tax affair, saying 'He could have just gone abroad.'",
+      "category": "fact",
+      "historicalDate": "2026-01-12",
+      "evidence": "PA via Shropshire Star (S30): \"Former Conservative chancellor Nadhim Zahawi has joined Reform UK, he has announced.\" … \"said Britain was “drinking at the last chance saloon” and “really does need Nigel Farage as prime minister”.\" … \"Mr Zahawi announced his defection at a press conference in central London on Monday, where he appeared alongside Reform UK leader Mr Farage.\" ITV News via STV (S29): \"During the press briefing, Zahawi was asked about a previous tweet in which he said: “I’m not British born Mr Nigel Farage, I’m as British as you are. Your comments are offensive and racist and I would be frightened to live in a country run by you.”\" … \"“There’s nobody with a complex business empire that does not have to have negotiations at some point with HMRC…\" … \"“He could have just gone abroad. He could have just disappeared for a few years, not paid any tax, which by the way, increasingly is what people are doing.”\" Wikipedia (S31): \"Zahawi's defection to Reform UK was announced by Nigel Farage on 12 January 2026.\" PA via Shropshire Star (S30): \"one Twitter post from 2015 in which Mr Zahawi described his new party leader as “offensive and racist”\" … \"revealed he allowed his Tory membership to lapse in December 2025\" … \"insisted he had not been promised a job in a future Farage-led government\" ITV News via STV (S29): \"“Good on you for digging out a tweet from 11 years ago,” he replied.\" Wikipedia, Reform UK (S36): \"On 12 January 2026, former Conservative Chancellor of the Exchequer Nadhim Zahawi joined Reform UK.\" The New World, Sept 2026 (S35): \"The briefly-in-office chancellor Nadhim Zahawi defected from the Conservatives to Reform earlier this year\"",
+      "sourceIds": [
+        "S30",
+        "S29",
+        "S31",
+        "S36",
+        "S37",
+        "S35"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "PA's copy is dated 13 Jan 2026 (publication) but says the press conference was 'on Monday' (12 Jan 2026); ITV's copy is dated 12 Jan 2026. A search summary said a Wikipedia timeline listed 3 January; the fact-checker opened it (S37) and it lists the defection under 12 January, so there is no real conflict. Conservative sources told ITV/PA he had repeatedly sought a peerage; sources close to Zahawi denied this - disputed, not used.",
+      "caveats": "LATEST STATUS (checked 2 Dec 2026): no later development was found in the retrieved sources; Wikipedia (last edited 17 Nov 2026) records only the January 2026 defection. Nothing found shows him holding an elected office or a named Reform post; do not claim one. Note the old tweet's date was not established. Safe last-line material: 'Today he's a member of Reform UK.' Farage's defence ('He could have just gone abroad') is optional colour; if used, attribute it. FACT-CHECK 2 Dec 2026: date CONFIRMED as Monday 12 January 2026 (ITV/STV dated 12 Jan; PA \"on Monday\"; Wikipedia Reform UK and 2026 timeline). Wording: PA \"has joined Reform UK, he has announced\"; ITV \"Reform UK announced Zahawi's defection\". He had let his Conservative membership lapse in December 2025 (PA), so say \"joined Reform UK\" or \"defected\", not \"quit the Tory party on 12 January\". LATER DEVELOPMENTS searched through 2 Dec 2026: none found - no Reform post, spokesmanship, candidacy or peerage; PA says he insisted he had not been promised a job; a Sept 2026 column (S35) still calls him a Reform figure without any role. Do not claim any role. The Farage tweet was from 2015 (PA; Zahawi: \"a tweet from 11 years ago\").",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "claim": "Zahawi committed tax evasion (or was found to have avoided tax).",
+      "reason": "Never found by any authority. HMRC's category was carelessness / 'lack of reasonable care' (Magnus, S01), not deliberate; no prosecution or criminal charge. Even Dan Neidle wrote on 20 Jan 2023 that 'It's misleading to say he avoided or evaded tax, and misleading to say definitively that he didn't' (S24). Neidle's later personal view that Zahawi 'probably' evaded tax is a commentator's opinion. The Guardian's phrase 'penalty for tax avoidance' (S16) is a characterisation, not HMRC's category. Under English defamation law, do not use 'evasion', 'avoidance', 'fraud' or 'dodged' about him.",
+      "sourceIds": [
+        "S01",
+        "S24",
+        "S16",
+        "S22"
+      ]
+    },
+    {
+      "claim": "Zahawi paid a '£1 million fine' / a 30% penalty (as fact).",
+      "reason": "Reported estimate only ('It is understood', Guardian, S07); denied at the time ('does not recognise this amount') and never confirmed by HMRC or Zahawi. Confirmed facts: a penalty applied (S01) and a total 'just shy of £5m' (S19). Use 'nearly £5 million, including a penalty' (C08, C15).",
+      "sourceIds": [
+        "S07",
+        "S15",
+        "S21",
+        "S01",
+        "S19"
+      ]
+    },
+    {
+      "claim": "Sir Laurie Magnus found a 'serious breach' of the Ministerial Code / found him in breach 'seven times'.",
+      "reason": "Magnus's letter never uses 'breach'; his words are 'a serious failure to meet the standards set out in the Ministerial Code' (S01). 'Serious breach' is Sunak's phrase (S02). 'Seven times' is The Independent's count (S15), not in the letter.",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "claim": "Zahawi's lawyers called the reports 'smears'.",
+      "reason": "Not found. 'Smears' was Zahawi's own word in his 10 July 2022 statement (S01). The lawyers' letters said claims of avoidance or evasion were 'false and defamatory' and 'strongly rejected' (S26). See C05.",
+      "sourceIds": [
+        "S01",
+        "S26"
+      ]
+    },
+    {
+      "claim": "The Serious Fraud Office or the National Crime Agency investigated Zahawi (e.g. the NCA's reported 'Operation Catalufa').",
+      "reason": "Reported by The Independent (S08) but never officially confirmed; Zahawi said he knew nothing of it and later said he had 'never had any dealings' with the NCA (S21); The Independent itself said 'There is no suggestion of any wrongdoing by Mr Zahawi'. Magnus dealt only with HMRC. Too risky for a 40-second piece.",
+      "sourceIds": [
+        "S08",
+        "S21",
+        "S01"
+      ]
+    },
+    {
+      "claim": "Zahawi 'lied' about his taxes; he received a £99,000 Balshore dividend; ~£30m of loans to his property company were YouGov profits.",
+      "reason": "Dan Neidle's analysis and opinions (S22, S23, S25), not findings by HMRC, Magnus or a court. The High Court judgment records that Neidle made an allegation of lying and that Zahawi's lawyers rejected it (S26). Not tested; defamation risk.",
+      "sourceIds": [
+        "S22",
+        "S23",
+        "S25",
+        "S26"
+      ]
+    },
+    {
+      "claim": "Zahawi's lawyer was found guilty of misconduct / of a SLAPP for threatening Dan Neidle.",
+      "reason": "The Solicitors Disciplinary Tribunal fined Ashley Hurst £50,000 in Dec 2024 (and said it was not a SLAPP case, S28), but the High Court allowed his appeal on 20 Jan 2026 and set aside the Tribunal's orders and findings (S26, S27). Neidle's Aug 2025 post (S25) is superseded. Zahawi was not a party.",
+      "sourceIds": [
+        "S26",
+        "S27",
+        "S28",
+        "S25"
+      ]
+    },
+    {
+      "claim": "As Chancellor, Zahawi was in charge of HMRC / HMRC was his own department / he used his position to influence the settlement.",
+      "reason": "HMRC is a non-ministerial department that reports to Parliament through a Treasury minister (S05). Magnus says the Chancellor 'has responsibility for the UK tax system' (S01), which is the safe phrase. No source suggests he influenced HMRC; Zahawi said pushing back would have been 'a total abuse of power' (S19, paraphrased).",
+      "sourceIds": [
+        "S05",
+        "S01",
+        "S19"
+      ]
+    },
+    {
+      "claim": "HMRC's chief executive 'refuted' Zahawi's 'careless' explanation.",
+      "reason": "Overstatement (S33). Harra spoke generally and said he could not comment on individual cases (S12). See C10.",
+      "sourceIds": [
+        "S33",
+        "S12"
+      ]
+    },
+    {
+      "claim": "Sunak was warned informally in October 2022 about reputational risk from Zahawi's tax affairs.",
+      "reason": "The Observer's report (via S15, S16) was strongly denied by No 10; the Observer piece was not opened. Out of scope for this script.",
+      "sourceIds": [
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "claim": "Zahawi defected to Reform UK after being refused a Conservative peerage.",
+      "reason": "Claim from anonymous 'Tory sources' (S29, S30), denied by sources close to Zahawi. Disputed and unnecessary.",
+      "sourceIds": [
+        "S29",
+        "S30"
+      ]
+    },
+    {
+      "claim": "Zahawi told Sky's Kay Burley on 11 July 2022: 'I do not benefit from an offshore trust.'",
+      "reason": "Seen only in Dan Neidle's timeline (S23); the broadcast or a news report of it was not opened. Not used.",
+      "sourceIds": [
+        "S23"
+      ]
+    },
+    {
+      "claim": "The Independent: Zahawi said he would 'one hundred per cent take legal action' if it reported the investigation.",
+      "reason": "The Independent's own account of threats made to it (S21); the letters to The Independent were not seen. If ever used, attribute to The Independent.",
+      "sourceIds": [
+        "S21"
+      ]
+    },
+    {
+      "claim": "Post-2024 business roles (e.g. non-executive chairman of The Very Group, May 2024).",
+      "reason": "Seen only on Wikipedia (S31) and a search snippet; the ACOBA advice letter on GOV.UK was not opened. Not needed for the story.",
+      "sourceIds": [
+        "S31"
+      ]
+    },
+    {
+      "claim": "The ethics adviser found that Zahawi lied, was dishonest or deliberately misled the public.",
+      "reason": "Added by the independent fact-check. Magnus called the 10 July 2022 statement \"an untrue public statement\" and the delay in correcting it \"inconsistent with the requirement for openness\", but recorded Zahawi's account that he believed he was only answering queries and found he \"should have understood\" he was under investigation (S01 paras 18-20). There is no finding of deliberate dishonesty. Neidle's \"lied\" is opinion (S22, S25).",
+      "sourceIds": [
+        "S01",
+        "S22",
+        "S25"
+      ]
+    },
+    {
+      "claim": "Zahawi paid the settlement, or was fined, while he was Chancellor.",
+      "reason": "Added by the independent fact-check. Only the in-principle agreement (August 2022) is confirmed inside his Chancellorship (S01, S03); the agreement was signed in September 2022 (before or after 6 Sep is not stated) and the payment date is not public. ITV (S29) and The Independent (S15) summaries overstate this. Say \"agreed in principle while he was Chancellor\".",
+      "sourceIds": [
+        "S01",
+        "S03",
+        "S29",
+        "S15"
+      ]
+    },
+    {
+      "claim": "Zahawi threatened to sue Dan Neidle for libel.",
+      "reason": "Added by the independent fact-check. His solicitor's 16 Jul 2022 email sought a retraction and advised Neidle to consult a libel lawyer; the 19 Jul letter said \"It is not a threat to sue for libel\" (S26). No claim was issued. Say \"his lawyers demanded a retraction\".",
+      "sourceIds": [
+        "S26"
+      ]
+    },
+    {
+      "claim": "Zahawi holds a post in Reform UK, is a Reform candidate, or is lined up to be a Reform chancellor.",
+      "reason": "Added by the independent fact-check. Nothing found through 2 Dec 2026 (S31, S35, S36, S37); PA reports he said he had not been promised a job (S30). A New Statesman piece headlined that he \"won't be Reform's chancellor\" (Jan 2026) returned HTTP 403 and was not opened.",
+      "sourceIds": [
+        "S30",
+        "S31",
+        "S35",
+        "S36",
+        "S37"
+      ]
+    }
+  ],
+  "data": []
+}

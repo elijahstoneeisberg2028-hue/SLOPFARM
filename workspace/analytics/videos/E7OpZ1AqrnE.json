@@ -24,7 +24,33 @@
       "watchTimeHours": 0.3698,
       "source": "csv",
       "file": "workspace/analytics/imports/20261201T233109-61003fff2c-Table data.csv"
+    },
+    {
+      "capturedAt": "2026-12-02T19:43:53.959Z",
+      "periodStart": "2005-02-14",
+      "periodEnd": "2026-12-02",
+      "views": 0,
+      "engagedViews": 0,
+      "avgViewDuration": 0,
+      "avgPctViewed": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "watchTimeHours": 0,
+      "source": "api"
+    },
+    {
+      "capturedAt": "2026-12-03T16:36:08.004Z",
+      "views": 108,
+      "viewedPct": 63.83,
+      "avgViewDuration": 41,
+      "avgPctViewed": 68.76,
+      "watchTimeHours": 0.7235,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261203T083607-1cadb1c770-Table data.csv"
     }
   ],
-  "updatedAt": "2026-12-02T07:31:09.431Z"
+  "updatedAt": "2026-12-03T16:36:08.014Z"
 }

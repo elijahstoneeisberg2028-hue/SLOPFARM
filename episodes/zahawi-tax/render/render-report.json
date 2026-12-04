@@ -1,0 +1,84 @@
+{
+  "episodeId": "zahawi-tax",
+  "renderedAt": "2026-12-03T06:41:33.334Z",
+  "kind": "master",
+  "output": "zahawi-tax.mp4",
+  "renderSeconds": 96,
+  "bundleRenderSeconds": 91,
+  "frames": 936,
+  "fps": 30,
+  "durationSeconds": 31.3,
+  "sizeMB": 8.17,
+  "captionPages": 26,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 5,
+      "narration": 4.47,
+      "transition": "push"
+    },
+    {
+      "id": "who",
+      "start": 4.7,
+      "duration": 5.67,
+      "narration": 5.1,
+      "transition": "wipe"
+    },
+    {
+      "id": "investigation",
+      "start": 10.07,
+      "duration": 3.73,
+      "narration": 3.17,
+      "transition": "shutter"
+    },
+    {
+      "id": "agreed",
+      "start": 13.5,
+      "duration": 4.47,
+      "narration": 3.9,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "careless",
+      "start": 17.67,
+      "duration": 2.83,
+      "narration": 2.23,
+      "transition": "flash"
+    },
+    {
+      "id": "undeclared",
+      "start": 20.2,
+      "duration": 4.03,
+      "narration": 3.43,
+      "transition": "shutter"
+    },
+    {
+      "id": "sacked",
+      "start": 23.93,
+      "duration": 2.7,
+      "narration": 2.13,
+      "transition": "push"
+    },
+    {
+      "id": "payoff",
+      "start": 26.33,
+      "duration": 4.87,
+      "narration": 3.93,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.85,
+      "truePeak": -6.19,
+      "lra": 2
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 1.5
+    }
+  }
+}

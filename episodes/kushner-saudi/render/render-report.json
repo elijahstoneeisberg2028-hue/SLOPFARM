@@ -1,0 +1,91 @@
+{
+  "episodeId": "kushner-saudi",
+  "renderedAt": "2026-12-03T17:38:11.926Z",
+  "kind": "master",
+  "output": "kushner-saudi.mp4",
+  "renderSeconds": 127,
+  "bundleRenderSeconds": 125,
+  "frames": 1369,
+  "fps": 30,
+  "durationSeconds": 45.7,
+  "sizeMB": 12.65,
+  "captionPages": 39,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 6.2,
+      "narration": 5.67,
+      "transition": "push"
+    },
+    {
+      "id": "who",
+      "start": 5.9,
+      "duration": 6.03,
+      "narration": 5.47,
+      "transition": "wipe"
+    },
+    {
+      "id": "panel",
+      "start": 11.63,
+      "duration": 4.37,
+      "narration": 3.77,
+      "transition": "flash"
+    },
+    {
+      "id": "fee",
+      "start": 15.7,
+      "duration": 2.9,
+      "narration": 2.3,
+      "transition": "shutter"
+    },
+    {
+      "id": "vote",
+      "start": 18.3,
+      "duration": 3.1,
+      "narration": 2.5,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "approved",
+      "start": 21.1,
+      "duration": 5.83,
+      "narration": 5.27,
+      "transition": "push"
+    },
+    {
+      "id": "fees",
+      "start": 26.63,
+      "duration": 6.47,
+      "narration": 5.87,
+      "transition": "flash"
+    },
+    {
+      "id": "penny",
+      "start": 32.8,
+      "duration": 5.1,
+      "narration": 4.5,
+      "transition": "shutter"
+    },
+    {
+      "id": "payoff",
+      "start": 37.6,
+      "duration": 8.03,
+      "narration": 7.1,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.63,
+      "truePeak": -6.55,
+      "lra": 1.8
+    },
+    "after": {
+      "integrated": -14,
+      "truePeak": -1.5,
+      "lra": 1.9
+    }
+  }
+}

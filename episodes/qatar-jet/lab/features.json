@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "episodeId": "qatar-jet",
+  "extractedAt": "2026-12-02T20:17:09.836Z",
+  "title": "The $400 Million Jet Qatar Offered Trump",
+  "category": "other",
+  "hookText": "Qatar’s royals offered Trump a $400 million jet.",
+  "hookWords": 8,
+  "hookSeconds": 3.2,
+  "structure": "investigation",
+  "durationSeconds": 37.4333,
+  "durationFormat": "35-45",
+  "words": 97,
+  "wps": 3.34,
+  "sceneCount": 10,
+  "visualTypes": {
+    "kinetic": 3,
+    "quote": 4,
+    "date": 2,
+    "counter": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 79,
+  "opportunityScore": 33.7,
+  "storyId": "qatar-jet-trump"
+}

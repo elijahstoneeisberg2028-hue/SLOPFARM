@@ -1,0 +1,98 @@
+{
+  "episodeId": "kushner-saudi",
+  "preparedAt": "2026-12-03T17:38:16.311Z",
+  "title": "Saudi Arabia’s $2 Billion Bet on Jared Kushner",
+  "titleSource": "recommended",
+  "description": "Saudi Arabia’s $2 Billion Bet on Jared Kushner\n\nAbout six months after leaving the White House, Jared Kushner launched Affinity Partners. In 2021 Saudi Arabia’s Public Investment Fund, whose board is led by Crown Prince Mohammed bin Salman, approved a $2 billion commitment to it, days after its own screening panel objected to “the inexperience of the Affinity Fund management” and a fee that “seems excessive” (meeting minutes reported by The New York Times, April 2022). In 2024 Senator Ron Wyden said, based on information from Affinity, that the PIF had paid the firm about $87 million in fees and that its funds had not yet distributed earnings to clients; Kushner says some investments have since risen sharply. Affinity says it has abided by all laws and regulations. No charges have been brought. Documentary, not investment advice.\n\nSOURCES\n• Before giving billions to Jared Kushner, Saudi investment fund had big doubts — The New York Times (syndicated via bdnews24.com) (2022-04-10)\n  https://bdnews24.com/business/before-giving-billions-to-jared-kushner-saudi-investment-fund-had-big-doubts\n• Letter from Senate Finance Committee Chairman Ron Wyden to Chad Mizelle, Chief Legal Officer, Affinity Partners — U.S. Senate Committee on Finance (2024-09-24)\n  https://www.finance.senate.gov/imo/media/doc/chairman_wyden_to_affinity_partnerspdf.pdf\n• Wyden Investigation of Kushner Firm Continues: New Letter Outlines Affinity Partners Fee Structure, Lack of Return to Investors, Questionable Deals with Foreign Governments — U.S. Senate Committee on Finance (press release) (2024-09-25)\n  https://www.finance.senate.gov/chairmans-news/wyden-investigation-of-kushner-firm-continues-new-letter-outlines-affinity-partners-fee-structure-lack-of-return-to-investors-questionable-deals-with-foreign-governments\n• Raskin, Wyden Call For Department of Justice to Appoint a Special Counsel to Investigate Jared Kushner for Acting as an Unregistered Foreign Agent — House Committee on Oversight, Democrats (press release) (2024-10-24)\n  https://oversightdemocrats.house.gov/news/press-releases/raskin-wyden-call-department-justice-appoint-special-counsel-investigate-jared\n• Kushner's Affinity's assets jump to $4.8 billion after Gulf cash injection — Reuters (via Yahoo Finance) (2025-03-28)\n  https://finance.yahoo.com/news/kushners-affinitys-assets-jump-4-163548585.html\n• Jared Kushner and Steve Witkoff's extended 60 Minutes interview (transcript) — CBS News (2025-10-19)\n  https://www.cbsnews.com/news/jared-kushner-and-steve-witkoffs-extended-60-minutes-interview/\n• Jared Kushner says business ties help him broker peace — NPR (All Things Considered transcript) (2025-10-22)\n  https://www.npr.org/2025/10/22/nx-s1-5581428/jared-kushner-says-business-ties-help-him-broker-peace\n• Before giving billions to Jared Kushner, Saudi investment fund had big doubts — The New York Times (syndicated via The Seattle Times) (2022-04-10)\n  https://www.seattletimes.com/nation-world/before-giving-billions-to-jared-kushner-saudi-investment-fund-had-big-doubts/\n• Letter from Ranking Member Robert Garcia to Jared Kushner re Affinity Partners' Israeli investment — House Committee on Oversight and Government Reform, Democrats (2026-10-05)\n  https://oversightdemocrats.house.gov/imo/media/doc/2026-10-05garciatojaredkushnerreaffinitypartnersisraeliinvestment.pdf\n\nSilhouettes are not likenesses. This channel is documentary storytelling, not investment advice.\n\n#JaredKushner #KushnerSaudi #SaudiArabia #MohammedbinSalman #AffinityPartners #Trump #PIF #politicsandmoney #truestory\n",
+  "tags": [
+    "Jared Kushner",
+    "Kushner Saudi",
+    "Saudi Arabia",
+    "Mohammed bin Salman",
+    "Affinity Partners",
+    "Trump",
+    "PIF",
+    "politics and money",
+    "true story"
+  ],
+  "language": "en-GB",
+  "video": "render/kushner-saudi.mp4",
+  "captions": "subtitles/kushner-saudi.srt",
+  "cover": {
+    "time": 28.65,
+    "file": "lab/covers/cover-28.65.jpg",
+    "optionId": "cv-28_65",
+    "selected": false
+  },
+  "thumbnail": {
+    "file": "thumbnail/thumbnail.jpg",
+    "optionId": null,
+    "overrides": null
+  },
+  "checklist": [
+    {
+      "id": "qc",
+      "label": "QC passed",
+      "ok": true,
+      "detail": "passed · 2026-12-03T17:05:12.647Z · 0 critical",
+      "fix": "Run `npm run it -- qc kushner-saudi` and resolve every critical finding."
+    },
+    {
+      "id": "claims",
+      "label": "Cited claims approved by a human",
+      "ok": false,
+      "detail": "0/7 approved · pending: C01, C02, C03, C04, C06, C07, C13",
+      "fix": "Approve sources in Dashboard → Sources (research.json review.status)."
+    },
+    {
+      "id": "title",
+      "label": "Title selected",
+      "ok": false,
+      "detail": "not selected — recommended \"Saudi Arabia’s $2 Billion Bet on Jared Kushner\"",
+      "fix": "npm run it -- package kushner-saudi select title <optionId>"
+    },
+    {
+      "id": "title-accurate",
+      "label": "Title fully supported by research",
+      "ok": true,
+      "detail": "79/100 · best on search (0.94): carries the search terms kushner, arabia.",
+      "fix": "Pick an eligible title; every fact must be backed by a verified claim."
+    },
+    {
+      "id": "cover",
+      "label": "Cover frame selected",
+      "ok": false,
+      "detail": "not selected — recommended 28.65 s (counter: Fees from the Saudi fund, 2021 – mid-2024)",
+      "fix": "npm run it -- package kushner-saudi select cover <optionId>"
+    },
+    {
+      "id": "thumbnail",
+      "label": "Thumbnail ready",
+      "ok": true,
+      "detail": "thumbnail/thumbnail.jpg",
+      "fix": "npm run it -- thumbnail kushner-saudi"
+    },
+    {
+      "id": "loop",
+      "label": "Loop ending checked",
+      "ok": true,
+      "detail": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one.",
+      "fix": "Strengthen the final line from existing claims (see Packaging → Loop)."
+    },
+    {
+      "id": "video",
+      "label": "Master video rendered",
+      "ok": true,
+      "detail": "render/kushner-saudi.mp4",
+      "fix": "npm run it -- render kushner-saudi"
+    },
+    {
+      "id": "captions",
+      "label": "Caption file (SRT)",
+      "ok": true,
+      "detail": "subtitles/kushner-saudi.srt",
+      "fix": "npm run it -- subtitles kushner-saudi"
+    }
+  ],
+  "ready": false
+}

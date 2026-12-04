@@ -1,0 +1,861 @@
+{
+  "episodeId": "qatar-jet",
+  "fps": 30,
+  "totalSeconds": 37.43333333333333,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1572,
+      "end": 1.2874,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Qatar’s",
+          "start": 0.1572,
+          "end": 0.5595,
+          "emphasis": null
+        },
+        {
+          "text": "royals",
+          "start": 0.6744,
+          "end": 1.0384,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.2874,
+      "end": 1.8621,
+      "position": "lower",
+      "words": [
+        {
+          "text": "offered",
+          "start": 1.2874,
+          "end": 1.4981,
+          "emphasis": null
+        },
+        {
+          "text": "Trump",
+          "start": 1.5364,
+          "end": 1.728,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.8621,
+      "end": 3.533333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "a",
+          "start": 1.8621,
+          "end": 1.8813000000000002,
+          "emphasis": null
+        },
+        {
+          "text": "$400",
+          "start": 1.9579000000000002,
+          "end": 2.3793,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million",
+          "start": 2.456,
+          "end": 2.9732000000000003,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "jet.",
+          "start": 2.9923,
+          "end": 3.2031,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "gift",
+      "start": 3.7572,
+      "end": 4.8723,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 3.7572,
+          "end": 3.8149,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 3.8918000000000004,
+          "end": 4.0648,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 4.1225000000000005,
+          "end": 4.1609,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 4.2186,
+          "end": 4.2378,
+          "emphasis": null
+        },
+        {
+          "text": "gift",
+          "start": 4.3147,
+          "end": 4.5647,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "gift",
+      "start": 4.8723,
+      "end": 5.9038,
+      "position": "lower",
+      "words": [
+        {
+          "text": "to",
+          "start": 4.8723,
+          "end": 4.9299,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 4.9876000000000005,
+          "end": 5.0453,
+          "emphasis": null
+        },
+        {
+          "text": "military.",
+          "start": 5.0837,
+          "end": 5.5067,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "gift",
+      "start": 5.9038,
+      "end": 6.866666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Free",
+          "start": 5.9038,
+          "end": 6.059,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 6.0978,
+          "end": 6.1366,
+          "emphasis": null
+        },
+        {
+          "text": "charge.",
+          "start": 6.2143,
+          "end": 6.524800000000001,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "stupid",
+      "start": 7.090533333333333,
+      "end": 7.665533333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Saying",
+          "start": 7.090533333333333,
+          "end": 7.378033333333333,
+          "emphasis": null
+        },
+        {
+          "text": "no,",
+          "start": 7.454633333333334,
+          "end": 7.550533333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "stupid",
+      "start": 7.665533333333333,
+      "end": 8.412933333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 7.665533333333333,
+          "end": 7.742133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "said,",
+          "start": 7.818833333333333,
+          "end": 8.010433333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "stupid",
+      "start": 8.412933333333333,
+      "end": 8.911233333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "would",
+          "start": 8.412933333333333,
+          "end": 8.547133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "make",
+          "start": 8.604633333333332,
+          "end": 8.738733333333332,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 8.777133333333333,
+          "end": 8.872933333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "stupid",
+      "start": 8.911233333333334,
+      "end": 10.1,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“a",
+          "start": 8.911233333333334,
+          "end": 8.930433333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "stupid",
+          "start": 8.987933333333332,
+          "end": 9.313733333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "person.”",
+          "start": 9.371233333333333,
+          "end": 9.773733333333332,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "library",
+      "start": 10.323866666666667,
+      "end": 10.728766666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "And",
+          "start": 10.323866666666667,
+          "end": 10.400966666666667,
+          "emphasis": null
+        },
+        {
+          "text": "after",
+          "start": 10.497366666666668,
+          "end": 10.670966666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "library",
+      "start": 10.728766666666667,
+      "end": 12.007966666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "his",
+          "start": 10.728766666666667,
+          "end": 10.825166666666668,
+          "emphasis": null
+        },
+        {
+          "text": "presidency?",
+          "start": 10.921566666666667,
+          "end": 11.557966666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "library",
+      "start": 12.034466666666667,
+      "end": 12.362366666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“It’ll",
+          "start": 12.034466666666667,
+          "end": 12.208066666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "go",
+          "start": 12.246566666666668,
+          "end": 12.304466666666666,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "library",
+      "start": 12.362366666666667,
+      "end": 13.5,
+      "position": "lower",
+      "words": [
+        {
+          "text": "to",
+          "start": 12.362366666666667,
+          "end": 12.420166666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "my",
+          "start": 12.497366666666668,
+          "end": 12.555266666666668,
+          "emphasis": "gold"
+        },
+        {
+          "text": "library.”",
+          "start": 12.651666666666667,
+          "end": 13.172466666666669,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "critics",
+      "start": 13.723866666666666,
+      "end": 14.570966666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Even",
+          "start": 13.723866666666666,
+          "end": 13.877866666666666,
+          "emphasis": null
+        },
+        {
+          "text": "Republicans",
+          "start": 13.954866666666666,
+          "end": 14.513166666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "critics",
+      "start": 14.570966666666665,
+      "end": 15.491366666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "objected.",
+          "start": 14.570966666666665,
+          "end": 15.090766666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "critics",
+      "start": 15.491366666666666,
+      "end": 16.489266666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Ted",
+          "start": 15.491366666666666,
+          "end": 15.664066666666667,
+          "emphasis": null
+        },
+        {
+          "text": "Cruz",
+          "start": 15.740766666666666,
+          "end": 15.990266666666667,
+          "emphasis": null
+        },
+        {
+          "text": "warned",
+          "start": 16.105466666666665,
+          "end": 16.412466666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "critics",
+      "start": 16.489266666666666,
+      "end": 18,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 16.489266666666666,
+          "end": 16.527666666666665,
+          "emphasis": null
+        },
+        {
+          "text": "espionage",
+          "start": 16.604366666666667,
+          "end": 17.160966666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "problems.",
+          "start": 17.237666666666666,
+          "end": 17.659866666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "accepted",
+      "start": 18.205166666666667,
+      "end": 18.76366666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 18.205166666666667,
+          "end": 18.28216666666667,
+          "emphasis": null
+        },
+        {
+          "text": "Pentagon",
+          "start": 18.320766666666668,
+          "end": 18.686566666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "accepted",
+      "start": 18.76366666666667,
+      "end": 19.966666666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "accepted",
+          "start": 18.76366666666667,
+          "end": 19.12946666666667,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 19.206566666666667,
+          "end": 19.245066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "anyway.",
+          "start": 19.34136666666667,
+          "end": 19.630166666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cost",
+      "start": 20.190533333333335,
+      "end": 21.011733333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 20.190533333333335,
+          "end": 20.268633333333334,
+          "emphasis": null
+        },
+        {
+          "text": "catch?",
+          "start": 20.30773333333333,
+          "end": 20.561733333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cost",
+      "start": 21.037233333333333,
+      "end": 22.473633333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Refitting",
+          "start": 21.037233333333333,
+          "end": 21.45853333333333,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 21.516033333333333,
+          "end": 21.573433333333334,
+          "emphasis": null
+        },
+        {
+          "text": "free",
+          "start": 21.611733333333333,
+          "end": 21.76503333333333,
+          "emphasis": null
+        },
+        {
+          "text": "jet:",
+          "start": 21.841633333333334,
+          "end": 22.052333333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cost",
+      "start": 22.473633333333332,
+      "end": 24.466666666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "up",
+          "start": 22.473633333333332,
+          "end": 22.531133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 22.588533333333334,
+          "end": 22.665133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "$400",
+          "start": 22.780133333333332,
+          "end": 23.335533333333334,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "million.",
+          "start": 23.412133333333333,
+          "end": 24.13993333333333,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "missiles",
+      "start": 24.690533333333335,
+      "end": 25.323733333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Some",
+          "start": 24.690533333333335,
+          "end": 24.824833333333334,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 24.88233333333333,
+          "end": 24.920733333333335,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 24.97833333333333,
+          "end": 25.035933333333332,
+          "emphasis": null
+        },
+        {
+          "text": "money",
+          "start": 25.074233333333332,
+          "end": 25.266133333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "missiles",
+      "start": 25.323733333333333,
+      "end": 26.168033333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "came",
+          "start": 25.323733333333333,
+          "end": 25.515633333333334,
+          "emphasis": null
+        },
+        {
+          "text": "from",
+          "start": 25.57313333333333,
+          "end": 25.669133333333335,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 25.726633333333332,
+          "end": 25.745833333333334,
+          "emphasis": null
+        },
+        {
+          "text": "nuclear",
+          "start": 25.822633333333332,
+          "end": 26.129633333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "missiles",
+      "start": 26.168033333333334,
+      "end": 27.166666666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "missile",
+          "start": 26.168033333333334,
+          "end": 26.41743333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "program.",
+          "start": 26.455833333333334,
+          "end": 26.83963333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "flight",
+      "start": 27.390533333333334,
+      "end": 29.10333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "In",
+          "start": 27.390533333333334,
+          "end": 27.428733333333334,
+          "emphasis": null
+        },
+        {
+          "text": "July",
+          "start": 27.505333333333333,
+          "end": 27.754033333333332,
+          "emphasis": null
+        },
+        {
+          "text": "2026,",
+          "start": 27.887933333333333,
+          "end": 28.653333333333332,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "flight",
+      "start": 29.22733333333333,
+      "end": 30.394433333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "it",
+          "start": 29.22733333333333,
+          "end": 29.284633333333332,
+          "emphasis": null
+        },
+        {
+          "text": "finally",
+          "start": 29.380333333333333,
+          "end": 29.70563333333333,
+          "emphasis": null
+        },
+        {
+          "text": "flew",
+          "start": 29.78213333333333,
+          "end": 29.95433333333333,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 30.030833333333334,
+          "end": 30.164833333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "flight",
+      "start": 30.394433333333332,
+      "end": 31.633333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "as",
+          "start": 30.394433333333332,
+          "end": 30.451833333333333,
+          "emphasis": null
+        },
+        {
+          "text": "Air",
+          "start": 30.566633333333332,
+          "end": 30.64313333333333,
+          "emphasis": null
+        },
+        {
+          "text": "Force",
+          "start": 30.68143333333333,
+          "end": 30.911033333333332,
+          "emphasis": null
+        },
+        {
+          "text": "One.",
+          "start": 31.102333333333334,
+          "end": 31.293633333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 31.8571,
+      "end": 32.8329,
+      "position": "lower",
+      "words": [
+        {
+          "text": "His",
+          "start": 31.8571,
+          "end": 31.974,
+          "emphasis": null
+        },
+        {
+          "text": "verdict?",
+          "start": 32.0519,
+          "end": 32.3829,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 32.8621,
+      "end": 33.149300000000004,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“When",
+          "start": 32.8621,
+          "end": 32.9579,
+          "emphasis": "gold"
+        },
+        {
+          "text": "they",
+          "start": 33.0153,
+          "end": 33.0919,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 33.149300000000004,
+      "end": 34.661500000000004,
+      "position": "lower",
+      "words": [
+        {
+          "text": "give",
+          "start": 33.149300000000004,
+          "end": 33.2641,
+          "emphasis": "gold"
+        },
+        {
+          "text": "you",
+          "start": 33.3024,
+          "end": 33.3599,
+          "emphasis": "gold"
+        },
+        {
+          "text": "a",
+          "start": 33.4173,
+          "end": 33.4364,
+          "emphasis": "gold"
+        },
+        {
+          "text": "747,",
+          "start": 33.4938,
+          "end": 34.317,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 34.661500000000004,
+      "end": 36.0112,
+      "position": "lower",
+      "words": [
+        {
+          "text": "you",
+          "start": 34.661500000000004,
+          "end": 34.7381,
+          "emphasis": "gold"
+        },
+        {
+          "text": "say",
+          "start": 34.833800000000004,
+          "end": 34.967800000000004,
+          "emphasis": "gold"
+        },
+        {
+          "text": "two",
+          "start": 35.0635,
+          "end": 35.1975,
+          "emphasis": "gold"
+        },
+        {
+          "text": "words:",
+          "start": 35.274100000000004,
+          "end": 35.5612,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 36.0206,
+      "end": 36.910900000000005,
+      "position": "lower",
+      "words": [
+        {
+          "text": "thank",
+          "start": 36.0206,
+          "end": 36.1929,
+          "emphasis": "gold"
+        },
+        {
+          "text": "you.”",
+          "start": 36.2695,
+          "end": 36.4609,
+          "emphasis": "gold"
+        }
+      ]
+    }
+  ]
+}

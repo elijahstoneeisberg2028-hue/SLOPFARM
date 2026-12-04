@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "episodeId": "qatar-jet",
+  "generatedAt": "2026-12-02T20:16:45.270Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 3.77,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "cut",
+      "description": "Open on the kinetic visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "gift-1",
+      "sceneId": "gift",
+      "start": -0.167,
+      "duration": 4.43,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (push).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C04",
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "stupid-1",
+      "sceneId": "stupid",
+      "start": -0.167,
+      "duration": 3.83,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C05"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "library-1",
+      "sceneId": "library",
+      "start": -0.167,
+      "duration": 3.73,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (wipe).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C06",
+        "C14"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "critics-1",
+      "sceneId": "critics",
+      "start": -0.167,
+      "duration": 2.66,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (shutter).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C11"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "critics-2",
+      "sceneId": "critics",
+      "start": 2.491,
+      "duration": 1.08,
+      "technique": "highlight",
+      "visualType": "quote",
+      "change": "highlight",
+      "description": "Highlight \"espionage\" in the quote as it is spoken.",
+      "rationale": "emphasis — \"espionage\"; 2.1 s since the last change (High energy 1–3 s).",
+      "trigger": "espionage",
+      "claims": [
+        "C11"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "accepted-1",
+      "sceneId": "accepted",
+      "start": -0.167,
+      "duration": 2.07,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C08"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cost-1",
+      "sceneId": "cost",
+      "start": -0.167,
+      "duration": 4.12,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (push).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cost-2",
+      "sceneId": "cost",
+      "start": 3.954,
+      "duration": 0.65,
+      "technique": "kinetic",
+      "visualType": "counter",
+      "change": "typography",
+      "description": "Type-punch \"million\" on screen.",
+      "rationale": "emphasis — \"million\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "million",
+      "claims": [
+        "C12"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "missiles-1",
+      "sceneId": "missiles",
+      "start": -0.167,
+      "duration": 3.83,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C13"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "flight-1",
+      "sceneId": "flight",
+      "start": -0.167,
+      "duration": 2.99,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (slideLeft).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C15"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "flight-2",
+      "sceneId": "flight",
+      "start": 2.822,
+      "duration": 1.54,
+      "technique": "geo-move",
+      "visualType": "map",
+      "change": "cut",
+      "description": "Cut to a map insert on \"flew\".",
+      "rationale": "travel — \"flew\"; 2.1 s since the last change (High energy 1–3 s).",
+      "trigger": "flew",
+      "params": {
+        "title": "In July 2026, it finally flew him as Air Force One"
+      },
+      "claims": [
+        "C15"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 3.43,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (iris).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C17"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-2",
+      "sceneId": "payoff",
+      "start": 3.266,
+      "duration": 1.34,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"747\".",
+      "rationale": "Fills a 3.1 s gap (High energy max 3 s).",
+      "trigger": "747",
+      "claims": [
+        "C17"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-3",
+      "sceneId": "payoff",
+      "start": 4.611,
+      "duration": 1.09,
+      "technique": "highlight",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"you\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"you\"; 3.1 s since the last change (High energy 1–3 s).",
+      "trigger": "you",
+      "claims": [
+        "C17"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-4",
+      "sceneId": "payoff",
+      "start": 5.701,
+      "duration": 1.33,
+      "technique": "reveal",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"thank\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"thank\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "thank",
+      "claims": [
+        "C17"
+      ],
+      "priority": "optional"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "cold-open",
+      "current": "kinetic",
+      "suggested": "counter",
+      "reason": "Narration states money \"$400 million\" that the kinetic visual cannot show. Supported by C01, C02.",
+      "params": {
+        "type": "counter",
+        "to": 400,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "Qatar’s royals offered Trump a $400 million jet"
+      }
+    },
+    {
+      "sceneId": "stupid",
+      "current": "quote",
+      "suggested": "kinetic",
+      "reason": "Repeats the previous scene's quote visual. Supported by C05.",
+      "params": {
+        "type": "kinetic",
+        "lines": [
+          "Saying no",
+          "he said",
+          "would make him “a stupid person.”"
+        ],
+        "style": "impact"
+      }
+    },
+    {
+      "sceneId": "library",
+      "current": "quote",
+      "suggested": "kinetic",
+      "reason": "Repeats the previous scene's quote visual. Supported by C06.",
+      "params": {
+        "type": "kinetic",
+        "lines": [
+          "“It’ll go to my library.”"
+        ],
+        "style": "impact"
+      }
+    },
+    {
+      "sceneId": "critics",
+      "current": "quote",
+      "suggested": "kinetic",
+      "reason": "Repeats the previous scene's quote visual. Supported by C11.",
+      "params": {
+        "type": "kinetic",
+        "lines": [
+          "Ted Cruz warned of espionage problems."
+        ],
+        "style": "impact"
+      }
+    },
+    {
+      "sceneId": "payoff",
+      "current": "kinetic",
+      "suggested": "counter",
+      "reason": "Narration states figure \"747\" that the kinetic visual cannot show. Supported by C17.",
+      "params": {
+        "type": "counter",
+        "to": 747,
+        "label": "“When they give you a 747, you say two words: thank you.”"
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 8,
+    "maxRepeat": 4,
+    "avgShotSeconds": 2.62,
+    "changesPer10s": 3.82
+  },
+  "findings": []
+}

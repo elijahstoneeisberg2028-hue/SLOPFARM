@@ -1,0 +1,84 @@
+{
+  "episodeId": "musk-pay",
+  "renderedAt": "2026-12-03T21:37:09.834Z",
+  "kind": "master",
+  "output": "musk-pay.mp4",
+  "renderSeconds": 97,
+  "bundleRenderSeconds": 94,
+  "frames": 1063,
+  "fps": 30,
+  "durationSeconds": 35.5,
+  "sizeMB": 9.32,
+  "captionPages": 27,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 6.07,
+      "narration": 5.53,
+      "transition": "push"
+    },
+    {
+      "id": "judge",
+      "start": 5.77,
+      "duration": 4.3,
+      "narration": 3.73,
+      "transition": "flash"
+    },
+    {
+      "id": "unfathomable",
+      "start": 9.77,
+      "duration": 5.13,
+      "narration": 4.53,
+      "transition": "shutter"
+    },
+    {
+      "id": "delaware",
+      "start": 14.6,
+      "duration": 4.83,
+      "narration": 4.23,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "trillion",
+      "start": 19.13,
+      "duration": 5.13,
+      "narration": 4.53,
+      "transition": "flash"
+    },
+    {
+      "id": "twist",
+      "start": 23.97,
+      "duration": 4.9,
+      "narration": 4.33,
+      "transition": "push"
+    },
+    {
+      "id": "exercised",
+      "start": 28.57,
+      "duration": 2.97,
+      "narration": 2.4,
+      "transition": "shutter"
+    },
+    {
+      "id": "payoff",
+      "start": 31.23,
+      "duration": 4.2,
+      "narration": 3.27,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.9,
+      "truePeak": -6.22,
+      "lra": 1.8
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 1.4
+    }
+  }
+}

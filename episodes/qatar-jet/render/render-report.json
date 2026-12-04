@@ -1,0 +1,98 @@
+{
+  "episodeId": "qatar-jet",
+  "renderedAt": "2026-12-02T20:18:59.047Z",
+  "kind": "master",
+  "output": "qatar-jet.mp4",
+  "renderSeconds": 109,
+  "bundleRenderSeconds": 108,
+  "frames": 1123,
+  "fps": 30,
+  "durationSeconds": 37.5,
+  "sizeMB": 9.94,
+  "captionPages": 34,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 3.83,
+      "narration": 3.3,
+      "transition": "push"
+    },
+    {
+      "id": "gift",
+      "start": 3.53,
+      "duration": 3.63,
+      "narration": 3.03,
+      "transition": "flash"
+    },
+    {
+      "id": "stupid",
+      "start": 6.87,
+      "duration": 3.53,
+      "narration": 2.97,
+      "transition": "wipe"
+    },
+    {
+      "id": "library",
+      "start": 10.1,
+      "duration": 3.7,
+      "narration": 3.1,
+      "transition": "shutter"
+    },
+    {
+      "id": "critics",
+      "start": 13.5,
+      "duration": 4.8,
+      "narration": 4.2,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "accepted",
+      "start": 18,
+      "duration": 2.27,
+      "narration": 1.67,
+      "transition": "push"
+    },
+    {
+      "id": "cost",
+      "start": 19.97,
+      "duration": 4.8,
+      "narration": 4.23,
+      "transition": "flash"
+    },
+    {
+      "id": "missiles",
+      "start": 24.47,
+      "duration": 3,
+      "narration": 2.43,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "flight",
+      "start": 27.17,
+      "duration": 4.77,
+      "narration": 4.17,
+      "transition": "iris"
+    },
+    {
+      "id": "payoff",
+      "start": 31.63,
+      "duration": 5.8,
+      "narration": 4.87,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.82,
+      "truePeak": -6.42,
+      "lra": 1.7
+    },
+    "after": {
+      "integrated": -14.01,
+      "truePeak": -1.5,
+      "lra": 1.4
+    }
+  }
+}

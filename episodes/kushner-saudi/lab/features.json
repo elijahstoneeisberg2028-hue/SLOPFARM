@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "episodeId": "kushner-saudi",
+  "extractedAt": "2026-12-03T17:36:04.774Z",
+  "title": "Saudi Arabia’s $2 Billion Bet on Jared Kushner",
+  "category": "other",
+  "hookText": "Saudi Arabia promised Trump’s son-in-law $2 billion.",
+  "hookWords": 7,
+  "hookSeconds": 3.55,
+  "structure": "investigation",
+  "durationSeconds": 45.6333,
+  "durationFormat": "45-55",
+  "words": 111,
+  "wps": 2.93,
+  "sceneCount": 9,
+  "visualTypes": {
+    "kinetic": 4,
+    "person": 1,
+    "quote": 1,
+    "evidence": 1,
+    "date": 1,
+    "counter": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "loopStrategy": "none",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 80,
+  "opportunityScore": 33.5,
+  "storyId": "kushner-saudi-2b"
+}

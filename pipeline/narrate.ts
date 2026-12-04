@@ -60,6 +60,14 @@ const fileHash = (f: string) => (fs.existsSync(f) ? crypto.createHash('sha1').up
 /** Bump when the narration engine's output format changes, to invalidate manifests. */
 const ENGINE_VERSION = 3;
 
+/** Changes to how text becomes speech (numbers, abbreviations, sentence splitting) must re-voice scenes whose script is unchanged. */
+let textRules: string | undefined;
+const textRulesHash = () =>
+	(textRules ??= crypto
+		.createHash('sha1')
+		.update(['normalize.py', 'text.py'].map((f) => (fs.existsSync(path.join(ROOT, 'tts', 'it_tts', f)) ? readText(path.join(ROOT, 'tts', 'it_tts', f)) : '')).join('\n'))
+		.digest('hex'));
+
 const sceneHash = (ep: Episode, text: string, audioFile?: string) => {
 	const v = voiceSettings(ep);
 	const voiceId = v.engine === 'chatterbox' ? (() => {
@@ -151,7 +159,9 @@ export const narrate = async (ep: Episode, opts: NarrateOptions = {}): Promise<N
 		const hash = sceneHash(ep, plain, s.audioFile);
 		const out = path.join(p.narrationDir, `${s.id}.wav`);
 		const prev = previous?.scenes.find((x) => x.id === s.id);
-		const reusable = !opts.force && prev && prev.hash === hash && (prev.file === null || fs.existsSync(path.join(p.dir, prev.file)));
+		// Text-rule changes re-voice a scene when it is narrated again, without marking existing narration stale elsewhere.
+		const rulesOk = !prev?.file || prev.source === 'import' || prev.textRules === textRulesHash();
+		const reusable = !opts.force && prev && prev.hash === hash && rulesOk && (prev.file === null || fs.existsSync(path.join(p.dir, prev.file)));
 		if (!reusable) {
 			if (s.audioFile || v.engine === 'import') {
 				const src = path.join(p.dir, s.audioFile ?? `audio/import/${s.id}.wav`);
@@ -204,6 +214,7 @@ export const narrate = async (ep: Episode, opts: NarrateOptions = {}): Promise<N
 			timing: (silent ? 'none' : r.timing) as NarrationScene['timing'],
 			words: silent ? [] : r.words.map((w) => ({...w, emphasis: emphasisFor(w.charStart, w.charEnd, m.spans)})),
 			verification: r?.verification?.map((x) => ({text: x.text, cer: x.cer ?? null, attempts: x.attempts ?? null})),
+			textRules: textRulesHash(),
 		};
 	});
 	// Remove stale narration files for scenes that no longer exist.

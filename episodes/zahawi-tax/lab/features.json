@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "episodeId": "zahawi-tax",
+  "extractedAt": "2026-12-03T06:39:57.679Z",
+  "title": "Nadhim Zahawi’s Nearly £5m Tax Bill",
+  "category": "other",
+  "hookText": "He paid the taxman nearly £5m.",
+  "hookWords": 6,
+  "hookSeconds": 2.55,
+  "structure": "investigation",
+  "durationSeconds": 31.2,
+  "durationFormat": "25-35",
+  "words": 77,
+  "wps": 3.19,
+  "sceneCount": 8,
+  "visualTypes": {
+    "kinetic": 2,
+    "person": 1,
+    "date": 2,
+    "evidence": 2,
+    "quote": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "titleStrategy": "label",
+  "loopStrategy": "none",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 83,
+  "opportunityScore": 31.9,
+  "storyId": "zahawi-tax-bill"
+}

@@ -18,6 +18,15 @@ MONTHS = {
     "august", "september", "october", "november", "december",
 }
 MAGNITUDES = {"thousand", "million", "billion", "trillion"}
+# Nouns a sum can describe: "$56 billion pay" is read "fifty-six billion dollar pay", not "dollars pay".
+ATTRIBUTIVE_NOUNS = {
+    "pay", "deal", "package", "bill", "fine", "jet", "plane", "bet", "fortune", "loss", "fee", "payout", "payday",
+    "settlement", "stake", "investment", "commitment", "award", "bonus", "bribe", "gift", "house", "mansion", "yacht",
+    "company", "fund", "scheme", "fraud", "hole", "question", "mistake", "trade", "bailout", "salary", "loan", "debt",
+    "penalty", "contract", "lawsuit", "verdict", "judgment", "judgement", "prize", "sale", "purchase", "empire", "budget",
+    "cheque", "check", "valuation", "offer", "price", "tax", "rescue", "heist", "theft", "scandal", "gamble", "error",
+    "donation", "ransom", "claim", "suit", "windfall", "jackpot", "takeover", "merger", "buyout",
+}
 SHORT_MAG = {"k": "thousand", "m": "million", "mn": "million", "bn": "billion", "b": "billion", "tn": "trillion", "t": "trillion"}
 CURRENCY = {
     "£": ("pound", "pounds", "penny", "pence"),
@@ -133,6 +142,7 @@ def normalize_tokens(tokens: list[str]) -> list[Spoken]:
     n = len(tokens)
     i = 0
     pending_currency: str | None = None  # currency noun to append after a magnitude word
+    pending_one = ""  # its singular, for attributive use ("billion dollar pay")
     while i < n:
         tok = tokens[i]
         lead, core, trail = split_core(tok)
@@ -150,13 +160,19 @@ def normalize_tokens(tokens: list[str]) -> list[Spoken]:
         if lower in ("u.s", "u.k", "u.s.", "u.k.") or core in ("U.S", "U.K"):
             sp.words, sp.ipa = spell(lower.replace(".", ""))
             sp.alt = spell_text(lower.replace(".", ""))
+            if trail.startswith(".") and i < n - 1:  # "U.S. officials": the dot belongs to the abbreviation, not a sentence stop
+                sp.punct = spoken_punct(trail[1:])
             out.append(sp)
             i += 1
             continue
 
-        if lower in ABBREVIATIONS or (lower + trail[:1]) in ABBREVIATIONS:
-            key = lower if lower in ABBREVIATIONS else lower + trail[:1]
+        key = lower if lower in ABBREVIATIONS else lower + trail[:1]
+        if key == "no." and not nxt_core[:1].isdigit():
+            key = ""  # "said no." is the word "no"; only "No. 5" means "number"
+        if key in ABBREVIATIONS:
             sp.words = ABBREVIATIONS[key].split()
+            if key != lower and i < n - 1:  # "Mr. Huang": the abbreviation's dot is not a pause
+                sp.punct = spoken_punct(trail[1:])
             out.append(sp)
             i += 1
             continue
@@ -168,11 +184,13 @@ def normalize_tokens(tokens: list[str]) -> list[Spoken]:
             one, many, sub1, subn = CURRENCY[sym]
             amt = amount.replace(",", "")
             mag = SHORT_MAG.get(suf.lower()) if suf else None
+            attributive = not sp.punct and nxt_core in ATTRIBUTIVE_NOUNS
             if mag:
-                sp.words = (number_words(amt) + f" {mag} {many}").split()
+                sp.words = (number_words(amt) + f" {mag} {one if attributive else many}").split()
             elif nxt_core in MAGNITUDES:
                 sp.words = number_words(amt).split()
                 pending_currency = many
+                pending_one = one
             elif "." in amt and len(amt.split(".")[1]) == 2 and sym != "¥":
                 whole, cents = amt.split(".")
                 w = int(whole)
@@ -182,13 +200,13 @@ def normalize_tokens(tokens: list[str]) -> list[Spoken]:
                 sp.words = words.split()
             else:
                 val = float(amt)
-                sp.words = (number_words(amt) + " " + (one if val == 1 else many)).split()
+                sp.words = (number_words(amt) + " " + (one if val == 1 or attributive else many)).split()
             out.append(sp)
             i += 1
             continue
 
         if lower in MAGNITUDES and pending_currency:
-            sp.words = [lower, pending_currency]
+            sp.words = [lower, pending_one if (not sp.punct and nxt_core in ATTRIBUTIVE_NOUNS) else pending_currency]
             pending_currency = None
             out.append(sp)
             i += 1

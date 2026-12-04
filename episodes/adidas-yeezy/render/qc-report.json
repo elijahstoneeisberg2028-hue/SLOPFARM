@@ -1,0 +1,1215 @@
+{
+  "episodeId": "adidas-yeezy",
+  "checkedAt": "2026-12-04T07:55:37.127Z",
+  "passed": true,
+  "summary": {
+    "pass": 24,
+    "warn": 3,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (0 warnings)"
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "pass",
+      "detail": "10 claims cited; all verified or labelled interpretation"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "warn",
+      "detail": "10 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C04, C06, C07, C08, C10, C11, C12, C16 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "warn",
+      "detail": "38.97 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "88/88 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "28 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "13 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "10.32 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 1.9 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "39.00 s vs timeline 38.97 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 192 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.5 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "7 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000144d95d7580] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 3.35,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "statement",
+      "time": 7.64,
+      "file": "render\\frames\\02-statement.jpg"
+    },
+    {
+      "scene": "at-risk",
+      "time": 14.31,
+      "file": "render\\frames\\03-at-risk.jpg"
+    },
+    {
+      "scene": "burn",
+      "time": 19.69,
+      "file": "render\\frames\\04-burn.jpg"
+    },
+    {
+      "scene": "sell",
+      "time": 24.2,
+      "file": "render\\frames\\05-sell.jpg"
+    },
+    {
+      "scene": "gone",
+      "time": 28.47,
+      "file": "render\\frames\\06-gone.jpg"
+    },
+    {
+      "scene": "payoff",
+      "time": 35.45,
+      "file": "render\\frames\\07-payoff.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "warn",
+          "detail": "38.97 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "88/88 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "28 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "13 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "10.32 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 1.9 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "39.00 s vs timeline 38.97 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 192 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.5 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "7 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000144d95d7580] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.timeline.runtime-target",
+          "category": "technical",
+          "severity": "major",
+          "message": "Runtime target: 38.97 s (target 40–65 s)",
+          "evidence": [],
+          "subjective": false
+        },
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 7 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000144d95d7580] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (0 warnings)"
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "pass",
+          "detail": "10 claims cited; all verified or labelled interpretation"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "warn",
+          "detail": "10 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C04, C06, C07, C08, C10, C11, C12, C16 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "€1.4 billion ← C16"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.review-pending",
+          "category": "research",
+          "severity": "major",
+          "message": "10 cited claim(s) await human source review: C04, C05, C06, C07, C08, C09, C10, C11, C12, C16.",
+          "evidence": [],
+          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C04, C06, C07, C08, C10, C11, C12, C16 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "pass",
+          "detail": "81/100 · hook ends 2.2 s (high-energy window met) · \"Adidas cut ties with Kanye West.\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 7 role spans · Investigation: roles follow the investigation order in 83% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "warn",
+          "detail": "55/100 · 4 loop(s), 4 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "pass",
+          "detail": "39 s vs recommended 35–45 s (35-45)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: So what happens to a mountain of his shoes?",
+          "sceneId": "cold-open",
+          "at": [
+            2.549,
+            2.549
+          ],
+          "evidence": [
+            "So what happens to a mountain of his shoes?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: Destroy them all?",
+          "sceneId": "burn",
+          "at": [
+            17.557,
+            17.557
+          ],
+          "evidence": [
+            "Destroy them all?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: How can both be true — \"Instead, Adidas sold them in batches\"?",
+          "sceneId": "sell",
+          "at": [
+            21.057,
+            21.057
+          ],
+          "evidence": [
+            "Instead, Adidas sold them in batches."
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: By 2025?",
+          "sceneId": "gone",
+          "at": [
+            26.191,
+            26.191
+          ],
+          "evidence": [
+            "By 2025?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "84/100 (narration basis, high-energy)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "80/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "96/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "pass",
+          "detail": "95/100 · 2.75 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "warn",
+          "detail": "1 stretch(es) without new information"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "burn",
+          "at": [
+            17.557,
+            18.523
+          ],
+          "evidence": [
+            "About $1.3 billion.",
+            "Destroy them all?"
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        },
+        {
+          "rule": "pacing.wps",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Rushed sentence: 4.69 words/s.",
+          "sceneId": "sell",
+          "at": [
+            23.517,
+            25.647
+          ],
+          "evidence": [
+            "And gave part of the money to groups fighting hate."
+          ],
+          "subjective": false
+        },
+        {
+          "rule": "deadzone",
+          "category": "retention",
+          "severity": "minor",
+          "message": "4.5 s without new information (limit 4.5 s for High energy).",
+          "at": [
+            29.37,
+            33.91
+          ],
+          "evidence": [],
+          "suggestion": "Add a new fact, number or reveal inside this stretch, or cut it.",
+          "subjective": false
+        },
+        {
+          "rule": "repetition",
+          "category": "retention",
+          "severity": "minor",
+          "message": "67% of this sentence's key words were already said.",
+          "sceneId": "payoff",
+          "at": [
+            29.924,
+            33.503
+          ],
+          "evidence": [
+            "Adidas feared losing €1.2 billion in sales."
+          ],
+          "suggestion": "Replace the repeated idea with a new fact or cut it.",
+          "subjective": true
+        },
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "payoff",
+          "at": [
+            29.924,
+            33.503
+          ],
+          "evidence": [
+            "“Not one Yeezy shoe left.”",
+            "Adidas feared losing €1.2 billion in sales."
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "warn",
+          "detail": "both basis · 1.79 changes / 10 s · longest static 5.2 s · 4 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "3/28 pages above 20 chars/s (max 23.4)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "pass",
+          "detail": "0 page(s) under 0.5 s · one-word pages 7%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 28 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "major",
+          "message": "5.2 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            5.2
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "major",
+          "message": "Scene \"at-risk\" holds for 8.4 s (High energy max 5 s); its own animation settles after 1.3 s.",
+          "sceneId": "at-risk",
+          "at": [
+            8.9,
+            17.3333
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "major",
+          "message": "Scene \"payoff\" holds for 9.3 s (High energy max 5 s); its own animation settles after 1.6 s.",
+          "sceneId": "payoff",
+          "at": [
+            29.7,
+            38.9667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"cold-open\" holds for 5.1 s (High energy max 5 s); its own animation settles after 1.6 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            5.1
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 22.1 chars/s (limit 20).",
+          "sceneId": "statement",
+          "at": [
+            5.32,
+            6.32
+          ],
+          "evidence": [
+            "It called his comments"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"sell\" holds for 5.1 s (High energy max 5 s); its own animation settles after 0.6 s.",
+          "sceneId": "sell",
+          "at": [
+            20.8333,
+            25.9667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "4.5 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "sell",
+          "at": [
+            21.6,
+            26.1
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 21.2 chars/s (limit 20).",
+          "sceneId": "sell",
+          "at": [
+            23.52,
+            24.13
+          ],
+          "evidence": [
+            "And gave part"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page reads at 23.4 chars/s (limit 20).",
+          "sceneId": "sell",
+          "at": [
+            24.13,
+            25.07
+          ],
+          "evidence": [
+            "of the money to groups"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.static-span",
+          "category": "visual",
+          "severity": "minor",
+          "message": "4.1 s without a meaningful visual change (High energy allows 3 s).",
+          "sceneId": "payoff",
+          "at": [
+            32.2,
+            36.3
+          ],
+          "evidence": [
+            "measured on the rendered video (stage area, captions and branding excluded)"
+          ],
+          "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+          "subjective": false
+        }
+      ]
+    },
+    "packaging": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "recommended: \"Adidas Sold €1.4 Billion of Kanye’s Leftover Yeezys\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "pass",
+          "detail": "shared with hook: adida, kanye · with payoff: sold, €1.4, billion"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "No natural loop (51/100), and none is needed — the story closes on its own (closure 100%). Do not force one."
+        }
+      ],
+      "findings": []
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.timeline.runtime-target",
+      "category": "technical",
+      "severity": "major",
+      "message": "Runtime target: 38.97 s (target 40–65 s)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 7 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 00000144d95d7580] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.review-pending",
+      "category": "research",
+      "severity": "major",
+      "message": "10 cited claim(s) await human source review: C04, C05, C06, C07, C08, C09, C10, C11, C12, C16.",
+      "evidence": [],
+      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "major",
+      "message": "5.2 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        5.2
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "major",
+      "message": "Scene \"at-risk\" holds for 8.4 s (High energy max 5 s); its own animation settles after 1.3 s.",
+      "sceneId": "at-risk",
+      "at": [
+        8.9,
+        17.3333
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "major",
+      "message": "Scene \"payoff\" holds for 9.3 s (High energy max 5 s); its own animation settles after 1.6 s.",
+      "sceneId": "payoff",
+      "at": [
+        29.7,
+        38.9667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: So what happens to a mountain of his shoes?",
+      "sceneId": "cold-open",
+      "at": [
+        2.549,
+        2.549
+      ],
+      "evidence": [
+        "So what happens to a mountain of his shoes?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: Destroy them all?",
+      "sceneId": "burn",
+      "at": [
+        17.557,
+        17.557
+      ],
+      "evidence": [
+        "Destroy them all?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"Instead, Adidas sold them in batches\"?",
+      "sceneId": "sell",
+      "at": [
+        21.057,
+        21.057
+      ],
+      "evidence": [
+        "Instead, Adidas sold them in batches."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: By 2025?",
+      "sceneId": "gone",
+      "at": [
+        26.191,
+        26.191
+      ],
+      "evidence": [
+        "By 2025?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "burn",
+      "at": [
+        17.557,
+        18.523
+      ],
+      "evidence": [
+        "About $1.3 billion.",
+        "Destroy them all?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.69 words/s.",
+      "sceneId": "sell",
+      "at": [
+        23.517,
+        25.647
+      ],
+      "evidence": [
+        "And gave part of the money to groups fighting hate."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "deadzone",
+      "category": "retention",
+      "severity": "minor",
+      "message": "4.5 s without new information (limit 4.5 s for High energy).",
+      "at": [
+        29.37,
+        33.91
+      ],
+      "evidence": [],
+      "suggestion": "Add a new fact, number or reveal inside this stretch, or cut it.",
+      "subjective": false
+    },
+    {
+      "rule": "repetition",
+      "category": "retention",
+      "severity": "minor",
+      "message": "67% of this sentence's key words were already said.",
+      "sceneId": "payoff",
+      "at": [
+        29.924,
+        33.503
+      ],
+      "evidence": [
+        "Adidas feared losing €1.2 billion in sales."
+      ],
+      "suggestion": "Replace the repeated idea with a new fact or cut it.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        29.924,
+        33.503
+      ],
+      "evidence": [
+        "“Not one Yeezy shoe left.”",
+        "Adidas feared losing €1.2 billion in sales."
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"cold-open\" holds for 5.1 s (High energy max 5 s); its own animation settles after 1.6 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        5.1
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 22.1 chars/s (limit 20).",
+      "sceneId": "statement",
+      "at": [
+        5.32,
+        6.32
+      ],
+      "evidence": [
+        "It called his comments"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"sell\" holds for 5.1 s (High energy max 5 s); its own animation settles after 0.6 s.",
+      "sceneId": "sell",
+      "at": [
+        20.8333,
+        25.9667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "4.5 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "sell",
+      "at": [
+        21.6,
+        26.1
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 21.2 chars/s (limit 20).",
+      "sceneId": "sell",
+      "at": [
+        23.52,
+        24.13
+      ],
+      "evidence": [
+        "And gave part"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page reads at 23.4 chars/s (limit 20).",
+      "sceneId": "sell",
+      "at": [
+        24.13,
+        25.07
+      ],
+      "evidence": [
+        "of the money to groups"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.static-span",
+      "category": "visual",
+      "severity": "minor",
+      "message": "4.1 s without a meaningful visual change (High energy allows 3 s).",
+      "sceneId": "payoff",
+      "at": [
+        32.2,
+        36.3
+      ],
+      "evidence": [
+        "measured on the rendered video (stage area, captions and branding excluded)"
+      ],
+      "suggestion": "Add an in-scene change on a key narration word — a highlight, a reveal or a camera punch — or cut to a new visual.",
+      "subjective": false
+    }
+  ]
+}

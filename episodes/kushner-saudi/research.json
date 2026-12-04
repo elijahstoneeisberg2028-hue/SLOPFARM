@@ -1,0 +1,801 @@
+{
+  "$schema": "../../schema/research.schema.json",
+  "episodeId": "kushner-saudi",
+  "title": "The Saudi crown prince's $2 billion for Jared Kushner",
+  "preparedBy": "Claude (AI research assistant), first-pass research on 2026-12-03. Every source page was downloaded and converted to plain text, and every evidence quote was checked by script as a verbatim match against that text (quote marks/apostrophes and whitespace normalised): 73 of 73 quote segments matched on 2026-12-03. NEEDS HUMAN REVIEW before publication: this concerns living public figures (Jared Kushner, Crown Prince Mohammed bin Salman) and no one has been charged with anything; every review.status is pending and no claim is approved. INDEPENDENT FACT-CHECK DONE on 2026-12-03 by an independent fact-check subagent (fresh eyes): every cited source was re-downloaded and all 73 evidence segments re-matched verbatim (73/73; the Form ADV line differs only by a PDF hyphen/space artefact); every number, date, name and title re-checked; the NYT panel-minute wording was confirmed against a US syndicated copy (Seattle Times, S22: US spelling 'favor', dated 10 April 2022); newer material (Oct-Dec 2026: Garcia letters of 5 Oct and 18 Nov 2026, the November 2026 midterms, the Matthew Cole book dispute) was searched and recorded. Wording was corrected in C02, C03, C06, C07, C10, C11, C15, C16, C17. Every review.status remains pending: a human must still approve each claim before publication.",
+  "preparedOn": "2026-12-03",
+  "summary": "About six months after leaving the White House (the NYT's 'Six months'), where as senior adviser to his father-in-law President Trump he led Middle East policy (the Abraham Accords) and built a 'friendship and informal alliance' with Saudi Crown Prince Mohammed bin Salman, Jared Kushner secured a $2 billion commitment from Saudi Arabia's Public Investment Fund (PIF) for his new private-equity firm Affinity Partners. The New York Times reported in April 2022, from previously undisclosed PIF minutes, that the fund's screening panel cited 'the inexperience of the Affinity Fund management', operational due diligence 'unsatisfactory in all aspects', a fee that 'seems excessive' and 'public relations risks'; all four members present said they were 'not in favor of Project Astro'. Within days the full PIF board, led by the crown prince, approved the deal; a staff letter said it 'aims to form a strategic relationship with the Affinity Partners Fund and its founder, Jared Kushner'. The PIF was to pay a 1.25% annual management fee (Mnuchin's fund got 1%). Qatar's and the UAE's wealth funds and others also invested. In September 2024 Senate Finance Committee chair Ron Wyden wrote, based on a briefing Affinity gave his staff, that Affinity had collected about $157 million in management fees from foreign investors, including $87 million from the Saudi PIF, while its funds had 'not distributed a penny of earnings back to clients'. House Oversight Democrats (Jamie Raskin, later Robert Garcia) and Wyden pressed for documents and in October 2024 asked the Justice Department for a special counsel on the Foreign Agents Registration Act; these are congressional (then minority) inquiries, not legal proceedings, and no charge has been found. After Democrats won the House in the 3 Nov 2026 midterms, Garcia wrote to Kushner on 18 Nov 2026 demanding he preserve records ahead of the 120th Congress (from Jan 2027). Affinity's assets grew to $4.8 billion by end-2024 and its March 2026 SEC Form ADV reports about $6.16 billion of regulatory assets under management, about 99% from non-U.S. persons. In Trump's second term Kushner, with no official title, helped negotiate the October 2025 Gaza ceasefire; on 60 Minutes he said 'What people call conflicts of interests, Steve and I call experience and trusted relationships'. In 2025-26 PIF, Silver Lake and Affinity bought Electronic Arts in a deal EA called the 'largest all-cash sponsor take-private investment in history' (closed 4 August 2026). In March 2026 Garcia and Wyden estimated Affinity collected over $60 million in 2025 fees, $39 million from the Saudi government; Affinity says it has 'abided by all laws and regulations'.",
+  "method": "Primary and official material first: the PIF panel minutes as quoted by The New York Times (David D. Kirkpatrick and Kate Kelly, April 2022; read in full via the bdnews24 syndicated copy credited to The New York Times, because nytimes.com is paywalled to the research tool), Senate Finance Committee letters and releases (Wyden, June and September 2024), House Oversight Committee Democrats' releases and letters (Raskin 2023, Raskin-Wyden October 2024, Garcia-Wyden March 2026 letters to Affinity and to the White House), Affinity's own SEC Form ADV (A Fin Management LLC, CRD 315482, annual amendment of 22 March 2026, read from the SEC IAPD PDF), Electronic Arts' and PIF's own deal announcements, CBS News' official 60 Minutes transcript, and Kushner's own X post as quoted by Fox News. Then Reuters (via Yahoo Finance), NPR, Al-Monitor and Mediaite for context. Every page was downloaded on 2026-12-03 and converted to plain text; evidence quotes are verbatim substrings of that text. Pages that refused or were not opened: nytimes.com (paywall; NYT used via syndicated/republished copies only), Bloomberg (paywall; not opened), Axios 2024 and 2026 pieces (HTTP 403), reuters.com (401; Reuters read via Yahoo Finance syndication), The Atlantic and CNN (not opened). Legal stage: no court case, charge or regulatory action concerning the PIF investment was found; congressional letters, a request for a special counsel and minority-staff estimates are recorded as such (legalStage 'none' throughout). Critics' words ('compensation scheme', 'corrupt', 'grift') are recorded only as attributed opinion; Kushner's, Affinity's and the White House's defences are recorded as claims (C12, C13, C16). The schema has no top-level discrepancies list, so discrepancies are recorded in each claim's 'discrepancy' field. Latest item found: Fox News, 2 Oct 2026 (Kushner's X post); nothing later on the PIF/fees story was opened. INDEPENDENT FACT-CHECK (2026-12-03): sources re-downloaded with curl and converted to text; quotes re-matched by a separate script. The NYT original remained paywalled (HTTP 403) and archive copies were not used; the US syndicated copy at seattletimes.com (S22, 'originally published at nytimes.com', byline David D. Kirkpatrick and Kate Kelly, dated 10 April 2022) was used to confirm the minute wording and American spelling. Additional sources added: S22-S26.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Before giving billions to Jared Kushner, Saudi investment fund had big doubts",
+      "publisher": "The New York Times (syndicated via bdnews24.com)",
+      "author": "David D. Kirkpatrick and Kate Kelly",
+      "url": "https://bdnews24.com/business/before-giving-billions-to-jared-kushner-saudi-investment-fund-had-big-doubts",
+      "published": "2022-04-10",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "The key source: quotes previously undisclosed PIF documents (minutes of the board investment committee's 30 June 2021 meeting; written staff responses; a 5 July 2021 staff letter). Original: https://www.nytimes.com/2022/04/10/us/jared-kushner-saudi-investment-fund.html (dated 10 Apr 2022 in Wyden's footnote, S02); not opened (paywall). The bdnews24 copy (page metadata 2022-04-11, author 'The New York Times', byline 'David D Kirkpatrick and Kate Kelly') uses British spellings ('favour', 'capitalise'), so on-screen quotes should be checked against the NYT original. The underlying PIF documents themselves were not seen by the research tool. [Fact-check 2026-12-03] Wording of every S01 evidence quote confirmed identical (apart from British spellings 'favour'/'capitalise') in the US syndicated copy S22 (Seattle Times, 10 April 2022, 3:35 pm). Use S22's American spellings on screen. The panel is described as 'The five-member board investment committee'; four members attended the 30 June 2021 meeting."
+    },
+    {
+      "id": "S02",
+      "title": "Letter from Senate Finance Committee Chairman Ron Wyden to Chad Mizelle, Chief Legal Officer, Affinity Partners",
+      "publisher": "U.S. Senate Committee on Finance",
+      "author": "Sen. Ron Wyden",
+      "url": "https://www.finance.senate.gov/imo/media/doc/chairman_wyden_to_affinity_partnerspdf.pdf",
+      "published": "2024-09-24",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Primary source for the $157 million / $87 million fee figures, the 1.25% PIF fee and 2% for other investors, deployment ($535 million by end-2023; $1.1 billion by July 2024) and 'no return'. Figures are from a 24 July 2024 briefing Affinity gave committee staff, as described by Wyden; they are not audited and Affinity's own account of the briefing was not found. The letter's characterisations ('compensation scheme', 'circumvent FARA') are the chairman's opinion and must be attributed."
+    },
+    {
+      "id": "S03",
+      "title": "Wyden Investigation of Kushner Firm Continues: New Letter Outlines Affinity Partners Fee Structure, Lack of Return to Investors, Questionable Deals with Foreign Governments",
+      "publisher": "U.S. Senate Committee on Finance (press release)",
+      "url": "https://www.finance.senate.gov/chairmans-news/wyden-investigation-of-kushner-firm-continues-new-letter-outlines-affinity-partners-fee-structure-lack-of-return-to-investors-questionable-deals-with-foreign-governments",
+      "published": "2024-09-25",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Release accompanying S02. Contains 'not distributed a penny of earnings back to clients' and the 'N/A' rate-of-return line."
+    },
+    {
+      "id": "S04",
+      "title": "Wyden Probes Kushner Firm Payments from Gulf States, Potential FARA Loophole",
+      "publisher": "U.S. Senate Committee on Finance (press release)",
+      "url": "https://www.finance.senate.gov/chairmans-news/wyden-probes-kushner-firm-payments-from-gulf-states-potential-fara-loophole",
+      "published": "2024-06-12",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Launch of the Senate Finance investigation (letter to Affinity CFO Lauren Key). Cites Affinity's 2024 Form ADV: Parallel Fund I '$2.97 billion in assets under management', 100% non-U.S. owned. Letter PDF: https://www.finance.senate.gov/imo/media/doc/chairman_wyden_to_fin_management_on_kushner_firm_paymentspdf.pdf (also downloaded)."
+    },
+    {
+      "id": "S05",
+      "title": "Letter from Chairman Ron Wyden to Lauren Key, Chief Financial Officer, A Fin Management LLC",
+      "publisher": "U.S. Senate Committee on Finance",
+      "author": "Sen. Ron Wyden",
+      "url": "https://www.finance.senate.gov/imo/media/doc/chairman_wyden_to_fin_management_on_kushner_firm_paymentspdf.pdf",
+      "published": "2024-06-12",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Cites the 2023 Form ADV: '$ 2,973,976,414 in assets under management attributable to non-United States persons'. Says Affinity uses a '2 and 20' fee structure."
+    },
+    {
+      "id": "S06",
+      "title": "Ranking Member Raskin Urges Chairman Comer to Subpoena Kushner's Investment Firm for Key Documents Illuminating Billions in Funding from Saudi Arabia and Other Gulf Monarchies",
+      "publisher": "House Committee on Oversight, Democrats (press release)",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-raskin-urges-chairman-comer-to-subpoena-kushner-s-investment-firm",
+      "published": "2023-08-31",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Minority (Democratic) release. Investigation launched in the 117th Congress; 15 Feb 2023 document request; Kushner's 'continued refusal to cooperate voluntarily' (Democrats' characterisation). Quotes Republican Chairman James Comer on CNN: Kushner 'crossed the line of ethics'. NB it says the $2 billion came 'two months after he left his White House position', which conflicts with the NYT's 'six months' (S01) — see C10 discrepancy."
+    },
+    {
+      "id": "S07",
+      "title": "Raskin, Wyden Call For Department of Justice to Appoint a Special Counsel to Investigate Jared Kushner for Acting as an Unregistered Foreign Agent",
+      "publisher": "House Committee on Oversight, Democrats (press release)",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/raskin-wyden-call-department-justice-appoint-special-counsel-investigate-jared",
+      "published": "2024-10-24",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Request to Attorney General Merrick Garland. A request by legislators, not a legal proceeding. No report of a special counsel being appointed, or of any FARA charge, was found. Letter PDF: https://www.finance.senate.gov/imo/media/doc/wyden_raskin_kushner_fara.pdf (downloaded)."
+    },
+    {
+      "id": "S08",
+      "title": "Letter from Ranking Members Robert Garcia and Ron Wyden to Affinity Partners re Kushner fundraising",
+      "publisher": "House Committee on Oversight and Government Reform, Democrats / Senate Committee on Finance, Democrats",
+      "author": "Rep. Robert Garcia and Sen. Ron Wyden",
+      "url": "https://oversightdemocrats.house.gov/imo/media/doc/2026-03-19garciawydenlettertoaffinitypartnersrekushnerfundraisingfinal.pdf",
+      "published": "2026-03-19",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Minority letter; requested answers by 2 April 2026 (no response found). Gives the Democrats' own ESTIMATES: >$60 million foreign fees in 2025 incl. $39 million from the Saudi government; >$110 million from Saudi Arabia since 2021. Calls the arrangement 'not only criminal' and a 'grift' — opinion of the signatories, never narrate as fact. Footnote 2 dates the Reuters $4.8bn story 'Mar. 28, 2026' but its URL ends 2025-03-28 (Reuters S13 is 28 Mar 2025)."
+    },
+    {
+      "id": "S09",
+      "title": "Letter from Ranking Members Robert Garcia and Ron Wyden to the White House (Susie Wiles and David Warrington) re Kushner fundraising",
+      "publisher": "House Committee on Oversight and Government Reform, Democrats / Senate Committee on Finance, Democrats",
+      "author": "Rep. Robert Garcia and Sen. Ron Wyden",
+      "url": "https://oversightdemocrats.house.gov/imo/media/doc/2026-03-19garciawydenlettertowhrekushnerfundraisingfinal.pdf",
+      "published": "2026-03-19",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Companion letter to S08 with the same fee estimates."
+    },
+    {
+      "id": "S10",
+      "title": "Ranking Members Robert Garcia and Ron Wyden Investigate Jared Kushner Raising Billions from Middle East Governments While Negotiating U.S. Foreign Policy",
+      "publisher": "House Committee on Oversight and Government Reform, Democrats (press release)",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/ranking-members-robert-garcia-and-ron-wyden-investigate-jared-kushner-raising-billions-from-middle-east-governments-while-negotiating-us-foreign-policy",
+      "published": "2026-03-19",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Statements by Garcia and Wyden (opinion; attribute)."
+    },
+    {
+      "id": "S11",
+      "title": "Democrats Demand Answers on Jared Kushner's Mideast Business Dealings",
+      "publisher": "The New York Times (republished on Rep. Robert Garcia's House website, 'In the News')",
+      "url": "https://robertgarcia.house.gov/media/in-the-news/new-york-times-democrats-demand-answers-jared-kushners-mideast-business-dealings",
+      "published": "2026-03-19",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "NYT article as reposted by a party to the dispute (Garcia's office); text appears to be the NYT article ('on Thursday' = 19 Mar 2026). Byline not shown. Contains Affinity CLO Ian Brekke's and White House spokeswoman Anna Kelly's statements, and the NYT's statement that Kushner 'holds no official government role'. Says the lawmakers estimated '$129 million' in Saudi fees 2021-2025, whereas the letters (S08, S09) say 'more than $110 million' since 2021 — see C11. Should be confirmed against nytimes.com."
+    },
+    {
+      "id": "S12",
+      "title": "Form ADV (Uniform Application for Investment Adviser Registration), A Fin Management LLC, Annual Amendment - All Sections",
+      "publisher": "U.S. Securities and Exchange Commission, Investment Adviser Public Disclosure (IAPD)",
+      "url": "https://reports.adviserinfo.sec.gov/reports/ADV/315482/PDF/315482.pdf",
+      "published": "2026-03-22",
+      "accessed": "2026-12-03",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Affinity's own regulatory filing (CRD 315482; SEC file 801-122021; filing timestamp 3/22/2026 10:07:37 AM). Item 5.F: discretionary regulatory AUM $6,160,297,411 in 6 accounts; $6,097,061,904 attributable to non-U.S. persons. Schedule D gross asset values include Affinity Partners Parallel Fund I LP $4,307,145,842, Co-Invest Delta LP $1,193,319,132, Co-Invest Sigma LP $596,596,930, Affinity Partners Fund I LP $45,179,176 (read from text extraction; the PDF text layer repeats sections, so values should be re-read on the PDF). This URL always serves the LATEST filing; the earlier filings cited by S04/S05/S08/S13 are no longer at this URL. Regulatory AUM for private funds is a regulatory measure (gross assets, and per Form ADV instructions generally including uncalled commitments) — editor to confirm before calling it 'money invested'."
+    },
+    {
+      "id": "S13",
+      "title": "Kushner's Affinity's assets jump to $4.8 billion after Gulf cash injection",
+      "publisher": "Reuters (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/news/kushners-affinitys-assets-jump-4-163548585.html",
+      "published": "2025-03-28",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Reuters, London. reuters.com refused the tool (401); syndicated copy read. Byline not captured."
+    },
+    {
+      "id": "S14",
+      "title": "UAE, Qatar investments fuel Jared Kushner's firm assets to $4.8 billion",
+      "publisher": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2025/03/uae-qatar-investments-fuel-jared-kushners-firm-assets-48-billion",
+      "published": "2025-03-28",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Partly paywalled. Relays a Bloomberg report (not opened) that '$287 million was generated from gains' in 2024 (a source's figure, unaudited)."
+    },
+    {
+      "id": "S15",
+      "title": "Jared Kushner and Steve Witkoff's extended 60 Minutes interview (transcript)",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/jared-kushner-and-steve-witkoffs-extended-60-minutes-interview/",
+      "published": "2025-10-19",
+      "accessed": "2026-12-03",
+      "type": "primary",
+      "reliability": "high",
+      "notes": "Official CBS transcript of Lesley Stahl's interview, aired 19 Oct 2025. Kushner's own words. CBS prints 'conflicts of interests' (plural 'interests'); the Rev.com transcript (https://www.rev.com/transcripts/kushner-and-witkoff-on-60-minutes, also downloaded) has 'conflicts of interest'."
+    },
+    {
+      "id": "S16",
+      "title": "Jared Kushner says business ties help him broker peace",
+      "publisher": "NPR (All Things Considered transcript)",
+      "author": "Adrian Florido with Franco Ordoñez",
+      "url": "https://www.npr.org/2025/10/22/nx-s1-5581428/jared-kushner-says-business-ties-help-him-broker-peace",
+      "published": "2025-10-22",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Kushner's role in the Gaza ceasefire; Trump's 'We need that brain on occasion' remark; ex-ambassador Daniel Shapiro's balanced comment."
+    },
+    {
+      "id": "S17",
+      "title": "EA Announces Completion of Acquisition by PIF, Silver Lake, and Affinity Partners",
+      "publisher": "Electronic Arts Inc. (press release)",
+      "url": "https://www.ea.com/en-us/news/ea-announces-completion-of-acquisition",
+      "published": "2026-08-04",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Company release, Redwood City, 4 Aug 2026. Boilerplate: Affinity 'With over $6B under management'. Does not disclose Affinity's share of the equity."
+    },
+    {
+      "id": "S18",
+      "title": "Electronic Arts announces completion of acquisition by PIF, Silver Lake, and Affinity Partners",
+      "publisher": "Public Investment Fund (PIF newswire)",
+      "url": "https://www.pif.gov.sa/en/news-and-insights/newswire/2026/electronic-arts-announces-completion-of-acquisition-by-pif-silver-lake-and-affinity-partners/",
+      "published": "2026-08-04",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "PIF's own release (page metadata datePublished 8/4/2026). PIF has not commented publicly on its Affinity investment process (S01: 'declined to comment')."
+    },
+    {
+      "id": "S19",
+      "title": "EA Announces Agreement to be Acquired by PIF, Silver Lake, and Affinity Partners for $55 Billion",
+      "publisher": "Electronic Arts Inc. (press release)",
+      "url": "https://www.ea.com/news/ea-announces-agreement-to-be-acquired",
+      "published": "2025-09-29",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Deal terms: ~$55 billion enterprise value, $210/share, PIF rolling over its 9.9% stake, ~$36 billion equity and $20 billion JPMorgan debt; 'largest all-cash sponsor take-private investment in history' is EA's own description. Title taken from search results; the page headline as read begins with the subtitle line."
+    },
+    {
+      "id": "S20",
+      "title": "Jared Kushner scolds CNN over 'deeply misleading' report, says key info buried behind paywall",
+      "publisher": "Fox News",
+      "author": "Brian Flood",
+      "url": "https://www.foxnews.com/media/jared-kushner-scolds-cnn-deeply-misleading-report-says-key-info-buried-paywall.amp",
+      "published": "2026-10-02",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Quotes Kushner's own X post (Friday 2 Oct 2026) in response to a CNN report (1 Oct 2026, not opened) on Affinity's stake in Israel's Phoenix Financial. Kushner's post itself on X was not opened."
+    },
+    {
+      "id": "S21",
+      "title": "Jared Kushner Reportedly Seeks $5B From Middle East Governments for His Firm While Serving as Envoy",
+      "publisher": "Mediaite (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/articles/jared-kushner-reportedly-seeks-5b-005742323.html",
+      "published": "2026-03-17",
+      "accessed": "2026-12-03",
+      "type": "secondary",
+      "reliability": "medium",
+      "notes": "Relays the NYT (13 Mar 2026, not opened) and Axios. Quotes Kushner's Dec 2024 'Invest Like the Best' podcast remarks (podcast not opened). Says Trump appointed Kushner to the 'unofficial position' of 'special peace envoy' in Feb. 2026 — not confirmed from an official source."
+    },
+    {
+      "id": "S22",
+      "title": "Before giving billions to Jared Kushner, Saudi investment fund had big doubts",
+      "publisher": "The New York Times (syndicated via The Seattle Times)",
+      "author": "David D. Kirkpatrick and Kate Kelly",
+      "url": "https://www.seattletimes.com/nation-world/before-giving-billions-to-jared-kushner-saudi-investment-fund-had-big-doubts/",
+      "published": "2022-04-10",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Added by the independent fact-check. US syndicated copy of the NYT article ('This story was originally published at nytimes.com'; 'April 10, 2022 at 3:35 pm'). American spelling: 'stated that they are not in favor of Project Astro.' Same text also at union-bulletin.com (Seattle Times syndication). Use this copy for on-screen quotes."
+    },
+    {
+      "id": "S23",
+      "title": "Letter from Ranking Member Robert Garcia to Jared Kushner re Affinity Partners' Israeli investment",
+      "publisher": "House Committee on Oversight and Government Reform, Democrats",
+      "author": "Rep. Robert Garcia",
+      "url": "https://oversightdemocrats.house.gov/imo/media/doc/2026-10-05garciatojaredkushnerreaffinitypartnersisraeliinvestment.pdf",
+      "published": "2026-10-05",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Added by the independent fact-check. Minority letter following CNN's 1 Oct 2026 report. States that in July 2026 Affinity sold a quarter of its Phoenix Financial stake 'for a return of more than $340 million' — relevant to dating the 2024 'no return' figure (C07). Characterisations ('conflicts of interest') are the signatory's opinion."
+    },
+    {
+      "id": "S24",
+      "title": "Letter from Ranking Member Robert Garcia to Jared Kushner re 120th Congress (records preservation)",
+      "publisher": "House Committee on Oversight and Government Reform, Democrats",
+      "author": "Rep. Robert Garcia",
+      "url": "https://oversightdemocrats.house.gov/imo/media/doc/2026-11-18garciatojaredkushnerre120thcongress.pdf",
+      "published": "2026-11-18",
+      "accessed": "2026-12-03",
+      "type": "official",
+      "reliability": "high",
+      "notes": "Added by the independent fact-check. Post-midterm letter demanding Kushner 'preserve all records' and saying Oversight Democrats intend to act in the 120th Congress. Its words 'disguised payoffs' are an allegation framed as 'concerns' — never narrate as fact."
+    },
+    {
+      "id": "S25",
+      "title": "Democrats win sizable US House majority amid sweep of close races",
+      "publisher": "States Newsroom (via Idaho Capital Sun)",
+      "author": "Jennifer Shutt and Ariana Figueroa",
+      "url": "https://idahocapitalsun.com/2026/11/04/repub/democrats-win-sizable-us-house-majority-amid-sweep-of-close-races/",
+      "published": "2026-11-04",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "high",
+      "notes": "Added by the independent fact-check. AP called the House for Democrats on 4 Nov 2026; the new Congress convenes in January 2027. Committee chairmanships for 2027 were not confirmed."
+    },
+    {
+      "id": "S26",
+      "title": "Jared Kushner Sues Journalist for Hundreds of Millions Over Disputed $2B Secret Foreign Account Claims",
+      "publisher": "International Business Times UK",
+      "author": "Terence Repelente",
+      "url": "https://ibtimes.co.uk/jared-kushner-defamation-lawsuit-secret-foreign-accounts-1836542",
+      "published": "2026-12-03",
+      "accessed": "2026-12-03",
+      "type": "contemporaneous",
+      "reliability": "medium",
+      "notes": "Added by the independent fact-check, for the EXCLUDED list only. Reports that Kushner filed a defamation suit on 3 Dec 2026 in federal court in West Palm Beach against journalist Matthew Cole and Simon & Schuster over the October 2026 book 'Princes and Thieves'. Single source, read via a summarising fetch tool (not verbatim-checked); the article says the alleged accounts 'are separate from the publicly documented $2 billion investment'."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "In mid-2021, about six months after Jared Kushner left the White House (20 Jan 2021), Saudi Arabia's Public Investment Fund (PIF), whose board is led by Crown Prince Mohammed bin Salman, approved a $2 billion investment commitment in Kushner's newly formed private-equity firm, Affinity Partners.",
+      "category": "fact",
+      "historicalDate": "2021-07",
+      "value": 2000000000,
+      "unit": "USD, committed (not all drawn at once)",
+      "evidence": "The New York Times (S01): \"Six months after leaving the White House, Jared Kushner secured a $2 billion investment from a fund led by the Saudi crown prince, a close ally during the Trump administration, despite objections from the fund's advisers about the merits of the deal.\" … The New York Times (S01): \"The Saudis had stipulated that Kushner's firm could draw down only $500 million of the $2 billion commitment before \"having a qualified investment team in place, onboarding core operational professionals and constructing the investment committee.\"\" … Sen. Ron Wyden (S02): \"specifically a 1.25 percent fee on the $2 billion in funds committed to Affinity from June 2021 through August 2026.\" … Reuters (S13): \"Saudi Arabia has invested $2 billion in Affinity Partners, according to congressional investigators.\" … The New York Times via The Seattle Times (S22): \"Six months after leaving the White House, Jared Kushner secured a $2 billion investment from a fund led by the Saudi crown prince, a close ally during the Trump administration, despite objections from the fund’s advisers about the merits of the deal.\"",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S13",
+        "S22"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Timing: NYT says 'Six months after leaving the White House' (Kushner left with Trump on 20 Jan 2021; panel met 30 June 2021, board approved 'within days'). House Oversight Democrats' 2023 release (S06) relays Chairman Comer as saying 'two months after' — inconsistent with the documents; use 'six months'. Wyden (S02) dates the commitment period from June 2021. [Fact-check 2026-12-03] 'Two months' in S06 is the House Democrats' release wording describing Comer's CNN appearance; it is not shown as Comer's own words. Dates: panel 30 June 2021; board approval 'within days' (early July 2021) = about 5.5 months after 20 Jan 2021, so 'about six months' / the NYT's 'Six months' is fair. Wyden (S02) says the $2bn was committed 'from June 2021'. The NYT story was published online 10 April 2022 (S22); the bdnews24 copy is dated 11 April.",
+      "caveats": "$2 billion is a COMMITMENT, drawn down over time; the PIF initially capped drawdowns at $500 million until a team was in place (S01). How much has actually been called was not found. Say 'committed $2 billion' or 'a $2 billion investment' — not 'handed Kushner $2 billion in cash'. The money went into Affinity-managed funds for investment; it was not a payment to Kushner personally (his firm earns fees on it — see C05/C06). Safe narration: 'Six months after leaving the White House, Jared Kushner's new fund got a $2 billion commitment from Saudi Arabia's wealth fund — chaired by the crown prince.' [Fact-check 2026-12-03] Hook (g): '$2 billion commitment', approved by the PIF board in early July 2021 (within days of the 30 June 2021 panel meeting); first reported in detail by the NYT on 10 April 2022. On screen 'committed $2 billion' — not 'paid' or 'gave Kushner'.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat 3 Dec 2026 (\"approve and make public\") after independent fact-check"
+      }
+    },
+    {
+      "id": "C02",
+      "claim": "According to minutes of the PIF board investment committee's 30 June 2021 meeting, reported by The New York Times on 10 April 2022, the panel's objections included 'the inexperience of the Affinity Fund management', the possibility that the kingdom would be responsible for 'the bulk of the investment and risk', operational due diligence found 'unsatisfactory in all aspects', a proposed asset management fee that 'seems excessive', and 'public relations risks' from Kushner's prior role as a senior adviser to President Trump.",
+      "category": "quote",
+      "historicalDate": "2021-06-30",
+      "evidence": "The New York Times (S01): \"Those objections included: \"the inexperience of the Affinity Fund management\"; the possibility that the kingdom would be responsible for \"the bulk of the investment and risk\"; due diligence on the fledgling firm's operations that found them \"unsatisfactory in all aspects\"; a proposed asset management fee that \"seems excessive\"; and \"public relations risks\" from Kushner's prior role as a senior adviser to his father-in-law, former President Donald Trump, according to minutes of the panel's meeting June 30.\" … The New York Times (S01): \"A panel that screens investments for the main Saudi sovereign wealth fund cited concerns about the proposed deal with Kushner's newly formed private equity firm, Affinity Partners, previously undisclosed documents show.\" … Sen. Ron Wyden (S02): \"The expertise of the [general partner] isn't relevant to the objective of the fund. Even the case studies presented focused on real estate only. Also, the operational [due diligence] shows that they are unsatisfactory in all aspects.\" … The New York Times via The Seattle Times (S22): \"Those objections included: “the inexperience of the Affinity Fund management”; the possibility that the kingdom would be responsible for “the bulk of the investment and risk”; due diligence on the fledgling firm’s operations that found them “unsatisfactory in all aspects”; a proposed asset management fee that “seems excessive”; and “public relations risks” from Kushner’s prior role as a senior adviser to his father-in-law, former President Donald Trump, according to minutes of the panel’s meeting June 30.\"",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S22"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Wyden's letter (S02) paraphrases the 'inexperience' objection as of 'Affinity's management'; the NYT quotes the minutes as 'the inexperience of the Affinity Fund management'. Use the NYT wording. Wyden cites the NYT article as 10 Apr 2022; the syndicated copy is dated 11 Apr 2022. [Fact-check 2026-12-03] Confirmed identical wording in the US copy (S22). NYT online date is 10 April 2022 (S22). Wyden's letter attributes the block quote ('unsatisfactory in all aspects') to PIF 'professional staff'; the NYT attributes the objections to the panel minutes and written responses — use the NYT framing.",
+      "caveats": "These are quotations from internal PIF documents as reported by the NYT; the research tool did not see the documents, and the PIF 'declined to comment on its investment process' (S01). On screen, attribute: 'PIF panel minutes, via The New York Times'. Any reconstructed minutes on screen must be labelled RECONSTRUCTION. Safe narration: 'The fund's own screening panel objected — citing \"the inexperience of the Affinity Fund management\" and a fee that \"seems excessive\".' [Fact-check 2026-12-03] Exact on-screen wording, hooks (a) and (b): “the inexperience of the Affinity Fund management” and a fee that “seems excessive” — source line: 'PIF panel minutes, 30 June 2021, via The New York Times (10 Apr 2022)'. 'Seems excessive' referred to the PROPOSED asset-management fee.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat 3 Dec 2026 (\"approve and make public\") after independent fact-check"
+      }
+    },
+    {
+      "id": "C03",
+      "claim": "All four members of the five-member PIF board investment committee who attended the 30 June 2021 meeting 'stated that they are not in favor of Project Astro' (the code name for the Kushner deal); within days the PIF's board, led by Crown Prince Mohammed bin Salman, passed a resolution approving it. A 5 July 2021 staff letter said the investment 'aims to form a strategic relationship with the Affinity Partners Fund and its founder, Jared Kushner.'",
+      "category": "fact",
+      "historicalDate": "2021-07-05",
+      "evidence": "The New York Times via The Seattle Times (S22): \"The minutes record that all four panel members attending the meeting “stated that they are not in favor of Project Astro.”\" … The New York Times (S01): \"But within days, the board had passed a resolution approving the deal, documents show.\" … The New York Times (S01): \"But days later, the full board of the $620 billion Public Investment Fund — led by Crown Prince Mohammed bin Salman, Saudi Arabia's de facto ruler and a beneficiary of Kushner's support when he worked as a White House adviser — overruled the panel.\" … The New York Times (S01): \"\"This investment aims to form a strategic relationship with the Affinity Partners Fund and its founder, Jared Kushner,\" the letter said.\" … Sen. Ron Wyden (S02): \"However, the Saudi PIF's full Board of Directors, led by Crown Prince Mohammed Bin Salman, reportedly overruled the investment committee and approved the investment in Affinity.\" … The New York Times via The Seattle Times (S22): \"The five-member board investment committee evaluating Kushner’s proposal referred to it with the code name Project Astro.\" … The New York Times via The Seattle Times (S22): \"Al-Rumayyan, in this case, suggested raising the panel’s “views and decision” to the fund’s board, led by the Crown Prince Mohammed.\"",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S22"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "RESOLVED by fact-check 2026-12-03: the US copy (S22) reads 'not in favor' (American spelling); bdnews24 (S01) has the British 'favour'. Use 'favor' on screen. The committee had five members; four attended and all four said they were not in favor.",
+      "caveats": "'Overruled' is the NYT's word; the documents show the board approved the deal after the panel voted against it. The NYT notes Saudi officials say the PIF 'operates autonomously'. Do not say the crown prince personally signed or ordered it; say 'the board, chaired by the crown prince'. The 5 July letter was written by fund staff to a board member who had questioned the size of the investment (S01). Safe narration: 'All four panel members said no. Days later, the board — chaired by the crown prince — approved it anyway.' [Fact-check 2026-12-03] Hook (c) exact: “stated that they are not in favor of Project Astro.” Say 'all four panel members at the meeting' (not 'the whole panel' or 'all five'). The panel chair, Yasir al-Rumayyan, 'appeared to concur' and suggested raising the matter to the board (S22). Do not say MBS personally overruled or ordered it.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat 3 Dec 2026 (\"approve and make public\") after independent fact-check"
+      }
+    },
+    {
+      "id": "C04",
+      "claim": "As a senior White House adviser to President Trump, Kushner had developed a friendship and informal alliance with Crown Prince Mohammed bin Salman, helped negotiate the Abraham Accords and helped broker $110 billion in weapons sales to Saudi Arabia; he had little private-equity experience before founding Affinity.",
+      "category": "fact",
+      "historicalDate": "2017-2021",
+      "evidence": "The New York Times (S01): \"While advising Trump, Kushner developed a friendship and informal alliance with the Saudi crown prince.\" … The New York Times (S01): \"He helped negotiate a series of agreements, called the Abraham Accords, opening diplomatic relations between Israel and other Arab monarchies.\" … The New York Times (S01): \"In Washington, Kushner had also helped broker $110 billion in weapons sales to Saudi Arabia over 10 years.\" … The New York Times (S01): \"Kushner, whose fund has not publicly disclosed a theme or focus, has little experience or track record in private equity.\"",
+      "sourceIds": [
+        "S01"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "The NYT also reports Kushner 'played a leading role' defending the crown prince after the Khashoggi killing — accurate per S01 but a heavy, separate topic; avoid in a 40-second Short unless handled with care. '$110 billion over 10 years' was an announced package, not delivered sales. Safe narration: 'As Trump's senior adviser, Kushner ran Middle East policy and grew close to the Saudi crown prince.'",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat 3 Dec 2026 (\"approve and make public\") after independent fact-check"
+      }
+    },
+    {
+      "id": "C05",
+      "claim": "The PIF agreed to pay Affinity a 1.25% annual management fee on its $2 billion — about $25 million a year — compared with 1% for former Treasury Secretary Steven Mnuchin's fund, which got $1 billion from the PIF at about the same time despite Mnuchin's longer investing record. The PIF was to receive a stake of at least 28% in Kushner's main fund.",
+      "category": "figure",
+      "historicalDate": "2021-07",
+      "value": 25000000,
+      "unit": "USD per year (NYT calculation: 1.25% of $2 billion)",
+      "evidence": "The New York Times (S01): \"But the Saudis agreed to pay Mnuchin's firm only a 1% asset management fee, compared with 1.25% for Kushner's, the documents indicate. On a $2 billion investment, that would pay his firm $25 million a year, not including a share of any profits earned by the Affinity fund.\" … The New York Times (S01): \"The Saudi fund agreed to invest twice as much and on more generous terms with Kushner than it did at about the same time with former Treasury Secretary Steven Mnuchin — who was also starting a new fund — even though Mnuchin had a record as a successful investor before entering government, the documents show.\" … The New York Times (S01): \"The Saudi documents obtained by the Times say that in return for its investment, the Saudi fund would receive a stake of at least 28% in Kushner's main investment vehicle.\" … Sen. Ron Wyden (S02): \"specifically a 1.25 percent fee on the $2 billion in funds committed to Affinity from June 2021 through August 2026.\"",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "caveats": "1.25% was a DISCOUNT on the standard 2% private-equity fee (S01: both funds treated PIF as a 'cornerstone' investor). The panel nonetheless called the proposed fee 'excessive' (C02). Don't call 1.25% unusually high in absolute terms; the contrast is with Mnuchin's 1%. Safe narration: 'The fee: 1.25% a year — about $25 million annually.'",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C06",
+      "claim": "In a 24 September 2024 letter, Senate Finance Committee chair Ron Wyden wrote — based on information Affinity provided to committee staff, including a 24 July 2024 briefing on its fee agreements — that over the previous three years Affinity had collected approximately $157 million in management fees from foreign investors, including $87 million from the Saudi government (PIF), and was guaranteed about $90 million more through August 2026 ($50 million of it from the PIF).",
+      "category": "figure",
+      "historicalDate": "2024-09-24",
+      "value": 87000000,
+      "unit": "USD, management fees paid by the Saudi PIF to Affinity, mid-2021 to mid-2024 (as stated by Sen. Wyden from Affinity's briefing)",
+      "evidence": "Sen. Ron Wyden (S02): \"Over the last three years, Kushner-led Affinity has collected approximately $157 million in management fees from foreign investors while generating no return on investment for its clients. This includes $87 million in payments directly from the government of Saudi Arabia.\" … Sen. Ron Wyden (S02): \"On July 24, 2024, Affinity provided a briefing to Finance Committee Staff (\"the briefing\") which disclosed some information related to investment agreements between Affinity and foreign clients who have committed approximately $3 billion in capital to private investment funds managed by Affinity.\" … Sen. Ron Wyden (S02): \"Affinity is also guaranteed to collect an additional $90 million in management fees from foreign investors from now until August 2026, with $50 million of those additional fees coming from the Saudi PIF.\" … House Oversight Democrats (S07): \"Kushner's firm Affinity Partners has received as much as $157 million in fees from foreign clients—including $87 million from the Saudi government—while generating no return on investment\"",
+      "sourceIds": [
+        "S02",
+        "S07"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "The letter gives both 'approximately $157 million' and 'approximately $157.5 million'; S07 says 'as much as $157 million'. The brief's '$87 million in fees through 2023' is slightly off: the figures run to the July 2024 briefing ('Over the last three years'). [Fact-check 2026-12-03] The letter presents the $157.5m/$87m as following 'As a result of these investment agreements' disclosed in the briefing; it does not say Affinity itself stated the $87m total, so attribute to Wyden. Arithmetic note: 1.25% of $2bn is $25m a year, about $78m for June 2021-July 2024, below $87m; the letter does not explain the difference — do not show a calculation on screen. In December 2024 Affinity reportedly extended its first fund's investment period to 2029 (Bloomberg/Investing.com search result, not opened), after Wyden's 'through August 2026'.",
+      "caveats": "Verified as what Sen. Wyden wrote; the numbers originate from Affinity's own briefing as described by Wyden, are not audited, and no Affinity rebuttal of the figures was found. These are MANAGEMENT FEES paid to the firm (Kushner is its sole owner per S13), not personal payments to Kushner. Wyden was committee chair in 2024 (Democratic majority); by 2026 he was ranking member. Safe narration: 'By 2024, a Senate investigation found, Saudi Arabia alone had paid his firm $87 million in fees.' On screen: 'Source: Sen. Wyden letter, 24 Sept 2024'. [Fact-check 2026-12-03] Hook (d) exact: '$87 million' — 'Source: Sen. Ron Wyden letter, 24 Sept 2024'. Say 'according to Senator Wyden' — not 'Affinity admitted' and not 'Kushner pocketed'.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat 3 Dec 2026 (\"approve and make public\") after independent fact-check"
+      }
+    },
+    {
+      "id": "C07",
+      "claim": "Wyden's September 2024 letter and release said that, as of mid-2024, Affinity's funds had not yet generated any return on investment and had 'not distributed a penny of earnings back to clients', that client statements marked the annual rate of return 'N/A', and that Affinity had deployed only about $535 million of its roughly $3 billion by the end of 2023 and $1.1 billion by July 2024.",
+      "category": "fact",
+      "historicalDate": "2024-09-24",
+      "evidence": "Senate Finance Committee (S03): \"Affinity disclosed that its funds have not generated any return on investment and have not distributed a penny of earnings back to clients.\" … Sen. Ron Wyden (S02): \"According to financial statements and other documents sent to clients, Affinity has marked \"N/A\" for \"not applicable\" in line items related to the fund's annual rate of return.\" … Sen. Ron Wyden (S02): \"By the end of 2023, half way through the five-year investment period, Affinity only deployed approximately $535 million of client capital, less than 18 percent of the $3 billion in funds it is being paid to manage. By July 2024, that number had risen to just $1.1 billion, a third of its assets under management.\" … Sen. Ron Wyden (S02): \"the Committee has learned that Affinity's private investment funds have not yet generated any return on investment and have not distributed a penny of earnings back to clients.\" … Rep. Robert Garcia (S23): \"In July 2026, Affinity Partners sold a quarter of its stake in Phoenix Financial for a return of more than $340 million--five times the cost of its initial stock purchase.\"",
+      "sourceIds": [
+        "S03",
+        "S02",
+        "S23"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Later reports point to paper gains: a source quoted by Bloomberg (via Al-Monitor, S14) said $287 million was generated from gains in 2024; Kushner said in Oct 2026 that Affinity's Phoenix stake was 'up more than five times' (C16). Affinity's CLO said in March 2026 the firm 'does not collect fees unless its investments perform well' (S11), which conflicts with the guaranteed management fees Wyden described (S02). [Fact-check 2026-12-03] Now OUT OF DATE as a present-tense statement: Garcia's 5 Oct 2026 letter (S23, citing reporting) says Affinity realised a return of more than $340 million on a partial Phoenix sale in July 2026. Whether any of that was distributed to investors was not found. The release (S03) says 'Affinity disclosed'; the letter (S02) says 'the Committee has learned'.",
+      "caveats": "This describes the position as of mid/late 2024 per Wyden. 'No return' in a young private-equity fund often means no realised exits yet — the 2024 letter itself frames it against fees charged. It is NOT current performance. Do not narrate 'the fund lost money'. Safe narration: 'By 2024, according to Senator Wyden, investors had not received a penny of earnings back.' [Fact-check 2026-12-03] Hook (d) exact: “not distributed a penny of earnings back to clients” (Wyden, Sept 2024). Must be dated 'as of 2024' on screen and in narration; never 'still hasn't returned a penny'.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat 3 Dec 2026 (\"approve and make public\") after independent fact-check"
+      }
+    },
+    {
+      "id": "C08",
+      "claim": "Other Gulf state investors followed: sovereign wealth funds from Qatar and the UAE (each reported at about $200 million initially) and Taiwanese billionaire Terry Gou, paying 2% on about $1 billion; in 2024 Qatar's QIA and Abu Dhabi's Lunate added $1.5 billion, lifting Affinity's assets from $3 billion to $4.8 billion by end-2024.",
+      "category": "figure",
+      "historicalDate": "2024-12-31",
+      "value": 4800000000,
+      "unit": "USD, assets under management at end-2024 (per SEC filing as reported by Reuters)",
+      "evidence": "Sen. Ron Wyden (S02): \"Five other foreign investors, including sovereign wealth funds from Qatar, the United Arab Emirates (\"UAE\"), and Taiwanese billionaire Terry Gou, are paying even higher rates of 2 percent on the remaining $1 billion committed to Affinity.\" … House Oversight Democrats (S06): \"According to public reporting, the United Arab Emirates and Qatar each also invested $200 million with Affinity.\" … Reuters (S13): \"Affinity secured $1.5 billion of extra capital in 2024 from two of its existing investors - Abu Dhabi-based Lunate and Qatar's sovereign wealth fund the Qatar Investment Authority - Kushner told an investment podcast in December.\" … Reuters (S13): \"That injection helped lift its assets under management to $4.8 billion by the end of 2024, up from $3 billion the prior year, according to filings with the U.S. Securities and Exchange Commission under the company name A Fin Management LLC.\" … Reuters (S13): \"The sole owner of the company is Jared Kushner, the filing said.\" … Al-Monitor (S14): \"The filing reveals that nearly 99% of the assets in funds managed by Affinity are attributable to investors outside the United States.\"",
+      "sourceIds": [
+        "S02",
+        "S06",
+        "S13",
+        "S14"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Earlier AUM: NYT (S01) — main fund $2.5 billion in the 31 Mar 2022 SEC filing; House Democrats (S06) — 'over $3 billion' in March 2023; Wyden (S05) — $2,973,976,414 non-U.S. in the 2023 Form ADV. Mediaite (S21) says the Dec 2024 $1.5 billion came 'from Qatar's sovereign wealth fund' only; Reuters names Lunate and QIA — use Reuters. A Globes article (search result, not opened) gave $4.6 billion for end-2024. The '$200 million each' for Qatar/UAE is 'according to public reporting' (S06) — keep as reported.",
+      "caveats": "Affinity has not published its investor list; the identities come from congressional letters and press reports. The sixth investor was unidentified (S02). Safe narration: 'Qatar and the UAE's wealth funds piled in too.'",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C09",
+      "claim": "Affinity's SEC Form ADV annual amendment filed 22 March 2026 reports regulatory assets under management of $6,160,297,411 across six accounts, of which $6,097,061,904 (about 99%) is attributable to non-U.S. persons; EA's August 2026 release describes Affinity as having 'over $6B under management'.",
+      "category": "figure",
+      "historicalDate": "2026-03-22",
+      "value": 6160297411,
+      "unit": "USD, regulatory assets under management (Form ADV Item 5.F)",
+      "evidence": "SEC Form ADV, A Fin Management LLC (S12): \"Total: (c) $ 6,160,297,411 (f) 6\" … SEC Form ADV, A Fin Management LLC (S12): \"are non- United States persons? $ 6,097,061,904\" … SEC Form ADV, A Fin Management LLC (S12): \"Annual Amendment - All Sections Rev. 10/2021 3/22/2026 10:07:37 AM\" … Electronic Arts (S17): \"Affinity Partners is a Miami-based investment firm founded in 2021 by Jared Kushner. With over $6B under management and a team of 30+ professionals\"",
+      "sourceIds": [
+        "S12",
+        "S17"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "A Bloomberg headline (23 Mar 2026, not opened) reads 'Kushner Fund Backed by Mideast Saw Assets Jump to $6.2 Billion' — consistent with the filing's $6.16 billion when rounded. [Fact-check 2026-12-03] EA's September 2025 announcement (S19) described Affinity as 'With over $5.4B under management' (likely the 2025 figure behind Wikipedia's $5.4bn); EA's August 2026 release (S17) says 'over $6B'. Both are Affinity's boilerplate. Filing re-read 2026-12-03: still the 22 March 2026 annual amendment.",
+      "caveats": "Regulatory AUM is a regulatory measure, not cash invested or profit; for private funds it is generally based on gross asset value and may include uncalled commitments (editor to confirm wording). 6,097,061,904 / 6,160,297,411 = 98.97%. Say 'about $6 billion', 'about 99% from outside the U.S.'. Safe narration: 'Today his firm reports about $6 billion — 99% of it from outside America.' [Fact-check 2026-12-03] Form ADV gross asset values of the funds (Schedule D) were also re-read: Parallel Fund I LP $4,307,145,842; Co-Invest Delta $1,193,319,132; Co-Invest Sigma $596,596,930; Fund I LP $45,179,176. Do not call regulatory AUM 'money Kushner made' or 'profit'.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C10",
+      "claim": "Congressional Democrats have investigated the arrangement since the 117th Congress (2021-22): House Oversight Democrats requested documents (Ranking Member Jamie Raskin, 15 Feb 2023) and in August 2023 urged Republican Chairman James Comer to subpoena Affinity (Democrats said Comer had acknowledged on CNN that Kushner 'crossed the line of ethics'); Senate Finance chair Ron Wyden opened an investigation in June 2024; and in October 2024 Raskin and Wyden asked Attorney General Merrick Garland to appoint a special counsel to examine possible Foreign Agents Registration Act violations. No charge, special counsel appointment or court case was found.",
+      "category": "fact",
+      "historicalDate": "2024-10-24",
+      "evidence": "House Oversight Democrats (S06): \"The letter urges Chairman Comer to compel the production of documents in light of Mr. Kushner's continued refusal to cooperate voluntarily.\" … House Oversight Democrats (S06): \"The letter follows Chairman Comer's appearance on CNN in which he acknowledged that Kushner \"crossed the line of ethics\" by accepting $2 billion from the Saudi government in his private investment firm two months after he left his White House position\" … Senate Finance Committee (S04): \"Senate Finance Committee Chair Ron Wyden, D-Ore., today launched a new investigation of top Trump official Jared Kushner's investment firm Affinity Partners, which reported that 99 percent of the billions of dollars it manages comes from foreign sources, primarily the sovereign wealth funds of Saudi Arabia, the United Arab Emirates, and Qatar.\" … House Oversight Democrats (S07): \"called on Attorney General Merrick Garland to appoint a special counsel to investigate possible violations of the Foreign Agents Registration Act (FARA) by Jared Kushner\" … House Oversight Democrats (S06): \"Since Committee Democrats launched this investigation in the 117th Congress\" … Rep. Robert Garcia (S24): \"Oversight Democrats demand that you preserve all records, communications, and information relevant to the matters outlined in this letter.\" … States Newsroom (S25): \"The Associated Press, which States Newsroom looks to for the projected winner of congressional races, called the House for Democrats early Wednesday morning after the party passed the 218-seat threshold.\"",
+      "sourceIds": [
+        "S06",
+        "S04",
+        "S07",
+        "S24",
+        "S25"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "S06's 'two months after he left his White House position' conflicts with the NYT's 'Six months' (S01); the documents (June/July 2021) support six. S04 calls Kushner a 'top Trump official' though he held no office in June 2024 (Senate Finance wording). [Fact-check 2026-12-03] 'Two months after' is the Democrats' release wording, not shown as Comer's words. NEW (Nov 2026): Democrats won the House in the 3 Nov 2026 midterms (S25); on 18 Nov 2026 Ranking Member Garcia demanded Kushner preserve records for the 120th Congress (S24). Who will chair which committee in 2027 was not confirmed. Re-checked 2026-12-03: still no charge, special counsel or DOJ case found.",
+      "caveats": "These are congressional letters, requests and minority-party investigations — NOT legal proceedings, charges or findings of wrongdoing. Kushner has not been charged with any offence. The FARA theory is the legislators' allegation. 'Refusal to cooperate' is the Democrats' characterisation; Wyden's 2024 letter thanks Affinity for its 'cooperation' (S02). Safe narration: 'Democrats in Congress opened investigations. No charges have been brought.' [Fact-check 2026-12-03] Do not say 'Congress found' or 'investigators proved' anything; these are letters and requests. Do not predict subpoenas or hearings in 2027.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C11",
+      "claim": "On 19 March 2026, House Oversight ranking member Robert Garcia and Senate Finance ranking member Ron Wyden wrote to Affinity and the White House after a NYT report that Kushner was seeking at least $5 billion more from Middle East governments while acting as a Trump envoy; they estimated Affinity collected more than $60 million in foreign fees in 2025, including $39 million from the Saudi government, and asked for answers by 2 April 2026.",
+      "category": "figure",
+      "historicalDate": "2026-03-19",
+      "value": 39000000,
+      "unit": "USD, estimated 2025 fees from the Saudi government (Democrats' estimate)",
+      "evidence": "Garcia & Wyden letter (S08): \"We estimate that under the terms of Mr. Kushner's arrangement with foreign investors, Affinity collected more than $60 million in fees from foreign investors in 2025, including $39 million from the Saudi government.\" … Garcia & Wyden letter (S08): \"It appears that while Mr. Kushner is representing the U.S. government in negotiations in the Middle East, he is simultaneously seeking to raise at least $5 billion in additional foreign capital for his private equity firm, Affinity Partners.\" … Garcia & Wyden letter (S08): \"we request the following information be provided to the Committees no later than April 2, 2026\" … Garcia & Wyden letter to the White House (S09): \"We estimate that since 2021, Mr. Kushner has collected more than $110 million from the government of Saudi Arabia for investment management services that have reaped little to no return.\" … The New York Times (S11): \"The lawmakers estimated that Affinity collected $129 million in fees from Saudi Arabia's government-run investment arm between 2021 and 2025.\" … Rep. Robert Garcia (S10): \"Jared Kushner raising billions from Middle Eastern governments for his private equity firm, pocketing tens of millions in fees each year, while serving as Donald Trump's Middle East envoy raises serious concerns about his potential conflicts of interest.\"",
+      "sourceIds": [
+        "S08",
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Cumulative Saudi fees: the letters say 'more than $110 million' since 2021; the NYT (S11) says the lawmakers estimated '$129 million' for 2021-2025; $87m (to mid-2024) + $39m (2025) = $126m. Do not narrate a cumulative figure; if needed say 'over $100 million, Democrats estimate'.",
+      "caveats": "The 2025 numbers are the minority members' ESTIMATES from contract terms, not disclosed by Affinity. The letters call the arrangement 'not only criminal' and a 'grift' — the signatories' opinion; never repeat as fact. No reply from Affinity or the White House to the 2 April deadline was found; When sent (March 2026) Republicans chaired both committees, so these were minority requests without subpoena power; after the Nov 2026 midterms that is expected to change in January 2027 (S24, S25) — do not say 'Democrats can't subpoena' in a script published from now on. [Fact-check 2026-12-03] Numbers, dates and the 2 April 2026 deadline confirmed in S08 and S09.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C12",
+      "claim": "Affinity's defence: in 2022 a spokesperson said Affinity, 'like many other top investment firms, is proud to have PIF' as an investor; in March 2026 Affinity's chief legal officer Ian Brekke said the firm had 'abided by all laws and regulations' and 'does not intend to take in any additional capital while Jared is volunteering for the government', and a White House spokeswoman said Kushner 'only acts in the best interests of the American public.'",
+      "category": "quote",
+      "historicalDate": "2026-03-19",
+      "evidence": "The New York Times (S01): \"A spokesperson for Kushner's firm said of its relationship with the Saudi Public Investment Fund, \"Affinity, like many other top investment firms, is proud to have PIF and other leading organizations that have careful screening criteria, as investors.\"\" … The New York Times (S11): \"Ian Brekke, Affinity's chief legal officer, confirmed in a statement that the firm had \"early conversations\" about fund-raising but \"does not intend to take in any additional capital while Jared is volunteering for the government.\"\" … The New York Times (S11): \"Mr. Brekke said Affinity \"abided by all laws and regulations and will continue to do so.\"\" … The New York Times (S11): \"A White House spokeswoman, Anna Kelly, said in a statement that Mr. Kushner \"only acts in the best interests of the American public.\" She said the letters represented \"the same, tired narrative that Democrats have pushed against President Trump, his family and his administration for a decade.\"\"",
+      "sourceIds": [
+        "S01",
+        "S11",
+        "S22"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Brekke's further statement that Affinity 'does not collect fees unless its investments perform well' (S11) conflicts with the guaranteed annual management fees Wyden described from Affinity's own briefing (S02); not used.",
+      "caveats": "S11 is the NYT text as reposted by Rep. Garcia's office; confirm against nytimes.com before quoting on screen. The 2022 statement is from an unnamed spokesperson. Kushner has said he will not raise new capital during Trump's second term (C16). Safe narration: 'Affinity says it has \"abided by all laws and regulations\".' [Fact-check 2026-12-03] 2022 spokesperson quote also confirmed in the US copy (S22). The 2026 Brekke and Anna Kelly quotes were confirmed only in the NYT text as reposted by Rep. Garcia's office (S11); nytimes.com not opened (paywall) — confidence lowered to medium.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C13",
+      "claim": "Asked on CBS's 60 Minutes (aired 19 October 2025) about conflicts between his Gulf business and his diplomacy, Kushner said: 'What people call conflicts of interests, Steve and I call experience and trusted relationships that we have throughout the world.' He said he had 'volunteered my time to help the President'.",
+      "category": "quote",
+      "historicalDate": "2025-10-19",
+      "evidence": "CBS News 60 Minutes transcript (S15): \"LESLEY STAHL: This has become an issue. JARED KUSHNER: What people call conflicts of interests, Steve and I call experience and trusted relationships that we have throughout the world. If Steve and I didn't have these deep relationships, the deal we were able to get done, that freed these hostages would not have occurred.\" … CBS News 60 Minutes transcript (S15): \"And because this is important, I've volunteered my time to help the President and Steve to try to make progress.\" … NPR (S16): \"He says what some see as a conflict of interest, he calls experience, which he argued gives him particular insight into how the Arab world works.\"",
+      "sourceIds": [
+        "S15",
+        "S16"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "CBS's transcript prints 'conflicts of interests'; Rev.com's transcript prints 'conflicts of interest'. Audio should be checked; on screen either use the CBS text or paraphrase.",
+      "caveats": "'Steve' is Steve Witkoff, Trump's special envoy. The remark was about his and Witkoff's Gulf ties generally, in the context of the Gaza hostage deal, not specifically the PIF's $2 billion. Do not imply he was answering about the panel minutes. Safe narration: 'Kushner's answer: \"What people call conflicts of interests, Steve and I call experience.\"' (trimmed — mark the cut with an ellipsis on screen). [Fact-check 2026-12-03] Hook (e) confirmed verbatim in CBS's own transcript, which CBS describes as 'an extended version of the interview that was broadcast on 60 Minutes on Sunday, October 19, 2025'. Exact on-screen text (CBS spelling): “What people call conflicts of interests, Steve and I call experience and trusted relationships” — source line 'CBS 60 Minutes, 19 Oct 2025'. If the narrator voices it, 'interest' vs 'interests' cannot be settled without the audio; the CBS text is the citable version. Context: answer to Lesley Stahl on his and Witkoff's Gulf business ties during the Gaza talks.",
+      "legalStage": "none",
+      "review": {
+        "status": "approved",
+        "reviewer": "owner",
+        "date": "2026-12-03",
+        "notes": "Owner approved in chat 3 Dec 2026 (\"approve and make public\") after independent fact-check"
+      }
+    },
+    {
+      "id": "C14",
+      "claim": "In Trump's second term Kushner, with no official government role, returned as a negotiator: he helped secure the October 2025 Gaza ceasefire and hostage release with envoy Steve Witkoff, and by 2026 was central to talks involving Iran; Trump calls him a 'peace envoy'.",
+      "category": "fact",
+      "historicalDate": "2025-10",
+      "evidence": "The New York Times (S11): \"Mr. Kushner holds no official government role, as he did during Mr. Trump's first term. Still, he has been central to the administration's foreign policy efforts, including negotiating for the release of hostages from Gaza and holding talks with Iranian officials before the onset of war.\" … The New York Times (S11): \"Mr. Trump has said publicly that Mr. Kushner, whom he calls a \"peace envoy,\" advised him that the United States would be attacked if it did not pre-emptively strike Iran.\" … NPR (S16): \"But then President Trump drafted him back to help secure a ceasefire in Gaza.\" … NPR (S16): \"Jared Kushner played a decisive role in securing the ceasefire, but it comes with questions about the appropriateness of him working with countries giving him billions.\" … Mediaite (S21): \"Kushner has been participating in peace negotiations worldwide, with Trump appointing Kushner to the unofficial position of the administration's \"special peace envoy\" in Feb. 2026.\"",
+      "sourceIds": [
+        "S11",
+        "S16",
+        "S21"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Title: the NYT says 'no official government role'; Mediaite (S21) says Trump appointed him to the 'unofficial position' of 'special peace envoy' in Feb. 2026; Fox (S20) calls him 'Senior Trump advisor'. Use 'unofficial envoy' / 'Trump's peace envoy (unpaid, no official post)'. [Fact-check 2026-12-03] The White House letter (S09, March 2026) refers to 'his appointment as Special Envoy'; Garcia's 18 Nov 2026 letter (S24) describes him as a 'lead adviser, negotiator, and envoy' and member of the Board of Peace's Executive Board (Democrats' description). Formal title still unconfirmed from an official source.",
+      "caveats": "Avoid detail on the Iran conflict (fast-moving; not researched here). Note the balanced view in S16: ex-ambassador Daniel Shapiro credited Kushner's involvement while saying there are 'reasonable questions' about conflicts. Safe narration: 'Now he's back — as Trump's unofficial Middle East peace envoy.'",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C15",
+      "claim": "On 29 September 2025 Electronic Arts agreed to be taken private by a consortium of the Saudi PIF, Silver Lake and Kushner's Affinity Partners at an enterprise value of about $55 billion ($210 a share) — which EA described as 'the largest all-cash sponsor take-private investment in history' — and the deal closed on 4 August 2026 after EA stockholders approved it on 22 December 2025.",
+      "category": "fact",
+      "historicalDate": "2026-08-04",
+      "value": 55000000000,
+      "unit": "USD, approximate enterprise value of EA in the deal",
+      "evidence": "Electronic Arts (S19): \"today announced that it has entered into a definitive agreement to be acquired by an investor consortium (\"the Consortium\") comprised of PIF, Silver Lake, and Affinity Partners in an all-cash transaction that values EA at an enterprise value of approximately $55 billion.\" … Electronic Arts (S19): \"The transaction represents the largest all-cash sponsor take-private investment in history\" … Electronic Arts (S19): \"the Consortium will acquire 100% of EA, with PIF rolling over its existing 9.9% stake in the Company. EA stockholders will receive $210 per share in cash.\" … Electronic Arts (S17): \"REDWOOD CITY, Calif. - August 4, 2026 - Electronic Arts Inc. (\"EA\" or \"Electronic Arts\"), a global leader in interactive entertainment, today announced that its acquisition by PIF, Silver Lake, and Affinity Partners (collectively, the \"Consortium\") has successfully closed.\" … PIF (S18): \"Electronic Arts, a global leader in interactive entertainment, today announced that its acquisition by PIF, Silver Lake, and Affinity Partners has successfully closed.\" … Electronic Arts (S17): \"The Consortium’s agreement to acquire EA was previously announced on September 29, 2025, and was approved by EA stockholders at the special meeting of stockholders held on December 22, 2025.\"",
+      "sourceIds": [
+        "S19",
+        "S17",
+        "S18"
+      ],
+      "status": "verified",
+      "confidence": "high",
+      "discrepancy": "Some outlets (e.g. an NBC headline in search results, not opened) gave $52.5 billion — likely equity value vs. EA's ~$55 billion enterprise value. Use EA's 'approximately $55 billion'.",
+      "caveats": "Affinity's share of the ~$36 billion equity is not disclosed in the releases; do not state or imply Affinity's stake or profit. 'Largest ... in history' is EA's own description. Safe narration: 'Last year PIF and Kushner's firm teamed up to buy EA — the video-game giant — for about $55 billion.' [Fact-check 2026-12-03] 'Largest ... in history' is EA's own claim, dated 29 Sept 2025; attribute ('which EA called...'). Agreement 2025, closing 4 Aug 2026 — say 'in 2025 ... completed in August 2026', not 'last year PIF and Kushner bought EA'. Equity ~ $36bn plus $20bn JPMorgan debt; Affinity's share undisclosed.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C16",
+      "claim": "Kushner's own account of Affinity's performance and conduct: in a 2 October 2026 X post responding to a CNN report, he said Affinity's investment in Israel's Phoenix Financial was 'up more than five times since our initial investment' and 'I have no role in deciding what Phoenix buys or sells'. Reuters reported that in December 2024 he told a podcast the extra $1.5 billion raised in 2024 gave the fund 'more firepower' and had been closed before Trump's re-election; after the 2024 election he said he would not raise more money during Trump's second term, but in March 2026 the NYT reported he was seeking at least $5 billion more, and Affinity said these were 'early conversations'.",
+      "category": "quote",
+      "historicalDate": "2026-10-02",
+      "evidence": "Fox News (S20): \"\"I have no role in deciding what Phoenix buys or sells. It has performed very well for Affinity and our investors, up more than five times since our initial investment.\"\" … Fox News (S20): \"\"Our investment in Phoenix is public and dates to before President Trump was re-elected, and before I returned to public service. Affinity does not own the defense companies highlighted in CNN's story,\" Kushner wrote.\" … Mediaite (S21): \"In Dec. 2024, Kushner told \"Invest Like The Best\" podcast host Patrick O'Shaughnessy that his firm \"preemptively\" raised $1.5 billion from Qatar's sovereign wealth fund \"to avoid any conflicts\" and make sure Affinity would \"not have to raise capital for the next four years.\"\" … The New York Times (S11): \"In the wake of the 2024 election, Mr. Kushner, who is President Trump's son-in-law, publicly said he would not collect more money for his firm during Mr. Trump's second term.\" … Reuters (S13): \"He said the increased capital would give the fund \"more firepower\" and had been closed before Trump was re-elected for a second term.\" … Rep. Robert Garcia (S23): \"In July 2026, Affinity Partners sold a quarter of its stake in Phoenix Financial for a return of more than $340 million--five times the cost of its initial stock purchase.\"",
+      "sourceIds": [
+        "S20",
+        "S21",
+        "S11",
+        "S13",
+        "S23"
+      ],
+      "status": "verified",
+      "confidence": "medium",
+      "discrepancy": "Mediaite says the $1.5 billion came from Qatar's wealth fund; Reuters (S13) says from Lunate and QIA. The podcast itself was not opened; the 'preemptively'/'avoid any conflicts' fragments rest on Mediaite (S21). [Fact-check 2026-12-03] The podcast fragments 'preemptively' / 'to avoid any conflicts' rest only on Mediaite (S21, secondary); they were moved out of the claim text. Garcia's letter (S23) independently reports the Phoenix partial sale at 'five times' cost, consistent with Kushner's 'more than five times'.",
+      "caveats": "'Up more than five times' is Kushner's own unaudited claim about one holding, not fund-level performance. CNN said it 'found no indication that Kushner's actions as a diplomat directly affected the investments reviewed' (quoted by Kushner via S20). The $5 billion fundraising is the NYT's reporting via S11/S08/S21; Affinity says it 'does not intend to take in any additional capital while Jared is volunteering for the government' (C12). Optional for the Short.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "C17",
+      "claim": "Ironic closing detail: the firm whose 2021 Saudi screening panel cited 'the inexperience of the Affinity Fund management' became, four years later, the PIF's partner in what EA called 'the largest all-cash sponsor take-private investment in history' — and, according to Sen. Wyden, the PIF had paid it $87 million in fees by mid-2024, when its funds had not yet distributed any earnings.",
+      "category": "interpretation",
+      "historicalDate": "2025-09-29",
+      "evidence": "The New York Times (S01): \"Those objections included: \"the inexperience of the Affinity Fund management\"\" … Electronic Arts (S19): \"The transaction represents the largest all-cash sponsor take-private investment in history\" … Sen. Ron Wyden (S02): \"This includes an astounding $87 million from the Saudi PIF.\" … Senate Finance Committee (S03): \"Affinity disclosed that its funds have not generated any return on investment and have not distributed a penny of earnings back to clients.\"",
+      "sourceIds": [
+        "S01",
+        "S19",
+        "S02",
+        "S03"
+      ],
+      "status": "interpretation",
+      "confidence": "medium",
+      "caveats": "An editorial juxtaposition of verified facts (C02, C06, C07, C15); it implies no wrongdoing and should not. Keep dates explicit: 'no earnings' was the 2024 position. Alternative last line (verified quote, C13): 'What people call conflicts of interests ... I call experience.' Candidate script line: 'The fund's own panel said Affinity was too inexperienced. Four years later, the Saudis picked it to help buy EA.' [Fact-check 2026-12-03] Keep the 2024 date on 'no earnings' (Affinity reported a large realised gain on Phoenix in July 2026, S23). Attribute $87m to Wyden and 'largest' to EA.",
+      "legalStage": "none",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "claim": "Kushner was bribed / the $2 billion was a payoff or 'payback' for his White House work / a quid pro quo.",
+      "reason": "No court, regulator or prosecutor has found this; it is an allegation by critics. The NYT says ethics experts see 'the appearance of potential payback' (S01); Wyden calls it 'likely part of a compensation scheme' (S02); Garcia and Wyden call it 'not only criminal' and a 'grift' (S08). Only ever as attributed opinion, and preferably not at all in a 40-second Short. Kushner, Affinity and the White House reject the characterisation (C12, C13).",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S08",
+        "S11"
+      ]
+    },
+    {
+      "claim": "Affinity's internal performance: 36% gross IRR and 25% net IRR (Axios, March 2026).",
+      "reason": "Seen only in a search-result summary of Axios (16 Mar 2026, 'almost all unrealized'); axios.com returned HTTP 403, so not verified. Self-reported, unrealised figures in any case.",
+      "sourceIds": []
+    },
+    {
+      "claim": "Bloomberg, May 2026: 'Kushner Disappoints Mideast Clients Who Spent Millions Seeking Sway'.",
+      "reason": "Headline seen in search results only; Bloomberg is paywalled and the article was not opened. Its framing (clients 'seeking sway') must not be used without reading it.",
+      "sourceIds": []
+    },
+    {
+      "claim": "Affinity's 2025 AUM 'jumped to $6.2 billion' (Bloomberg, 23 Mar 2026) / '$5.4 billion' (Wikipedia).",
+      "reason": "Bloomberg not opened; Wikipedia not used as evidence. The primary SEC filing (S12: $6,160,297,411) is used instead (C09).",
+      "sourceIds": [
+        "S12"
+      ]
+    },
+    {
+      "claim": "Affinity's $32 million stake in defense contractor Arxis, disclosed late in an amended 13F (The Atlantic, Nov 2026); Q-Ctrl investment (Nov 2026); CNN's Oct 2026 report on Phoenix Financial's holdings in Israeli defense firms.",
+      "reason": "Seen only in search-result summaries or second-hand (Fox, S20, for CNN); not opened. Tangential to the PIF story and implies conflicts without a finding. Kushner's rebuttal of the CNN report is recorded (C16).",
+      "sourceIds": [
+        "S20"
+      ]
+    },
+    {
+      "claim": "Comer said Kushner accepted the $2 billion 'two months after' leaving the White House.",
+      "reason": "Timing conflicts with the PIF documents (June/July 2021 approval, ~six months after 20 Jan 2021) reported by the NYT (S01). Comer's 'crossed the line of ethics' remark is relayed only by House Democrats (S06), not from CNN directly; usable only as 'according to House Democrats'.",
+      "sourceIds": [
+        "S06",
+        "S01"
+      ]
+    },
+    {
+      "claim": "A cumulative 'Kushner has collected $129 million from Saudi Arabia' figure.",
+      "reason": "The Democrats' own letters say 'more than $110 million' (S08, S09) while the NYT reports '$129 million' (S11); both are minority estimates, not disclosures. Use the documented $87 million (to mid-2024) instead.",
+      "sourceIds": [
+        "S08",
+        "S09",
+        "S11"
+      ]
+    },
+    {
+      "claim": "Affinity 'does not collect fees unless its investments perform well' (Affinity CLO Ian Brekke, March 2026).",
+      "reason": "Conflicts with the guaranteed annual management fees described from Affinity's own 2024 briefing (S02); probably refers to carried interest, but unclear. Not used; recorded in C07/C12 discrepancy.",
+      "sourceIds": [
+        "S11",
+        "S02"
+      ]
+    },
+    {
+      "claim": "Affinity's share of the EA equity, or any profit Affinity made from the EA deal.",
+      "reason": "Not disclosed in EA's or PIF's releases (S17, S18, S19); no reliable figure found.",
+      "sourceIds": [
+        "S17",
+        "S19"
+      ]
+    },
+    {
+      "claim": "Kushner's role in the Khashoggi aftermath, the $110 billion arms package, Serbia/Albania real-estate deals, Affinity's role in a Paramount bid for Warner Bros. Discovery (Dec 2025).",
+      "reason": "The first three are documented (S01, S02) but are separate stories that cannot be handled fairly in 40 seconds; the Paramount/WBD involvement was seen only in an Axios search result (not opened).",
+      "sourceIds": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "claim": "A special counsel was appointed, or DOJ opened a FARA case against Kushner.",
+      "reason": "No source found reporting any appointment, investigation or charge following the Oct 2024 request (S07). Say only that Democrats asked for one.",
+      "sourceIds": [
+        "S07"
+      ]
+    },
+    {
+      "claim": "The PIF/MBS 'personally' ordered the investment, or the panel minutes are publicly available.",
+      "reason": "The NYT reports the board, led by the crown prince, approved it; it does not report a personal order. The minutes were obtained by the NYT and have not been published in full; the research tool did not see them.",
+      "sourceIds": [
+        "S01"
+      ]
+    },
+    {
+      "claim": "Allegations in Matthew Cole's book 'Princes and Thieves' (Simon & Schuster, Oct 2026; Vanity Fair excerpt 22 Oct 2026) that Kushner had access to billions in secret foreign bank accounts; Kushner's defamation suit over it (reported filed 3 Dec 2026).",
+      "reason": "Added by the independent fact-check. Unproven allegations that Kushner 'categorically denies'; the lawsuit is reported by a single outlet (S26) seen via a summarising tool, and earlier reports (late Oct 2026) describe only legal threats. Separate from the documented PIF $2bn. Must not be mentioned or alluded to (e.g. 'secret accounts', 'more than we know').",
+      "sourceIds": [
+        "S26"
+      ]
+    },
+    {
+      "claim": "Affinity 'still' has returned nothing / has never made money for investors.",
+      "reason": "Added by the independent fact-check. The 'not a penny' statement is Wyden's as of mid-2024 (C07). By July 2026 Affinity reportedly realised a return of more than $340 million on a partial Phoenix sale (S23), and Bloomberg (via S14) reported $287m of 2024 gains. Present-tense 'no returns' is false or unsupported.",
+      "sourceIds": [
+        "S02",
+        "S23",
+        "S14"
+      ]
+    },
+    {
+      "claim": "Democrats will subpoena Kushner / hold hearings in 2027; Wyden or Garcia will chair their committees.",
+      "reason": "Added by the independent fact-check. Democrats won both chambers in Nov 2026 (S25), but chairmanships and any 2027 actions are speculative; S24 is a records-preservation demand only.",
+      "sourceIds": [
+        "S24",
+        "S25"
+      ]
+    }
+  ],
+  "data": []
+}

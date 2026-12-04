@@ -1896,6 +1896,18 @@
                       },
                       "kicker": {
                         "type": "string"
+                      },
+                      "scale": {
+                        "type": "number",
+                        "minimum": 0.6,
+                        "maximum": 2,
+                        "default": 1,
+                        "description": "Text size multiplier (1 = 92 px). Use ~1.5–1.7 on a cold-open card so frame 0 reads at feed size."
+                      },
+                      "instant": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "Show every line from frame 0 instead of revealing them one by one. Use on a cold-open card whose hook only works whole (\"9 shares vs $56 BILLION\")."
                       }
                     },
                     "required": [

@@ -659,9 +659,9 @@ export const Kinetic: React.FC<V<typeof S.KineticVisual>> = ({v}) => {
 	const h = stage.bottom - stage.top;
 	return (
 		<div style={{position: 'absolute', left: SAFE.left, top: stage.top, width: W, height: h, display: 'flex', flexDirection: 'column', justifyContent: 'center', textAlign: v.align}}>
-			{v.kicker ? <div style={{marginBottom: 30, ...rise(frame, 0)}}><Label size={24}>{v.kicker}</Label></div> : null}
+			{v.kicker ? <div style={{marginBottom: 30 * v.scale, ...rise(frame, 0)}}><Label size={Math.round(24 * Math.max(1, v.scale * 0.85))}>{v.kicker}</Label></div> : null}
 			{v.lines.map((line, i) => {
-				const d = 4 + i * per;
+				const d = v.instant ? -60 : 4 + i * per; // instant: fully drawn from frame 0
 				const segs = markupSegments(line);
 				let style: React.CSSProperties;
 				if (v.style === 'impact') {
@@ -678,7 +678,7 @@ export const Kinetic: React.FC<V<typeof S.KineticVisual>> = ({v}) => {
 				let used = 0;
 				return (
 					<div key={i} style={{...style, marginBottom: 14}}>
-						<span style={{fontFamily: font.serif, fontWeight: 560, fontSize: 92, lineHeight: 1.05, letterSpacing: '-0.02em', color: color.cream}}>
+						<span style={{fontFamily: font.serif, fontWeight: 560, fontSize: Math.round(92 * v.scale), lineHeight: 1.05, letterSpacing: '-0.02em', color: color.cream}}>
 							{segs.map((s, k) => {
 								const remain = Math.max(0, shownChars - used);
 								const txt = s.text.slice(0, remain);

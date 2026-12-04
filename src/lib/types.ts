@@ -25,6 +25,8 @@ export interface NarrationScene {
 	timing: 'model' | 'aligned' | 'estimated' | 'none';
 	/** Speech-recognition check of each generated sentence (studio engine). */
 	verification?: Array<{text: string; cer: number | null; attempts: number | null}>;
+	/** Hash of the text-to-speech rules (numbers, abbreviations, sentences) used; a mismatch makes `narrate` re-voice the scene. */
+	textRules?: string;
 }
 
 export interface NarrationManifest {

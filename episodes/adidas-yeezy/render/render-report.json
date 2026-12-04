@@ -1,0 +1,77 @@
+{
+  "episodeId": "adidas-yeezy",
+  "renderedAt": "2026-12-04T07:55:30.696Z",
+  "kind": "master",
+  "output": "adidas-yeezy.mp4",
+  "renderSeconds": 107,
+  "bundleRenderSeconds": 106,
+  "frames": 1169,
+  "fps": 30,
+  "durationSeconds": 39,
+  "sizeMB": 10.32,
+  "captionPages": 28,
+  "scenes": [
+    {
+      "id": "cold-open",
+      "start": 0,
+      "duration": 5.4,
+      "narration": 4.87,
+      "transition": "push"
+    },
+    {
+      "id": "statement",
+      "start": 5.1,
+      "duration": 4.1,
+      "narration": 3.53,
+      "transition": "flash"
+    },
+    {
+      "id": "at-risk",
+      "start": 8.9,
+      "duration": 8.73,
+      "narration": 8.13,
+      "transition": "shutter"
+    },
+    {
+      "id": "burn",
+      "start": 17.33,
+      "duration": 3.8,
+      "narration": 3.2,
+      "transition": "flash"
+    },
+    {
+      "id": "sell",
+      "start": 20.83,
+      "duration": 5.43,
+      "narration": 4.87,
+      "transition": "slideLeft"
+    },
+    {
+      "id": "gone",
+      "start": 25.97,
+      "duration": 4.03,
+      "narration": 3.43,
+      "transition": "shutter"
+    },
+    {
+      "id": "payoff",
+      "start": 29.7,
+      "duration": 9.27,
+      "narration": 8.33,
+      "transition": "cut"
+    }
+  ],
+  "browserWarnings": [],
+  "loudness": {
+    "before": {
+      "integrated": -20.68,
+      "truePeak": -7.13,
+      "lra": 2.7
+    },
+    "after": {
+      "integrated": -14,
+      "truePeak": -1.5,
+      "lra": 2.1
+    }
+  }
+}

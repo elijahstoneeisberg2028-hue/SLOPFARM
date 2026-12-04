@@ -1,0 +1,262 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "zahawi-tax",
+  "caseNumber": "011",
+  "meta": {
+    "title": "Nadhim Zahawi’s Nearly £5m Tax Bill",
+    "description": "In August 2022, while he was Chancellor of the Exchequer, Nadhim Zahawi agreed in principle to settle an HMRC investigation into his tax affairs, including a penalty in HMRC’s “lack of reasonable care” category. He had called earlier reports “clearly smears”. In January 2023 the independent adviser on ministers’ interests found his failure to declare it a “serious failure” to meet the Ministerial Code, and Rishi Sunak removed him from government. Zahawi said HMRC found a “careless and not deliberate” error; in 2024 he confirmed the total paid was “just shy of £5m”. He was never accused of a criminal offence. Documentary, not investment advice.",
+    "subject": "Nadhim Zahawi’s HMRC settlement",
+    "period": "April 2021 – May 2024",
+    "location": "London · UK",
+    "hook": "He paid the taxman nearly £5m. After calling the reports smears.",
+    "tags": [
+      "Nadhim Zahawi",
+      "Zahawi tax",
+      "HMRC",
+      "Chancellor",
+      "Rishi Sunak",
+      "Ministerial Code",
+      "UK politics",
+      "politics and money",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "zahawi-tax-bill",
+    "structure": "investigation",
+    "hookStrategy": "contradiction",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "He paid the taxman nearly **£5m**. After calling the reports *smears*.",
+      "claims": [
+        "C15",
+        "C04"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "UK CHANCELLOR · 2022",
+        "lines": [
+          "Nearly **£5M** to the taxman",
+          "*after calling it “smears”*"
+        ],
+        "style": "impact",
+        "align": "center",
+        "scale": 1.6
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "who",
+      "beat": "escalation",
+      "narration": "The twist? He was in charge of Britain’s *taxes*. Chancellor Nadhim Zahawi.",
+      "claims": [
+        "C02",
+        "C07"
+      ],
+      "visual": {
+        "type": "person",
+        "name": "Nadhim Zahawi",
+        "role": "Chancellor of the Exchequer · Jul–Sep 2022",
+        "detail": "In charge of Britain’s tax system",
+        "silhouette": "male",
+        "caseNumber": "011"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "investigation",
+      "beat": "turn",
+      "narration": "The taxman had been investigating him since **2021**.",
+      "claims": [
+        "C03"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "April 2021",
+        "label": "HMRC · THE TAXMAN",
+        "sublabel": "starts looking into his tax affairs",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "agreed",
+      "beat": "escalation",
+      "narration": "While he was Chancellor, he agreed to pay up. Including a *penalty*.",
+      "claims": [
+        "C06",
+        "C07"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "AUGUST 2022 · WHILE CHANCELLOR",
+        "title": "Agreed: tax owed + a penalty",
+        "body": "HMRC category: “lack of reasonable care”",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "careless",
+      "beat": "context",
+      "narration": "He said it was *careless*, not deliberate.",
+      "claims": [
+        "C09"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "They concluded that this was a “careless and not deliberate” error.",
+        "attribution": "Nadhim Zahawi, on HMRC’s finding",
+        "context": "Statement, 21 January 2023",
+        "claimId": "C09"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "undeclared",
+      "beat": "escalation",
+      "narration": "But when he got his next government jobs, he didn’t declare it.",
+      "claims": [
+        "C11"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "SEPTEMBER & OCTOBER 2022 · NEW JOBS",
+        "title": "Not declared",
+        "body": "The investigation and its penalty · finding of the Independent Adviser on Ministers’ Interests",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "sacked",
+      "beat": "escalation",
+      "narration": "So Rishi Sunak sacked him.",
+      "claims": [
+        "C12"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "2023-01-29",
+        "label": "29 January 2023",
+        "sublabel": "Removed from government by the Prime Minister",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "And those *“smears”*? The ethics adviser called his statement *“untrue.”*",
+      "claims": [
+        "C04",
+        "C11"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "ETHICS ADVISER · JANUARY 2023",
+        "lines": [
+          "“Smears”?",
+          "“An **untrue** public statement”"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 011 · 2022",
+    "headline": "The Chancellor’s Own Tax Bill",
+    "figure": "£5M",
+    "figureLabel": "Nearly · total paid to HMRC, in his words",
+    "figureClaim": "C15",
+    "subject": "Nadhim Zahawi",
+    "date": "2022",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

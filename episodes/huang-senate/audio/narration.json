@@ -1,0 +1,1167 @@
+{
+  "version": 1,
+  "episodeId": "huang-senate",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-03T17:39:07.168Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 5.2928,
+      "hash": "caa699716ce2e85a",
+      "source": "chatterbox",
+      "text": "Nvidia’s CEO just got grilled under oath. One senator says he repeatedly lied.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Nvidia’s",
+          "start": 0.0572,
+          "end": 0.5172,
+          "charStart": 0,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "CEO",
+          "start": 0.5938,
+          "end": 1.2646,
+          "charStart": 9,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "just",
+          "start": 1.3988,
+          "end": 1.5713,
+          "charStart": 13,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "got",
+          "start": 1.6096,
+          "end": 1.7629,
+          "charStart": 18,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "grilled",
+          "start": 1.8588,
+          "end": 2.1846,
+          "charStart": 22,
+          "charEnd": 29,
+          "emphasis": null
+        },
+        {
+          "text": "under",
+          "start": 2.2804,
+          "end": 2.4529,
+          "charStart": 30,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "oath.",
+          "start": 2.5679,
+          "end": 2.7021,
+          "charStart": 36,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "One",
+          "start": 3.101,
+          "end": 3.2353,
+          "charStart": 42,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "senator",
+          "start": 3.2929,
+          "end": 3.6193,
+          "charStart": 46,
+          "charEnd": 53,
+          "emphasis": null
+        },
+        {
+          "text": "says",
+          "start": 3.6769,
+          "end": 3.8305,
+          "charStart": 54,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 3.9073,
+          "end": 3.9648,
+          "charStart": 59,
+          "charEnd": 61,
+          "emphasis": null
+        },
+        {
+          "text": "repeatedly",
+          "start": 4.0608,
+          "end": 4.656,
+          "charStart": 62,
+          "charEnd": 72,
+          "emphasis": "gold"
+        },
+        {
+          "text": "lied.",
+          "start": 4.7327,
+          "end": 5.0975,
+          "charStart": 73,
+          "charEnd": 78,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "En-vidia's C E O just got grilled under oath.",
+          "cer": 0.029,
+          "attempts": 1
+        },
+        {
+          "text": "One senator says he repeatedly lied.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "file": "audio/narration/who.wav",
+      "duration": 5.1712,
+      "hash": "34a9f9a34e481a1b",
+      "source": "chatterbox",
+      "text": "Jensen Huang, boss of a company worth almost $4 trillion. So why was he there?",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Jensen",
+          "start": 0.0572,
+          "end": 0.3634,
+          "charStart": 0,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "Huang,",
+          "start": 0.44,
+          "end": 0.6888,
+          "charStart": 7,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "boss",
+          "start": 0.976,
+          "end": 1.1674,
+          "charStart": 14,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 1.2439,
+          "end": 1.2822,
+          "charStart": 19,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 1.3397,
+          "end": 1.3588,
+          "charStart": 22,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "company",
+          "start": 1.4354,
+          "end": 1.7225,
+          "charStart": 24,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "worth",
+          "start": 1.799,
+          "end": 2.0287,
+          "charStart": 32,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "almost",
+          "start": 2.201,
+          "end": 2.4499,
+          "charStart": 38,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "$4",
+          "start": 2.5838,
+          "end": 2.7753,
+          "charStart": 45,
+          "charEnd": 47,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "trillion.",
+          "start": 2.8518,
+          "end": 3.6366,
+          "charStart": 48,
+          "charEnd": 57,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "So",
+          "start": 4.0343,
+          "end": 4.1116,
+          "charStart": 58,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "why",
+          "start": 4.2082,
+          "end": 4.3434,
+          "charStart": 61,
+          "charEnd": 64,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 4.4014,
+          "end": 4.498,
+          "charStart": 65,
+          "charEnd": 68,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 4.5367,
+          "end": 4.5947,
+          "charStart": 69,
+          "charEnd": 71,
+          "emphasis": null
+        },
+        {
+          "text": "there?",
+          "start": 4.6526,
+          "end": 4.9811,
+          "charStart": 72,
+          "charEnd": 78,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Jensen Wong, boss of a company worth almost four trillion dollars.",
+          "cer": 0.037,
+          "attempts": 1
+        },
+        {
+          "text": "So why was he there?",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "woman",
+      "file": "audio/narration/woman.wav",
+      "duration": 5.5653,
+      "hash": "73892125c6101f09",
+      "source": "chatterbox",
+      "text": "Questions about a businesswoman some U.S. officials reportedly suspect of ties to Chinese intelligence.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Questions",
+          "start": 0.0572,
+          "end": 0.4394,
+          "charStart": 0,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 0.5158,
+          "end": 0.6878,
+          "charStart": 10,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 0.726,
+          "end": 0.7452,
+          "charStart": 16,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "businesswoman",
+          "start": 0.7834,
+          "end": 1.3185,
+          "charStart": 18,
+          "charEnd": 31,
+          "emphasis": null
+        },
+        {
+          "text": "some",
+          "start": 1.4714,
+          "end": 1.6625,
+          "charStart": 32,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "U.S.",
+          "start": 1.7962,
+          "end": 2.0065,
+          "charStart": 37,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "officials",
+          "start": 2.0829,
+          "end": 2.5034,
+          "charStart": 42,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "reportedly",
+          "start": 2.5989,
+          "end": 3.0958,
+          "charStart": 52,
+          "charEnd": 62,
+          "emphasis": null
+        },
+        {
+          "text": "suspect",
+          "start": 3.1722,
+          "end": 3.5736,
+          "charStart": 63,
+          "charEnd": 70,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 3.7647,
+          "end": 3.8029,
+          "charStart": 71,
+          "charEnd": 73,
+          "emphasis": null
+        },
+        {
+          "text": "ties",
+          "start": 3.8793,
+          "end": 4.2042,
+          "charStart": 74,
+          "charEnd": 78,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 4.2998,
+          "end": 4.3762,
+          "charStart": 79,
+          "charEnd": 81,
+          "emphasis": null
+        },
+        {
+          "text": "Chinese",
+          "start": 4.4144,
+          "end": 4.7584,
+          "charStart": 82,
+          "charEnd": 89,
+          "emphasis": null
+        },
+        {
+          "text": "intelligence.",
+          "start": 4.8349,
+          "end": 5.37,
+          "charStart": 90,
+          "charEnd": 103,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "Questions about a businesswoman some U S officials reportedly suspect of ties to Chinese intelligence.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "never",
+      "file": "audio/narration/never.wav",
+      "duration": 3.8494,
+      "hash": "96c88f5745736959",
+      "source": "chatterbox",
+      "text": "He says: “I never provided sensitive or confidential information to her.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0571,
+          "end": 0.1146,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "says:",
+          "start": 0.1911,
+          "end": 0.3443,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "“I",
+          "start": 0.4974,
+          "end": 0.5165,
+          "charStart": 9,
+          "charEnd": 11,
+          "emphasis": "gold"
+        },
+        {
+          "text": "never",
+          "start": 0.5931,
+          "end": 0.7462,
+          "charStart": 12,
+          "charEnd": 17,
+          "emphasis": "gold"
+        },
+        {
+          "text": "provided",
+          "start": 0.8228,
+          "end": 1.2821,
+          "charStart": 18,
+          "charEnd": 26,
+          "emphasis": "gold"
+        },
+        {
+          "text": "sensitive",
+          "start": 1.397,
+          "end": 1.8946,
+          "charStart": 27,
+          "charEnd": 36,
+          "emphasis": "gold"
+        },
+        {
+          "text": "or",
+          "start": 1.9903,
+          "end": 2.0286,
+          "charStart": 37,
+          "charEnd": 39,
+          "emphasis": "gold"
+        },
+        {
+          "text": "confidential",
+          "start": 2.1626,
+          "end": 2.6985,
+          "charStart": 40,
+          "charEnd": 52,
+          "emphasis": "gold"
+        },
+        {
+          "text": "information",
+          "start": 2.7751,
+          "end": 3.2728,
+          "charStart": 53,
+          "charEnd": 64,
+          "emphasis": "gold"
+        },
+        {
+          "text": "to",
+          "start": 3.3685,
+          "end": 3.4833,
+          "charStart": 65,
+          "charEnd": 67,
+          "emphasis": "gold"
+        },
+        {
+          "text": "her.”",
+          "start": 3.5599,
+          "end": 3.6556,
+          "charStart": 68,
+          "charEnd": 73,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "He says, I never provided sensitive or confidential information to her.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "warren",
+      "file": "audio/narration/warren.wav",
+      "duration": 4.0189,
+      "hash": "ec173f66a05e6677",
+      "source": "chatterbox",
+      "text": "Elizabeth Warren: “Mr. Huang has repeatedly lied to the American people.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Elizabeth",
+          "start": 0.0572,
+          "end": 0.4016,
+          "charStart": 0,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "Warren:",
+          "start": 0.459,
+          "end": 0.7269,
+          "charStart": 10,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "“Mr.",
+          "start": 1.1479,
+          "end": 1.4158,
+          "charStart": 18,
+          "charEnd": 22,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Huang",
+          "start": 1.4541,
+          "end": 1.6263,
+          "charStart": 23,
+          "charEnd": 28,
+          "emphasis": "gold"
+        },
+        {
+          "text": "has",
+          "start": 1.7219,
+          "end": 1.8176,
+          "charStart": 29,
+          "charEnd": 32,
+          "emphasis": "gold"
+        },
+        {
+          "text": "repeatedly",
+          "start": 1.8942,
+          "end": 2.3917,
+          "charStart": 33,
+          "charEnd": 43,
+          "emphasis": "gold"
+        },
+        {
+          "text": "lied",
+          "start": 2.4874,
+          "end": 2.7744,
+          "charStart": 44,
+          "charEnd": 48,
+          "emphasis": "gold"
+        },
+        {
+          "text": "to",
+          "start": 2.8509,
+          "end": 2.8892,
+          "charStart": 49,
+          "charEnd": 51,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 2.9466,
+          "end": 3.004,
+          "charStart": 52,
+          "charEnd": 55,
+          "emphasis": "gold"
+        },
+        {
+          "text": "American",
+          "start": 3.0423,
+          "end": 3.425,
+          "charStart": 56,
+          "charEnd": 64,
+          "emphasis": "gold"
+        },
+        {
+          "text": "people.”",
+          "start": 3.5015,
+          "end": 3.8268,
+          "charStart": 65,
+          "charEnd": 73,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Elizabeth Warren, Mister Wong has repeatedly lied to the American people.",
+          "cer": 0.049,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "denial",
+      "file": "audio/narration/denial.wav",
+      "duration": 2.155,
+      "hash": "041c076f0bc77d8f",
+      "source": "chatterbox",
+      "text": "His answer? “It was not a lie.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "His",
+          "start": 0.0572,
+          "end": 0.1739,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "answer?",
+          "start": 0.2712,
+          "end": 0.6019,
+          "charStart": 4,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "“It",
+          "start": 1.0774,
+          "end": 1.116,
+          "charStart": 12,
+          "charEnd": 15,
+          "emphasis": "gold"
+        },
+        {
+          "text": "was",
+          "start": 1.1546,
+          "end": 1.2512,
+          "charStart": 16,
+          "charEnd": 19,
+          "emphasis": "gold"
+        },
+        {
+          "text": "not",
+          "start": 1.2898,
+          "end": 1.4057,
+          "charStart": 20,
+          "charEnd": 23,
+          "emphasis": "gold"
+        },
+        {
+          "text": "a",
+          "start": 1.4637,
+          "end": 1.483,
+          "charStart": 24,
+          "charEnd": 25,
+          "emphasis": "gold"
+        },
+        {
+          "text": "lie.”",
+          "start": 1.5409,
+          "end": 1.9659,
+          "charStart": 26,
+          "charEnd": 31,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "His answer?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "It was not a lie.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "smuggled",
+      "file": "audio/narration/smuggled.wav",
+      "duration": 3.7299,
+      "hash": "0437ff7b1d59eb40",
+      "source": "chatterbox",
+      "text": "But he did concede that computers containing Nvidia chips are being smuggled.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "But",
+          "start": 0.0572,
+          "end": 0.1529,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.1912,
+          "end": 0.2294,
+          "charStart": 4,
+          "charEnd": 6,
+          "emphasis": null
+        },
+        {
+          "text": "did",
+          "start": 0.306,
+          "end": 0.4209,
+          "charStart": 7,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "concede",
+          "start": 0.4783,
+          "end": 0.8995,
+          "charStart": 11,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "that",
+          "start": 0.9569,
+          "end": 1.0527,
+          "charStart": 19,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "computers",
+          "start": 1.1101,
+          "end": 1.5504,
+          "charStart": 24,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "containing",
+          "start": 1.5887,
+          "end": 2.0099,
+          "charStart": 34,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "Nvidia",
+          "start": 2.0482,
+          "end": 2.3736,
+          "charStart": 45,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "chips",
+          "start": 2.4693,
+          "end": 2.6991,
+          "charStart": 52,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "are",
+          "start": 2.7565,
+          "end": 2.8331,
+          "charStart": 58,
+          "charEnd": 61,
+          "emphasis": null
+        },
+        {
+          "text": "being",
+          "start": 2.8714,
+          "end": 3.0437,
+          "charStart": 62,
+          "charEnd": 67,
+          "emphasis": null
+        },
+        {
+          "text": "smuggled.",
+          "start": 3.1394,
+          "end": 3.5606,
+          "charStart": 68,
+          "charEnd": 77,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "But he did concede that computers containing En-vidia chips are being smuggled.",
+          "cer": 0.076,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "scott",
+      "file": "audio/narration/scott.wav",
+      "duration": 4.7515,
+      "hash": "5b52752685f11309",
+      "source": "chatterbox",
+      "text": "Republicans piled on too. “The cleanup crew, or the cover-up crew.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "Republicans",
+          "start": 0.0572,
+          "end": 0.6143,
+          "charStart": 0,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "piled",
+          "start": 0.7488,
+          "end": 1.1331,
+          "charStart": 12,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 1.2676,
+          "end": 1.3252,
+          "charStart": 18,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "too.",
+          "start": 1.4789,
+          "end": 1.844,
+          "charStart": 21,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "“The",
+          "start": 2.2401,
+          "end": 2.3168,
+          "charStart": 26,
+          "charEnd": 30,
+          "emphasis": "gold"
+        },
+        {
+          "text": "cleanup",
+          "start": 2.3936,
+          "end": 2.7389,
+          "charStart": 31,
+          "charEnd": 38,
+          "emphasis": "gold"
+        },
+        {
+          "text": "crew,",
+          "start": 2.8348,
+          "end": 3.0267,
+          "charStart": 39,
+          "charEnd": 44,
+          "emphasis": "gold"
+        },
+        {
+          "text": "or",
+          "start": 3.468,
+          "end": 3.5256,
+          "charStart": 45,
+          "charEnd": 47,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 3.6023,
+          "end": 3.6599,
+          "charStart": 48,
+          "charEnd": 51,
+          "emphasis": "gold"
+        },
+        {
+          "text": "cover-up",
+          "start": 3.7366,
+          "end": 4.1395,
+          "charStart": 52,
+          "charEnd": 60,
+          "emphasis": "gold"
+        },
+        {
+          "text": "crew.”",
+          "start": 4.2355,
+          "end": 4.5616,
+          "charStart": 61,
+          "charEnd": 67,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "Republicans piled on too.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "The cleanup crew, or the cover-up crew.",
+          "cer": 0,
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "id": "elvis",
+      "file": "audio/narration/elvis.wav",
+      "duration": 3.3328,
+      "hash": "9788ddcf08d71775",
+      "source": "chatterbox",
+      "text": "And Senator Kennedy: “Do you think Elvis is still alive?”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "And",
+          "start": 0.0572,
+          "end": 0.1338,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "Senator",
+          "start": 0.2104,
+          "end": 0.5743,
+          "charStart": 4,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "Kennedy:",
+          "start": 0.6126,
+          "end": 0.9766,
+          "charStart": 12,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "“Do",
+          "start": 1.4554,
+          "end": 1.5129,
+          "charStart": 21,
+          "charEnd": 24,
+          "emphasis": "gold"
+        },
+        {
+          "text": "you",
+          "start": 1.5512,
+          "end": 1.6086,
+          "charStart": 25,
+          "charEnd": 28,
+          "emphasis": "gold"
+        },
+        {
+          "text": "think",
+          "start": 1.647,
+          "end": 1.781,
+          "charStart": 29,
+          "charEnd": 34,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Elvis",
+          "start": 1.896,
+          "end": 2.145,
+          "charStart": 35,
+          "charEnd": 40,
+          "emphasis": "gold"
+        },
+        {
+          "text": "is",
+          "start": 2.2407,
+          "end": 2.2982,
+          "charStart": 41,
+          "charEnd": 43,
+          "emphasis": "gold"
+        },
+        {
+          "text": "still",
+          "start": 2.3557,
+          "end": 2.6047,
+          "charStart": 44,
+          "charEnd": 49,
+          "emphasis": "gold"
+        },
+        {
+          "text": "alive?”",
+          "start": 2.7196,
+          "end": 3.141,
+          "charStart": 50,
+          "charEnd": 57,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "And Senator Kennedy, Do you think Elvis is still alive?",
+          "cer": 0.068,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 5.3243,
+      "hash": "2de88b717f1aac00",
+      "source": "chatterbox",
+      "text": "In June, he turned down Warren’s invitation to testify. This time, he was under oath.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0572,
+          "end": 0.0955,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "June,",
+          "start": 0.2104,
+          "end": 0.4786,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.7659,
+          "end": 0.8425,
+          "charStart": 9,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "turned",
+          "start": 0.9191,
+          "end": 1.149,
+          "charStart": 12,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "down",
+          "start": 1.1873,
+          "end": 1.3596,
+          "charStart": 19,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "Warren’s",
+          "start": 1.4554,
+          "end": 1.8193,
+          "charStart": 24,
+          "charEnd": 32,
+          "emphasis": null
+        },
+        {
+          "text": "invitation",
+          "start": 1.8577,
+          "end": 2.3748,
+          "charStart": 33,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 2.4323,
+          "end": 2.4897,
+          "charStart": 44,
+          "charEnd": 46,
+          "emphasis": null
+        },
+        {
+          "text": "testify.",
+          "start": 2.5664,
+          "end": 3.1793,
+          "charStart": 47,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "This",
+          "start": 3.5561,
+          "end": 3.6907,
+          "charStart": 56,
+          "charEnd": 60,
+          "emphasis": null
+        },
+        {
+          "text": "time,",
+          "start": 3.7676,
+          "end": 3.9983,
+          "charStart": 61,
+          "charEnd": 66,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 4.4021,
+          "end": 4.4598,
+          "charStart": 67,
+          "charEnd": 69,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 4.5175,
+          "end": 4.6137,
+          "charStart": 70,
+          "charEnd": 73,
+          "emphasis": null
+        },
+        {
+          "text": "under",
+          "start": 4.6906,
+          "end": 4.8444,
+          "charStart": 74,
+          "charEnd": 79,
+          "emphasis": "gold"
+        },
+        {
+          "text": "oath.",
+          "start": 4.9598,
+          "end": 5.1328,
+          "charStart": 80,
+          "charEnd": 85,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "In June, he turned down Warren's invitation to testify.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "This time, he was under oath.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

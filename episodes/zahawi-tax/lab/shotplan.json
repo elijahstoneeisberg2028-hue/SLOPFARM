@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "episodeId": "zahawi-tax",
+  "generatedAt": "2026-12-03T06:39:41.843Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 4.21,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "cut",
+      "description": "Open on the kinetic visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C15",
+        "C04"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 4.112,
+      "duration": 0.89,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Camera push on \"reports\".",
+      "rationale": "document — \"reports\"; 2.4 s since the last change (High energy 1–3 s).",
+      "trigger": "reports",
+      "claims": [
+        "C15",
+        "C04"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-1",
+      "sceneId": "who",
+      "start": -0.167,
+      "duration": 2.06,
+      "technique": "symbol",
+      "visualType": "person",
+      "change": "transition",
+      "description": "Open on the person visual (push).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C02",
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-2",
+      "sceneId": "who",
+      "start": 1.896,
+      "duration": 2.97,
+      "technique": "highlight",
+      "visualType": "person",
+      "change": "highlight",
+      "description": "Highlight \"Britain\" in the person as it is spoken.",
+      "rationale": "place — \"Britain\"; 1.4 s since the last change (High energy 1–3 s).",
+      "trigger": "Britain’s",
+      "claims": [
+        "C02",
+        "C07"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "investigation-1",
+      "sceneId": "investigation",
+      "start": -0.167,
+      "duration": 2.41,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (wipe).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "investigation-2",
+      "sceneId": "investigation",
+      "start": 2.241,
+      "duration": 1.06,
+      "technique": "reveal",
+      "visualType": "date",
+      "change": "highlight",
+      "description": "Highlight \"2021\" in the date as it is spoken.",
+      "rationale": "date — \"2021\"; 1.9 s since the last change (High energy 1–3 s).",
+      "trigger": "2021",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "agreed-1",
+      "sceneId": "agreed",
+      "start": -0.167,
+      "duration": 2.28,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (shutter).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C06",
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "agreed-2",
+      "sceneId": "agreed",
+      "start": 2.117,
+      "duration": 1.73,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"to\".",
+      "rationale": "Fills a 3.4 s gap (High energy max 3 s).",
+      "trigger": "to",
+      "claims": [
+        "C06",
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "agreed-3",
+      "sceneId": "agreed",
+      "start": 3.848,
+      "duration": 0.75,
+      "technique": "highlight",
+      "visualType": "evidence",
+      "change": "highlight",
+      "description": "Highlight \"penalty\" in the evidence as it is spoken.",
+      "rationale": "emphasis — \"penalty\"; 3.4 s since the last change (High energy 1–3 s).",
+      "trigger": "penalty",
+      "claims": [
+        "C06",
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "careless-1",
+      "sceneId": "careless",
+      "start": -0.167,
+      "duration": 2.77,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (slideLeft).",
+      "rationale": "New scene: context beat.",
+      "claims": [
+        "C09"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "undeclared-1",
+      "sceneId": "undeclared",
+      "start": -0.167,
+      "duration": 2.71,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C11"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "undeclared-2",
+      "sceneId": "undeclared",
+      "start": 2.54,
+      "duration": 1.83,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"jobs\".",
+      "rationale": "Fills a 4.0 s gap (High energy max 3 s).",
+      "trigger": "jobs",
+      "claims": [
+        "C11"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "sacked-1",
+      "sceneId": "sacked",
+      "start": -0.167,
+      "duration": 2.07,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (shutter).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C12"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 2.91,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (push).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C04",
+        "C11"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-2",
+      "sceneId": "payoff",
+      "start": 2.74,
+      "duration": 1.83,
+      "technique": "document",
+      "visualType": "document",
+      "change": "cut",
+      "description": "Cut to a document insert on \"statement\".",
+      "rationale": "document — \"statement\"; 1.3 s since the last change (High energy 1–3 s).",
+      "trigger": "statement",
+      "params": {
+        "lines": [
+          {
+            "text": "The ethics adviser called his statement “untrue.”",
+            "highlight": true
+          }
+        ]
+      },
+      "claims": [
+        "C04",
+        "C11"
+      ],
+      "priority": "optional"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "cold-open",
+      "current": "kinetic",
+      "suggested": "counter",
+      "reason": "Narration states money \"£5m\" that the kinetic visual cannot show. Supported by C15.",
+      "params": {
+        "type": "counter",
+        "to": 5,
+        "prefix": "£",
+        "suffix": "M",
+        "label": "He paid the taxman nearly £5m"
+      }
+    },
+    {
+      "sceneId": "payoff",
+      "current": "kinetic",
+      "suggested": "document",
+      "reason": "Narration states document \"statement\" that the kinetic visual cannot show.",
+      "params": {
+        "type": "document",
+        "lines": [
+          {
+            "text": "The ethics adviser called his statement “untrue.”",
+            "highlight": true
+          }
+        ]
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 8,
+    "maxRepeat": 1,
+    "avgShotSeconds": 2.17,
+    "changesPer10s": 4.62
+  },
+  "findings": []
+}

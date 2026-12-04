@@ -1,0 +1,289 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "kushner-saudi",
+  "caseNumber": "013",
+  "meta": {
+    "title": "Saudi Arabia’s $2 Billion Bet on Jared Kushner",
+    "description": "About six months after leaving the White House, Jared Kushner launched Affinity Partners. In 2021 Saudi Arabia’s Public Investment Fund, whose board is led by Crown Prince Mohammed bin Salman, approved a $2 billion commitment to it, days after its own screening panel objected to “the inexperience of the Affinity Fund management” and a fee that “seems excessive” (meeting minutes reported by The New York Times, April 2022). In 2024 Senator Ron Wyden said, based on information from Affinity, that the PIF had paid the firm about $87 million in fees and that its funds had not yet distributed earnings to clients; Kushner says some investments have since risen sharply. Affinity says it has abided by all laws and regulations. No charges have been brought. Documentary, not investment advice.",
+    "subject": "Saudi Arabia’s Public Investment Fund commitment to Jared Kushner’s Affinity Partners",
+    "period": "2021 – 2026",
+    "location": "Riyadh · Miami",
+    "hook": "Saudi Arabia promised Trump’s son-in-law $2 billion. Its own advisers said no.",
+    "tags": [
+      "Jared Kushner",
+      "Kushner Saudi",
+      "Saudi Arabia",
+      "Mohammed bin Salman",
+      "Affinity Partners",
+      "Trump",
+      "PIF",
+      "politics and money",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "kushner-saudi-2b",
+    "structure": "investigation",
+    "hookStrategy": "money",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "Saudi Arabia promised Trump’s son-in-law **$2 billion**. Its own advisers said *no*.",
+      "claims": [
+        "C01",
+        "C03"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "SAUDI ARABIA · 2021",
+        "lines": [
+          "**$2 BILLION**",
+          "*for Trump’s son-in-law*"
+        ],
+        "style": "impact",
+        "align": "center",
+        "scale": 1.6
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "who",
+      "beat": "escalation",
+      "narration": "Jared Kushner. About six months after leaving the White House, he’d started an investment fund.",
+      "claims": [
+        "C01",
+        "C04"
+      ],
+      "visual": {
+        "type": "person",
+        "name": "Jared Kushner",
+        "role": "Former senior White House adviser",
+        "detail": "Founder · Affinity Partners, 2021",
+        "silhouette": "male",
+        "caseNumber": "013"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "panel",
+      "beat": "turn",
+      "narration": "The Saudi fund’s own screening panel flagged *“the inexperience”* of his management.",
+      "claims": [
+        "C02"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "…the inexperience of the Affinity Fund management…",
+        "attribution": "Saudi PIF screening panel, meeting minutes",
+        "context": "30 June 2021 · reported by The New York Times",
+        "claimId": "C02"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "fee",
+      "beat": "escalation",
+      "narration": "His fee? It *“seems excessive.”*",
+      "claims": [
+        "C02"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "SAME PANEL · JUNE 2021",
+        "title": "Fee “seems excessive”",
+        "body": "Due diligence: “unsatisfactory in all aspects”",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "vote",
+      "beat": "escalation",
+      "narration": "Every member at the meeting said they were *not in favor*.",
+      "claims": [
+        "C03"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "ALL 4 MEMBERS PRESENT",
+        "lines": [
+          "“Not in **favor**”"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "approved",
+      "beat": "turn",
+      "narration": "Days later, the board, led by Crown Prince Mohammed bin Salman, approved it *anyway*.",
+      "claims": [
+        "C03"
+      ],
+      "visual": {
+        "type": "date",
+        "date": "July 2021",
+        "label": "PIF BOARD",
+        "sublabel": "Led by Crown Prince Mohammed bin Salman · approves $2B",
+        "style": "stamp",
+        "accent": "crimson"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "fees",
+      "beat": "escalation",
+      "narration": "By 2024, the Saudi fees hit **$87 million**, Senator Ron Wyden said.",
+      "claims": [
+        "C06"
+      ],
+      "visual": {
+        "type": "counter",
+        "label": "Fees from the Saudi fund, 2021 – mid-2024",
+        "from": 0,
+        "to": 87,
+        "prefix": "$",
+        "suffix": "M",
+        "decimals": 0,
+        "accent": "crimson",
+        "sublabel": "Per Sen. Ron Wyden, based on Affinity’s own figures",
+        "rollSeconds": 1,
+        "sourceId": "S02",
+        "sourceLabel": "Senate Finance Committee"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "penny",
+      "beat": "escalation",
+      "narration": "Earnings paid back to clients by then? *Not a penny,* Wyden said.",
+      "claims": [
+        "C07"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "SEN. RON WYDEN · SEPTEMBER 2024",
+        "lines": [
+          "Earnings paid back to clients:",
+          "“Not a **penny**”"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "Kushner’s answer to critics? *“What people call conflicts of interests, Steve and I call experience and trusted relationships.”*",
+      "claims": [
+        "C13"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "JARED KUSHNER · 60 MINUTES, 2025",
+        "lines": [
+          "“Conflicts of interests”?",
+          "**“Experience.”**"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 013 · 2021",
+    "headline": "His Advisers Said No",
+    "figure": "$2B",
+    "figureLabel": "Saudi fund commitment · 2021",
+    "figureClaim": "C01",
+    "subject": "Jared Kushner",
+    "date": "2021",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "id": "zahawi-tax-bill",
+  "title": "The Chancellor's tax bill",
+  "subject": "Nadhim Zahawi's settlement with HMRC and his sacking as Conservative Party chairman",
+  "date": "2023",
+  "year": 2023,
+  "category": "other",
+  "secondaryCategories": [],
+  "summary": "In 2022 Nadhim Zahawi, then Chancellor of the Exchequer, settled a dispute with HMRC over his tax affairs, reportedly about 4.8 million pounds including a penalty. In January 2023 the Prime Minister's independent adviser on ministers' interests found a serious breach of the Ministerial Code and Rishi Sunak sacked him as Conservative Party chairman.",
+  "sources": [],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-03T05:17:57.575Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "figure: 4.8 million pounds"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "stakes": {
+      "score": 2,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: million",
+        "figure: 4.8 million pounds"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "simplicity": {
+      "score": 0.9,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 1",
+        "capitalised names: 8"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2023"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "legal: settled"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "magnitude": {
+      "score": 1.7,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: 4.8 million pounds (GBP)"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "sourceQuality": {
+      "score": 0.3,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 0",
+        "legal record terms: settled"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2023",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T05:17:57.576Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "zahawi-tax",
+  "tags": [],
+  "createdAt": "2026-12-03T05:17:57.575Z",
+  "updatedAt": "2026-12-03T05:17:58.959Z"
+}

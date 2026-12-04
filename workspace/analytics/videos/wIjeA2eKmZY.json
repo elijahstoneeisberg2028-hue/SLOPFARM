@@ -3,7 +3,36 @@
   "videoId": "wIjeA2eKmZY",
   "episodeId": "bitcoin-faucet",
   "title": "This Website Gave Away 5 Free Bitcoin",
+  "publishedAt": "2026-12-02",
+  "durationSeconds": 41,
   "url": "https://www.youtube.com/shorts/wIjeA2eKmZY",
-  "snapshots": [],
-  "updatedAt": "2026-12-02T08:03:06.559Z"
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-02T19:43:53.959Z",
+      "periodStart": "2005-02-14",
+      "periodEnd": "2026-12-02",
+      "views": 0,
+      "engagedViews": 0,
+      "avgViewDuration": 0,
+      "avgPctViewed": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "watchTimeHours": 0,
+      "source": "api"
+    },
+    {
+      "capturedAt": "2026-12-03T16:36:08.004Z",
+      "views": 12,
+      "viewedPct": 100,
+      "avgViewDuration": 43,
+      "avgPctViewed": 107.27,
+      "watchTimeHours": 0.0629,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261203T083607-1cadb1c770-Table data.csv"
+    }
+  ],
+  "updatedAt": "2026-12-03T16:36:08.011Z"
 }

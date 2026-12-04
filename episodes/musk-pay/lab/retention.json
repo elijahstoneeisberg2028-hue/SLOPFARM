@@ -1,0 +1,612 @@
+{
+  "version": 1,
+  "episodeId": "musk-pay",
+  "generatedAt": "2026-12-03T21:35:32.432Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 35.4333,
+  "words": 88,
+  "wps": 3.15,
+  "hook": {
+    "text": "He owned just nine Tesla shares.",
+    "seconds": 1.93,
+    "firstVisual": "kinetic",
+    "strategy": null,
+    "score": 63
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 6.0667,
+        "inferred": false
+      },
+      {
+        "sceneId": "judge",
+        "role": "escalation",
+        "start": 5.7667,
+        "end": 10.0667,
+        "inferred": false
+      },
+      {
+        "sceneId": "unfathomable",
+        "role": "turn",
+        "start": 9.7667,
+        "end": 14.9,
+        "inferred": false
+      },
+      {
+        "sceneId": "delaware",
+        "role": "escalation",
+        "start": 14.6,
+        "end": 19.4333,
+        "inferred": false
+      },
+      {
+        "sceneId": "trillion",
+        "role": "turn",
+        "start": 19.1333,
+        "end": 24.2667,
+        "inferred": false
+      },
+      {
+        "sceneId": "twist",
+        "role": "turn",
+        "start": 23.9667,
+        "end": 28.8667,
+        "inferred": false
+      },
+      {
+        "sceneId": "exercised",
+        "role": "escalation",
+        "start": 28.5667,
+        "end": 31.5333,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 31.2333,
+        "end": 35.4333,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 71% of transitions.",
+      "No scene plays the context, consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "He owned just nine Tesla shares.",
+      "start": 0.138,
+      "end": 1.926,
+      "words": 6,
+      "syllables": 7,
+      "wps": 3.36,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Tesla"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cold-open",
+      "index": 1,
+      "text": "Then he took on Elon Musk’s $56 billion pay.",
+      "start": 2.327,
+      "end": 5.43,
+      "words": 9,
+      "syllables": 15,
+      "wps": 2.9,
+      "numbers": [
+        "$56 billion"
+      ],
+      "dates": [],
+      "names": [
+        "Elon Musk"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "judge",
+      "index": 2,
+      "text": "The judge asked: “Was the richest person in the world overpaid?”",
+      "start": 5.972,
+      "end": 9.456,
+      "words": 11,
+      "syllables": 15,
+      "wps": 3.16,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "unfathomable",
+      "index": 3,
+      "text": "Her answer?",
+      "start": 9.991,
+      "end": 10.612,
+      "words": 2,
+      "syllables": 3,
+      "wps": 3.22,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "unfathomable",
+      "index": 4,
+      "text": "“An unfathomable sum.”",
+      "start": 11.091,
+      "end": 12.229,
+      "words": 3,
+      "syllables": 7,
+      "wps": 2.64,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "unfathomable",
+      "index": 5,
+      "text": "And she cancelled the pay.",
+      "start": 12.631,
+      "end": 14.265,
+      "words": 5,
+      "syllables": 7,
+      "wps": 3.06,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.5
+    },
+    {
+      "sceneId": "delaware",
+      "index": 6,
+      "text": "Musk fired back: “Never incorporate your company in the state of Delaware.”",
+      "start": 14.824,
+      "end": 18.803,
+      "words": 12,
+      "syllables": 20,
+      "wps": 3.02,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Musk"
+      ],
+      "orgs": [
+        "Delaware"
+      ],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.13
+    },
+    {
+      "sceneId": "trillion",
+      "index": 7,
+      "text": "So shareholders approved a new deal.",
+      "start": 19.357,
+      "end": 21.335,
+      "words": 6,
+      "syllables": 10,
+      "wps": 3.03,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "trillion",
+      "index": 8,
+      "text": "Worth up to $1 trillion.",
+      "start": 21.735,
+      "end": 23.637,
+      "words": 5,
+      "syllables": 8,
+      "wps": 2.63,
+      "numbers": [
+        "$1 trillion"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "twist",
+      "index": 9,
+      "text": "Then the plot twist.",
+      "start": 24.191,
+      "end": 24.965,
+      "words": 4,
+      "syllables": 4,
+      "wps": 5.17,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "twist",
+      "index": 10,
+      "text": "A higher court gave him the $56 billion back.",
+      "start": 25.36,
+      "end": 28.253,
+      "words": 9,
+      "syllables": 15,
+      "wps": 3.11,
+      "numbers": [
+        "$56 billion"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.5
+    },
+    {
+      "sceneId": "exercised",
+      "index": 11,
+      "text": "This June, he exercised every option.",
+      "start": 28.791,
+      "end": 30.921,
+      "words": 6,
+      "syllables": 11,
+      "wps": 2.82,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "payoff",
+      "index": 12,
+      "text": "And the man with nine shares?",
+      "start": 31.457,
+      "end": 32.862,
+      "words": 6,
+      "syllables": 6,
+      "wps": 4.27,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.67
+    },
+    {
+      "sceneId": "payoff",
+      "index": 13,
+      "text": "One dollar in damages.",
+      "start": 33.351,
+      "end": 34.469,
+      "words": 4,
+      "syllables": 6,
+      "wps": 3.58,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did it come to this — \"Then he took on Elon Musk’s $56 billion pay\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 2.327,
+          "text": "Then he took on Elon Musk’s $56 billion pay."
+        },
+        "resolved": {
+          "sceneId": "delaware",
+          "t": 14.824,
+          "text": "Musk fired back: “Never incorporate your company in the state of Delaware.”"
+        },
+        "evidence": [
+          "outcome-first hook (billion) leaves \"how?\" open",
+          "resolved by shared musk + cue \"fired\""
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "Her answer?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "unfathomable",
+          "t": 9.991,
+          "text": "Her answer?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L3",
+        "question": "How can both be true — \"Musk fired back: “Never incorporate your company in the sta…\"?",
+        "kind": "contradiction",
+        "opened": {
+          "sceneId": "delaware",
+          "t": 14.824,
+          "text": "Musk fired back: “Never incorporate your company in the state of Delaware.”"
+        },
+        "resolved": null,
+        "evidence": [
+          "contrast marker: never"
+        ]
+      },
+      {
+        "id": "L4",
+        "question": "And the man with nine shares?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "payoff",
+          "t": 31.457,
+          "text": "And the man with nine shares?"
+        },
+        "resolved": null,
+        "evidence": []
+      }
+    ],
+    "openAtEnd": 3
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 5,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 4,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 2,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 2,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 35.43,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "35-45",
+    "recommendedSeconds": [
+      35,
+      45
+    ],
+    "actualSeconds": 35.4,
+    "estimatedSeconds": 36.6,
+    "essentialBeats": 5,
+    "rationale": [
+      "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "5 essential beat(s) fit 35–45 s (up to 5) — the shortest format that delivers the story: A single-mechanism story with one escalation.",
+      "Actual length 35.4 s sits inside 35–45 s.",
+      "Word-rate estimate 36.6 s vs narration 35.4 s (-1.2 s)."
+    ]
+  },
+  "scores": {
+    "overall": 87,
+    "opening": 82,
+    "momentum": 95,
+    "clarity": 87,
+    "curiosity": 63,
+    "payoff": 100,
+    "pacing": 100
+  },
+  "findings": [
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Was the richest person in the world overpaid?\" word for word.",
+      "sceneId": "judge",
+      "at": [
+        5.972,
+        9.456
+      ],
+      "evidence": [
+        "The judge asked: “Was the richest person in the world overpaid?”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: Her answer?",
+      "sceneId": "unfathomable",
+      "at": [
+        9.991,
+        9.991
+      ],
+      "evidence": [
+        "Her answer?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"Musk fired back: “Never incorporate your company in the sta…\"?",
+      "sceneId": "delaware",
+      "at": [
+        14.824,
+        14.824
+      ],
+      "evidence": [
+        "Musk fired back: “Never incorporate your company in the state of Delaware.”"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Never incorporate your company in the state of Delaware\" word for word.",
+      "sceneId": "delaware",
+      "at": [
+        14.824,
+        18.803
+      ],
+      "evidence": [
+        "Musk fired back: “Never incorporate your company in the state of Delaware.”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Up to $1 TRILLION\" word for word.",
+      "sceneId": "trillion",
+      "at": [
+        21.735,
+        23.637
+      ],
+      "evidence": [
+        "Worth up to $1 trillion."
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "repetition",
+      "category": "retention",
+      "severity": "minor",
+      "message": "67% of this sentence's key words were already said.",
+      "sceneId": "payoff",
+      "at": [
+        31.457,
+        32.862
+      ],
+      "evidence": [
+        "And the man with nine shares?"
+      ],
+      "suggestion": "Replace the repeated idea with a new fact or cut it.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        31.457,
+        32.862
+      ],
+      "evidence": [
+        "This June, he exercised every option.",
+        "And the man with nine shares?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "info",
+      "message": "Loop never closed: And the man with nine shares?",
+      "sceneId": "payoff",
+      "at": [
+        31.457,
+        31.457
+      ],
+      "evidence": [
+        "And the man with nine shares?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    }
+  ]
+}

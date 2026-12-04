@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "id": "qatar-jet-trump",
+  "title": "Qatar's $400 million jet for Trump",
+  "subject": "The Qatari Boeing 747-8 accepted for Trump's use as Air Force One",
+  "date": "2025",
+  "year": 2025,
+  "category": "other",
+  "secondaryCategories": [],
+  "summary": "In May 2025 the Trump administration accepted a Boeing 747-8 jet from Qatar's royal family, valued in reports at about $400 million, to be retrofitted as Air Force One; Trump said it would go to his presidential library foundation after he leaves office. Critics raised constitutional emoluments concerns; Trump called it a gift to the Department of Defense.",
+  "sources": [],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-02T19:54:43.303Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "figure: $400 million"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "stakes": {
+      "score": 2,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: million",
+        "figure: $400 million"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "simplicity": {
+      "score": 1.6,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 16",
+        "capitalised names: 8"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2025"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "magnitude": {
+      "score": 3.6,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: $400 million (USD)",
+        "2 figures found"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "sourceQuality": {
+      "score": 0,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 0"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2025",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-02T19:54:43.304Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "qatar-jet",
+  "tags": [],
+  "createdAt": "2026-12-02T19:54:43.303Z",
+  "updatedAt": "2026-12-02T19:54:44.646Z"
+}

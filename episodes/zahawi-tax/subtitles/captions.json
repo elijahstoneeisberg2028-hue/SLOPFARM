@@ -1,0 +1,677 @@
+{
+  "episodeId": "zahawi-tax",
+  "fps": 30,
+  "totalSeconds": 31.2,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1572,
+      "end": 1.1543,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.1572,
+          "end": 0.2147,
+          "emphasis": null
+        },
+        {
+          "text": "paid",
+          "start": 0.2914,
+          "end": 0.4831,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.5407,
+          "end": 0.6174,
+          "emphasis": null
+        },
+        {
+          "text": "taxman",
+          "start": 0.6557,
+          "end": 1.0776000000000001,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.1543,
+      "end": 2.9585,
+      "position": "lower",
+      "words": [
+        {
+          "text": "nearly",
+          "start": 1.1543,
+          "end": 1.3652000000000002,
+          "emphasis": null
+        },
+        {
+          "text": "£5m.",
+          "start": 1.4611,
+          "end": 2.5541,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 2.9585,
+      "end": 3.4587,
+      "position": "lower",
+      "words": [
+        {
+          "text": "After",
+          "start": 2.9585,
+          "end": 3.1316,
+          "emphasis": null
+        },
+        {
+          "text": "calling",
+          "start": 3.1701,
+          "end": 3.4202,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 3.4587,
+      "end": 4.7,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 3.4587,
+          "end": 3.5164,
+          "emphasis": null
+        },
+        {
+          "text": "reports",
+          "start": 3.5742000000000003,
+          "end": 3.9205,
+          "emphasis": null
+        },
+        {
+          "text": "smears.",
+          "start": 3.9782,
+          "end": 4.3438,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 4.923766666666666,
+      "end": 5.8017666666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 4.923766666666666,
+          "end": 5.001666666666666,
+          "emphasis": null
+        },
+        {
+          "text": "twist?",
+          "start": 5.059966666666666,
+          "end": 5.351766666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 5.835466666666666,
+      "end": 6.603766666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 5.835466666666666,
+          "end": 5.912266666666667,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 5.969866666666666,
+          "end": 6.046666666666666,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 6.123566666666666,
+          "end": 6.161966666666666,
+          "emphasis": null
+        },
+        {
+          "text": "charge",
+          "start": 6.238766666666667,
+          "end": 6.5460666666666665,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 6.603766666666666,
+      "end": 8.095466666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 6.603766666666666,
+          "end": 6.642166666666666,
+          "emphasis": null
+        },
+        {
+          "text": "Britain’s",
+          "start": 6.776566666666666,
+          "end": 7.103166666666667,
+          "emphasis": null
+        },
+        {
+          "text": "taxes.",
+          "start": 7.199166666666667,
+          "end": 7.698566666666666,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 8.095466666666667,
+      "end": 8.653066666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Chancellor",
+          "start": 8.095466666666667,
+          "end": 8.537666666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "start": 8.653066666666666,
+      "end": 10.066666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Nadhim",
+          "start": 8.653066666666666,
+          "end": 8.979966666666666,
+          "emphasis": null
+        },
+        {
+          "text": "Zahawi.",
+          "start": 9.114566666666665,
+          "end": 9.749166666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "investigation",
+      "start": 10.290533333333332,
+      "end": 11.152733333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 10.290533333333332,
+          "end": 10.367133333333333,
+          "emphasis": null
+        },
+        {
+          "text": "taxman",
+          "start": 10.405433333333333,
+          "end": 10.827033333333333,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 10.865333333333332,
+          "end": 10.941933333333333,
+          "emphasis": null
+        },
+        {
+          "text": "been",
+          "start": 10.980333333333332,
+          "end": 11.114433333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "investigation",
+      "start": 11.152733333333332,
+      "end": 12.053333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "investigating",
+          "start": 11.152733333333332,
+          "end": 11.804233333333332,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 11.842533333333332,
+          "end": 11.938433333333332,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "investigation",
+      "start": 12.053333333333333,
+      "end": 13.5,
+      "position": "lower",
+      "words": [
+        {
+          "text": "since",
+          "start": 12.053333333333333,
+          "end": 12.244933333333332,
+          "emphasis": null
+        },
+        {
+          "text": "2021.",
+          "start": 12.321633333333333,
+          "end": 13.241433333333333,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "agreed",
+      "start": 13.723866666666666,
+      "end": 14.836766666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "While",
+          "start": 13.723866666666666,
+          "end": 13.915766666666666,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 13.954066666666666,
+          "end": 13.992466666666665,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 14.050066666666666,
+          "end": 14.126766666666667,
+          "emphasis": null
+        },
+        {
+          "text": "Chancellor,",
+          "start": 14.222766666666667,
+          "end": 14.683266666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "agreed",
+      "start": 14.836766666666666,
+      "end": 16.364766666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 14.836766666666666,
+          "end": 14.913566666666666,
+          "emphasis": null
+        },
+        {
+          "text": "agreed",
+          "start": 15.009466666666667,
+          "end": 15.374066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 15.431666666666667,
+          "end": 15.508366666666666,
+          "emphasis": null
+        },
+        {
+          "text": "pay",
+          "start": 15.565966666666666,
+          "end": 15.719466666666666,
+          "emphasis": null
+        },
+        {
+          "text": "up.",
+          "start": 15.872966666666667,
+          "end": 15.968966666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "agreed",
+      "start": 16.364766666666668,
+      "end": 17.666666666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Including",
+          "start": 16.364766666666668,
+          "end": 16.770466666666668,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 16.828366666666668,
+          "end": 16.847666666666665,
+          "emphasis": null
+        },
+        {
+          "text": "penalty.",
+          "start": 16.905666666666665,
+          "end": 17.349966666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "careless",
+      "start": 17.890533333333334,
+      "end": 19.17703333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 17.890533333333334,
+          "end": 17.94813333333333,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 18.005733333333332,
+          "end": 18.120933333333333,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 18.159333333333333,
+          "end": 18.197733333333332,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 18.23613333333333,
+          "end": 18.312933333333334,
+          "emphasis": null
+        },
+        {
+          "text": "careless,",
+          "start": 18.389733333333332,
+          "end": 18.81223333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "careless",
+      "start": 19.17703333333333,
+      "end": 20.2,
+      "position": "lower",
+      "words": [
+        {
+          "text": "not",
+          "start": 19.17703333333333,
+          "end": 19.27303333333333,
+          "emphasis": null
+        },
+        {
+          "text": "deliberate.",
+          "start": 19.349933333333333,
+          "end": 19.84913333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "undeclared",
+      "start": 20.42386666666667,
+      "end": 21.20906666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "But",
+          "start": 20.42386666666667,
+          "end": 20.519566666666666,
+          "emphasis": null
+        },
+        {
+          "text": "when",
+          "start": 20.557866666666666,
+          "end": 20.653666666666666,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 20.691966666666666,
+          "end": 20.749466666666667,
+          "emphasis": null
+        },
+        {
+          "text": "got",
+          "start": 20.806866666666668,
+          "end": 20.960066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 20.998366666666666,
+          "end": 21.113366666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "undeclared",
+      "start": 21.20906666666667,
+      "end": 22.53066666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "next",
+          "start": 21.20906666666667,
+          "end": 21.419766666666668,
+          "emphasis": null
+        },
+        {
+          "text": "government",
+          "start": 21.51556666666667,
+          "end": 21.860266666666668,
+          "emphasis": null
+        },
+        {
+          "text": "jobs,",
+          "start": 21.917766666666665,
+          "end": 22.243366666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "undeclared",
+      "start": 22.53066666666667,
+      "end": 23.933333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 22.53066666666667,
+          "end": 22.588066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "didn’t",
+          "start": 22.66466666666667,
+          "end": 22.913666666666668,
+          "emphasis": null
+        },
+        {
+          "text": "declare",
+          "start": 23.066866666666666,
+          "end": 23.430866666666667,
+          "emphasis": null
+        },
+        {
+          "text": "it.",
+          "start": 23.507466666666666,
+          "end": 23.622366666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sacked",
+      "start": 24.157200000000003,
+      "end": 25.502100000000002,
+      "position": "lower",
+      "words": [
+        {
+          "text": "So",
+          "start": 24.157200000000003,
+          "end": 24.291600000000003,
+          "emphasis": null
+        },
+        {
+          "text": "Rishi",
+          "start": 24.579800000000002,
+          "end": 24.8104,
+          "emphasis": null
+        },
+        {
+          "text": "Sunak",
+          "start": 24.9065,
+          "end": 25.2331,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sacked",
+      "start": 25.502100000000002,
+      "end": 26.333333333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "sacked",
+          "start": 25.502100000000002,
+          "end": 25.7711,
+          "emphasis": null
+        },
+        {
+          "text": "him.",
+          "start": 25.8095,
+          "end": 26.0208,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 26.5572,
+      "end": 27.7425,
+      "position": "lower",
+      "words": [
+        {
+          "text": "And",
+          "start": 26.5572,
+          "end": 26.6346,
+          "emphasis": null
+        },
+        {
+          "text": "those",
+          "start": 26.6733,
+          "end": 26.8281,
+          "emphasis": null
+        },
+        {
+          "text": "“smears”?",
+          "start": 26.9055,
+          "end": 27.2925,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 27.7731,
+      "end": 28.2143,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 27.7731,
+          "end": 27.8307,
+          "emphasis": null
+        },
+        {
+          "text": "ethics",
+          "start": 27.9074,
+          "end": 28.1568,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 28.2143,
+      "end": 28.9624,
+      "position": "lower",
+      "words": [
+        {
+          "text": "adviser",
+          "start": 28.2143,
+          "end": 28.6171,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 28.674599999999998,
+          "end": 28.9048,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 28.9624,
+      "end": 30.6783,
+      "position": "lower",
+      "words": [
+        {
+          "text": "his",
+          "start": 28.9624,
+          "end": 29.0583,
+          "emphasis": null
+        },
+        {
+          "text": "statement",
+          "start": 29.0966,
+          "end": 29.4802,
+          "emphasis": null
+        },
+        {
+          "text": "“untrue.”",
+          "start": 29.7104,
+          "end": 30.2283,
+          "emphasis": "gold"
+        }
+      ]
+    }
+  ]
+}

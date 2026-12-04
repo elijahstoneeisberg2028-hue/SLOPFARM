@@ -1,0 +1,1152 @@
+{
+  "episodeId": "musk-pay",
+  "checkedAt": "2026-12-03T21:37:16.219Z",
+  "passed": true,
+  "summary": {
+    "pass": 24,
+    "warn": 3,
+    "fail": 0,
+    "info": 1
+  },
+  "checks": [
+    {
+      "group": "Inputs",
+      "name": "Episode JSON valid",
+      "status": "pass",
+      "detail": "schema + editorial rules OK (0 warnings)"
+    },
+    {
+      "group": "Research",
+      "name": "Claims used on screen",
+      "status": "pass",
+      "detail": "9 claims cited; all verified or labelled interpretation"
+    },
+    {
+      "group": "Research",
+      "name": "Human source review",
+      "status": "warn",
+      "detail": "9 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+    },
+    {
+      "group": "Research",
+      "name": "Source discrepancies",
+      "status": "info",
+      "detail": "C03, C04, C05, C06, C07, C10, C11, C14, C15 carry documented discrepancies — see research.md."
+    },
+    {
+      "group": "Assets",
+      "name": "Required assets present",
+      "status": "pass",
+      "detail": "narration, music, sound effects and fonts found"
+    },
+    {
+      "group": "Assets",
+      "name": "Thumbnails",
+      "status": "pass",
+      "detail": "vertical 1080×1920 and wide 1280×720 present"
+    },
+    {
+      "group": "Timeline",
+      "name": "Narration never overlaps",
+      "status": "pass",
+      "detail": "minimum gap between scenes 0.27 s"
+    },
+    {
+      "group": "Timeline",
+      "name": "Runtime target",
+      "status": "warn",
+      "detail": "35.43 s (target 40–65 s)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Coverage",
+      "status": "pass",
+      "detail": "88/88 spoken words appear in subtitles (scenes with hidden captions excluded)"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Sync to narration",
+      "status": "pass",
+      "detail": "27 pages, all within scene bounds, no overlaps"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Readability",
+      "status": "pass",
+      "detail": "≤ 4 words / 24 chars per page"
+    },
+    {
+      "group": "Subtitles",
+      "name": "Timing source",
+      "status": "pass",
+      "detail": "word timings from forced alignment to the final audio (exact)"
+    },
+    {
+      "group": "Audio",
+      "name": "Narration verified by speech recognition",
+      "status": "pass",
+      "detail": "14 sentences transcribed back and matched the script (no skipped or repeated words)"
+    },
+    {
+      "group": "Render",
+      "name": "Output file integrity",
+      "status": "pass",
+      "detail": "9.32 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "group": "Video",
+      "name": "Resolution",
+      "status": "pass",
+      "detail": "1080×1920 (expected 1080×1920)"
+    },
+    {
+      "group": "Video",
+      "name": "Frame rate",
+      "status": "pass",
+      "detail": "30.000 fps (expected 30)"
+    },
+    {
+      "group": "Video",
+      "name": "Encoding",
+      "status": "pass",
+      "detail": "h264 High · yuv420p · 1.9 Mb/s"
+    },
+    {
+      "group": "Video",
+      "name": "Duration matches timeline",
+      "status": "pass",
+      "detail": "35.50 s vs timeline 35.43 s"
+    },
+    {
+      "group": "Audio",
+      "name": "Audio stream",
+      "status": "pass",
+      "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+    },
+    {
+      "group": "Render",
+      "name": "Decode without errors",
+      "status": "pass",
+      "detail": "every frame decodes cleanly"
+    },
+    {
+      "group": "Audio",
+      "name": "Integrated loudness",
+      "status": "pass",
+      "detail": "-14 LUFS (target -14)"
+    },
+    {
+      "group": "Audio",
+      "name": "True peak",
+      "status": "pass",
+      "detail": "-1.5 dBFS (limit −1.0)"
+    },
+    {
+      "group": "Video",
+      "name": "No black frames",
+      "status": "pass",
+      "detail": "none detected"
+    },
+    {
+      "group": "Video",
+      "name": "No frozen picture",
+      "status": "pass",
+      "detail": "motion throughout"
+    },
+    {
+      "group": "Audio",
+      "name": "No dead air",
+      "status": "pass",
+      "detail": "no silence longer than 2.5 s"
+    },
+    {
+      "group": "Layout",
+      "name": "Text overflow",
+      "status": "pass",
+      "detail": "no text box overflowed during render"
+    },
+    {
+      "group": "Render",
+      "name": "Browser errors",
+      "status": "pass",
+      "detail": "none"
+    },
+    {
+      "group": "Inspection",
+      "name": "Frames extracted",
+      "status": "warn",
+      "detail": "8 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000023884567bc0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+    }
+  ],
+  "frames": [
+    {
+      "scene": "cold-open",
+      "time": 3.76,
+      "file": "render\\frames\\01-cold-open.jpg"
+    },
+    {
+      "scene": "judge",
+      "time": 8.43,
+      "file": "render\\frames\\02-judge.jpg"
+    },
+    {
+      "scene": "unfathomable",
+      "time": 12.95,
+      "file": "render\\frames\\03-unfathomable.jpg"
+    },
+    {
+      "scene": "delaware",
+      "time": 17.6,
+      "file": "render\\frames\\04-delaware.jpg"
+    },
+    {
+      "scene": "trillion",
+      "time": 22.32,
+      "file": "render\\frames\\05-trillion.jpg"
+    },
+    {
+      "scene": "twist",
+      "time": 27,
+      "file": "render\\frames\\06-twist.jpg"
+    },
+    {
+      "scene": "exercised",
+      "time": 30.41,
+      "file": "render\\frames\\07-exercised.jpg"
+    },
+    {
+      "scene": "payoff",
+      "time": 33.84,
+      "file": "render\\frames\\08-payoff.jpg"
+    }
+  ],
+  "contactSheet": null,
+  "target": {
+    "minSeconds": 40,
+    "maxSeconds": 65
+  },
+  "categories": {
+    "technical": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Assets",
+          "name": "Required assets present",
+          "status": "pass",
+          "detail": "narration, music, sound effects and fonts found"
+        },
+        {
+          "group": "Assets",
+          "name": "Thumbnails",
+          "status": "pass",
+          "detail": "vertical 1080×1920 and wide 1280×720 present"
+        },
+        {
+          "group": "Timeline",
+          "name": "Narration never overlaps",
+          "status": "pass",
+          "detail": "minimum gap between scenes 0.27 s"
+        },
+        {
+          "group": "Timeline",
+          "name": "Runtime target",
+          "status": "warn",
+          "detail": "35.43 s (target 40–65 s)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Coverage",
+          "status": "pass",
+          "detail": "88/88 spoken words appear in subtitles (scenes with hidden captions excluded)"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Sync to narration",
+          "status": "pass",
+          "detail": "27 pages, all within scene bounds, no overlaps"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Readability",
+          "status": "pass",
+          "detail": "≤ 4 words / 24 chars per page"
+        },
+        {
+          "group": "Subtitles",
+          "name": "Timing source",
+          "status": "pass",
+          "detail": "word timings from forced alignment to the final audio (exact)"
+        },
+        {
+          "group": "Audio",
+          "name": "Narration verified by speech recognition",
+          "status": "pass",
+          "detail": "14 sentences transcribed back and matched the script (no skipped or repeated words)"
+        },
+        {
+          "group": "Render",
+          "name": "Output file integrity",
+          "status": "pass",
+          "detail": "9.32 MB, container mov,mp4,m4a,3gp,3g2,mj2"
+        },
+        {
+          "group": "Video",
+          "name": "Resolution",
+          "status": "pass",
+          "detail": "1080×1920 (expected 1080×1920)"
+        },
+        {
+          "group": "Video",
+          "name": "Frame rate",
+          "status": "pass",
+          "detail": "30.000 fps (expected 30)"
+        },
+        {
+          "group": "Video",
+          "name": "Encoding",
+          "status": "pass",
+          "detail": "h264 High · yuv420p · 1.9 Mb/s"
+        },
+        {
+          "group": "Video",
+          "name": "Duration matches timeline",
+          "status": "pass",
+          "detail": "35.50 s vs timeline 35.43 s"
+        },
+        {
+          "group": "Audio",
+          "name": "Audio stream",
+          "status": "pass",
+          "detail": "aac · 48000 Hz · 2 ch · 191 kb/s"
+        },
+        {
+          "group": "Render",
+          "name": "Decode without errors",
+          "status": "pass",
+          "detail": "every frame decodes cleanly"
+        },
+        {
+          "group": "Audio",
+          "name": "Integrated loudness",
+          "status": "pass",
+          "detail": "-14 LUFS (target -14)"
+        },
+        {
+          "group": "Audio",
+          "name": "True peak",
+          "status": "pass",
+          "detail": "-1.5 dBFS (limit −1.0)"
+        },
+        {
+          "group": "Video",
+          "name": "No black frames",
+          "status": "pass",
+          "detail": "none detected"
+        },
+        {
+          "group": "Video",
+          "name": "No frozen picture",
+          "status": "pass",
+          "detail": "motion throughout"
+        },
+        {
+          "group": "Audio",
+          "name": "No dead air",
+          "status": "pass",
+          "detail": "no silence longer than 2.5 s"
+        },
+        {
+          "group": "Layout",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no text box overflowed during render"
+        },
+        {
+          "group": "Render",
+          "name": "Browser errors",
+          "status": "pass",
+          "detail": "none"
+        },
+        {
+          "group": "Inspection",
+          "name": "Frames extracted",
+          "status": "warn",
+          "detail": "8 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000023884567bc0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "technical.timeline.runtime-target",
+          "category": "technical",
+          "severity": "major",
+          "message": "Runtime target: 35.43 s (target 40–65 s)",
+          "evidence": [],
+          "subjective": false
+        },
+        {
+          "rule": "technical.inspection.frames-extracted",
+          "category": "technical",
+          "severity": "major",
+          "message": "Frames extracted: 8 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000023884567bc0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "research": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "Inputs",
+          "name": "Episode JSON valid",
+          "status": "pass",
+          "detail": "schema + editorial rules OK (0 warnings)"
+        },
+        {
+          "group": "Research",
+          "name": "Claims used on screen",
+          "status": "pass",
+          "detail": "9 claims cited; all verified or labelled interpretation"
+        },
+        {
+          "group": "Research",
+          "name": "Human source review",
+          "status": "warn",
+          "detail": "9 cited claim(s) not yet approved by a human reviewer (dashboard → Sources)."
+        },
+        {
+          "group": "Research",
+          "name": "Source discrepancies",
+          "status": "info",
+          "detail": "C03, C04, C05, C06, C07, C10, C11, C14, C15 carry documented discrepancies — see research.md."
+        },
+        {
+          "group": "research",
+          "name": "Narration facts supported",
+          "status": "pass",
+          "detail": "every number, date, name and quote in the narration is backed by a usable claim"
+        },
+        {
+          "group": "research",
+          "name": "Legal wording matches legal stage",
+          "status": "pass",
+          "detail": "allegation / charge / conviction wording matches the cited claims"
+        },
+        {
+          "group": "research",
+          "name": "Thumbnail figure backed",
+          "status": "pass",
+          "detail": "$56 billion ← C03"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "research.review-pending",
+          "category": "research",
+          "severity": "major",
+          "message": "9 cited claim(s) await human source review: C03, C04, C05, C06, C07, C10, C11, C14, C15.",
+          "evidence": [],
+          "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+          "subjective": false
+        },
+        {
+          "rule": "research.discrepancy",
+          "category": "research",
+          "severity": "info",
+          "message": "C03, C04, C05, C06, C07, C10, C11, C14, C15 carry documented source discrepancies — see research.md.",
+          "evidence": [],
+          "subjective": false
+        }
+      ]
+    },
+    "story": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "story",
+          "name": "Opening",
+          "status": "pass",
+          "detail": "82/100 · hook ends 1.9 s (high-energy window met) · \"He owned just nine Tesla shares.\""
+        },
+        {
+          "group": "story",
+          "name": "Structure",
+          "status": "pass",
+          "detail": "investigation · 8 role spans · Investigation: roles follow the investigation order in 71% of transitions."
+        },
+        {
+          "group": "story",
+          "name": "Payoff",
+          "status": "pass",
+          "detail": "100/100"
+        },
+        {
+          "group": "story",
+          "name": "Curiosity",
+          "status": "warn",
+          "detail": "63/100 · 4 loop(s), 3 still open at the end"
+        },
+        {
+          "group": "story",
+          "name": "Length",
+          "status": "pass",
+          "detail": "35.4 s vs recommended 35–45 s (35-45)"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: Her answer?",
+          "sceneId": "unfathomable",
+          "at": [
+            9.991,
+            9.991
+          ],
+          "evidence": [
+            "Her answer?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "minor",
+          "message": "Loop never closed: How can both be true — \"Musk fired back: “Never incorporate your company in the sta…\"?",
+          "sceneId": "delaware",
+          "at": [
+            14.824,
+            14.824
+          ],
+          "evidence": [
+            "Musk fired back: “Never incorporate your company in the state of Delaware.”"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        },
+        {
+          "rule": "curiosity.unresolved",
+          "category": "story",
+          "severity": "info",
+          "message": "Loop never closed: And the man with nine shares?",
+          "sceneId": "payoff",
+          "at": [
+            31.457,
+            31.457
+          ],
+          "evidence": [
+            "And the man with nine shares?"
+          ],
+          "suggestion": "Answer it later in the script, or drop the tease.",
+          "subjective": true
+        }
+      ]
+    },
+    "retention": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "retention",
+          "name": "Overall retention score",
+          "status": "pass",
+          "detail": "87/100 (narration basis, high-energy)"
+        },
+        {
+          "group": "retention",
+          "name": "Momentum",
+          "status": "pass",
+          "detail": "95/100"
+        },
+        {
+          "group": "retention",
+          "name": "Clarity",
+          "status": "pass",
+          "detail": "87/100"
+        },
+        {
+          "group": "retention",
+          "name": "Pacing",
+          "status": "pass",
+          "detail": "100/100 · 3.15 words/s"
+        },
+        {
+          "group": "retention",
+          "name": "Dead zones",
+          "status": "pass",
+          "detail": "new information throughout"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "redundancy.visual",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Narration repeats the on-screen text \"Was the richest person in the world overpaid?\" word for word.",
+          "sceneId": "judge",
+          "at": [
+            5.972,
+            9.456
+          ],
+          "evidence": [
+            "The judge asked: “Was the richest person in the world overpaid?”"
+          ],
+          "suggestion": "Let the screen show it and the voice add something new.",
+          "subjective": true
+        },
+        {
+          "rule": "redundancy.visual",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Narration repeats the on-screen text \"Never incorporate your company in the state of Delaware\" word for word.",
+          "sceneId": "delaware",
+          "at": [
+            14.824,
+            18.803
+          ],
+          "evidence": [
+            "Musk fired back: “Never incorporate your company in the state of Delaware.”"
+          ],
+          "suggestion": "Let the screen show it and the voice add something new.",
+          "subjective": true
+        },
+        {
+          "rule": "redundancy.visual",
+          "category": "retention",
+          "severity": "minor",
+          "message": "Narration repeats the on-screen text \"Up to $1 TRILLION\" word for word.",
+          "sceneId": "trillion",
+          "at": [
+            21.735,
+            23.637
+          ],
+          "evidence": [
+            "Worth up to $1 trillion."
+          ],
+          "suggestion": "Let the screen show it and the voice add something new.",
+          "subjective": true
+        },
+        {
+          "rule": "repetition",
+          "category": "retention",
+          "severity": "minor",
+          "message": "67% of this sentence's key words were already said.",
+          "sceneId": "payoff",
+          "at": [
+            31.457,
+            32.862
+          ],
+          "evidence": [
+            "And the man with nine shares?"
+          ],
+          "suggestion": "Replace the repeated idea with a new fact or cut it.",
+          "subjective": true
+        },
+        {
+          "rule": "transition.weak",
+          "category": "retention",
+          "severity": "minor",
+          "message": "The scene starts without a link to the previous one or anything new.",
+          "sceneId": "payoff",
+          "at": [
+            31.457,
+            32.862
+          ],
+          "evidence": [
+            "This June, he exercised every option.",
+            "And the man with nine shares?"
+          ],
+          "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+          "subjective": true
+        }
+      ]
+    },
+    "visual": {
+      "status": "warn",
+      "checks": [
+        {
+          "group": "visual",
+          "name": "Visual pacing",
+          "status": "pass",
+          "detail": "both basis · 2.82 changes / 10 s · longest static 2.2 s · 4 visual types"
+        },
+        {
+          "group": "visual",
+          "name": "Caption reading speed",
+          "status": "warn",
+          "detail": "5/27 pages above 20 chars/s (max 24.8)"
+        },
+        {
+          "group": "visual",
+          "name": "Caption page duration",
+          "status": "warn",
+          "detail": "1 page(s) under 0.5 s · one-word pages 0%"
+        },
+        {
+          "group": "visual",
+          "name": "Caption safe zone",
+          "status": "pass",
+          "detail": "all 27 pages inside 190–1540 px, x ≤ 960"
+        },
+        {
+          "group": "visual",
+          "name": "Text overflow",
+          "status": "pass",
+          "detail": "no [QC:overflow] logs in the render report"
+        }
+      ],
+      "findings": [
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 23.1 chars/s (limit 20).",
+          "sceneId": "judge",
+          "at": [
+            7.18,
+            8.17
+          ],
+          "evidence": [
+            "“Was the richest person"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 21.1 chars/s (limit 20).",
+          "sceneId": "delaware",
+          "at": [
+            16.26,
+            17.35
+          ],
+          "evidence": [
+            "“Never incorporate your"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 24.3 chars/s (limit 20).",
+          "sceneId": "delaware",
+          "at": [
+            17.35,
+            18.17
+          ],
+          "evidence": [
+            "company in the state"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 20.7 chars/s (limit 20).",
+          "sceneId": "twist",
+          "at": [
+            25.36,
+            26.47
+          ],
+          "evidence": [
+            "A higher court gave him"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.caption-speed",
+          "category": "visual",
+          "severity": "major",
+          "message": "Caption page reads at 24.8 chars/s (limit 20).",
+          "sceneId": "payoff",
+          "at": [
+            31.46,
+            31.9
+          ],
+          "evidence": [
+            "And the man"
+          ],
+          "suggestion": "Split the page or give it more time.",
+          "subjective": false
+        },
+        {
+          "rule": "visual.repeat-overall",
+          "category": "visual",
+          "severity": "minor",
+          "message": "The \"kinetic\" visual is used in 4 of 8 scenes.",
+          "evidence": [
+            "cold-open",
+            "unfathomable",
+            "trillion",
+            "payoff"
+          ],
+          "suggestion": "Vary the visual vocabulary: charts, documents, maps, timelines and kinetic type each tell a different part of the story.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.slow-scene",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Scene \"cold-open\" holds for 5.8 s (High energy max 5 s); its own animation settles after 3.0 s.",
+          "sceneId": "cold-open",
+          "at": [
+            0,
+            5.7667
+          ],
+          "evidence": [],
+          "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+          "subjective": true
+        },
+        {
+          "rule": "visual.narration-mismatch",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Narration in \"twist\" states figure \"$56 billion\" that the date visual cannot show.",
+          "sceneId": "twist",
+          "at": [
+            24.1333,
+            28.4403
+          ],
+          "evidence": [
+            "Then the plot twist. A higher court gave him the $56 billion back."
+          ],
+          "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+          "subjective": true
+        },
+        {
+          "rule": "visual.caption-short-page",
+          "category": "visual",
+          "severity": "minor",
+          "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+          "sceneId": "payoff",
+          "at": [
+            31.46,
+            31.9
+          ],
+          "evidence": [
+            "And the man"
+          ],
+          "subjective": false
+        }
+      ]
+    },
+    "packaging": {
+      "status": "pass",
+      "checks": [
+        {
+          "group": "packaging",
+          "name": "Title accuracy",
+          "status": "pass",
+          "detail": "recommended: \"Nine Tesla Shares vs Elon Musk’s $56 Billion Pay\" — every fact supported"
+        },
+        {
+          "group": "packaging",
+          "name": "Title ↔ hook ↔ payoff",
+          "status": "pass",
+          "detail": "shared with hook: nine, tesla, share, elon, musk, $56, billion, pay · with payoff: —"
+        },
+        {
+          "group": "packaging",
+          "name": "Cover / thumbnail",
+          "status": "pass",
+          "detail": "thumbnails: thumbnail.jpg, thumbnail-wide.jpg · no cover frame selected"
+        },
+        {
+          "group": "packaging",
+          "name": "Loop ending",
+          "status": "pass",
+          "detail": "No natural loop (42/100), and none is needed — the story closes on its own (closure 70%). Do not force one."
+        }
+      ],
+      "findings": []
+    }
+  },
+  "critical": [],
+  "recommendations": [
+    {
+      "rule": "technical.timeline.runtime-target",
+      "category": "technical",
+      "severity": "major",
+      "message": "Runtime target: 35.43 s (target 40–65 s)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "technical.inspection.frames-extracted",
+      "category": "technical",
+      "severity": "major",
+      "message": "Frames extracted: 8 frame(s) extracted; FFmpeg analysis unavailable: ffmpeg failed ([in#0 @ 0000023884567bc0] Pattern type 'glob' was selected but globbing is not supported by this libavformat build)",
+      "evidence": [],
+      "subjective": false
+    },
+    {
+      "rule": "research.review-pending",
+      "category": "research",
+      "severity": "major",
+      "message": "9 cited claim(s) await human source review: C03, C04, C05, C06, C07, C10, C11, C14, C15.",
+      "evidence": [],
+      "suggestion": "Approve sources in Dashboard → Sources, then re-run QC.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 23.1 chars/s (limit 20).",
+      "sceneId": "judge",
+      "at": [
+        7.18,
+        8.17
+      ],
+      "evidence": [
+        "“Was the richest person"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 21.1 chars/s (limit 20).",
+      "sceneId": "delaware",
+      "at": [
+        16.26,
+        17.35
+      ],
+      "evidence": [
+        "“Never incorporate your"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 24.3 chars/s (limit 20).",
+      "sceneId": "delaware",
+      "at": [
+        17.35,
+        18.17
+      ],
+      "evidence": [
+        "company in the state"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 20.7 chars/s (limit 20).",
+      "sceneId": "twist",
+      "at": [
+        25.36,
+        26.47
+      ],
+      "evidence": [
+        "A higher court gave him"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "visual.caption-speed",
+      "category": "visual",
+      "severity": "major",
+      "message": "Caption page reads at 24.8 chars/s (limit 20).",
+      "sceneId": "payoff",
+      "at": [
+        31.46,
+        31.9
+      ],
+      "evidence": [
+        "And the man"
+      ],
+      "suggestion": "Split the page or give it more time.",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: Her answer?",
+      "sceneId": "unfathomable",
+      "at": [
+        9.991,
+        9.991
+      ],
+      "evidence": [
+        "Her answer?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"Musk fired back: “Never incorporate your company in the sta…\"?",
+      "sceneId": "delaware",
+      "at": [
+        14.824,
+        14.824
+      ],
+      "evidence": [
+        "Musk fired back: “Never incorporate your company in the state of Delaware.”"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Was the richest person in the world overpaid?\" word for word.",
+      "sceneId": "judge",
+      "at": [
+        5.972,
+        9.456
+      ],
+      "evidence": [
+        "The judge asked: “Was the richest person in the world overpaid?”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Never incorporate your company in the state of Delaware\" word for word.",
+      "sceneId": "delaware",
+      "at": [
+        14.824,
+        18.803
+      ],
+      "evidence": [
+        "Musk fired back: “Never incorporate your company in the state of Delaware.”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"Up to $1 TRILLION\" word for word.",
+      "sceneId": "trillion",
+      "at": [
+        21.735,
+        23.637
+      ],
+      "evidence": [
+        "Worth up to $1 trillion."
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "repetition",
+      "category": "retention",
+      "severity": "minor",
+      "message": "67% of this sentence's key words were already said.",
+      "sceneId": "payoff",
+      "at": [
+        31.457,
+        32.862
+      ],
+      "evidence": [
+        "And the man with nine shares?"
+      ],
+      "suggestion": "Replace the repeated idea with a new fact or cut it.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        31.457,
+        32.862
+      ],
+      "evidence": [
+        "This June, he exercised every option.",
+        "And the man with nine shares?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.repeat-overall",
+      "category": "visual",
+      "severity": "minor",
+      "message": "The \"kinetic\" visual is used in 4 of 8 scenes.",
+      "evidence": [
+        "cold-open",
+        "unfathomable",
+        "trillion",
+        "payoff"
+      ],
+      "suggestion": "Vary the visual vocabulary: charts, documents, maps, timelines and kinetic type each tell a different part of the story.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.slow-scene",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Scene \"cold-open\" holds for 5.8 s (High energy max 5 s); its own animation settles after 3.0 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        5.7667
+      ],
+      "evidence": [],
+      "suggestion": "Split the narration across two visuals, or schedule in-scene changes (see the shot plan).",
+      "subjective": true
+    },
+    {
+      "rule": "visual.narration-mismatch",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Narration in \"twist\" states figure \"$56 billion\" that the date visual cannot show.",
+      "sceneId": "twist",
+      "at": [
+        24.1333,
+        28.4403
+      ],
+      "evidence": [
+        "Then the plot twist. A higher court gave him the $56 billion back."
+      ],
+      "suggestion": "Show what is said when it is said — see the shot plan’s scene suggestions.",
+      "subjective": true
+    },
+    {
+      "rule": "visual.caption-short-page",
+      "category": "visual",
+      "severity": "minor",
+      "message": "Caption page shows for 0.44 s (minimum 0.5 s).",
+      "sceneId": "payoff",
+      "at": [
+        31.46,
+        31.9
+      ],
+      "evidence": [
+        "And the man"
+      ],
+      "subjective": false
+    }
+  ]
+}

@@ -3,7 +3,36 @@
   "videoId": "uk0K-JYE114",
   "episodeId": "moldova-bank-theft",
   "title": "The Theft of the Century",
+  "publishedAt": "2026-12-01",
+  "durationSeconds": 41,
   "url": "https://www.youtube.com/shorts/uk0K-JYE114",
-  "snapshots": [],
-  "updatedAt": "2026-12-01T16:39:40.900Z"
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-02T19:43:53.959Z",
+      "periodStart": "2005-02-14",
+      "periodEnd": "2026-12-02",
+      "views": 0,
+      "engagedViews": 0,
+      "avgViewDuration": 0,
+      "avgPctViewed": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "watchTimeHours": 0,
+      "source": "api"
+    },
+    {
+      "capturedAt": "2026-12-03T16:36:08.004Z",
+      "views": 10,
+      "viewedPct": 70,
+      "avgViewDuration": 19,
+      "avgPctViewed": 46.35,
+      "watchTimeHours": 0.0381,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261203T083607-1cadb1c770-Table data.csv"
+    }
+  ],
+  "updatedAt": "2026-12-03T16:36:08.012Z"
 }

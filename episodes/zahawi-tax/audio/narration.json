@@ -1,0 +1,795 @@
+{
+  "version": 1,
+  "episodeId": "zahawi-tax",
+  "engine": "chatterbox",
+  "voice": "gb-male",
+  "speed": 1.05,
+  "generatedAt": "2026-12-03T06:39:57.588Z",
+  "scenes": [
+    {
+      "id": "cold-open",
+      "file": "audio/narration/cold-open.wav",
+      "duration": 4.4357,
+      "hash": "9c36f7dacc3cce35",
+      "source": "chatterbox",
+      "text": "He paid the taxman nearly £5m. After calling the reports smears.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0572,
+          "end": 0.1147,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "paid",
+          "start": 0.1914,
+          "end": 0.3831,
+          "charStart": 3,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 0.4407,
+          "end": 0.5174,
+          "charStart": 8,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "taxman",
+          "start": 0.5557,
+          "end": 0.9776,
+          "charStart": 12,
+          "charEnd": 18,
+          "emphasis": null
+        },
+        {
+          "text": "nearly",
+          "start": 1.0543,
+          "end": 1.2652,
+          "charStart": 19,
+          "charEnd": 25,
+          "emphasis": null
+        },
+        {
+          "text": "£5m.",
+          "start": 1.3611,
+          "end": 2.4541,
+          "charStart": 26,
+          "charEnd": 30,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "After",
+          "start": 2.8585,
+          "end": 3.0316,
+          "charStart": 31,
+          "charEnd": 36,
+          "emphasis": null
+        },
+        {
+          "text": "calling",
+          "start": 3.0701,
+          "end": 3.3202,
+          "charStart": 37,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 3.3587,
+          "end": 3.4164,
+          "charStart": 45,
+          "charEnd": 48,
+          "emphasis": null
+        },
+        {
+          "text": "reports",
+          "start": 3.4742,
+          "end": 3.8205,
+          "charStart": 49,
+          "charEnd": 56,
+          "emphasis": null
+        },
+        {
+          "text": "smears.",
+          "start": 3.8782,
+          "end": 4.2438,
+          "charStart": 57,
+          "charEnd": 64,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "He paid the taxman nearly five million pounds.",
+          "cer": 0.053,
+          "attempts": 1
+        },
+        {
+          "text": "After calling the reports smears.",
+          "cer": 0.036,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "file": "audio/narration/who.wav",
+      "duration": 5.0744,
+      "hash": "7194673565f2e9be",
+      "source": "chatterbox",
+      "text": "The twist? He was in charge of Britain’s taxes. Chancellor Nadhim Zahawi.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0571,
+          "end": 0.135,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "twist?",
+          "start": 0.1933,
+          "end": 0.4851,
+          "charStart": 4,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "He",
+          "start": 0.9688,
+          "end": 1.0456,
+          "charStart": 11,
+          "charEnd": 13,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 1.1032,
+          "end": 1.18,
+          "charStart": 14,
+          "charEnd": 17,
+          "emphasis": null
+        },
+        {
+          "text": "in",
+          "start": 1.2569,
+          "end": 1.2953,
+          "charStart": 18,
+          "charEnd": 20,
+          "emphasis": null
+        },
+        {
+          "text": "charge",
+          "start": 1.3721,
+          "end": 1.6794,
+          "charStart": 21,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 1.7371,
+          "end": 1.7755,
+          "charStart": 28,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "Britain’s",
+          "start": 1.9099,
+          "end": 2.2365,
+          "charStart": 31,
+          "charEnd": 40,
+          "emphasis": null
+        },
+        {
+          "text": "taxes.",
+          "start": 2.3325,
+          "end": 2.8319,
+          "charStart": 41,
+          "charEnd": 47,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Chancellor",
+          "start": 3.2288,
+          "end": 3.671,
+          "charStart": 48,
+          "charEnd": 58,
+          "emphasis": null
+        },
+        {
+          "text": "Nadhim",
+          "start": 3.7864,
+          "end": 4.1133,
+          "charStart": 59,
+          "charEnd": 65,
+          "emphasis": null
+        },
+        {
+          "text": "Zahawi.",
+          "start": 4.2479,
+          "end": 4.8825,
+          "charStart": 66,
+          "charEnd": 73,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "The twist?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "He was in charge of Britain's taxes.",
+          "cer": 0.107,
+          "attempts": 1
+        },
+        {
+          "text": "Chancellor Nadhim Zuh-hah-wee.",
+          "cer": 0.2,
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "id": "investigation",
+      "file": "audio/narration/investigation.wav",
+      "duration": 3.1416,
+      "hash": "5fac1ccb7f63f61e",
+      "source": "chatterbox",
+      "text": "The taxman had been investigating him since 2021.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "The",
+          "start": 0.0572,
+          "end": 0.1338,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "taxman",
+          "start": 0.1721,
+          "end": 0.5937,
+          "charStart": 4,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "had",
+          "start": 0.632,
+          "end": 0.7086,
+          "charStart": 11,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "been",
+          "start": 0.747,
+          "end": 0.8811,
+          "charStart": 15,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "investigating",
+          "start": 0.9194,
+          "end": 1.5709,
+          "charStart": 20,
+          "charEnd": 33,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 1.6092,
+          "end": 1.7051,
+          "charStart": 34,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "since",
+          "start": 1.82,
+          "end": 2.0116,
+          "charStart": 38,
+          "charEnd": 43,
+          "emphasis": null
+        },
+        {
+          "text": "2021.",
+          "start": 2.0883,
+          "end": 3.0081,
+          "charStart": 44,
+          "charEnd": 49,
+          "emphasis": "crimson"
+        }
+      ],
+      "verification": [
+        {
+          "text": "The taxman had been investigating him since twenty twenty-one.",
+          "cer": 0.019,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "agreed",
+      "file": "audio/narration/agreed.wav",
+      "duration": 3.8725,
+      "hash": "8f7e117c45a8e5b3",
+      "source": "chatterbox",
+      "text": "While he was Chancellor, he agreed to pay up. Including a penalty.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "While",
+          "start": 0.0572,
+          "end": 0.2491,
+          "charStart": 0,
+          "charEnd": 5,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.2874,
+          "end": 0.3258,
+          "charStart": 6,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 0.3834,
+          "end": 0.4601,
+          "charStart": 9,
+          "charEnd": 12,
+          "emphasis": null
+        },
+        {
+          "text": "Chancellor,",
+          "start": 0.5561,
+          "end": 1.0166,
+          "charStart": 13,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 1.1701,
+          "end": 1.2469,
+          "charStart": 25,
+          "charEnd": 27,
+          "emphasis": null
+        },
+        {
+          "text": "agreed",
+          "start": 1.3428,
+          "end": 1.7074,
+          "charStart": 28,
+          "charEnd": 34,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 1.765,
+          "end": 1.8417,
+          "charStart": 35,
+          "charEnd": 37,
+          "emphasis": null
+        },
+        {
+          "text": "pay",
+          "start": 1.8993,
+          "end": 2.0528,
+          "charStart": 38,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "up.",
+          "start": 2.2063,
+          "end": 2.3023,
+          "charStart": 42,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "Including",
+          "start": 2.6981,
+          "end": 3.1038,
+          "charStart": 46,
+          "charEnd": 55,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 3.1617,
+          "end": 3.181,
+          "charStart": 56,
+          "charEnd": 57,
+          "emphasis": null
+        },
+        {
+          "text": "penalty.",
+          "start": 3.239,
+          "end": 3.6833,
+          "charStart": 58,
+          "charEnd": 66,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "While he was Chancellor, he agreed to pay up.",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "Including a penalty.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "careless",
+      "file": "audio/narration/careless.wav",
+      "duration": 2.22,
+      "hash": "1e32c8b7164f778e",
+      "source": "chatterbox",
+      "text": "He said it was careless, not deliberate.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.0572,
+          "end": 0.1148,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 0.1724,
+          "end": 0.2876,
+          "charStart": 3,
+          "charEnd": 7,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 0.326,
+          "end": 0.3644,
+          "charStart": 8,
+          "charEnd": 10,
+          "emphasis": null
+        },
+        {
+          "text": "was",
+          "start": 0.4028,
+          "end": 0.4796,
+          "charStart": 11,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "careless,",
+          "start": 0.5564,
+          "end": 0.9789,
+          "charStart": 15,
+          "charEnd": 24,
+          "emphasis": "gold"
+        },
+        {
+          "text": "not",
+          "start": 1.3437,
+          "end": 1.4397,
+          "charStart": 25,
+          "charEnd": 28,
+          "emphasis": null
+        },
+        {
+          "text": "deliberate.",
+          "start": 1.5166,
+          "end": 2.0158,
+          "charStart": 29,
+          "charEnd": 40,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "He said it was careless, not deliberate.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "undeclared",
+      "file": "audio/narration/undeclared.wav",
+      "duration": 3.4283,
+      "hash": "ef33eb8af94b4633",
+      "source": "chatterbox",
+      "text": "But when he got his next government jobs, he didn’t declare it.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "But",
+          "start": 0.0572,
+          "end": 0.1529,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "when",
+          "start": 0.1912,
+          "end": 0.287,
+          "charStart": 4,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 0.3253,
+          "end": 0.3828,
+          "charStart": 9,
+          "charEnd": 11,
+          "emphasis": null
+        },
+        {
+          "text": "got",
+          "start": 0.4402,
+          "end": 0.5934,
+          "charStart": 12,
+          "charEnd": 15,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 0.6317,
+          "end": 0.7467,
+          "charStart": 16,
+          "charEnd": 19,
+          "emphasis": null
+        },
+        {
+          "text": "next",
+          "start": 0.8424,
+          "end": 1.0531,
+          "charStart": 20,
+          "charEnd": 24,
+          "emphasis": null
+        },
+        {
+          "text": "government",
+          "start": 1.1489,
+          "end": 1.4936,
+          "charStart": 25,
+          "charEnd": 35,
+          "emphasis": null
+        },
+        {
+          "text": "jobs,",
+          "start": 1.5511,
+          "end": 1.8767,
+          "charStart": 36,
+          "charEnd": 41,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 2.164,
+          "end": 2.2214,
+          "charStart": 42,
+          "charEnd": 44,
+          "emphasis": null
+        },
+        {
+          "text": "didn’t",
+          "start": 2.298,
+          "end": 2.547,
+          "charStart": 45,
+          "charEnd": 51,
+          "emphasis": null
+        },
+        {
+          "text": "declare",
+          "start": 2.7002,
+          "end": 3.0642,
+          "charStart": 52,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "it.",
+          "start": 3.1408,
+          "end": 3.2557,
+          "charStart": 60,
+          "charEnd": 63,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "But when he got his next government jobs, he didn't declare it.",
+          "cer": 0,
+          "attempts": 1
+        }
+      ]
+    },
+    {
+      "id": "sacked",
+      "file": "audio/narration/sacked.wav",
+      "duration": 2.1115,
+      "hash": "c72fbbcc02477caa",
+      "source": "chatterbox",
+      "text": "So Rishi Sunak sacked him.",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "So",
+          "start": 0.0572,
+          "end": 0.1916,
+          "charStart": 0,
+          "charEnd": 2,
+          "emphasis": null
+        },
+        {
+          "text": "Rishi",
+          "start": 0.4798,
+          "end": 0.7104,
+          "charStart": 3,
+          "charEnd": 8,
+          "emphasis": null
+        },
+        {
+          "text": "Sunak",
+          "start": 0.8065,
+          "end": 1.1331,
+          "charStart": 9,
+          "charEnd": 14,
+          "emphasis": null
+        },
+        {
+          "text": "sacked",
+          "start": 1.4021,
+          "end": 1.6711,
+          "charStart": 15,
+          "charEnd": 21,
+          "emphasis": null
+        },
+        {
+          "text": "him.",
+          "start": 1.7095,
+          "end": 1.9208,
+          "charStart": 22,
+          "charEnd": 26,
+          "emphasis": null
+        }
+      ],
+      "verification": [
+        {
+          "text": "So Rishi Sunak sacked him.",
+          "cer": 0.048,
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "file": "audio/narration/payoff.wav",
+      "duration": 3.9007,
+      "hash": "2b86393adc2371e6",
+      "source": "chatterbox",
+      "text": "And those “smears”? The ethics adviser called his statement “untrue.”",
+      "timing": "aligned",
+      "words": [
+        {
+          "text": "And",
+          "start": 0.0572,
+          "end": 0.1346,
+          "charStart": 0,
+          "charEnd": 3,
+          "emphasis": null
+        },
+        {
+          "text": "those",
+          "start": 0.1733,
+          "end": 0.3281,
+          "charStart": 4,
+          "charEnd": 9,
+          "emphasis": null
+        },
+        {
+          "text": "“smears”?",
+          "start": 0.4055,
+          "end": 0.7925,
+          "charStart": 10,
+          "charEnd": 19,
+          "emphasis": "gold"
+        },
+        {
+          "text": "The",
+          "start": 1.2731,
+          "end": 1.3307,
+          "charStart": 20,
+          "charEnd": 23,
+          "emphasis": null
+        },
+        {
+          "text": "ethics",
+          "start": 1.4074,
+          "end": 1.6568,
+          "charStart": 24,
+          "charEnd": 30,
+          "emphasis": null
+        },
+        {
+          "text": "adviser",
+          "start": 1.7143,
+          "end": 2.1171,
+          "charStart": 31,
+          "charEnd": 38,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 2.1746,
+          "end": 2.4048,
+          "charStart": 39,
+          "charEnd": 45,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 2.4624,
+          "end": 2.5583,
+          "charStart": 46,
+          "charEnd": 49,
+          "emphasis": null
+        },
+        {
+          "text": "statement",
+          "start": 2.5966,
+          "end": 2.9802,
+          "charStart": 50,
+          "charEnd": 59,
+          "emphasis": null
+        },
+        {
+          "text": "“untrue.”",
+          "start": 3.2104,
+          "end": 3.7283,
+          "charStart": 60,
+          "charEnd": 69,
+          "emphasis": "gold"
+        }
+      ],
+      "verification": [
+        {
+          "text": "And those smears?",
+          "cer": 0,
+          "attempts": 1
+        },
+        {
+          "text": "The ethics adviser called his statement untrue.",
+          "cer": 0.05,
+          "attempts": 1
+        }
+      ]
+    }
+  ]
+}

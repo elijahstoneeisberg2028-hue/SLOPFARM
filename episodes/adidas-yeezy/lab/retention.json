@@ -1,0 +1,603 @@
+{
+  "version": 1,
+  "episodeId": "adidas-yeezy",
+  "generatedAt": "2026-12-04T07:53:43.197Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 38.9667,
+  "words": 88,
+  "wps": 2.75,
+  "hook": {
+    "text": "Adidas cut ties with Kanye West.",
+    "seconds": 2.15,
+    "firstVisual": "kinetic",
+    "strategy": null,
+    "score": 62
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 5.4,
+        "inferred": false
+      },
+      {
+        "sceneId": "statement",
+        "role": "escalation",
+        "start": 5.1,
+        "end": 9.2,
+        "inferred": false
+      },
+      {
+        "sceneId": "at-risk",
+        "role": "turn",
+        "start": 8.9,
+        "end": 17.6333,
+        "inferred": false
+      },
+      {
+        "sceneId": "burn",
+        "role": "turn",
+        "start": 17.3333,
+        "end": 21.1333,
+        "inferred": false
+      },
+      {
+        "sceneId": "sell",
+        "role": "escalation",
+        "start": 20.8333,
+        "end": 26.2667,
+        "inferred": false
+      },
+      {
+        "sceneId": "gone",
+        "role": "escalation",
+        "start": 25.9667,
+        "end": 30,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 29.7,
+        "end": 38.9667,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 83% of transitions.",
+      "Also resembles mystery (opens on an unknown).",
+      "No scene plays the context, consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "Adidas cut ties with Kanye West.",
+      "start": 0.157,
+      "end": 2.154,
+      "words": 6,
+      "syllables": 9,
+      "wps": 3,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Adidas",
+        "Kanye West"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cold-open",
+      "index": 1,
+      "text": "So what happens to a mountain of his shoes?",
+      "start": 2.549,
+      "end": 4.756,
+      "words": 9,
+      "syllables": 11,
+      "wps": 4.08,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "statement",
+      "index": 2,
+      "text": "It called his comments “unacceptable, hateful and dangerous.”",
+      "start": 5.324,
+      "end": 8.579,
+      "words": 8,
+      "syllables": 18,
+      "wps": 2.46,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "at-risk",
+      "index": 3,
+      "text": "Adidas warned the unsold Yeezy shoes could cost it €1.2 billion in sales.",
+      "start": 9.124,
+      "end": 14.151,
+      "words": 13,
+      "syllables": 23,
+      "wps": 2.59,
+      "numbers": [
+        "€1.2 billion"
+      ],
+      "dates": [],
+      "names": [
+        "Adidas",
+        "Yeezy"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.22
+    },
+    {
+      "sceneId": "at-risk",
+      "index": 4,
+      "text": "About $1.3 billion.",
+      "start": 14.552,
+      "end": 17.007,
+      "words": 3,
+      "syllables": 9,
+      "wps": 1.22,
+      "numbers": [
+        "$1.3 billion"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.5
+    },
+    {
+      "sceneId": "burn",
+      "index": 5,
+      "text": "Destroy them all?",
+      "start": 17.557,
+      "end": 18.523,
+      "words": 3,
+      "syllables": 4,
+      "wps": 3.11,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "burn",
+      "index": 6,
+      "text": "The new boss said no.",
+      "start": 19,
+      "end": 20.502,
+      "words": 5,
+      "syllables": 5,
+      "wps": 3.33,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "sell",
+      "index": 7,
+      "text": "Instead, Adidas sold them in batches.",
+      "start": 21.057,
+      "end": 23.111,
+      "words": 6,
+      "syllables": 9,
+      "wps": 2.92,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Adidas"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.25
+    },
+    {
+      "sceneId": "sell",
+      "index": 8,
+      "text": "And gave part of the money to groups fighting hate.",
+      "start": 23.517,
+      "end": 25.647,
+      "words": 10,
+      "syllables": 12,
+      "wps": 4.69,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "gone",
+      "index": 9,
+      "text": "By 2025?",
+      "start": 26.191,
+      "end": 27.385,
+      "words": 2,
+      "syllables": 6,
+      "wps": 1.68,
+      "numbers": [],
+      "dates": [
+        "2025"
+      ],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "gone",
+      "index": 10,
+      "text": "“Not one Yeezy shoe left.”",
+      "start": 27.873,
+      "end": 29.374,
+      "words": 5,
+      "syllables": 6,
+      "wps": 3.33,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Yeezy"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0.5
+    },
+    {
+      "sceneId": "payoff",
+      "index": 11,
+      "text": "Adidas feared losing €1.2 billion in sales.",
+      "start": 29.924,
+      "end": 33.503,
+      "words": 7,
+      "syllables": 16,
+      "wps": 1.96,
+      "numbers": [
+        "€1.2 billion"
+      ],
+      "dates": [],
+      "names": [
+        "Adidas"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.67
+    },
+    {
+      "sceneId": "payoff",
+      "index": 12,
+      "text": "Over two years, it sold the shoes for about €1.4 billion.",
+      "start": 33.913,
+      "end": 38.007,
+      "words": 11,
+      "syllables": 18,
+      "wps": 2.69,
+      "numbers": [
+        "€1.4 billion"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0.5
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "So what happens to a mountain of his shoes?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 2.549,
+          "text": "So what happens to a mountain of his shoes?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L2",
+        "question": "Destroy them all?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "burn",
+          "t": 17.557,
+          "text": "Destroy them all?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L3",
+        "question": "How can both be true — \"Instead, Adidas sold them in batches\"?",
+        "kind": "contradiction",
+        "opened": {
+          "sceneId": "sell",
+          "t": 21.057,
+          "text": "Instead, Adidas sold them in batches."
+        },
+        "resolved": null,
+        "evidence": [
+          "contrast marker: instead"
+        ]
+      },
+      {
+        "id": "L4",
+        "question": "By 2025?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "gone",
+          "t": 26.191,
+          "text": "By 2025?"
+        },
+        "resolved": null,
+        "evidence": []
+      }
+    ],
+    "openAtEnd": 4
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 4,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 5,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 1,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 1,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 2,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 2,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 38.97,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "35-45",
+    "recommendedSeconds": [
+      35,
+      45
+    ],
+    "actualSeconds": 39,
+    "estimatedSeconds": 39.8,
+    "essentialBeats": 5,
+    "rationale": [
+      "6 narrated scene(s) introduce new verified claims → 5.3 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "5 essential beat(s) fit 35–45 s (up to 5) — the shortest format that delivers the story: A single-mechanism story with one escalation.",
+      "Actual length 39 s sits inside 35–45 s.",
+      "Word-rate estimate 39.8 s vs narration 39 s (-0.8 s)."
+    ]
+  },
+  "scores": {
+    "overall": 84,
+    "opening": 81,
+    "momentum": 80,
+    "clarity": 96,
+    "curiosity": 55,
+    "payoff": 100,
+    "pacing": 95
+  },
+  "findings": [
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: So what happens to a mountain of his shoes?",
+      "sceneId": "cold-open",
+      "at": [
+        2.549,
+        2.549
+      ],
+      "evidence": [
+        "So what happens to a mountain of his shoes?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: Destroy them all?",
+      "sceneId": "burn",
+      "at": [
+        17.557,
+        17.557
+      ],
+      "evidence": [
+        "Destroy them all?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "burn",
+      "at": [
+        17.557,
+        18.523
+      ],
+      "evidence": [
+        "About $1.3 billion.",
+        "Destroy them all?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How can both be true — \"Instead, Adidas sold them in batches\"?",
+      "sceneId": "sell",
+      "at": [
+        21.057,
+        21.057
+      ],
+      "evidence": [
+        "Instead, Adidas sold them in batches."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.69 words/s.",
+      "sceneId": "sell",
+      "at": [
+        23.517,
+        25.647
+      ],
+      "evidence": [
+        "And gave part of the money to groups fighting hate."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: By 2025?",
+      "sceneId": "gone",
+      "at": [
+        26.191,
+        26.191
+      ],
+      "evidence": [
+        "By 2025?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "deadzone",
+      "category": "retention",
+      "severity": "minor",
+      "message": "4.5 s without new information (limit 4.5 s for High energy).",
+      "at": [
+        29.37,
+        33.91
+      ],
+      "evidence": [],
+      "suggestion": "Add a new fact, number or reveal inside this stretch, or cut it.",
+      "subjective": false
+    },
+    {
+      "rule": "repetition",
+      "category": "retention",
+      "severity": "minor",
+      "message": "67% of this sentence's key words were already said.",
+      "sceneId": "payoff",
+      "at": [
+        29.924,
+        33.503
+      ],
+      "evidence": [
+        "Adidas feared losing €1.2 billion in sales."
+      ],
+      "suggestion": "Replace the repeated idea with a new fact or cut it.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "payoff",
+      "at": [
+        29.924,
+        33.503
+      ],
+      "evidence": [
+        "“Not one Yeezy shoe left.”",
+        "Adidas feared losing €1.2 billion in sales."
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    }
+  ]
+}

@@ -28,7 +28,7 @@ from .pronounce import Dictionary
 from .text import Sentence, WordOut, build_units, display_tokens, emit, split_sentences
 
 # Bump when generation, trimming or alignment changes, to invalidate caches.
-STUDIO_VERSION = 1
+STUDIO_VERSION = 2
 ROOT = Path(__file__).resolve().parents[2]
 SR = 24000
 
@@ -265,7 +265,7 @@ def synth_sentence(engine: StudioEngine, aligner: Aligner, sent: Sentence, dicti
             score = err + penalty
             if best is None or score < best[0]:
                 best = (score, raw, wav16, err, heard, k + 1)
-            if score <= float(job.get("maxCer", 0.2)):
+            if score <= float(job.get("maxCer", 0.08)):  # retry anything misheard beyond ~8% and keep the best take
                 break
         _, raw, wav16, err, heard, used = best
         spans = aligner.align(wav16, [w for _, w, _ in flat])

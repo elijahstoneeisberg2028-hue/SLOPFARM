@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "videoId": "t9w4UOU1hQw",
+  "episodeId": "zahawi-tax",
+  "title": "Nadhim Zahawi’s Nearly £5m Tax Bill",
+  "publishedAt": "2026-12-03",
+  "durationSeconds": 32,
+  "url": "https://www.youtube.com/shorts/t9w4UOU1hQw",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-03T16:36:08.004Z",
+      "views": 7,
+      "viewedPct": 12.5,
+      "avgViewDuration": 9,
+      "avgPctViewed": 29.79,
+      "watchTimeHours": 0.005,
+      "source": "csv",
+      "file": "workspace/analytics/imports/20261203T083607-1cadb1c770-Table data.csv"
+    }
+  ],
+  "updatedAt": "2026-12-03T16:36:08.019Z"
+}

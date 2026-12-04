@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "episodeId": "musk-pay",
+  "extractedAt": "2026-12-03T21:35:32.458Z",
+  "title": "Nine Tesla Shares vs Elon Musk’s $56 Billion Pay",
+  "category": "other",
+  "hookText": "He owned just nine Tesla shares.",
+  "hookWords": 6,
+  "hookSeconds": 1.93,
+  "structure": "investigation",
+  "durationSeconds": 35.4333,
+  "durationFormat": "35-45",
+  "words": 88,
+  "wps": 3.15,
+  "sceneCount": 8,
+  "visualTypes": {
+    "kinetic": 4,
+    "quote": 2,
+    "date": 1,
+    "evidence": 1
+  },
+  "subtitleStyle": "editorial",
+  "pacingProfile": "high-energy",
+  "loopStrategy": "none",
+  "narrationEngine": "chatterbox",
+  "narrationSpeed": 1.05,
+  "retentionScore": 87,
+  "opportunityScore": 35.6,
+  "storyId": "musk-pay-trillion"
+}

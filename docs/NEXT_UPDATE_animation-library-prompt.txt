@@ -1,0 +1,58 @@
+PROMPT FOR A NEW CLAUDE SESSION — paste everything below this line.
+Open the session in the folder C:\Users\Elijah\Desktop\it\SLOPFARM (so CLAUDE.md loads).
+------------------------------------------------------------------------------------------
+
+Jarvis, time for the stick-figure animation update for INTERESTING TRADES (SLOPFARM, git branch
+`retention-engine`). Read CLAUDE.md, docs/ANIMATION_LIBRARY.md, docs/DESIGN_SYSTEM.md and
+docs/ARCHITECTURE.md first. I'm not technical: explain in plain English and keep updates short.
+
+THIS IS AN ADDITION, NOT AN OVERHAUL. Keep the existing engine, visual identity, render pipeline,
+dashboard, Story Radar, research, analytics and YouTube publishing exactly as they are. Plug the new
+library in next to the existing hand-drawn illustrations (src/components/Illustrations.tsx, the
+`illustration` visual type in src/schema/episode.ts) and the visual showcase (src/library/showcase).
+
+ALREADY STARTED (2 Dec 2026, then paused): src/components/sketch/StickFigure.tsx (line-art stick
+figure with poses + expressions) and src/components/sketch/Money.tsx. Reuse and extend them; nothing
+has been rendered or wired into any video yet.
+
+STEP 1 — SAMPLE FIRST (~30–45 min). Build one ~10-second illustrative Ponzi scene in the channel style
+(dark background, cream lines, gold and crimson accents): new investors' stick figures hand money to
+the operator, part of it is passed up to early investors as fake "returns", new money dries up, and
+everything collapses. Label it "illustrative". Render it to samples/ponzi-stickman-sample.mp4, check a
+few frames yourself, then send it to me and STOP so I can judge the look. Don't touch existing videos.
+
+STEP 2 — PHASE 1, only after I say "go Phase 1" (~3–4 hours):
+- Stick figures: generic, businessperson in a suit, investor, banker, executive, factory worker, crowd.
+  ~6 reusable poses each (stand, walk, run, point, shocked, hold money), simple expressive faces,
+  configurable colours and sizes, consistent proportions.
+- ~10 money items: dollar bill, cash stack, bundle, gold/silver coins, money bag, gold bar, wallet,
+  briefcase of cash, safe/vault, treasure chest; currency symbol configurable (£ $ € etc.).
+- ~8 buildings: bank, central bank, ATM, factory, office tower/skyscraper, house, government building,
+  shop.
+- ~6 market graphics: candlesticks, rising/falling line, red/green arrows, ticker, bull & bear, crash.
+- ~10 animations: walk across, run, point, react, money flowing A→B, money raining, crowd running to a
+  bank, chart crash, chart pump, stack growing/shrinking.
+- Ready-made scene "recipes": bank run, market crash, fraud, Ponzi scheme, pump-and-dump, boom, inflation.
+- A new schema visual type (run `npm run schema` after schema changes), shot-planner integration that
+  suggests the matching recipe from what a line of narration is about, everything added to the
+  showcase, focused tests + `npm test`, `npm run typecheck`, and a docs section in ANIMATION_LIBRARY.md.
+- Keep usage down: at most 3 helper agents, each owning a different category (characters / money /
+  buildings & markets); do the planner, integration and verification yourself.
+
+PHASE 2 (later, only if I ask): ships, shipping containers, oil barrels, warehouses, retail, contracts,
+cash registers, more poses, more animations.
+
+RULES:
+- Cartoon charts and piles of money are NOT data: always labelled "illustrative". Real figures still come
+  only from fact-checked research.json claims.
+- Use it sparingly: 1–3 animated moments per video, where they explain something (how a scam works);
+  the serious documentary look stays the main style.
+- No photos or likenesses of real people; stick figures stay generic (label silhouettes if named).
+- Never print or commit anything in workspace/config/ (Google client secret, YouTube tokens).
+- Leave episodes/barings-leeson (v1) untouched. Don't upload, delete or edit any YouTube video.
+- Commit/push only when I say so, only to `retention-engine`, never main.
+- When done, update CLAUDE.md status and docs/TRANSFORMATION_PROGRESS.md.
+
+Good first test video afterwards: a Ponzi or bank-run story with a famous name (e.g. Bernie Madoff or
+Charles Ponzi), following docs/HOOK_PLAYBOOK.md and the full research → independent fact-check →
+QC → my approval routine.

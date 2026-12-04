@@ -1,0 +1,715 @@
+{
+  "version": 1,
+  "episodeId": "qatar-jet",
+  "generatedAt": "2026-12-02T20:17:09.810Z",
+  "basis": "narration",
+  "profile": "high-energy",
+  "duration": 37.4333,
+  "words": 97,
+  "wps": 3.34,
+  "hook": {
+    "text": "Qatar’s royals offered Trump a $400 million jet.",
+    "seconds": 3.2,
+    "firstVisual": "kinetic",
+    "strategy": null,
+    "score": 67
+  },
+  "structure": {
+    "template": "investigation",
+    "roles": [
+      {
+        "sceneId": "cold-open",
+        "role": "hook",
+        "start": 0,
+        "end": 3.8333,
+        "inferred": false
+      },
+      {
+        "sceneId": "gift",
+        "role": "escalation",
+        "start": 3.5333,
+        "end": 7.1667,
+        "inferred": false
+      },
+      {
+        "sceneId": "stupid",
+        "role": "escalation",
+        "start": 6.8667,
+        "end": 10.4,
+        "inferred": false
+      },
+      {
+        "sceneId": "library",
+        "role": "turn",
+        "start": 10.1,
+        "end": 13.8,
+        "inferred": false
+      },
+      {
+        "sceneId": "critics",
+        "role": "escalation",
+        "start": 13.5,
+        "end": 18.3,
+        "inferred": false
+      },
+      {
+        "sceneId": "accepted",
+        "role": "escalation",
+        "start": 18,
+        "end": 20.2667,
+        "inferred": false
+      },
+      {
+        "sceneId": "cost",
+        "role": "turn",
+        "start": 19.9667,
+        "end": 24.7667,
+        "inferred": false
+      },
+      {
+        "sceneId": "missiles",
+        "role": "escalation",
+        "start": 24.4667,
+        "end": 27.4667,
+        "inferred": false
+      },
+      {
+        "sceneId": "flight",
+        "role": "escalation",
+        "start": 27.1667,
+        "end": 31.9333,
+        "inferred": false
+      },
+      {
+        "sceneId": "payoff",
+        "role": "payoff",
+        "start": 31.6333,
+        "end": 37.4333,
+        "inferred": false
+      }
+    ],
+    "notes": [
+      "Investigation: roles follow the investigation order in 78% of transitions.",
+      "No scene plays the context, consequence role."
+    ]
+  },
+  "sentences": [
+    {
+      "sceneId": "cold-open",
+      "index": 0,
+      "text": "Qatar’s royals offered Trump a $400 million jet.",
+      "start": 0.157,
+      "end": 3.203,
+      "words": 8,
+      "syllables": 15,
+      "wps": 2.63,
+      "numbers": [
+        "$400 million"
+      ],
+      "dates": [],
+      "names": [
+        "Qatar",
+        "Trump"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 4,
+      "repetition": 0
+    },
+    {
+      "sceneId": "gift",
+      "index": 1,
+      "text": "He called it a gift to the military.",
+      "start": 3.757,
+      "end": 5.507,
+      "words": 8,
+      "syllables": 12,
+      "wps": 4.57,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "gift",
+      "index": 2,
+      "text": "Free of charge.",
+      "start": 5.904,
+      "end": 6.525,
+      "words": 3,
+      "syllables": 3,
+      "wps": 4.83,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "stupid",
+      "index": 3,
+      "text": "Saying no, he said, would make him “a stupid person.”",
+      "start": 7.091,
+      "end": 9.774,
+      "words": 10,
+      "syllables": 13,
+      "wps": 3.73,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "library",
+      "index": 4,
+      "text": "And after his presidency?",
+      "start": 10.324,
+      "end": 11.558,
+      "words": 4,
+      "syllables": 8,
+      "wps": 3.24,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "library",
+      "index": 5,
+      "text": "“It’ll go to my library.”",
+      "start": 12.035,
+      "end": 13.173,
+      "words": 5,
+      "syllables": 7,
+      "wps": 4.39,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "critics",
+      "index": 6,
+      "text": "Even Republicans objected.",
+      "start": 13.724,
+      "end": 15.091,
+      "words": 3,
+      "syllables": 8,
+      "wps": 2.19,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Republicans"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "critics",
+      "index": 7,
+      "text": "Ted Cruz warned of espionage problems.",
+      "start": 15.491,
+      "end": 17.66,
+      "words": 6,
+      "syllables": 9,
+      "wps": 2.77,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Ted Cruz"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "accepted",
+      "index": 8,
+      "text": "The Pentagon accepted it anyway.",
+      "start": 18.205,
+      "end": 19.63,
+      "words": 5,
+      "syllables": 10,
+      "wps": 3.51,
+      "numbers": [],
+      "dates": [],
+      "names": [
+        "Pentagon"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 2,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cost",
+      "index": 9,
+      "text": "The catch?",
+      "start": 20.191,
+      "end": 20.562,
+      "words": 2,
+      "syllables": 2,
+      "wps": 5.39,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "cost",
+      "index": 10,
+      "text": "Refitting the free jet: up to $400 million.",
+      "start": 21.037,
+      "end": 24.14,
+      "words": 8,
+      "syllables": 14,
+      "wps": 2.58,
+      "numbers": [
+        "$400 million"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0.8
+    },
+    {
+      "sceneId": "missiles",
+      "index": 11,
+      "text": "Some of the money came from a nuclear missile program.",
+      "start": 24.691,
+      "end": 26.84,
+      "words": 10,
+      "syllables": 15,
+      "wps": 4.65,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 1,
+      "repetition": 0
+    },
+    {
+      "sceneId": "flight",
+      "index": 12,
+      "text": "In July 2026, it finally flew him as Air Force One.",
+      "start": 27.391,
+      "end": 31.294,
+      "words": 11,
+      "syllables": 18,
+      "wps": 2.82,
+      "numbers": [],
+      "dates": [
+        "July 2026"
+      ],
+      "names": [
+        "Air Force One"
+      ],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0
+    },
+    {
+      "sceneId": "payoff",
+      "index": 13,
+      "text": "His verdict?",
+      "start": 31.857,
+      "end": 32.383,
+      "words": 2,
+      "syllables": 3,
+      "wps": 3.8,
+      "numbers": [],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 0,
+      "repetition": 0
+    },
+    {
+      "sceneId": "payoff",
+      "index": 14,
+      "text": "“When they give you a 747, you say two words: thank you.”",
+      "start": 32.862,
+      "end": 36.461,
+      "words": 12,
+      "syllables": 19,
+      "wps": 3.33,
+      "numbers": [
+        "747"
+      ],
+      "dates": [],
+      "names": [],
+      "orgs": [],
+      "passive": false,
+      "newInfo": 3,
+      "repetition": 0.17
+    }
+  ],
+  "curiosity": {
+    "loops": [
+      {
+        "id": "L1",
+        "question": "How did it come to this — \"Qatar’s royals offered Trump a $400 million jet\"?",
+        "kind": "tension",
+        "opened": {
+          "sceneId": "cold-open",
+          "t": 0.157,
+          "text": "Qatar’s royals offered Trump a $400 million jet."
+        },
+        "resolved": null,
+        "evidence": [
+          "outcome-first hook (million) leaves \"how?\" open"
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "And after his presidency?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "library",
+          "t": 10.324,
+          "text": "And after his presidency?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L3",
+        "question": "The catch?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "cost",
+          "t": 20.191,
+          "text": "The catch?"
+        },
+        "resolved": null,
+        "evidence": []
+      },
+      {
+        "id": "L4",
+        "question": "His verdict?",
+        "kind": "explicit-question",
+        "opened": {
+          "sceneId": "payoff",
+          "t": 31.857,
+          "text": "His verdict?"
+        },
+        "resolved": null,
+        "evidence": []
+      }
+    ],
+    "openAtEnd": 4
+  },
+  "density": [
+    {
+      "t0": 0,
+      "t1": 5,
+      "newInfo": 5,
+      "numbers": 1,
+      "names": 2
+    },
+    {
+      "t0": 5,
+      "t1": 10,
+      "newInfo": 2,
+      "numbers": 0,
+      "names": 0
+    },
+    {
+      "t0": 10,
+      "t1": 15,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 15,
+      "t1": 20,
+      "newInfo": 4,
+      "numbers": 0,
+      "names": 2
+    },
+    {
+      "t0": 20,
+      "t1": 25,
+      "newInfo": 1,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 25,
+      "t1": 30,
+      "newInfo": 3,
+      "numbers": 0,
+      "names": 1
+    },
+    {
+      "t0": 30,
+      "t1": 35,
+      "newInfo": 3,
+      "numbers": 1,
+      "names": 0
+    },
+    {
+      "t0": 35,
+      "t1": 37.43,
+      "newInfo": 0,
+      "numbers": 0,
+      "names": 0
+    }
+  ],
+  "length": {
+    "recommended": "55-60",
+    "recommendedSeconds": [
+      55,
+      60
+    ],
+    "actualSeconds": 37.4,
+    "estimatedSeconds": 41.9,
+    "essentialBeats": 8,
+    "rationale": [
+      "9 narrated scene(s) introduce new verified claims → 7.8 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+      "6 distinct names exceed the comfortable 5 → +0.5 beat(s) of orientation.",
+      "8 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+      "Actual length 37.4 s is under 55–60 s — room for one more beat or slower delivery.",
+      "Word-rate estimate 41.9 s vs narration 37.4 s (-4.5 s)."
+    ]
+  },
+  "scores": {
+    "overall": 79,
+    "opening": 80,
+    "momentum": 85,
+    "clarity": 93,
+    "curiosity": 55,
+    "payoff": 100,
+    "pacing": 60
+  },
+  "findings": [
+    {
+      "rule": "length.mismatch",
+      "category": "retention",
+      "severity": "minor",
+      "message": "37.4 s against a recommended 55–60 s for 8 essential beat(s).",
+      "evidence": [
+        "9 narrated scene(s) introduce new verified claims → 7.8 weighted beats (hook/turn/payoff 1, escalation 0.75, extra context 0.5).",
+        "6 distinct names exceed the comfortable 5 → +0.5 beat(s) of orientation.",
+        "8 essential beats exceed every format (max 7 at 55–60 s) — compress: merge context beats or cut the lowest-priority claims.",
+        "Actual length 37.4 s is under 55–60 s — room for one more beat or slower delivery.",
+        "Word-rate estimate 41.9 s vs narration 37.4 s (-4.5 s)."
+      ],
+      "suggestion": "There is room for one more documented beat.",
+      "subjective": true
+    },
+    {
+      "rule": "hook.slow",
+      "category": "story",
+      "severity": "minor",
+      "message": "The hook sentence ends at 3.2 s — after the High energy hook window of 2.5 s.",
+      "sceneId": "cold-open",
+      "at": [
+        0,
+        3.203
+      ],
+      "evidence": [
+        "Qatar’s royals offered Trump a $400 million jet."
+      ],
+      "suggestion": "Cut the hook to land its key fact within 2.5 s (try the Hook Lab).",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: How did it come to this — \"Qatar’s royals offered Trump a $400 million jet\"?",
+      "sceneId": "cold-open",
+      "at": [
+        0.157,
+        0.157
+      ],
+      "evidence": [
+        "Qatar’s royals offered Trump a $400 million jet."
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.57 words/s.",
+      "sceneId": "gift",
+      "at": [
+        3.757,
+        5.507
+      ],
+      "evidence": [
+        "He called it a gift to the military."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: And after his presidency?",
+      "sceneId": "library",
+      "at": [
+        10.324,
+        10.324
+      ],
+      "evidence": [
+        "And after his presidency?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.39 words/s.",
+      "sceneId": "library",
+      "at": [
+        12.035,
+        13.173
+      ],
+      "evidence": [
+        "“It’ll go to my library.”"
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "redundancy.visual",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Narration repeats the on-screen text \"It’ll go to my library.\" word for word.",
+      "sceneId": "library",
+      "at": [
+        12.035,
+        13.173
+      ],
+      "evidence": [
+        "“It’ll go to my library.”"
+      ],
+      "suggestion": "Let the screen show it and the voice add something new.",
+      "subjective": true
+    },
+    {
+      "rule": "deadzone",
+      "category": "retention",
+      "severity": "minor",
+      "message": "5.1 s without new information (limit 4.5 s for High energy).",
+      "at": [
+        19.63,
+        24.69
+      ],
+      "evidence": [],
+      "suggestion": "Add a new fact, number or reveal inside this stretch, or cut it.",
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "minor",
+      "message": "Loop never closed: The catch?",
+      "sceneId": "cost",
+      "at": [
+        20.191,
+        20.191
+      ],
+      "evidence": [
+        "The catch?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    },
+    {
+      "rule": "transition.weak",
+      "category": "retention",
+      "severity": "minor",
+      "message": "The scene starts without a link to the previous one or anything new.",
+      "sceneId": "cost",
+      "at": [
+        20.191,
+        20.562
+      ],
+      "evidence": [
+        "The Pentagon accepted it anyway.",
+        "The catch?"
+      ],
+      "suggestion": "Open with a time cue, a contrast or a consequence of the previous beat.",
+      "subjective": true
+    },
+    {
+      "rule": "repetition",
+      "category": "retention",
+      "severity": "minor",
+      "message": "80% of this sentence's key words were already said.",
+      "sceneId": "cost",
+      "at": [
+        21.037,
+        24.14
+      ],
+      "evidence": [
+        "Refitting the free jet: up to $400 million."
+      ],
+      "suggestion": "Replace the repeated idea with a new fact or cut it.",
+      "subjective": true
+    },
+    {
+      "rule": "pacing.wps",
+      "category": "retention",
+      "severity": "minor",
+      "message": "Rushed sentence: 4.65 words/s.",
+      "sceneId": "missiles",
+      "at": [
+        24.691,
+        26.84
+      ],
+      "evidence": [
+        "Some of the money came from a nuclear missile program."
+      ],
+      "subjective": false
+    },
+    {
+      "rule": "curiosity.unresolved",
+      "category": "story",
+      "severity": "info",
+      "message": "Loop never closed: His verdict?",
+      "sceneId": "payoff",
+      "at": [
+        31.857,
+        31.857
+      ],
+      "evidence": [
+        "His verdict?"
+      ],
+      "suggestion": "Answer it later in the script, or drop the tease.",
+      "subjective": true
+    }
+  ]
+}

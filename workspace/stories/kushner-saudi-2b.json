@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "id": "kushner-saudi-2b",
+  "title": "The Saudi crown prince's $2 billion for Jared Kushner",
+  "subject": "Saudi Arabia's Public Investment Fund investing $2 billion in Jared Kushner's Affinity Partners",
+  "date": "2021",
+  "year": 2021,
+  "category": "other",
+  "secondaryCategories": [],
+  "summary": "In 2021, about six months after leaving the White House, Jared Kushner's new private equity firm Affinity Partners received a $2 billion commitment from Saudi Arabia's Public Investment Fund, chaired by Crown Prince Mohammed bin Salman, reportedly over objections from the fund's own screening panel.",
+  "sources": [],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-03T16:44:30.392Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "figure: $2 billion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "stakes": {
+      "score": 2,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: billion",
+        "figure: $2 billion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "simplicity": {
+      "score": 1.1,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease 5",
+        "capitalised names: 7"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2021"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "emotion": {
+      "score": 1.5,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "magnitude": {
+      "score": 4.3,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: $2 billion (USD)",
+        "2 figures found"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "sourceQuality": {
+      "score": 0,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 0"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2021",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T16:44:30.393Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "kushner-saudi",
+  "tags": [],
+  "createdAt": "2026-12-03T16:44:30.392Z",
+  "updatedAt": "2026-12-03T16:44:31.709Z"
+}

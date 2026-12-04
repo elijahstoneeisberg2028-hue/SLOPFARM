@@ -1,0 +1,751 @@
+{
+  "episodeId": "musk-pay",
+  "fps": 30,
+  "totalSeconds": 35.43333333333333,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1384,
+      "end": 0.8109999999999999,
+      "position": "lower",
+      "words": [
+        {
+          "text": "He",
+          "start": 0.1384,
+          "end": 0.1961,
+          "emphasis": null
+        },
+        {
+          "text": "owned",
+          "start": 0.2922,
+          "end": 0.42669999999999997,
+          "emphasis": null
+        },
+        {
+          "text": "just",
+          "start": 0.48429999999999995,
+          "end": 0.6573,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 0.8109999999999999,
+      "end": 2.3273,
+      "position": "lower",
+      "words": [
+        {
+          "text": "nine",
+          "start": 0.8109999999999999,
+          "end": 1.0608,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Tesla",
+          "start": 1.1569,
+          "end": 1.4836,
+          "emphasis": null
+        },
+        {
+          "text": "shares.",
+          "start": 1.5604,
+          "end": 1.9255,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 2.3273,
+      "end": 3.3807,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 2.3273,
+          "end": 2.423,
+          "emphasis": null
+        },
+        {
+          "text": "he",
+          "start": 2.4805,
+          "end": 2.5380000000000003,
+          "emphasis": null
+        },
+        {
+          "text": "took",
+          "start": 2.5954,
+          "end": 2.7295000000000003,
+          "emphasis": null
+        },
+        {
+          "text": "on",
+          "start": 2.8253,
+          "end": 2.8827000000000003,
+          "emphasis": null
+        },
+        {
+          "text": "Elon",
+          "start": 3.0359000000000003,
+          "end": 3.3041,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 3.3807,
+      "end": 5.766666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Musk’s",
+          "start": 3.3807,
+          "end": 3.668,
+          "emphasis": null
+        },
+        {
+          "text": "$56",
+          "start": 3.7637,
+          "end": 4.261699999999999,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 4.4341,
+          "end": 5.047,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "pay.",
+          "start": 5.1044,
+          "end": 5.43,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "judge",
+      "start": 5.971633333333333,
+      "end": 7.177733333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 5.971633333333333,
+          "end": 6.048233333333334,
+          "emphasis": null
+        },
+        {
+          "text": "judge",
+          "start": 6.1056333333333335,
+          "end": 6.354533333333333,
+          "emphasis": null
+        },
+        {
+          "text": "asked:",
+          "start": 6.526833333333333,
+          "end": 6.737433333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "judge",
+      "start": 7.177733333333333,
+      "end": 8.173233333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“Was",
+          "start": 7.177733333333333,
+          "end": 7.273433333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 7.3308333333333335,
+          "end": 7.4074333333333335,
+          "emphasis": "gold"
+        },
+        {
+          "text": "richest",
+          "start": 7.464833333333334,
+          "end": 7.732933333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "person",
+          "start": 7.809433333333334,
+          "end": 8.115833333333335,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "judge",
+      "start": 8.173233333333334,
+      "end": 9.766666666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "in",
+          "start": 8.173233333333334,
+          "end": 8.211533333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 8.249833333333333,
+          "end": 8.326333333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "world",
+          "start": 8.364633333333334,
+          "end": 8.613533333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "overpaid?”",
+          "start": 8.862433333333334,
+          "end": 9.455933333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "unfathomable",
+      "start": 9.990533333333333,
+      "end": 11.061533333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Her",
+          "start": 9.990533333333333,
+          "end": 10.126333333333333,
+          "emphasis": null
+        },
+        {
+          "text": "answer?",
+          "start": 10.223333333333333,
+          "end": 10.611533333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "unfathomable",
+      "start": 11.090833333333334,
+      "end": 12.630733333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“An",
+          "start": 11.090833333333334,
+          "end": 11.129333333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "unfathomable",
+          "start": 11.245133333333333,
+          "end": 11.862333333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "sum.”",
+          "start": 11.939533333333333,
+          "end": 12.228833333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "unfathomable",
+      "start": 12.630733333333334,
+      "end": 13.803933333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "And",
+          "start": 12.630733333333334,
+          "end": 12.726833333333333,
+          "emphasis": null
+        },
+        {
+          "text": "she",
+          "start": 12.823033333333333,
+          "end": 12.938433333333334,
+          "emphasis": null
+        },
+        {
+          "text": "cancelled",
+          "start": 13.015333333333334,
+          "end": 13.496133333333333,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "unfathomable",
+      "start": 13.803933333333333,
+      "end": 14.6,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 13.803933333333333,
+          "end": 13.880833333333333,
+          "emphasis": null
+        },
+        {
+          "text": "pay.",
+          "start": 13.938533333333334,
+          "end": 14.265433333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "delaware",
+      "start": 14.823866666666667,
+      "end": 16.249566666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Musk",
+          "start": 14.823866666666667,
+          "end": 15.072566666666667,
+          "emphasis": null
+        },
+        {
+          "text": "fired",
+          "start": 15.225566666666667,
+          "end": 15.550866666666668,
+          "emphasis": null
+        },
+        {
+          "text": "back:",
+          "start": 15.608266666666667,
+          "end": 15.799566666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "delaware",
+      "start": 16.258666666666667,
+      "end": 17.34916666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“Never",
+          "start": 16.258666666666667,
+          "end": 16.488266666666668,
+          "emphasis": "gold"
+        },
+        {
+          "text": "incorporate",
+          "start": 16.58396666666667,
+          "end": 17.10046666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "your",
+          "start": 17.13876666666667,
+          "end": 17.253566666666668,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "delaware",
+      "start": 17.34916666666667,
+      "end": 18.171866666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "company",
+          "start": 17.34916666666667,
+          "end": 17.674466666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 17.73186666666667,
+          "end": 17.77006666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "the",
+          "start": 17.827466666666666,
+          "end": 17.884866666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "state",
+          "start": 17.94226666666667,
+          "end": 18.15276666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "delaware",
+      "start": 18.171866666666666,
+      "end": 19.133333333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 18.171866666666666,
+          "end": 18.210066666666666,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Delaware.”",
+          "start": 18.28666666666667,
+          "end": 18.80316666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "trillion",
+      "start": 19.357200000000002,
+      "end": 20.2406,
+      "position": "lower",
+      "words": [
+        {
+          "text": "So",
+          "start": 19.357200000000002,
+          "end": 19.4724,
+          "emphasis": null
+        },
+        {
+          "text": "shareholders",
+          "start": 19.587600000000002,
+          "end": 20.163800000000002,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "trillion",
+      "start": 20.2406,
+      "end": 21.7349,
+      "position": "lower",
+      "words": [
+        {
+          "text": "approved",
+          "start": 20.2406,
+          "end": 20.643900000000002,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 20.7207,
+          "end": 20.739900000000002,
+          "emphasis": null
+        },
+        {
+          "text": "new",
+          "start": 20.8168,
+          "end": 20.932000000000002,
+          "emphasis": null
+        },
+        {
+          "text": "deal.",
+          "start": 20.9896,
+          "end": 21.3353,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "trillion",
+      "start": 21.7349,
+      "end": 23.966666666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Worth",
+          "start": 21.7349,
+          "end": 21.9462,
+          "emphasis": null
+        },
+        {
+          "text": "up",
+          "start": 22.0422,
+          "end": 22.0999,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 22.1575,
+          "end": 22.2151,
+          "emphasis": null
+        },
+        {
+          "text": "$1",
+          "start": 22.4264,
+          "end": 22.5225,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "trillion.",
+          "start": 22.6954,
+          "end": 23.6367,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "twist",
+      "start": 24.190533333333335,
+      "end": 25.360033333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Then",
+          "start": 24.190533333333335,
+          "end": 24.287333333333333,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 24.345333333333333,
+          "end": 24.422833333333333,
+          "emphasis": null
+        },
+        {
+          "text": "plot",
+          "start": 24.461533333333332,
+          "end": 24.616433333333333,
+          "emphasis": null
+        },
+        {
+          "text": "twist.",
+          "start": 24.693833333333334,
+          "end": 24.964933333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "twist",
+      "start": 25.360033333333334,
+      "end": 26.471333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "A",
+          "start": 25.360033333333334,
+          "end": 25.379133333333332,
+          "emphasis": null
+        },
+        {
+          "text": "higher",
+          "start": 25.436633333333333,
+          "end": 25.666533333333334,
+          "emphasis": null
+        },
+        {
+          "text": "court",
+          "start": 25.743233333333333,
+          "end": 25.95403333333333,
+          "emphasis": null
+        },
+        {
+          "text": "gave",
+          "start": 26.08813333333333,
+          "end": 26.279733333333333,
+          "emphasis": null
+        },
+        {
+          "text": "him",
+          "start": 26.318033333333332,
+          "end": 26.394733333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "twist",
+      "start": 26.471333333333334,
+      "end": 28.566666666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 26.471333333333334,
+          "end": 26.52883333333333,
+          "emphasis": null
+        },
+        {
+          "text": "$56",
+          "start": 26.605533333333334,
+          "end": 27.122833333333332,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 27.295333333333332,
+          "end": 27.985133333333334,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "back.",
+          "start": 28.061833333333333,
+          "end": 28.253433333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "exercised",
+      "start": 28.790533333333336,
+      "end": 29.423833333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "This",
+          "start": 28.790533333333336,
+          "end": 28.944033333333334,
+          "emphasis": null
+        },
+        {
+          "text": "June,",
+          "start": 29.059233333333335,
+          "end": 29.327933333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "exercised",
+      "start": 29.423833333333334,
+      "end": 30.306733333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "he",
+          "start": 29.423833333333334,
+          "end": 29.519833333333334,
+          "emphasis": null
+        },
+        {
+          "text": "exercised",
+          "start": 29.615833333333335,
+          "end": 30.134033333333335,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "exercised",
+      "start": 30.306733333333334,
+      "end": 31.233333333333334,
+      "position": "lower",
+      "words": [
+        {
+          "text": "every",
+          "start": 30.306733333333334,
+          "end": 30.479533333333336,
+          "emphasis": null
+        },
+        {
+          "text": "option.",
+          "start": 30.613833333333336,
+          "end": 30.920933333333334,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 31.4572,
+      "end": 31.8999,
+      "position": "lower",
+      "words": [
+        {
+          "text": "And",
+          "start": 31.4572,
+          "end": 31.5341,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 31.5919,
+          "end": 31.6496,
+          "emphasis": null
+        },
+        {
+          "text": "man",
+          "start": 31.6881,
+          "end": 31.822899999999997,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 31.8999,
+      "end": 33.3123,
+      "position": "lower",
+      "words": [
+        {
+          "text": "with",
+          "start": 31.8999,
+          "end": 32.015299999999996,
+          "emphasis": null
+        },
+        {
+          "text": "nine",
+          "start": 32.111599999999996,
+          "end": 32.3426,
+          "emphasis": null
+        },
+        {
+          "text": "shares?",
+          "start": 32.4388,
+          "end": 32.8623,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 33.350899999999996,
+      "end": 34.9193,
+      "position": "lower",
+      "words": [
+        {
+          "text": "One",
+          "start": 33.350899999999996,
+          "end": 33.4473,
+          "emphasis": "gold"
+        },
+        {
+          "text": "dollar",
+          "start": 33.5244,
+          "end": 33.8136,
+          "emphasis": "gold"
+        },
+        {
+          "text": "in",
+          "start": 33.8715,
+          "end": 33.9101,
+          "emphasis": null
+        },
+        {
+          "text": "damages.",
+          "start": 33.9872,
+          "end": 34.4693,
+          "emphasis": null
+        }
+      ]
+    }
+  ]
+}

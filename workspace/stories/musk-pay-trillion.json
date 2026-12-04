@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "id": "musk-pay-trillion",
+  "title": "Elon Musk's $56 billion pay, cancelled — then a $1 trillion package",
+  "subject": "Elon Musk's Tesla pay packages",
+  "date": "2018",
+  "year": 2018,
+  "category": "other",
+  "secondaryCategories": [],
+  "summary": "A Delaware judge rescinded Musk's 2018 Tesla pay package (~$56bn) in January 2024; Tesla shareholders later approved a new package worth up to ~$1 trillion; appeals followed.",
+  "sources": [],
+  "visualMaterial": [],
+  "discovery": {
+    "source": "manual",
+    "at": "2026-12-03T20:53:44.835Z"
+  },
+  "signals": {
+    "saturation": {
+      "status": "unknown"
+    }
+  },
+  "assessments": {
+    "hook": {
+      "score": 2,
+      "rationale": "No hook written yet; raw hook material in the summary (figure, contrast, secrecy, consequence).",
+      "evidence": [
+        "figure: $1 trillion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "stakes": {
+      "score": 2.8,
+      "rationale": "Loss/ruin language, affected people and documented money in the text.",
+      "evidence": [
+        "stakes markers: billion",
+        "affected: shareholders",
+        "figure: $1 trillion"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "curiosity": {
+      "score": 1.5,
+      "rationale": "Secrecy, contradiction and open-question language.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "simplicity": {
+      "score": 0.6,
+      "rationale": "Readability of the summary, financial jargon and number of named entities.",
+      "evidence": [
+        "Flesch reading ease -9",
+        "capitalised names: 4"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "twist": {
+      "score": 1.5,
+      "rationale": "No twist written yet; reveal language in the summary.",
+      "evidence": [
+        "no supporting markers found in the material"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "visual": {
+      "score": 2,
+      "rationale": "Listed visual material plus archival newspaper coverage (measured).",
+      "evidence": [
+        "visual hints: 0",
+        "newspaper archive not measured",
+        "year 2018"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "emotion": {
+      "score": 2,
+      "rationale": "Emotional vocabulary, human victims and personal consequences.",
+      "evidence": [
+        "people: shareholders"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "magnitude": {
+      "score": 5,
+      "rationale": "Largest documented figure, nominal, currency not converted.",
+      "evidence": [
+        "figure: $1 trillion (USD)",
+        "4 figures found"
+      ],
+      "source": "auto",
+      "confidence": "medium",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "uniqueness": {
+      "score": 2,
+      "rationale": "Firsts/records in the text; lesser-known stories (fewer page views) score as fresher.",
+      "evidence": [
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "sourceQuality": {
+      "score": 0,
+      "rationale": "Source count and types, archive coverage and legal record.",
+      "evidence": [
+        "sources: 0"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    },
+    "relevance": {
+      "score": 2,
+      "rationale": "Modern echoes in the text, recency and current public interest (page views).",
+      "evidence": [
+        "year 2018",
+        "page views not measured"
+      ],
+      "source": "auto",
+      "confidence": "low",
+      "updatedAt": "2026-12-03T20:53:44.836Z"
+    }
+  },
+  "status": "in-production",
+  "episodeId": "musk-pay",
+  "tags": [],
+  "createdAt": "2026-12-03T20:53:44.835Z",
+  "updatedAt": "2026-12-03T20:53:46.217Z"
+}

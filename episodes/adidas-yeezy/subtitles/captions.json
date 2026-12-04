@@ -1,0 +1,759 @@
+{
+  "episodeId": "adidas-yeezy",
+  "fps": 30,
+  "totalSeconds": 38.96666666666667,
+  "pages": [
+    {
+      "sceneId": "cold-open",
+      "start": 0.1572,
+      "end": 1.2709000000000001,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Adidas",
+          "start": 0.1572,
+          "end": 0.522,
+          "emphasis": null
+        },
+        {
+          "text": "cut",
+          "start": 0.5988,
+          "end": 0.7524,
+          "emphasis": null
+        },
+        {
+          "text": "ties",
+          "start": 0.8485,
+          "end": 1.1941000000000002,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 1.2709000000000001,
+      "end": 2.5494,
+      "position": "lower",
+      "words": [
+        {
+          "text": "with",
+          "start": 1.2709000000000001,
+          "end": 1.3861,
+          "emphasis": null
+        },
+        {
+          "text": "Kanye",
+          "start": 1.4629,
+          "end": 1.7510000000000001,
+          "emphasis": null
+        },
+        {
+          "text": "West.",
+          "start": 1.8662,
+          "end": 2.1542,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 2.5494,
+      "end": 3.7388,
+      "position": "lower",
+      "words": [
+        {
+          "text": "So",
+          "start": 2.5494,
+          "end": 2.6454,
+          "emphasis": null
+        },
+        {
+          "text": "what",
+          "start": 2.7605,
+          "end": 2.8947000000000003,
+          "emphasis": null
+        },
+        {
+          "text": "happens",
+          "start": 2.9715000000000003,
+          "end": 3.2976,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 3.3935,
+          "end": 3.4702,
+          "emphasis": null
+        },
+        {
+          "text": "a",
+          "start": 3.5853,
+          "end": 3.6045000000000003,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "cold-open",
+      "start": 3.7388,
+      "end": 5.1,
+      "position": "lower",
+      "words": [
+        {
+          "text": "mountain",
+          "start": 3.7388,
+          "end": 4.1224,
+          "emphasis": null
+        },
+        {
+          "text": "of",
+          "start": 4.1608,
+          "end": 4.199199999999999,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 4.2566999999999995,
+          "end": 4.333399999999999,
+          "emphasis": null
+        },
+        {
+          "text": "shoes?",
+          "start": 4.4102,
+          "end": 4.7555,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "statement",
+      "start": 5.3238666666666665,
+      "end": 6.319566666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "It",
+          "start": 5.3238666666666665,
+          "end": 5.362166666666667,
+          "emphasis": null
+        },
+        {
+          "text": "called",
+          "start": 5.438766666666667,
+          "end": 5.649366666666666,
+          "emphasis": null
+        },
+        {
+          "text": "his",
+          "start": 5.687666666666667,
+          "end": 5.783366666666667,
+          "emphasis": null
+        },
+        {
+          "text": "comments",
+          "start": 5.859966666666667,
+          "end": 6.185566666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "statement",
+      "start": 6.319566666666667,
+      "end": 7.277066666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“unacceptable,",
+          "start": 6.319566666666667,
+          "end": 6.894066666666666,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "statement",
+      "start": 7.277066666666666,
+      "end": 8.9,
+      "position": "lower",
+      "words": [
+        {
+          "text": "hateful",
+          "start": 7.277066666666666,
+          "end": 7.621766666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "and",
+          "start": 7.928166666666667,
+          "end": 8.004766666666667,
+          "emphasis": "gold"
+        },
+        {
+          "text": "dangerous.”",
+          "start": 8.100466666666666,
+          "end": 8.579266666666667,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "at-risk",
+      "start": 9.123766666666667,
+      "end": 9.907466666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Adidas",
+          "start": 9.123766666666667,
+          "end": 9.448766666666666,
+          "emphasis": null
+        },
+        {
+          "text": "warned",
+          "start": 9.544366666666667,
+          "end": 9.831066666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "at-risk",
+      "start": 9.907466666666666,
+      "end": 11.283766666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "the",
+          "start": 9.907466666666666,
+          "end": 10.003066666666667,
+          "emphasis": null
+        },
+        {
+          "text": "unsold",
+          "start": 10.079566666666667,
+          "end": 10.480966666666667,
+          "emphasis": null
+        },
+        {
+          "text": "Yeezy",
+          "start": 10.576466666666667,
+          "end": 10.882366666666666,
+          "emphasis": null
+        },
+        {
+          "text": "shoes",
+          "start": 10.958766666666666,
+          "end": 11.188166666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "at-risk",
+      "start": 11.283766666666667,
+      "end": 12.793766666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "could",
+          "start": 11.283766666666667,
+          "end": 11.417566666666666,
+          "emphasis": null
+        },
+        {
+          "text": "cost",
+          "start": 11.474866666666667,
+          "end": 11.666066666666666,
+          "emphasis": null
+        },
+        {
+          "text": "it",
+          "start": 11.742466666666667,
+          "end": 11.780766666666667,
+          "emphasis": null
+        },
+        {
+          "text": "€1.2",
+          "start": 11.914566666666666,
+          "end": 12.583566666666666,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "at-risk",
+      "start": 12.793766666666667,
+      "end": 14.551966666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "billion",
+          "start": 12.793766666666667,
+          "end": 13.558366666666666,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "in",
+          "start": 13.634866666666667,
+          "end": 13.673066666666667,
+          "emphasis": null
+        },
+        {
+          "text": "sales.",
+          "start": 13.787766666666666,
+          "end": 14.150866666666666,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "at-risk",
+      "start": 14.551966666666665,
+      "end": 17.333333333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "About",
+          "start": 14.551966666666665,
+          "end": 14.801266666666667,
+          "emphasis": null
+        },
+        {
+          "text": "$1.3",
+          "start": 15.050566666666667,
+          "end": 15.913466666666666,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 16.162866666666666,
+          "end": 17.006566666666664,
+          "emphasis": "crimson"
+        }
+      ]
+    },
+    {
+      "sceneId": "burn",
+      "start": 17.5572,
+      "end": 18.973399999999998,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Destroy",
+          "start": 17.5572,
+          "end": 17.963,
+          "emphasis": null
+        },
+        {
+          "text": "them",
+          "start": 18.0596,
+          "end": 18.1755,
+          "emphasis": null
+        },
+        {
+          "text": "all?",
+          "start": 18.2915,
+          "end": 18.5234,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "burn",
+      "start": 19.0004,
+      "end": 20.833333333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "The",
+          "start": 19.0004,
+          "end": 19.0581,
+          "emphasis": null
+        },
+        {
+          "text": "new",
+          "start": 19.1158,
+          "end": 19.2121,
+          "emphasis": null
+        },
+        {
+          "text": "boss",
+          "start": 19.2891,
+          "end": 19.5778,
+          "emphasis": null
+        },
+        {
+          "text": "said",
+          "start": 19.8665,
+          "end": 20.0398,
+          "emphasis": null
+        },
+        {
+          "text": "no.",
+          "start": 20.1552,
+          "end": 20.5017,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "sell",
+      "start": 21.0572,
+      "end": 21.7673,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Instead,",
+          "start": 21.0572,
+          "end": 21.4026,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sell",
+      "start": 21.7673,
+      "end": 22.5734,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Adidas",
+          "start": 21.7673,
+          "end": 22.1512,
+          "emphasis": null
+        },
+        {
+          "text": "sold",
+          "start": 22.1896,
+          "end": 22.4007,
+          "emphasis": null
+        },
+        {
+          "text": "them",
+          "start": 22.4391,
+          "end": 22.535,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sell",
+      "start": 22.5734,
+      "end": 23.5165,
+      "position": "lower",
+      "words": [
+        {
+          "text": "in",
+          "start": 22.5734,
+          "end": 22.6118,
+          "emphasis": null
+        },
+        {
+          "text": "batches.",
+          "start": 22.6886,
+          "end": 23.1108,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sell",
+      "start": 23.5165,
+      "end": 24.1307,
+      "position": "lower",
+      "words": [
+        {
+          "text": "And",
+          "start": 23.5165,
+          "end": 23.573999999999998,
+          "emphasis": null
+        },
+        {
+          "text": "gave",
+          "start": 23.6316,
+          "end": 23.8236,
+          "emphasis": null
+        },
+        {
+          "text": "part",
+          "start": 23.9004,
+          "end": 24.0923,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sell",
+      "start": 24.1307,
+      "end": 25.0713,
+      "position": "lower",
+      "words": [
+        {
+          "text": "of",
+          "start": 24.1307,
+          "end": 24.1691,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 24.2267,
+          "end": 24.2843,
+          "emphasis": null
+        },
+        {
+          "text": "money",
+          "start": 24.3419,
+          "end": 24.5338,
+          "emphasis": null
+        },
+        {
+          "text": "to",
+          "start": 24.5914,
+          "end": 24.6682,
+          "emphasis": null
+        },
+        {
+          "text": "groups",
+          "start": 24.7258,
+          "end": 24.9945,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "sell",
+      "start": 25.0713,
+      "end": 25.966666666666665,
+      "position": "lower",
+      "words": [
+        {
+          "text": "fighting",
+          "start": 25.0713,
+          "end": 25.3592,
+          "emphasis": null
+        },
+        {
+          "text": "hate.",
+          "start": 25.416800000000002,
+          "end": 25.647100000000002,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "gone",
+      "start": 26.190533333333335,
+      "end": 27.83533333333333,
+      "position": "lower",
+      "words": [
+        {
+          "text": "By",
+          "start": 26.190533333333335,
+          "end": 26.286833333333334,
+          "emphasis": null
+        },
+        {
+          "text": "2025?",
+          "start": 26.383233333333333,
+          "end": 27.38533333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "gone",
+      "start": 27.87323333333333,
+      "end": 28.892933333333332,
+      "position": "lower",
+      "words": [
+        {
+          "text": "“Not",
+          "start": 27.87323333333333,
+          "end": 28.007933333333334,
+          "emphasis": "gold"
+        },
+        {
+          "text": "one",
+          "start": 28.238733333333332,
+          "end": 28.354233333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "Yeezy",
+          "start": 28.469633333333334,
+          "end": 28.815933333333334,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "gone",
+      "start": 28.892933333333332,
+      "end": 29.7,
+      "position": "lower",
+      "words": [
+        {
+          "text": "shoe",
+          "start": 28.892933333333332,
+          "end": 29.066133333333333,
+          "emphasis": "gold"
+        },
+        {
+          "text": "left.”",
+          "start": 29.14303333333333,
+          "end": 29.373933333333333,
+          "emphasis": "gold"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 29.92386666666667,
+      "end": 31.282566666666668,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Adidas",
+          "start": 29.92386666666667,
+          "end": 30.325666666666667,
+          "emphasis": null
+        },
+        {
+          "text": "feared",
+          "start": 30.402266666666666,
+          "end": 30.670166666666667,
+          "emphasis": null
+        },
+        {
+          "text": "losing",
+          "start": 30.785066666666665,
+          "end": 31.110366666666668,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 31.282566666666668,
+      "end": 33.91276666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "€1.2",
+          "start": 31.282566666666668,
+          "end": 31.971566666666668,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion",
+          "start": 32.10556666666667,
+          "end": 32.851866666666666,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "in",
+          "start": 32.94756666666667,
+          "end": 32.985866666666666,
+          "emphasis": null
+        },
+        {
+          "text": "sales.",
+          "start": 33.11986666666667,
+          "end": 33.50256666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 33.91276666666667,
+      "end": 34.86926666666667,
+      "position": "lower",
+      "words": [
+        {
+          "text": "Over",
+          "start": 33.91276666666667,
+          "end": 34.02746666666667,
+          "emphasis": null
+        },
+        {
+          "text": "two",
+          "start": 34.08486666666667,
+          "end": 34.199666666666666,
+          "emphasis": null
+        },
+        {
+          "text": "years,",
+          "start": 34.27616666666667,
+          "end": 34.52486666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 34.86926666666667,
+      "end": 35.730066666666666,
+      "position": "lower",
+      "words": [
+        {
+          "text": "it",
+          "start": 34.86926666666667,
+          "end": 34.926566666666666,
+          "emphasis": null
+        },
+        {
+          "text": "sold",
+          "start": 35.003166666666665,
+          "end": 35.19446666666667,
+          "emphasis": null
+        },
+        {
+          "text": "the",
+          "start": 35.251866666666665,
+          "end": 35.309266666666666,
+          "emphasis": null
+        },
+        {
+          "text": "shoes",
+          "start": 35.36656666666667,
+          "end": 35.63446666666667,
+          "emphasis": null
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "start": 35.730066666666666,
+      "end": 38.456566666666674,
+      "position": "lower",
+      "words": [
+        {
+          "text": "for",
+          "start": 35.730066666666666,
+          "end": 35.82576666666667,
+          "emphasis": null
+        },
+        {
+          "text": "about",
+          "start": 35.90226666666667,
+          "end": 36.09356666666667,
+          "emphasis": null
+        },
+        {
+          "text": "€1.4",
+          "start": 36.246566666666666,
+          "end": 37.030966666666664,
+          "emphasis": "crimson"
+        },
+        {
+          "text": "billion.",
+          "start": 37.14566666666667,
+          "end": 38.00656666666667,
+          "emphasis": "crimson"
+        }
+      ]
+    }
+  ]
+}

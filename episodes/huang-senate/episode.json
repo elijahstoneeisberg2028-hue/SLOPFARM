@@ -1,0 +1,300 @@
+{
+  "$schema": "../../schema/episode.schema.json",
+  "schemaVersion": 1,
+  "id": "huang-senate",
+  "caseNumber": "012",
+  "meta": {
+    "title": "Nvidia’s CEO Under Oath: “Do You Think Elvis Is Still Alive?”",
+    "description": "On 3 December 2026 Nvidia CEO Jensen Huang testified under oath before the U.S. Senate Banking Committee on chip export controls. Ranking Member Elizabeth Warren accused him of having “repeatedly lied”; Huang denied it: “It was not a lie.” Questions focused on a businesswoman whom some U.S. officials suspect of ties to Chinese intelligence; Huang said he never gave her sensitive or confidential information. No one has been charged. In June 2026 he had declined Sen. Warren’s invitation to testify at a public hearing. Documentary, not investment advice.",
+    "subject": "Jensen Huang’s Senate Banking Committee testimony",
+    "period": "June – December 2026",
+    "location": "Washington, D.C.",
+    "hook": "Nvidia’s CEO just got grilled under oath. One senator says he repeatedly lied.",
+    "tags": [
+      "Jensen Huang",
+      "Nvidia",
+      "Senate hearing",
+      "Elizabeth Warren",
+      "Tim Scott",
+      "John Kennedy",
+      "chips China",
+      "export controls",
+      "politics and money",
+      "true story"
+    ],
+    "language": "en-GB"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "gb-male",
+    "model": "turbo",
+    "pronunciation": [
+      "global",
+      "episode"
+    ],
+    "sentencePause": 0.15,
+    "leadIn": 0.1,
+    "speed": 1.05
+  },
+  "audio": {
+    "music": {
+      "track": "tension",
+      "volume": 0.2,
+      "duckTo": 0.075
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "targetLufs": -14
+  },
+  "captions": {
+    "enabled": true,
+    "position": "lower",
+    "fontSize": 68,
+    "maxWordsPerPage": 4,
+    "maxCharsPerPage": 24,
+    "style": "editorial",
+    "autoEmphasis": true,
+    "safeZone": "shorts"
+  },
+  "research": {
+    "file": "research.json",
+    "gate": "strict"
+  },
+  "branding": {
+    "showBug": true,
+    "showCaseFile": true,
+    "showProgress": true,
+    "revealAfterHook": true
+  },
+  "pacing": {
+    "profile": "high-energy",
+    "punchIns": "auto"
+  },
+  "story": {
+    "storyId": "huang-senate-hearing",
+    "structure": "investigation",
+    "hookStrategy": "contradiction",
+    "format": "35-45"
+  },
+  "scenes": [
+    {
+      "id": "cold-open",
+      "beat": "hook",
+      "narration": "Nvidia’s CEO just got grilled under oath. One senator says he *repeatedly lied.*",
+      "claims": [
+        "C01",
+        "C07"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "U.S. SENATE · DEC 2026",
+        "lines": [
+          "Nvidia’s **CEO**",
+          "*under oath*"
+        ],
+        "style": "impact",
+        "align": "center",
+        "scale": 1.6
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "who",
+      "beat": "escalation",
+      "narration": "Jensen Huang, boss of a company worth almost **$4 trillion**. So why was he there?",
+      "claims": [
+        "C01",
+        "C12"
+      ],
+      "visual": {
+        "type": "person",
+        "name": "Jensen Huang",
+        "role": "CEO · Nvidia",
+        "detail": "Sole witness · Senate Banking Committee, 3 Dec 2026",
+        "silhouette": "male",
+        "caseNumber": "012"
+      },
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "woman",
+      "beat": "context",
+      "narration": "Questions about a businesswoman some U.S. officials reportedly suspect of ties to Chinese intelligence.",
+      "claims": [
+        "C02"
+      ],
+      "visual": {
+        "type": "evidence",
+        "label": "WHAT SENATORS ASKED ABOUT",
+        "title": "A businesswoman officials suspect of ties to Chinese intelligence",
+        "body": "Officials’ suspicion, not a finding · no one has been charged",
+        "items": [],
+        "illustration": "documents"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "never",
+      "beat": "escalation",
+      "narration": "He says: *“I never provided sensitive or confidential information to her.”*",
+      "claims": [
+        "C05"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "I never provided sensitive or confidential information to her.",
+        "attribution": "Jensen Huang, written testimony",
+        "context": "3 Dec 2026",
+        "claimId": "C05"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "warren",
+      "beat": "turn",
+      "narration": "Elizabeth Warren: *“Mr. Huang has repeatedly lied to the American people.”*",
+      "claims": [
+        "C07"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "…Mr. Huang has repeatedly lied to the American people, lied to his investors, and perhaps lied to government regulators.",
+        "attribution": "Sen. Elizabeth Warren (D-Mass.)",
+        "context": "Opening statement · 3 Dec 2026",
+        "claimId": "C07"
+      },
+      "transition": {
+        "type": "flash",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "denial",
+      "beat": "escalation",
+      "narration": "His answer? *“It was not a lie.”*",
+      "claims": [
+        "C07"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "It was not a lie.",
+        "attribution": "Jensen Huang",
+        "context": "Senate Banking Committee · 3 Dec 2026",
+        "claimId": "C07"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "smuggled",
+      "beat": "turn",
+      "narration": "But he did concede that computers containing Nvidia chips are being *smuggled*.",
+      "claims": [
+        "C09"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "Regretfully, I do believe that computers are being smuggled with our chips in it.",
+        "attribution": "Jensen Huang",
+        "context": "Under questioning · 3 Dec 2026",
+        "claimId": "C09"
+      },
+      "transition": {
+        "type": "shutter",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "scott",
+      "beat": "escalation",
+      "narration": "Republicans piled on too. *“The cleanup crew, or the cover-up crew.”*",
+      "claims": [
+        "C08"
+      ],
+      "visual": {
+        "type": "quote",
+        "text": "If national security was jeopardized, wittingly or unwittingly, you can be part of the cleanup crew or the cover-up crew.",
+        "attribution": "Sen. Tim Scott (R-S.C.), committee chairman",
+        "context": "Opening statement · 3 Dec 2026",
+        "claimId": "C08"
+      },
+      "transition": {
+        "type": "slideLeft",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "elvis",
+      "beat": "escalation",
+      "narration": "And Senator Kennedy: *“Do you think Elvis is still alive?”*",
+      "claims": [
+        "C08"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "SEN. JOHN KENNEDY (R-LA.)",
+        "lines": [
+          "“Do you think",
+          "**Elvis** is still alive?”"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "push",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "payoff",
+      "beat": "final_line",
+      "narration": "In June, he turned down Warren’s invitation to testify. This time, he was *under oath*.",
+      "claims": [
+        "C14",
+        "C01"
+      ],
+      "visual": {
+        "type": "kinetic",
+        "kicker": "JUNE 2026 → DECEMBER 2026",
+        "lines": [
+          "June: *“I am unable to attend”*",
+          "December: **under oath**"
+        ],
+        "style": "impact",
+        "align": "center"
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0
+      }
+    }
+  ],
+  "thumbnail": {
+    "layout": "dossier",
+    "kicker": "Case 012 · 2026",
+    "headline": "Nvidia’s CEO Under Oath",
+    "figure": "$4 trillion",
+    "figureLabel": "Almost · Nvidia’s value on hearing day (NBC)",
+    "figureClaim": "C12",
+    "subject": "Jensen Huang",
+    "date": "2026",
+    "accent": "crimson",
+    "headlineScale": 1
+  }
+}

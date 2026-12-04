@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "episodeId": "kushner-saudi",
+  "generatedAt": "2026-12-03T17:35:39.114Z",
+  "profile": "high-energy",
+  "shots": [
+    {
+      "id": "cold-open-1",
+      "sceneId": "cold-open",
+      "start": -0.1,
+      "duration": 4.74,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "cut",
+      "description": "Open on the kinetic visual.",
+      "rationale": "Opening frame of the hook.",
+      "claims": [
+        "C01",
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "cold-open-2",
+      "sceneId": "cold-open",
+      "start": 4.645,
+      "duration": 0.36,
+      "technique": "highlight",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"no\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"no\"; 2.4 s since the last change (High energy 1–3 s).",
+      "trigger": "no",
+      "claims": [
+        "C01",
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-1",
+      "sceneId": "who",
+      "start": -0.167,
+      "duration": 2.68,
+      "technique": "symbol",
+      "visualType": "person",
+      "change": "transition",
+      "description": "Open on the person visual (push).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C01",
+        "C04"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-2",
+      "sceneId": "who",
+      "start": 2.518,
+      "duration": 1.76,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"leaving\".",
+      "rationale": "Fills a 5.2 s gap (High energy max 3 s).",
+      "trigger": "leaving",
+      "claims": [
+        "C01",
+        "C04"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "who-3",
+      "sceneId": "who",
+      "start": 4.281,
+      "duration": 1.39,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"an\".",
+      "rationale": "Fills a 3.1 s gap (High energy max 3 s).",
+      "trigger": "an",
+      "claims": [
+        "C01",
+        "C04"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "panel-1",
+      "sceneId": "panel",
+      "start": -0.167,
+      "duration": 4.53,
+      "technique": "document",
+      "visualType": "quote",
+      "change": "transition",
+      "description": "Open on the quote visual (wipe).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "fee-1",
+      "sceneId": "fee",
+      "start": -0.167,
+      "duration": 2.3,
+      "technique": "evidence",
+      "visualType": "evidence",
+      "change": "transition",
+      "description": "Open on the evidence visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C02"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "vote-1",
+      "sceneId": "vote",
+      "start": -0.167,
+      "duration": 3.08,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (shutter).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "vote-2",
+      "sceneId": "vote",
+      "start": 2.91,
+      "duration": 1.09,
+      "technique": "highlight",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"not\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"not\"; 2.8 s since the last change (High energy 1–3 s).",
+      "trigger": "not",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "approved-1",
+      "sceneId": "approved",
+      "start": -0.167,
+      "duration": 2.39,
+      "technique": "calendar",
+      "visualType": "date",
+      "change": "transition",
+      "description": "Open on the date visual (slideLeft).",
+      "rationale": "New scene: turn beat.",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "approved-2",
+      "sceneId": "approved",
+      "start": 2.222,
+      "duration": 2.84,
+      "technique": "camera",
+      "visualType": "camera",
+      "change": "camera",
+      "description": "Slow push-in landing on \"Mohammed\".",
+      "rationale": "Fills a 3.9 s gap (High energy max 3 s).",
+      "trigger": "Mohammed",
+      "claims": [
+        "C03"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "fees-1",
+      "sceneId": "fees",
+      "start": -0.167,
+      "duration": 3.4,
+      "technique": "counter",
+      "visualType": "counter",
+      "change": "transition",
+      "description": "Open on the counter visual (push).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C06"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "fees-2",
+      "sceneId": "fees",
+      "start": 3.229,
+      "duration": 1.84,
+      "technique": "kinetic",
+      "visualType": "counter",
+      "change": "typography",
+      "description": "Type-punch \"million\" on screen.",
+      "rationale": "emphasis — \"million\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "million",
+      "claims": [
+        "C06"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "penny-1",
+      "sceneId": "penny",
+      "start": -0.167,
+      "duration": 4.77,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (flash).",
+      "rationale": "New scene: escalation beat.",
+      "claims": [
+        "C07"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-1",
+      "sceneId": "payoff",
+      "start": -0.167,
+      "duration": 3.17,
+      "technique": "kinetic",
+      "visualType": "kinetic",
+      "change": "transition",
+      "description": "Open on the kinetic visual (shutter).",
+      "rationale": "New scene: payoff beat.",
+      "claims": [
+        "C13"
+      ],
+      "priority": "core"
+    },
+    {
+      "id": "payoff-2",
+      "sceneId": "payoff",
+      "start": 3.001,
+      "duration": 1.06,
+      "technique": "highlight",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"of\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"of\"; 1.3 s since the last change (High energy 1–3 s).",
+      "trigger": "of",
+      "claims": [
+        "C13"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "payoff-3",
+      "sceneId": "payoff",
+      "start": 4.059,
+      "duration": 1.27,
+      "technique": "reveal",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"and\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"and\"; 1.1 s since the last change (High energy 1–3 s).",
+      "trigger": "and",
+      "claims": [
+        "C13"
+      ],
+      "priority": "optional"
+    },
+    {
+      "id": "payoff-4",
+      "sceneId": "payoff",
+      "start": 5.329,
+      "duration": 2.04,
+      "technique": "camera",
+      "visualType": "kinetic",
+      "change": "highlight",
+      "description": "Highlight \"and\" in the kinetic as it is spoken.",
+      "rationale": "emphasis — \"and\"; 1.3 s since the last change (High energy 1–3 s).",
+      "trigger": "and",
+      "claims": [
+        "C13"
+      ],
+      "priority": "optional"
+    }
+  ],
+  "sceneSuggestions": [
+    {
+      "sceneId": "cold-open",
+      "current": "kinetic",
+      "suggested": "counter",
+      "reason": "Narration states money \"$2 billion\" that the kinetic visual cannot show. Supported by C01, C03.",
+      "params": {
+        "type": "counter",
+        "to": 2,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "Saudi Arabia promised Trump’s son-in-law $2 billion"
+      }
+    }
+  ],
+  "variety": {
+    "distinctTechniques": 9,
+    "maxRepeat": 3,
+    "avgShotSeconds": 2.48,
+    "changesPer10s": 4.03
+  },
+  "findings": []
+}
