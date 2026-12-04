@@ -1,0 +1,15 @@
+{
+  "title": "How a Ponzi scheme takes your money",
+  "note": "ILLUSTRATIVE explainer. Describes how a Ponzi scheme works in general; no real people, figures or events.",
+  "scenes": [
+    {"id": "hook", "text": "Your friend just made *fifty percent* in ninety days."},
+    {"id": "pitch", "text": "Now he wants you in. Here's what he isn't telling you."},
+    {"id": "operator", "text": "The man running it isn't investing **a thing**."},
+    {"id": "flow", "text": "Your money goes straight to the people who joined *before you*."},
+    {"id": "profit", "text": "That's their *profit*. It looks real, so they bring their friends."},
+    {"id": "rehook", "text": "It only works while *new money* keeps pouring in."},
+    {"id": "slows", "text": "The moment it slows down..."},
+    {"id": "collapse", "text": "the whole thing **collapses**. The last ones in lose **everything**."},
+    {"id": "sting", "text": "And your friend's fifty percent? That was *your money*."}
+  ]
+}

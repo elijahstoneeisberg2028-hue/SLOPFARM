@@ -1,0 +1,9 @@
+# Separate venv (Python 3.12): python -m venv tools/qwen-voice/.venv && pip install -r tools/qwen-voice/requirements.txt
+qwen-tts==0.1.1
+torch>=2.6
+transformers==4.57.3
+faster-whisper==1.2.1
+onnxruntime>=1.20
+librosa>=0.10
+soundfile>=0.12
+scipy>=1.11

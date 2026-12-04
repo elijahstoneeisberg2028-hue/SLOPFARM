@@ -1,0 +1,55 @@
+{
+ "title": "Money Mistakes #1 — The Lottery Winner",
+ "note": "FICTIONAL comedy sketch (3D). Made-up character and events; no real people. Cartoon charts and money are illustrative. Not financial advice.",
+ "scenes": [
+  {
+   "id": "win",
+   "text": "You just won a *million dollars.* You're officially *rich.* No more working.",
+   "pause": 0.15
+  },
+  {
+   "id": "quit",
+   "text": "You *quit your job.* By text.",
+   "pause": 0.15
+  },
+  {
+   "id": "influencer",
+   "text": "Then you find a crypto expert. He's got a *Lambo.* A *gold watch.* And *zero qualifications.*",
+   "pause": 0.1
+  },
+  {
+   "id": "advice",
+   "text": "He says Bitcoin is about to *explode.* You believe him. Obviously.",
+   "pause": 0.3
+  },
+  {
+   "id": "invest",
+   "text": "So you put *everything* into Bitcoin. Every last dollar. *Genius!*",
+   "pause": 0.35,
+   "squeak": [
+    "genius"
+   ],
+   "squeak_st": 7
+  },
+  {
+   "id": "crash",
+   "text": "Then the market **crashes.** Your million becomes **fifty thousand.** Ouch.",
+   "pause": 0.3
+  },
+  {
+   "id": "refresh",
+   "text": "You refresh the app. *Forty times.* Still **fifty thousand.**",
+   "pause": 0.12
+  },
+  {
+   "id": "after",
+   "text": "The influencer says to stay strong. He's still in his *Lambo.* You're waiting for the *bus.*",
+   "pause": 0.35
+  },
+  {
+   "id": "late",
+   "text": "The bus is **late.**",
+   "pause": 2.0
+  }
+ ]
+}

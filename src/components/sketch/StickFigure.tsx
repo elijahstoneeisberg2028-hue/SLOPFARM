@@ -47,6 +47,8 @@ export type StickFigureProps = {
 	walkAmount?: number;
 	/** Whole-body lean in degrees (positive leans right). */
 	lean?: number;
+	/** 1 = faces right (default), -1 = mirrored to face left. */
+	facing?: 1 | -1;
 	opacity?: number;
 	/** 0..1 draw-on reveal of the lines. */
 	reveal?: number;
@@ -67,6 +69,7 @@ export const StickFigure: React.FC<StickFigureProps> = ({
 	walk = 0,
 	walkAmount = 0,
 	lean = 0,
+	facing = 1,
 	opacity = 1,
 	reveal = 1,
 	children,
@@ -95,7 +98,7 @@ export const StickFigure: React.FC<StickFigureProps> = ({
 	const common = {fill: 'none', stroke: line, strokeWidth: sw, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
 
 	return (
-		<g transform={`translate(${x} ${y}) scale(${scale}) rotate(${lean})`} opacity={opacity}>
+		<g transform={`translate(${x} ${y}) scale(${scale * facing} ${scale}) rotate(${lean})`} opacity={opacity}>
 			{/* legs + body */}
 			<path d={leg(stride, 1)} {...common} {...draw(80)} />
 			<path d={leg(-stride, -1)} {...common} {...draw(80)} />
@@ -116,7 +119,7 @@ export const StickFigure: React.FC<StickFigureProps> = ({
 			<path d={la.d} {...common} {...draw(64)} />
 			<path d={ra.d} {...common} {...draw(64)} />
 			{/* head */}
-			<circle cx={head.x} cy={head.y} r={22} fill={color.ink} stroke={line} strokeWidth={sw * 0.85} {...draw(140)} />
+			<circle cx={head.x} cy={head.y} r={22} fill={color.ink} fillOpacity={Math.min(1, reveal * 1.5)} stroke={line} strokeWidth={sw * 0.85} {...draw(140)} />
 			<g opacity={reveal >= 1 ? 1 : Math.max(0, reveal * 2 - 1)}>
 				<Face cx={head.x} cy={head.y} expression={expression} ink={line} sw={sw} />
 			</g>

@@ -68,3 +68,10 @@ Last updated: 2026-11-30 (all four waves done).
 - Wave 3 launch record (run wf_1e88bfed-ca0; script `<session>/workflows/scripts/wave3-p2-p3-features.js`). If interrupted, resume with resumeFromRunId.
 - Wave 3 spec drafted: `<session>/workflows/scripts/wave3-specs.txt` (QC + packaging, Story Radar, analytics/experiments/insights + home + settings); assemble with wave 2's COMMON block before launching.
 - Setup: torch 2.7.1+cu128 working on the GPU; at the stop, setup was still downloading the Chatterbox turbo model — re-run `npm run setup` (finished steps are skipped) and `npm run doctor`.
+
+## Animation library + Money Mistakes (2–4 Dec 2026)
+- 3D animation kit (`src/components/three/kit/`): characters (outfits, poses incl. `sit`, faces, `top`/`headProp`), money (notes, piles, rain, flows), buildings, markets, comedy props (`Comedy3D.tsx`), `Stage3D` with `look: 'studio' | 'day'`. Reel: `samples/3d-kit-reel.mp4`.
+- Voice: Qwen3-TTS (Apache-2.0) designed voices beat Chatterbox gb-male on UTMOS (4.51 vs 4.29, WER 0). Tools in `tools/qwen-voice/` (narrate with ASR-verified takes, timeline + caption alignment, mixes, generated comedy SFX/music).
+- Samples: Ponzi explainer v1/v2 (town set, +50% hook), Money Mistakes #1 "The Lottery Winner" (fiction comedy: 22 shots, 9 lines, ~222 wpm, squeaky "Genius!", 25.4 s), channel logo + banner (`MoneyMistakes-Logo` / `MoneyMistakes-Banner` stills).
+- Owner renamed the channel concept to "Money Mistakes"; upload + branding steps in docs/MONEY_MISTAKES.md (manual in YouTube Studio).
+- Not yet done: Phase 1 (wire 1–3 animated moments into documentary episodes) waits for the owner's go-ahead.

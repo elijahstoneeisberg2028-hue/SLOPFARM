@@ -1,0 +1,207 @@
+"""Comedy build: fast voice track (pauses squeezed, sped up), word-timed timeline with 1–3 word
+caption pages, and the mix (bouncy music that cuts out on the crash + comedy SFX on words).
+Usage: python build_comedy.py best.json[,more.json] script.json tempo timeline.json outdir
+Scenes may set "squeak": ["word"] (+ "squeak_st": semitones) for a high-pitched word, e.g. "Genius!".
+"""
+import sys, json, re, subprocess, difflib
+import numpy as np, soundfile as sf
+from scipy.signal import resample_poly
+from faster_whisper import WhisperModel
+
+best_p, script_p, tempo, tl_p, out = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4], sys.argv[5]
+SR, FPS = 48000, 30
+REPO = str(__import__("pathlib").Path(__file__).resolve().parents[2])
+CA = f"{REPO}/public/audio/comedy"
+best = {b["id"]: b for bp in best_p.split(",") for b in json.load(open(bp))}
+scenes = json.load(open(script_p))["scenes"]
+
+
+def load(path):
+    x, sr = sf.read(path, dtype="float32", always_2d=True)
+    x = x.mean(axis=1)
+    if sr != SR:
+        g = np.gcd(sr, SR)
+        x = resample_poly(x, SR // g, sr // g).astype(np.float32)
+    return x
+
+
+def ff(x, af):
+    src, dst = f"{out}/_in.wav", f"{out}/_out.wav"
+    sf.write(src, x, SR)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af", af, "-ar", str(SR), dst], check=True)
+    return load(dst)
+
+
+def trim(x, thr_db=-42, pad=0.02):
+    e = np.convolve(np.abs(x), np.ones(480) / 480, mode="same")
+    on = np.where(e > 10 ** (thr_db / 20))[0]
+    return x if len(on) == 0 else x[max(0, on[0] - int(pad * SR)) : min(len(x), on[-1] + int(pad * SR))]
+
+
+asr = WhisperModel("medium.en", device="cpu", compute_type="int8")
+
+
+def nm(w):
+    w = w.lower().replace("%", " percent ")
+    return re.sub(r"[^a-z0-9]", "", w)
+
+
+voice, words, pages, report = [], [], [], []
+cues = {}
+t = 0.0
+for sc in scenes:
+    x = trim(load(best[sc["id"]]["path"]))
+    x = ff(x, f"silenceremove=stop_periods=-1:stop_duration=0.08:stop_threshold=-40dB,atempo={tempo}")
+    x = trim(x)
+    toks = []
+    for m in re.finditer(r"(\*\*[^*]+\*\*|\*[^*]+\*|[^\s*]+)", sc["text"]):
+        g = m.group(0)
+        emph = "crimson" if g.startswith("**") else "gold" if g.startswith("*") else None
+        for w in g.strip("*").split():
+            if toks and not re.search(r"[A-Za-z0-9]", w):
+                toks[-1] = (toks[-1][0] + w, toks[-1][1])
+            else:
+                toks.append((w, emph))
+    y = resample_poly(x, 1, 3).astype(np.float32)
+    segs, _ = asr.transcribe(y, beam_size=5, language="en", word_timestamps=True)
+    heard = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
+    hs, st, en = "", [], []
+    for hw, s0, e0 in heard:
+        c = nm(hw)
+        for j in range(len(c)):
+            st.append(s0 + (e0 - s0) * j / max(1, len(c)))
+            en.append(e0)
+        hs += c
+    ts, spans = "", []
+    for w, _ in toks:
+        c = nm(w)
+        spans.append((len(ts), len(ts) + len(c)))
+        ts += c
+    cmap = {}
+    for a, b, size in difflib.SequenceMatcher(None, ts, hs, autojunk=False).get_matching_blocks():
+        for q in range(size):
+            cmap[a + q] = b + q
+    for hw, s0, e0 in heard:
+        if nm(hw) in sc.get("squeak", []):
+            a, b = max(0, int((s0 - 0.03) * SR)), min(len(x), int((e0 + 0.25) * SR))
+            seg = x[a:b]
+            f = 2 ** (sc.get("squeak_st", 7) / 12)
+            hi = ff(seg, f"asetrate={int(SR * f)},aresample={SR},atempo={1 / f:.5f}")
+            hi = np.pad(hi, (0, max(0, len(seg) - len(hi))))[: len(seg)]
+            fade = np.clip(np.arange(len(seg)) / (0.012 * SR), 0, 1) * np.clip((len(seg) - np.arange(len(seg))) / (0.012 * SR), 0, 1)
+            x[a:b] = seg * (1 - fade) + hi * fade * 1.05
+    dur = len(x) / SR
+    timed, ok = [], True
+    for (w, emph), (a, b) in zip(toks, spans):
+        hit = [cmap[q] for q in range(a, b) if q in cmap]
+        if hit:
+            timed.append([w, emph, t + st[hit[0]], t + en[hit[-1]]])
+        else:
+            ok = False
+            timed.append([w, emph, None, None])
+    # fill any unaligned words by interpolation
+    for i, tw in enumerate(timed):
+        if tw[2] is None:
+            prev = next((timed[j][3] for j in range(i - 1, -1, -1) if timed[j][3] is not None), t)
+            nxt = next((timed[j][2] for j in range(i + 1, len(timed)) if timed[j][2] is not None), t + dur)
+            tw[2], tw[3] = prev, (prev + nxt) / 2
+    cues[sc["id"]] = round(t * FPS)
+    for w, emph, s0, e0 in timed:
+        words.append({"scene": sc["id"], "text": w, "start": round(s0 * FPS), "end": round(e0 * FPS), "emphasis": emph})
+    # 1–3 word pages, break after punctuation, ≤14 characters
+    cur = []
+    for w in timed:
+        if cur and (len(cur) >= 3 or sum(len(c[0]) + 1 for c in cur) + len(w[0]) > 14):
+            pages.append(cur)
+            cur = []
+        cur.append(w)
+        if re.search(r"[.?!,]$", w[0]):
+            pages.append(cur)
+            cur = []
+    if cur:
+        pages.append(cur)
+    report.append({"id": sc["id"], "seconds": round(dur, 2), "aligned": ok, "heard": " ".join(h[0] for h in heard)})
+    voice.append(x)
+    gap = float(sc.get("pause", 0.1))
+    voice.append(np.zeros(int(gap * SR), dtype=np.float32))
+    t += dur + gap
+
+v = np.concatenate(voice)
+total = len(v) / SR
+end = round(total * FPS)
+pg = []
+for k, p in enumerate(pages):
+    s0 = round(p[0][2] * FPS)
+    nxt = round(pages[k + 1][0][2] * FPS) if k + 1 < len(pages) else end
+    pg.append({"start": 0 if k == 0 else s0, "end": min(nxt, round(p[-1][3] * FPS) + 10), "words": [{"text": w, "start": round(a * FPS), "end": round(b * FPS), "emphasis": e} for w, e, a, b in p]})
+tl = {"fps": FPS, "end": end, "scenes": cues, "words": words, "pages": pg}
+json.dump(tl, open(tl_p, "w"), indent=1)
+sf.write(f"{out}/voice.wav", v, SR)
+
+
+def word_t(scene, match, nth=0):
+    ws = [w for w in words if w["scene"] == scene and re.sub(r"[^a-z0-9']", "", w["text"].lower().replace("’", "'")) == match]
+    return ws[nth]["start"] / FPS if len(ws) > nth else cues[scene] / FPS
+
+
+# ── mix ──
+n = len(v)
+music = load(f"{CA}/bouncy.wav")
+music = np.tile(music, int(np.ceil(n / len(music))) + 1)[:n]
+e = np.convolve(np.abs(v), np.ones(SR // 10) / (SR // 10), mode="same")
+speak = np.convolve((e > 0.01).astype(np.float32), np.ones(int(0.3 * SR)) / int(0.3 * SR), mode="same").clip(0, 1)
+mvol = 0.24 - 0.1 * speak
+crash = word_t("crash", "crashes")
+k = int(crash * SR)
+mvol[k:] = 0  # the music dies with the market
+fade = np.clip(np.arange(n) / (0.05 * SR), 0, 1)
+mix = v + music * mvol * fade
+
+
+def sfx(name):
+    import os
+    p = f"{CA}/{name}.wav"
+    return load(p if os.path.exists(p) else f"{REPO}/public/audio/sfx/{name}.wav")
+
+
+EV = [
+    ("chaching", word_t("win", "million"), 0.75),
+    ("swish", word_t("win", "you're"), 0.35),
+    ("ding", word_t("win", "no"), 0.35),
+    ("swish", cues["quit"] / FPS, 0.35),
+    ("pop", word_t("quit", "by") - 0.05, 0.6),
+    ("pop", cues["influencer"] / FPS, 0.6),
+    ("zoom", word_t("influencer", "lambo") - 0.3, 0.5),
+    ("ding", word_t("influencer", "gold"), 0.45),
+    ("scratch", word_t("influencer", "zero"), 0.5),
+    ("swish", cues["advice"] / FPS, 0.35),
+    ("boing", word_t("advice", "believe"), 0.45),
+    ("swish", cues["invest"] / FPS, 0.35),
+    ("chaching", word_t("invest", "every") - 0.1, 0.35),
+    ("ding", word_t("invest", "genius"), 0.5),
+    ("scratch", crash - 0.05, 0.75),
+    ("crash", crash + 0.05, 0.9),
+    ("boing", word_t("crash", "ouch"), 0.4),
+    ("pop", cues["refresh"] / FPS + 0.05, 0.35),
+    ("pop", word_t("refresh", "forty"), 0.35),
+    ("pop", word_t("refresh", "forty") + 0.12, 0.3),
+    ("pop", word_t("refresh", "forty") + 0.24, 0.3),
+    ("pop", word_t("refresh", "forty") + 0.36, 0.3),
+    ("boing", word_t("refresh", "still"), 0.3),
+    ("pop", cues["after"] / FPS, 0.6),
+    ("zoom", word_t("after", "you're") + 0.15, 0.6),
+    ("scratch", word_t("late", "late") - 0.05, 0.4),
+    ("sadtrombone", word_t("late", "late") + 0.3, 0.6),
+]
+for name, at, vol in EV:
+    if vol <= 0:
+        continue
+    s = sfx(name)
+    a = int(max(0, at) * SR)
+    b = min(n, a + len(s))
+    if a < n:
+        mix[a:b] += s[: b - a] * vol
+# let the trombone finish: extend the end with the tail if needed
+mix = mix / max(1.0, np.abs(mix).max() / 0.95)
+sf.write(f"{out}/mix.wav", mix.astype(np.float32), SR)
+print(json.dumps({"total": round(total, 2), "frames": end, "wpm": round(len(words) / (total) * 60), "cues": cues, "lines": report}, indent=1))

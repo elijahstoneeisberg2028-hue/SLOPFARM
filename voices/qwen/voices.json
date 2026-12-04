@@ -1,0 +1,20 @@
+{
+ "_note": "Synthetic narrator voices DESIGNED from a text description with Qwen3-TTS VoiceDesign (Apache-2.0). Not clones of any real person. Each wav is the reference clip for ICL cloning (tools/qwen-voice/narrate.py); ref_text is exactly what it says.",
+ "us-deadpan-comedy": {
+  "use": "Money Mistakes comedy Shorts (fast, dry, sarcastic). Build tempo ~1.28.",
+  "design": "A deadpan American male narrator of viral comedy shorts, early thirties. Extremely fast, rapid-fire delivery with almost no pauses, dry and sarcastic, flat unimpressed tone with sharp comic timing on the punchline. Clear diction even at high speed.",
+  "seed": 2,
+  "ref_text": "You just won a million dollars. You're officially rich. No more working. Then you find a crypto expert. He's got a Lambo. A gold watch. And zero qualifications."
+ },
+ "gb-secret-story": {
+  "use": "Fun explainer samples (ponzi-story-v2).",
+  "design": "A cheeky British male narrator in his late twenties telling a friend a juicy secret. Conspiratorial and fun, leaning in close, quick and animated, big expressive emphasis and playful surprise on the twist. Warm, clear and confident.",
+  "seed": 2,
+  "ref_text": "Your friend just made fifty percent in ninety days. Now he wants you in. Here's what he isn't telling you."
+ },
+ "gb-documentary": {
+  "use": "Documentary narrator candidate (ponzi-story v1; beat the Chatterbox gb-male on UTMOS).",
+  "design": "A British male documentary narrator in his forties. Deep, warm, measured and authoritative, like a serious true-crime documentary. Clear diction, calm intensity, natural pauses, no theatrics.",
+  "ref_text": "Your friend just made fifty percent in ninety days. Now he wants you in. Here's what he isn't telling you."
+ }
+}

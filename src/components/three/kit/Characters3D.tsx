@@ -1,0 +1,532 @@
+/**
+ * 3D kit: characters. Generic "studio clay" figures (no likenesses of real people), with
+ * outfits, a jointed rig, named poses, procedural walk/run cycles and simple expressive faces.
+ *
+ * Rig (all angles in radians, positive = the natural direction):
+ *   shoulder.fwd  raises the arm forward, shoulder.out raises it sideways, elbow bends the forearm forward;
+ *   hip.fwd swings the leg forward, knee bends the shin back; spine leans the torso forward;
+ *   head.turn looks left/right (+ = to the figure's left), head.tilt nods down.
+ * A standing adult is 1.8 tall; origin between the feet; faces +Z.
+ */
+import React, {useMemo} from 'react';
+import * as THREE from 'three';
+import {random} from 'remotion';
+import {color} from '../../../design/tokens';
+import {MAT, lerp, type Vec3} from './materials';
+import type {GalleryItem} from './gallery';
+
+/* ------------------------------------------------------------------ pose model */
+/** `twist` turns the upper arm about its own axis, steering the elbow bend: +π/2 bends the forearm inwards/upwards. */
+export type Limb = {fwd: number; out: number; bend: number; twist?: number};
+export type Pose = {
+	lArm: Limb;
+	rArm: Limb;
+	lLeg: {fwd: number; bend: number};
+	rLeg: {fwd: number; bend: number};
+	spine: number;
+	head: {turn: number; tilt: number};
+	/** Vertical body offset (bob, jump, crouch). */
+	lift: number;
+};
+
+const arm = (fwd: number, out: number, bend: number, twist = 0): Limb => ({fwd, out, bend, twist});
+const leg = (fwd: number, bend: number) => ({fwd, bend});
+
+export const POSES = {
+	stand: {lArm: arm(0, 0.08, 0.12), rArm: arm(0, 0.08, 0.12), lLeg: leg(0, 0), rLeg: leg(0, 0), spine: 0, head: {turn: 0, tilt: 0}, lift: 0},
+	/** Right arm pointing straight ahead. */
+	point: {lArm: arm(0.05, 0.1, 0.2), rArm: arm(1.5, 0.12, 0), lLeg: leg(0, 0), rLeg: leg(-0.05, 0.05), spine: 0.04, head: {turn: 0, tilt: -0.05}, lift: 0},
+	/** Arms thrown up and out, leaning back. */
+	shocked: {lArm: arm(0.25, 1.35, 1.0, 1.57), rArm: arm(0.25, 1.35, 1.0, 1.57), lLeg: leg(-0.1, 0.1), rLeg: leg(0.12, 0.05), spine: -0.16, head: {turn: 0, tilt: -0.12}, lift: 0},
+	/** Both hands on the head. */
+	panic: {lArm: arm(0.3, 2.05, 2.25, 1.57), rArm: arm(0.3, 2.05, 2.25, 1.57), lLeg: leg(0, 0.05), rLeg: leg(0.05, 0.1), spine: 0.08, head: {turn: 0, tilt: 0.1}, lift: 0},
+	/** Both hands forward at chest height, as if holding something out. */
+	holdMoney: {lArm: arm(0.75, 0.18, 0.95), rArm: arm(0.75, 0.18, 0.95), lLeg: leg(0, 0), rLeg: leg(0, 0), spine: 0.02, head: {turn: 0, tilt: 0.12}, lift: 0},
+	/** Right hand offered forward (handing over). */
+	give: {lArm: arm(0, 0.08, 0.15), rArm: arm(1.15, 0.05, 0.35), lLeg: leg(-0.08, 0.05), rLeg: leg(0.15, 0.05), spine: 0.14, head: {turn: 0, tilt: 0.05}, lift: 0},
+	/** Both arms raised in triumph. */
+	cheer: {lArm: arm(0.25, 2.6, 0.15), rArm: arm(0.25, 2.6, 0.15), lLeg: leg(0, 0), rLeg: leg(0, 0), spine: -0.08, head: {turn: 0, tilt: -0.2}, lift: 0.04},
+	/** Slumped, head down, arms hanging. */
+	worried: {lArm: arm(0.1, 0.04, 0.5), rArm: arm(0.35, 0.15, 1.9), lLeg: leg(0, 0.05), rLeg: leg(0, 0.05), spine: 0.2, head: {turn: 0.05, tilt: 0.28}, lift: -0.02},
+	/** Arms crossed-ish, confident. */
+	smug: {lArm: arm(0.3, 0.12, 1.75, -0.75), rArm: arm(0.38, 0.12, 1.6, -0.75), lLeg: leg(0, 0), rLeg: leg(0.08, 0), spine: -0.05, head: {turn: 0, tilt: -0.08}, lift: 0},
+	/** Seated (bench, chair): thighs forward, shins down, hands resting on the knees. */
+	sit: {lArm: arm(0.55, 0.12, 0.85), rArm: arm(0.55, 0.12, 0.85), lLeg: leg(1.5, 1.5), rLeg: leg(1.5, 1.5), spine: 0.12, head: {turn: 0, tilt: 0.1}, lift: -0.5},
+	/** Right arm carries a briefcase/bag at the side. */
+	carry: {lArm: arm(0.05, 0.1, 0.15), rArm: arm(0, 0.14, 0), lLeg: leg(0, 0), rLeg: leg(0, 0), spine: 0, head: {turn: 0, tilt: 0}, lift: 0},
+} satisfies Record<string, Pose>;
+export type PoseName = keyof typeof POSES;
+
+const mixLimb = (a: Limb, b: Limb, t: number): Limb => ({fwd: lerp(a.fwd, b.fwd, t), out: lerp(a.out, b.out, t), bend: lerp(a.bend, b.bend, t), twist: lerp(a.twist ?? 0, b.twist ?? 0, t)});
+const mixLeg = (a: {fwd: number; bend: number}, b: {fwd: number; bend: number}, t: number) => ({fwd: lerp(a.fwd, b.fwd, t), bend: lerp(a.bend, b.bend, t)});
+/** Blend two poses (t = 0 → a, 1 → b). */
+export const mixPose = (a: Pose, b: Pose, t: number): Pose => ({
+	lArm: mixLimb(a.lArm, b.lArm, t),
+	rArm: mixLimb(a.rArm, b.rArm, t),
+	lLeg: mixLeg(a.lLeg, b.lLeg, t),
+	rLeg: mixLeg(a.rLeg, b.rLeg, t),
+	spine: lerp(a.spine, b.spine, t),
+	head: {turn: lerp(a.head.turn, b.head.turn, t), tilt: lerp(a.head.tilt, b.head.tilt, t)},
+	lift: lerp(a.lift, b.lift, t),
+});
+
+/** Walk cycle at `phase` (radians; advance ~0.32 per frame for a normal pace). */
+export const walkPose = (phase: number, amount = 1): Pose => {
+	const s = Math.sin(phase);
+	const c = Math.cos(phase);
+	const p: Pose = {
+		lArm: arm(-s * 0.45, 0.08, 0.25 + Math.max(0, -s) * 0.3),
+		rArm: arm(s * 0.45, 0.08, 0.25 + Math.max(0, s) * 0.3),
+		lLeg: leg(s * 0.42, Math.max(0, -c) * 0.7 + 0.05),
+		rLeg: leg(-s * 0.42, Math.max(0, c) * 0.7 + 0.05),
+		spine: 0.05,
+		head: {turn: 0, tilt: 0},
+		lift: Math.abs(c) * 0.035 - 0.02,
+	};
+	return mixPose(POSES.stand, p, amount);
+};
+
+/** Run cycle at `phase` (advance ~0.5 per frame). */
+export const runPose = (phase: number, amount = 1): Pose => {
+	const s = Math.sin(phase);
+	const c = Math.cos(phase);
+	const p: Pose = {
+		lArm: arm(-s * 0.95, 0.1, 1.5),
+		rArm: arm(s * 0.95, 0.1, 1.5),
+		lLeg: leg(s * 0.85, Math.max(0, -c) * 1.6 + 0.2),
+		rLeg: leg(-s * 0.85, Math.max(0, c) * 1.6 + 0.2),
+		spine: 0.32,
+		head: {turn: 0, tilt: -0.15},
+		lift: Math.abs(c) * 0.09 - 0.04,
+	};
+	return mixPose(POSES.stand, p, amount);
+};
+
+/* ------------------------------------------------------------------ outfits */
+export type Outfit = 'generic' | 'businessperson' | 'investor' | 'banker' | 'executive' | 'worker';
+export type Expression = 'neutral' | 'happy' | 'worried' | 'shocked' | 'angry' | 'smug';
+export type Hair = 'none' | 'short' | 'bun' | 'cap';
+
+type OutfitSpec = {
+	jacket?: THREE.Material;
+	trousers?: THREE.Material;
+	shirt?: boolean;
+	tie?: THREE.Material;
+	hat?: 'bowler' | 'hardhat' | 'none';
+	glasses?: boolean;
+	vest?: THREE.Material;
+	shoes: THREE.Material;
+	hair: Hair;
+};
+
+const mat = (c: string, roughness = 0.7) => new THREE.MeshStandardMaterial({color: new THREE.Color(c), roughness, envMapIntensity: 0.3});
+const CLOTH = {
+	suit: mat('#2A2B31', 0.65),
+	suitDark: mat('#16161A', 0.55),
+	cardigan: mat('#7D7466', 0.95),
+	overalls: mat('#4A4F5C', 0.9),
+	hardhat: mat(color.goldBright, 0.45),
+	shoe: mat('#121214', 0.4),
+	hair: mat('#1C1A18', 0.8),
+};
+
+const OUTFITS: Record<Outfit, OutfitSpec> = {
+	generic: {shoes: MAT.clayDim, hair: 'none'},
+	businessperson: {jacket: CLOTH.suit, trousers: CLOTH.suit, shirt: true, tie: MAT.gold, shoes: CLOTH.shoe, hair: 'short'},
+	investor: {vest: CLOTH.cardigan, trousers: MAT.graphite, glasses: true, shoes: CLOTH.shoe, hair: 'bun'},
+	banker: {jacket: CLOTH.suitDark, trousers: CLOTH.suitDark, shirt: true, tie: MAT.goldDeep, hat: 'bowler', shoes: CLOTH.shoe, hair: 'none'},
+	executive: {jacket: CLOTH.suitDark, trousers: CLOTH.suitDark, shirt: true, tie: MAT.crimson, shoes: CLOTH.shoe, hair: 'short'},
+	worker: {vest: CLOTH.overalls, trousers: CLOTH.overalls, hat: 'hardhat', shoes: CLOTH.shoe, hair: 'none'},
+};
+
+/* ------------------------------------------------------------------ dimensions */
+const D = {
+	hipY: 0.93,
+	hipX: 0.1,
+	thigh: 0.44,
+	shin: 0.43,
+	shoulderY: 1.43,
+	shoulderX: 0.215,
+	upperArm: 0.29,
+	forearm: 0.27,
+	headY: 1.63,
+	headR: 0.145,
+	limbR: 0.052,
+};
+
+const Seg: React.FC<{len: number; r: number; material: THREE.Material; r2?: number}> = ({len, r, material}) => (
+	<mesh position={[0, -len / 2, 0]} castShadow receiveShadow material={material}>
+		<capsuleGeometry args={[r, Math.max(0.001, len - r * 2 + 0.02), 6, 12]} />
+	</mesh>
+);
+
+/* ------------------------------------------------------------------ face */
+const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean}> = ({expression, glasses, blink}) => {
+	const R = D.headR;
+	const z = R * 0.93;
+	const eyeY = 0.012;
+	const eyeX = 0.052;
+	const shocked = expression === 'shocked';
+	const happy = expression === 'happy' || expression === 'smug';
+	const eyeScale: Vec3 = blink ? [1.1, 0.15, 0.6] : shocked ? [1.25, 1.45, 0.6] : happy ? [1, 0.55, 0.6] : [1, 1.15, 0.6];
+	// brows: [rotation of left brow, height]
+	const browRot = expression === 'worried' ? -0.35 : expression === 'angry' ? 0.4 : expression === 'shocked' ? -0.15 : expression === 'smug' ? 0.12 : 0;
+	const browY = expression === 'shocked' ? 0.068 : expression === 'worried' ? 0.058 : 0.052;
+	const mouth = (() => {
+		switch (expression) {
+			case 'happy':
+				return (
+					<mesh position={[0, -0.05, z - 0.006]} rotation={[0, 0, Math.PI]} material={MAT.ink}>
+						<torusGeometry args={[0.038, 0.009, 6, 16, Math.PI]} />
+					</mesh>
+				);
+			case 'smug':
+				return (
+					<mesh position={[0.012, -0.052, z - 0.006]} rotation={[0, 0, Math.PI + 0.35]} material={MAT.ink}>
+						<torusGeometry args={[0.03, 0.008, 6, 14, Math.PI * 0.7]} />
+					</mesh>
+				);
+			case 'worried':
+			case 'angry':
+				return (
+					<mesh position={[0, -0.075, z - 0.012]} material={MAT.ink}>
+						<torusGeometry args={[0.032, 0.008, 6, 14, Math.PI]} />
+					</mesh>
+				);
+			case 'shocked':
+				return (
+					<mesh position={[0, -0.062, z - 0.01]} scale={[0.8, 1.15, 0.5]} material={MAT.ink}>
+						<sphereGeometry args={[0.03, 14, 10]} />
+					</mesh>
+				);
+			default:
+				return (
+					<mesh position={[0, -0.055, z - 0.008]} material={MAT.ink}>
+						<boxGeometry args={[0.05, 0.011, 0.01]} />
+					</mesh>
+				);
+		}
+	})();
+	return (
+		<group>
+			{[-1, 1].map((side) => (
+				<group key={side}>
+					<mesh position={[side * eyeX, eyeY, z - 0.01]} scale={eyeScale} material={MAT.ink}>
+						<sphereGeometry args={[0.017, 12, 10]} />
+					</mesh>
+					<mesh position={[side * eyeX, eyeY + browY, z - 0.004]} rotation={[0, 0, side * browRot]} material={MAT.ink}>
+						<boxGeometry args={[0.048, 0.011, 0.012]} />
+					</mesh>
+					{glasses ? (
+						<mesh position={[side * eyeX, eyeY, z + 0.012]} material={MAT.goldDeep}>
+							<torusGeometry args={[0.03, 0.0045, 6, 20]} />
+						</mesh>
+					) : null}
+				</group>
+			))}
+			{glasses ? (
+				<mesh position={[0, eyeY, z + 0.012]} material={MAT.goldDeep}>
+					<boxGeometry args={[0.045, 0.006, 0.006]} />
+				</mesh>
+			) : null}
+			{mouth}
+		</group>
+	);
+};
+
+/* ------------------------------------------------------------------ character */
+export type CharacterProps = {
+	position?: Vec3;
+	/** Facing angle around Y (0 = towards camera / +Z; Math.PI/2 = towards +X). */
+	facing?: number;
+	scale?: number;
+	outfit?: Outfit;
+	pose?: Pose;
+	expression?: Expression;
+	/** Override the skin/body material colour (e.g. dim crowd members). */
+	skin?: string;
+	/** Tie / accent material override. */
+	accent?: 'gold' | 'crimson' | 'cream';
+	hair?: Hair;
+	/** Eyes closed this frame. */
+	blink?: boolean;
+	/** Whole-figure opacity (0..1) for fades. */
+	opacity?: number;
+	/** Props held in the hands, positioned at the palm (hand space: −Y runs along the forearm). */
+	rightHand?: React.ReactNode;
+	leftHand?: React.ReactNode;
+	/** Shirt/top colour for outfits without a jacket or vest (e.g. a bright T-shirt). */
+	top?: string;
+	/** Extra props worn on the head (head space: origin at the head centre, front = +Z), e.g. sunglasses or a cap. */
+	headProp?: React.ReactNode;
+};
+
+const useFaded = (base: THREE.Material, opacity: number, override?: string) =>
+	useMemo(() => {
+		if (opacity >= 1 && !override) return base;
+		const m = base.clone() as THREE.MeshStandardMaterial;
+		if (override) m.color = new THREE.Color(override);
+		if (opacity < 1) {
+			m.transparent = true;
+			m.opacity = opacity;
+			m.depthWrite = opacity > 0.6;
+		}
+		return m;
+	}, [base, opacity, override]);
+
+export const Character: React.FC<CharacterProps> = ({
+	position = [0, 0, 0],
+	facing = 0,
+	scale = 1,
+	outfit = 'generic',
+	pose = POSES.stand,
+	expression = 'neutral',
+	skin,
+	accent,
+	hair,
+	blink = false,
+	opacity = 1,
+	rightHand,
+	leftHand,
+	top,
+	headProp,
+}) => {
+	const o = OUTFITS[outfit];
+	const q = Math.round(opacity * 20) / 20; // quantise to limit material clones
+	const skinM = useFaded(MAT.clay, q, skin);
+	const jacketM = useFaded(o.jacket ?? o.vest ?? MAT.clay, q, o.jacket || o.vest ? undefined : (top ?? skin));
+	const trouserM = useFaded(o.trousers ?? MAT.clay, q, o.trousers ? undefined : skin);
+	const shoeM = useFaded(o.shoes, q);
+	const tieM = accent === 'gold' ? MAT.gold : accent === 'crimson' ? MAT.crimson : accent === 'cream' ? MAT.paper : o.tie;
+	const sleeveM = o.jacket || top ? jacketM : skinM;
+	const hairStyle = hair ?? o.hair;
+
+	const Arm: React.FC<{side: 1 | -1; l: Limb; children?: React.ReactNode}> = ({side, l, children}) => (
+		<group position={[side * D.shoulderX, 0, 0]} rotation={[0, 0, side * l.out]}>
+			<group rotation={[-l.fwd, 0, 0]}>
+				<group rotation={[0, side * (l.twist ?? 0), 0]}>
+				<Seg len={D.upperArm} r={D.limbR + 0.004} material={sleeveM} />
+				<group position={[0, -D.upperArm + 0.02, 0]} rotation={[-l.bend, 0, 0]}>
+					<Seg len={D.forearm} r={D.limbR - 0.004} material={sleeveM} />
+					<group position={[0, -D.forearm, 0]}>
+						<mesh castShadow material={skinM} scale={[0.95, 1.15, 0.8]}>
+							<sphereGeometry args={[0.056, 14, 12]} />
+						</mesh>
+						{children ? <group position={[0, -0.06, 0.02]}>{children}</group> : null}
+					</group>
+				</group>
+				</group>
+			</group>
+		</group>
+	);
+	const Leg: React.FC<{side: 1 | -1; l: {fwd: number; bend: number}}> = ({side, l}) => (
+		<group position={[side * D.hipX, D.hipY, 0]} rotation={[-l.fwd, 0, 0]}>
+			<Seg len={D.thigh} r={D.limbR + 0.016} material={trouserM} />
+			<group position={[0, -D.thigh + 0.02, 0]} rotation={[l.bend, 0, 0]}>
+				<Seg len={D.shin} r={D.limbR + 0.008} material={trouserM} />
+				<group position={[0, -D.shin + 0.035, 0.045]} rotation={[-l.bend * 0.5 + l.fwd * 0.3, 0, 0]}>
+					<mesh castShadow receiveShadow material={shoeM}>
+						<boxGeometry args={[0.1, 0.07, 0.21]} />
+					</mesh>
+				</group>
+			</group>
+		</group>
+	);
+
+	const p = pose;
+	return (
+		<group position={position} rotation={[0, facing, 0]} scale={scale}>
+			<group position={[0, p.lift, 0]}>
+				<Leg side={-1} l={p.lLeg} />
+				<Leg side={1} l={p.rLeg} />
+				{/* pelvis */}
+				<mesh position={[0, D.hipY + 0.02, 0]} castShadow material={trouserM} scale={[1, 0.75, 0.75]}>
+					<sphereGeometry args={[0.15, 18, 14]} />
+				</mesh>
+				{/* upper body pivots at the waist */}
+				<group position={[0, D.hipY + 0.05, 0]} rotation={[p.spine, 0, 0]}>
+					{/* torso */}
+					<mesh position={[0, 0.25, 0]} castShadow receiveShadow material={o.jacket || o.vest || top ? jacketM : skinM} scale={[1, 1, 0.72]}>
+						<capsuleGeometry args={[0.165, 0.2, 8, 18]} />
+					</mesh>
+					{o.shirt ? (
+						<group position={[0, 0.36, 0.118]}>
+							<mesh rotation={[0.18, 0, Math.PI]} material={MAT.paper}>
+								<coneGeometry args={[0.06, 0.16, 3]} />
+							</mesh>
+							{tieM ? (
+								<mesh position={[0, -0.04, 0.012]} rotation={[0.16, 0, 0]} castShadow material={tieM}>
+									<boxGeometry args={[0.035, 0.2, 0.012]} />
+								</mesh>
+							) : null}
+						</group>
+					) : null}
+					{outfit === 'worker' ? (
+						<mesh position={[0, 0.08, 0]} material={MAT.goldDeep} scale={[1, 1, 0.75]}>
+							<torusGeometry args={[0.165, 0.018, 6, 24]} />
+						</mesh>
+					) : null}
+					{/* shoulders + arms */}
+					<group position={[0, D.shoulderY - D.hipY - 0.05, 0]}>
+						<mesh castShadow material={o.jacket || top ? jacketM : skinM} scale={[1.55, 0.45, 0.62]}>
+							<sphereGeometry args={[0.15, 18, 12]} />
+						</mesh>
+						<Arm side={-1} l={p.lArm}>
+							{leftHand}
+						</Arm>
+						<Arm side={1} l={p.rArm}>
+							{rightHand}
+						</Arm>
+					</group>
+					{/* neck + head */}
+					<mesh position={[0, D.headY - D.hipY - 0.19, 0]} castShadow material={skinM}>
+						<cylinderGeometry args={[0.045, 0.055, 0.1, 12]} />
+					</mesh>
+					<group position={[0, D.headY - D.hipY - 0.05, 0]} rotation={[p.head.tilt, p.head.turn, 0]}>
+						<mesh castShadow receiveShadow material={skinM} scale={[0.94, 1.05, 0.96]}>
+							<sphereGeometry args={[D.headR, 28, 22]} />
+						</mesh>
+						<Face expression={expression} glasses={o.glasses} blink={blink} />
+						{headProp}
+						{hairStyle === 'short' ? (
+							<mesh position={[0, 0.035, -0.012]} rotation={[-0.35, 0, 0]} material={CLOTH.hair} scale={[0.99, 0.82, 1]}>
+								<sphereGeometry args={[D.headR + 0.006, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.5]} />
+							</mesh>
+						) : null}
+						{hairStyle === 'bun' ? (
+							<group>
+								<mesh position={[0, 0.03, -0.015]} rotation={[-0.45, 0, 0]} material={CLOTH.hair} scale={[1, 0.85, 1]}>
+									<sphereGeometry args={[D.headR + 0.006, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.52]} />
+								</mesh>
+								<mesh position={[0, 0.11, -0.11]} material={CLOTH.hair}>
+									<sphereGeometry args={[0.055, 14, 12]} />
+								</mesh>
+							</group>
+						) : null}
+						{o.hat === 'bowler' ? (
+							<group position={[0, 0.1, -0.005]} rotation={[-0.08, 0, 0]}>
+								<mesh castShadow material={MAT.ink}>
+									<cylinderGeometry args={[0.215, 0.215, 0.014, 28]} />
+								</mesh>
+								<mesh position={[0, 0.005, 0]} castShadow material={MAT.ink}>
+									<sphereGeometry args={[0.15, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.5]} />
+								</mesh>
+								<mesh position={[0, 0.02, 0]} material={MAT.goldDeep}>
+									<cylinderGeometry args={[0.152, 0.152, 0.025, 28, 1, true]} />
+								</mesh>
+							</group>
+						) : null}
+						{o.hat === 'hardhat' ? (
+							<group position={[0, 0.06, 0]} rotation={[-0.12, 0, 0]}>
+								<mesh castShadow material={CLOTH.hardhat}>
+									<sphereGeometry args={[0.165, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.5]} />
+								</mesh>
+								<mesh position={[0, 0.002, 0.04]} castShadow material={CLOTH.hardhat} scale={[1, 1, 1.15]}>
+									<cylinderGeometry args={[0.2, 0.2, 0.016, 28]} />
+								</mesh>
+								<mesh position={[0, 0.09, 0]} material={CLOTH.hardhat} scale={[0.25, 1, 1.1]}>
+									<sphereGeometry args={[0.1, 10, 8, 0, Math.PI * 2, 0, Math.PI * 0.5]} />
+								</mesh>
+							</group>
+						) : null}
+					</group>
+				</group>
+			</group>
+		</group>
+	);
+};
+
+/* ------------------------------------------------------------------ crowd */
+export type CrowdProps = {
+	count: number;
+	/** Centre of the crowd's starting area. */
+	center: Vec3;
+	/** Spread of the area [x, z]. */
+	spread?: [number, number];
+	seed?: string;
+	frame: number;
+	/** Optional run target: everyone runs towards it from `startFrame`, arriving over `duration` frames. */
+	target?: Vec3;
+	startFrame?: number;
+	duration?: number;
+	mode?: 'idle' | 'walk' | 'run';
+	expression?: Expression;
+	/** Dim figures slightly so the crowd reads as background. */
+	tone?: number;
+	opacity?: number;
+	scale?: number;
+};
+
+const CROWD_OUTFITS: Outfit[] = ['generic', 'businessperson', 'investor', 'worker', 'generic', 'banker'];
+const SKINS = ['#EFE6D2', '#E2D7BF', '#D6CAAF', '#C9BC9F'];
+
+/** A deterministic crowd of mixed figures that can mill about or run/walk to a target. */
+export const Crowd: React.FC<CrowdProps> = ({
+	count,
+	center,
+	spread = [3, 2],
+	seed = 'crowd',
+	frame,
+	target,
+	startFrame = 0,
+	duration = 90,
+	mode = 'idle',
+	expression = 'neutral',
+	tone = 1,
+	opacity = 1,
+	scale = 1,
+}) => (
+	<group>
+		{new Array(count).fill(0).map((_, i) => {
+			const r = (k: string) => random(`${seed}-${i}-${k}`);
+			const start: Vec3 = [center[0] + (r('x') - 0.5) * spread[0], 0, center[2] + (r('z') - 0.5) * spread[1]];
+			const delay = r('d') * 18;
+			const t = target ? Math.max(0, Math.min(1, (frame - startFrame - delay) / (duration * (0.85 + r('s') * 0.3)))) : 0;
+			const end: Vec3 = target ? [target[0] + (r('tx') - 0.5) * 1.6, 0, target[2] + (r('tz') - 0.5) * 1.0] : start;
+			const pos: Vec3 = [lerp(start[0], end[0], t), 0, lerp(start[2], end[2], t)];
+			const moving = target ? t > 0 && t < 1 : mode !== 'idle';
+			const heading = target ? Math.atan2(end[0] - start[0], end[2] - start[2]) : (r('h') - 0.5) * 0.8;
+			const phase = frame * (mode === 'run' ? 0.5 : 0.3) + r('p') * 6;
+			const pose = moving ? (mode === 'run' ? runPose(phase) : walkPose(phase)) : mixPose(POSES.stand, POSES.worried, expression === 'worried' ? 0.6 : 0);
+			const skin = SKINS[Math.floor(r('k') * SKINS.length)]!;
+			const dimSkin = tone >= 1 ? skin : `#${new THREE.Color(skin).multiplyScalar(tone).getHexString()}`;
+			return (
+				<Character
+					key={i}
+					position={pos}
+					facing={heading}
+					scale={scale * (0.9 + r('sc') * 0.16)}
+					outfit={CROWD_OUTFITS[Math.floor(r('o') * CROWD_OUTFITS.length)]}
+					pose={pose}
+					expression={expression}
+					skin={dimSkin}
+					opacity={opacity}
+				/>
+			);
+		})}
+	</group>
+);
+
+/* ------------------------------------------------------------------ gallery */
+const Note: React.FC = () => (
+	<mesh rotation={[0.2, 0, 0.1]} castShadow material={MAT.paper}>
+		<boxGeometry args={[0.17, 0.005, 0.08]} />
+	</mesh>
+);
+
+const cycle = (frame: number, period: number) => (Math.sin((frame / period) * Math.PI * 2) + 1) / 2;
+
+export const GALLERY_CHARACTERS: GalleryItem[] = [
+	{name: 'generic-walk', label: 'Generic · walk', render: (f) => <Character pose={walkPose(f * 0.3)} />},
+	{name: 'business-point', label: 'Businessperson · point', render: (f) => <Character outfit="businessperson" pose={mixPose(POSES.stand, POSES.point, cycle(f, 70))} expression="smug" />},
+	{name: 'investor-money', label: 'Investor · hold money', render: () => <Character outfit="investor" pose={POSES.holdMoney} expression="happy" rightHand={<Note />} leftHand={<Note />} />},
+	{name: 'banker-cheer', label: 'Banker · cheer', render: (f) => <Character outfit="banker" pose={mixPose(POSES.stand, POSES.cheer, cycle(f, 50))} expression="happy" />},
+	{name: 'exec-shocked', label: 'Executive · shocked', render: (f) => <Character outfit="executive" pose={mixPose(POSES.stand, POSES.shocked, cycle(f, 60))} expression="shocked" />},
+	{name: 'worker-run', label: 'Worker · run', render: (f) => <Character outfit="worker" pose={runPose(f * 0.5)} expression="worried" />},
+	{name: 'exec-give', label: 'Executive · give', render: (f) => <Character outfit="executive" pose={mixPose(POSES.stand, POSES.give, cycle(f, 60))} expression="smug" rightHand={<Note />} />},
+	{name: 'investor-worried', label: 'Investor · worried', render: () => <Character outfit="investor" pose={POSES.worried} expression="worried" />},
+	{name: 'generic-panic', label: 'Generic · panic', render: () => <Character pose={POSES.panic} expression="shocked" />},
+	{name: 'business-angry', label: 'Businessperson · angry', render: () => <Character outfit="businessperson" pose={POSES.point} expression="angry" accent="crimson" />},
+	{name: 'banker-smug', label: 'Banker · smug', render: () => <Character outfit="banker" pose={POSES.smug} expression="smug" />},
+	{name: 'crowd', label: 'Crowd', fit: 0.5, render: (f) => <Crowd count={7} center={[0, 0, 0]} spread={[3, 1.6]} frame={f} mode="walk" />},
+];
