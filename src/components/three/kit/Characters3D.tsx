@@ -259,6 +259,8 @@ export type CharacterProps = {
 	top?: string;
 	/** Extra props worn on the head (head space: origin at the head centre, front = +Z), e.g. sunglasses or a cap. */
 	headProp?: React.ReactNode;
+	/** Hair colour override (default near-black), e.g. '#D9D9DE' for grey. */
+	hairColor?: string;
 };
 
 const useFaded = (base: THREE.Material, opacity: number, override?: string) =>
@@ -290,8 +292,10 @@ export const Character: React.FC<CharacterProps> = ({
 	leftHand,
 	top,
 	headProp,
+	hairColor,
 }) => {
 	const o = OUTFITS[outfit];
+	const hairM = useMemo(() => (hairColor ? mat(hairColor, 0.85) : CLOTH.hair), [hairColor]);
 	const q = Math.round(opacity * 20) / 20; // quantise to limit material clones
 	const skinM = useFaded(MAT.clay, q, skin);
 	const jacketM = useFaded(o.jacket ?? o.vest ?? MAT.clay, q, o.jacket || o.vest ? undefined : (top ?? skin));
@@ -389,16 +393,16 @@ export const Character: React.FC<CharacterProps> = ({
 						<Face expression={expression} glasses={o.glasses} blink={blink} />
 						{headProp}
 						{hairStyle === 'short' ? (
-							<mesh position={[0, 0.035, -0.012]} rotation={[-0.35, 0, 0]} material={CLOTH.hair} scale={[0.99, 0.82, 1]}>
+							<mesh position={[0, 0.035, -0.012]} rotation={[-0.35, 0, 0]} material={hairM} scale={[0.99, 0.82, 1]}>
 								<sphereGeometry args={[D.headR + 0.006, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.5]} />
 							</mesh>
 						) : null}
 						{hairStyle === 'bun' ? (
 							<group>
-								<mesh position={[0, 0.03, -0.015]} rotation={[-0.45, 0, 0]} material={CLOTH.hair} scale={[1, 0.85, 1]}>
+								<mesh position={[0, 0.03, -0.015]} rotation={[-0.45, 0, 0]} material={hairM} scale={[1, 0.85, 1]}>
 									<sphereGeometry args={[D.headR + 0.006, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.52]} />
 								</mesh>
-								<mesh position={[0, 0.11, -0.11]} material={CLOTH.hair}>
+								<mesh position={[0, 0.11, -0.11]} material={hairM}>
 									<sphereGeometry args={[0.055, 14, 12]} />
 								</mesh>
 							</group>

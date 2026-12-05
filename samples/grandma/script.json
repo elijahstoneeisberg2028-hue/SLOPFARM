@@ -1,0 +1,251 @@
+{
+ "title": "Money Mistakes #7 - You Skipped 50 Million Birthdays",
+ "note": "FICTIONAL comedy sketch (3D). Made-up characters; no real people, brands or companies; no real-world finance claims. Maths in the joke: $100 x 50,000,000 birthdays = $5,000,000,000. Not financial advice. TODO before building: build_comedy.py needs (1) musicResume support and (2) per-scene 'slow' (tempo 1.0 instead of 1.28), and a 'boom' sfx (deep bass hit).",
+ "musicStop": [
+  "alive",
+  "still"
+ ],
+ "musicResume": [
+  "p1",
+  "pinch"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You time travel. For *five billion dollars.*",
+   "pause": 0.15
+  },
+  {
+   "id": "math",
+   "text": "Grandma gives you a hundred bucks every birthday. So you skip *fifty million* of them.",
+   "pause": 0.15
+  },
+  {
+   "id": "mail",
+   "text": "The mail truck line wraps around the planet. *Twice.*",
+   "pause": 0.1
+  },
+  {
+   "id": "cards",
+   "text": "Every card says *buy yourself something nice.*",
+   "pause": 0.25
+  },
+  {
+   "id": "alive",
+   "text": "But grandma's still alive.",
+   "pause": 0.9
+  },
+  {
+   "id": "wait",
+   "text": "**She's been waiting.**",
+   "pause": 0.5,
+   "slow": true
+  },
+  {
+   "id": "owe",
+   "text": "And you owe her *fifty million* cheek pinches.",
+   "pause": 0.2
+  },
+  {
+   "id": "crack",
+   "text": "She cracks her knuckles.",
+   "pause": 0.15
+  },
+  {
+   "id": "p1",
+   "text": "Pinch one. Adorable.",
+   "pause": 0.1
+  },
+  {
+   "id": "p2",
+   "text": "Pinch one million. Your cheek reaches your shoulder.",
+   "pause": 0.1
+  },
+  {
+   "id": "p3",
+   "text": "Pinch ten million. She calls in *backup grandmas.*",
+   "pause": 0.15
+  },
+  {
+   "id": "p4",
+   "text": "Pinch forty million. Your cheek gets its own *zip code.*",
+   "pause": 0.15
+  },
+  {
+   "id": "p5",
+   "text": "Pinch fifty million. A satellite names it a **moon.**",
+   "pause": 0.3
+  },
+  {
+   "id": "surg",
+   "text": "So you buy a *new cheek.*",
+   "pause": 0.35
+  },
+  {
+   "id": "face",
+   "text": "Grandma sees your new face.",
+   "pause": 0.6
+  },
+  {
+   "id": "loop",
+   "text": "Anyway. She gives you a hundred dollars. So you get back in the time machine.",
+   "pause": 1.6
+  }
+ ],
+ "sfx": [
+  [
+   "zoom",
+   "hook",
+   "time",
+   -0.2,
+   0.5
+  ],
+  [
+   "chaching",
+   "hook",
+   "billion",
+   0,
+   0.6
+  ],
+  [
+   "swish",
+   "math",
+   "grandma",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "math",
+   "fifty",
+   0,
+   0.4
+  ],
+  [
+   "swish",
+   "mail",
+   "mail",
+   0,
+   0.35
+  ],
+  [
+   "boing",
+   "mail",
+   "twice",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "cards",
+   "nice",
+   0,
+   0.35
+  ],
+  [
+   "boom",
+   "wait",
+   "waiting",
+   0,
+   0.8
+  ],
+  [
+   "scratch",
+   "owe",
+   "pinches",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   "crack",
+   "knuckles",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "p1",
+   "pinch",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "p2",
+   "shoulder",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "p3",
+   "backup",
+   0,
+   0.45
+  ],
+  [
+   "ding",
+   "p4",
+   "zip",
+   0,
+   0.4
+  ],
+  [
+   "crash",
+   "p5",
+   "moon",
+   0.05,
+   0.5
+  ],
+  [
+   "pop",
+   "loop",
+   "dollars",
+   0,
+   0.4
+  ],
+  [
+   "sadtrombone",
+   "loop",
+   "machine",
+   0.3,
+   0.5
+  ],
+  [
+   "chaching",
+   "surg",
+   "cheek",
+   0,
+   0.5
+  ],
+  [
+   "thunder",
+   "alive",
+   null,
+   0.12,
+   0.55
+  ],
+  [
+   "creak",
+   "alive",
+   null,
+   0.35,
+   0.5
+  ],
+  [
+   "creak",
+   "alive",
+   "alive",
+   0.45,
+   0.45
+  ],
+  [
+   "creak",
+   "wait",
+   null,
+   0.0,
+   0.4
+  ]
+ ]
+}

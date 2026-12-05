@@ -52,7 +52,7 @@ cues = {}
 t = 0.0
 for sc in scenes:
     x = trim(load(best[sc["id"]]["path"]))
-    x = ff(x, f"silenceremove=stop_periods=-1:stop_duration=0.08:stop_threshold=-40dB,atempo={tempo}")
+    x = ff(x, f"silenceremove=stop_periods=-1:stop_duration=0.08:stop_threshold=-40dB,atempo={1.0 if sc.get('slow') else tempo}")  # "slow": true keeps a dramatic line at natural speed
     x = trim(x)
     toks = []
     for m in re.finditer(r"(\*\*[^*]+\*\*|\*[^*]+\*|[^\s*]+)", sc["text"]):
@@ -168,6 +168,11 @@ ms = SCRIPT.get("musicStop", ["crash", "crashes"])
 crash = word_t(ms[0], ms[1])
 k = int(crash * SR)
 mvol[k:] = 0  # the music dies with the market
+mr = SCRIPT.get("musicResume")  # optional [scene, word]: the music comes back (with a short fade-in)
+if mr:
+    r = int(word_t(mr[0], mr[1]) * SR)
+    ramp = np.clip(np.arange(n - r) / (0.25 * SR), 0, 1)
+    mvol[r:] = (0.24 - 0.1 * speak[r:]) * ramp
 fade = np.clip(np.arange(n) / (0.05 * SR), 0, 1)
 mix = v + music * mvol * fade
 

@@ -1,0 +1,1989 @@
+{
+ "fps": 30,
+ "end": 968,
+ "scenes": {
+  "hook": 0,
+  "math": 53,
+  "mail": 147,
+  "cards": 211,
+  "alive": 276,
+  "wait": 333,
+  "owe": 376,
+  "crack": 430,
+  "p1": 463,
+  "p2": 491,
+  "p3": 545,
+  "p4": 607,
+  "p5": 673,
+  "surg": 747,
+  "face": 782,
+  "loop": 838
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "time",
+   "start": 3,
+   "end": 9,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "travel.",
+   "start": 9,
+   "end": 16,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "For",
+   "start": 16,
+   "end": 22,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "five",
+   "start": 22,
+   "end": 27,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "billion",
+   "start": 27,
+   "end": 35,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "dollars.",
+   "start": 34,
+   "end": 43,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "math",
+   "text": "Grandma",
+   "start": 53,
+   "end": 64,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "gives",
+   "start": 64,
+   "end": 69,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "you",
+   "start": 69,
+   "end": 73,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "a",
+   "start": 73,
+   "end": 76,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "hundred",
+   "start": 76,
+   "end": 81,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "bucks",
+   "start": 81,
+   "end": 87,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "every",
+   "start": 87,
+   "end": 95,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "birthday.",
+   "start": 95,
+   "end": 105,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "So",
+   "start": 108,
+   "end": 111,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "you",
+   "start": 111,
+   "end": 114,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "skip",
+   "start": 114,
+   "end": 120,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "fifty",
+   "start": 120,
+   "end": 127,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "math",
+   "text": "million",
+   "start": 127,
+   "end": 134,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "math",
+   "text": "of",
+   "start": 134,
+   "end": 138,
+   "emphasis": null
+  },
+  {
+   "scene": "math",
+   "text": "them.",
+   "start": 138,
+   "end": 141,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "The",
+   "start": 147,
+   "end": 151,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "mail",
+   "start": 151,
+   "end": 155,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "truck",
+   "start": 155,
+   "end": 161,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "line",
+   "start": 161,
+   "end": 168,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "wraps",
+   "start": 168,
+   "end": 176,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "around",
+   "start": 176,
+   "end": 183,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "the",
+   "start": 183,
+   "end": 186,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "planet.",
+   "start": 186,
+   "end": 194,
+   "emphasis": null
+  },
+  {
+   "scene": "mail",
+   "text": "Twice.",
+   "start": 194,
+   "end": 202,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cards",
+   "text": "Every",
+   "start": 211,
+   "end": 219,
+   "emphasis": null
+  },
+  {
+   "scene": "cards",
+   "text": "card",
+   "start": 219,
+   "end": 227,
+   "emphasis": null
+  },
+  {
+   "scene": "cards",
+   "text": "says",
+   "start": 227,
+   "end": 234,
+   "emphasis": null
+  },
+  {
+   "scene": "cards",
+   "text": "buy",
+   "start": 237,
+   "end": 240,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cards",
+   "text": "yourself",
+   "start": 240,
+   "end": 249,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cards",
+   "text": "something",
+   "start": 249,
+   "end": 257,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cards",
+   "text": "nice.",
+   "start": 257,
+   "end": 264,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "alive",
+   "text": "But",
+   "start": 276,
+   "end": 279,
+   "emphasis": null
+  },
+  {
+   "scene": "alive",
+   "text": "grandma's",
+   "start": 279,
+   "end": 292,
+   "emphasis": null
+  },
+  {
+   "scene": "alive",
+   "text": "still",
+   "start": 292,
+   "end": 295,
+   "emphasis": null
+  },
+  {
+   "scene": "alive",
+   "text": "alive.",
+   "start": 295,
+   "end": 303,
+   "emphasis": null
+  },
+  {
+   "scene": "wait",
+   "text": "She's",
+   "start": 333,
+   "end": 343,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "wait",
+   "text": "been",
+   "start": 343,
+   "end": 346,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "wait",
+   "text": "waiting.",
+   "start": 346,
+   "end": 356,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "owe",
+   "text": "And",
+   "start": 376,
+   "end": 379,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "you",
+   "start": 379,
+   "end": 382,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "owe",
+   "start": 382,
+   "end": 385,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "her",
+   "start": 385,
+   "end": 390,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "fifty",
+   "start": 389,
+   "end": 397,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "owe",
+   "text": "million",
+   "start": 397,
+   "end": 405,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "owe",
+   "text": "cheek",
+   "start": 405,
+   "end": 412,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "pinches.",
+   "start": 412,
+   "end": 421,
+   "emphasis": null
+  },
+  {
+   "scene": "crack",
+   "text": "She",
+   "start": 430,
+   "end": 435,
+   "emphasis": null
+  },
+  {
+   "scene": "crack",
+   "text": "cracks",
+   "start": 435,
+   "end": 444,
+   "emphasis": null
+  },
+  {
+   "scene": "crack",
+   "text": "her",
+   "start": 444,
+   "end": 447,
+   "emphasis": null
+  },
+  {
+   "scene": "crack",
+   "text": "knuckles.",
+   "start": 447,
+   "end": 454,
+   "emphasis": null
+  },
+  {
+   "scene": "p1",
+   "text": "Pinch",
+   "start": 463,
+   "end": 469,
+   "emphasis": null
+  },
+  {
+   "scene": "p1",
+   "text": "one.",
+   "start": 469,
+   "end": 475,
+   "emphasis": null
+  },
+  {
+   "scene": "p1",
+   "text": "Adorable.",
+   "start": 478,
+   "end": 486,
+   "emphasis": null
+  },
+  {
+   "scene": "p2",
+   "text": "Pinch",
+   "start": 491,
+   "end": 497,
+   "emphasis": null
+  },
+  {
+   "scene": "p2",
+   "text": "one",
+   "start": 497,
+   "end": 503,
+   "emphasis": null
+  },
+  {
+   "scene": "p2",
+   "text": "million.",
+   "start": 503,
+   "end": 510,
+   "emphasis": null
+  },
+  {
+   "scene": "p2",
+   "text": "Your",
+   "start": 513,
+   "end": 515,
+   "emphasis": null
+  },
+  {
+   "scene": "p2",
+   "text": "cheek",
+   "start": 515,
+   "end": 522,
+   "emphasis": null
+  },
+  {
+   "scene": "p2",
+   "text": "reaches",
+   "start": 522,
+   "end": 529,
+   "emphasis": null
+  },
+  {
+   "scene": "p2",
+   "text": "your",
+   "start": 529,
+   "end": 534,
+   "emphasis": null
+  },
+  {
+   "scene": "p2",
+   "text": "shoulder.",
+   "start": 534,
+   "end": 539,
+   "emphasis": null
+  },
+  {
+   "scene": "p3",
+   "text": "Pinch",
+   "start": 545,
+   "end": 551,
+   "emphasis": null
+  },
+  {
+   "scene": "p3",
+   "text": "ten",
+   "start": 551,
+   "end": 558,
+   "emphasis": null
+  },
+  {
+   "scene": "p3",
+   "text": "million.",
+   "start": 558,
+   "end": 566,
+   "emphasis": null
+  },
+  {
+   "scene": "p3",
+   "text": "She",
+   "start": 569,
+   "end": 572,
+   "emphasis": null
+  },
+  {
+   "scene": "p3",
+   "text": "calls",
+   "start": 572,
+   "end": 576,
+   "emphasis": null
+  },
+  {
+   "scene": "p3",
+   "text": "in",
+   "start": 576,
+   "end": 579,
+   "emphasis": null
+  },
+  {
+   "scene": "p3",
+   "text": "backup",
+   "start": 579,
+   "end": 586,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "p3",
+   "text": "grandmas.",
+   "start": 586,
+   "end": 599,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "p4",
+   "text": "Pinch",
+   "start": 607,
+   "end": 614,
+   "emphasis": null
+  },
+  {
+   "scene": "p4",
+   "text": "forty",
+   "start": 613,
+   "end": 621,
+   "emphasis": null
+  },
+  {
+   "scene": "p4",
+   "text": "million.",
+   "start": 621,
+   "end": 629,
+   "emphasis": null
+  },
+  {
+   "scene": "p4",
+   "text": "Your",
+   "start": 633,
+   "end": 635,
+   "emphasis": null
+  },
+  {
+   "scene": "p4",
+   "text": "cheek",
+   "start": 635,
+   "end": 642,
+   "emphasis": null
+  },
+  {
+   "scene": "p4",
+   "text": "gets",
+   "start": 642,
+   "end": 648,
+   "emphasis": null
+  },
+  {
+   "scene": "p4",
+   "text": "its",
+   "start": 648,
+   "end": 652,
+   "emphasis": null
+  },
+  {
+   "scene": "p4",
+   "text": "own",
+   "start": 652,
+   "end": 656,
+   "emphasis": null
+  },
+  {
+   "scene": "p4",
+   "text": "zip",
+   "start": 656,
+   "end": 661,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "p4",
+   "text": "code.",
+   "start": 661,
+   "end": 668,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "p5",
+   "text": "Pinch",
+   "start": 673,
+   "end": 680,
+   "emphasis": null
+  },
+  {
+   "scene": "p5",
+   "text": "fifty",
+   "start": 679,
+   "end": 688,
+   "emphasis": null
+  },
+  {
+   "scene": "p5",
+   "text": "million.",
+   "start": 688,
+   "end": 696,
+   "emphasis": null
+  },
+  {
+   "scene": "p5",
+   "text": "A",
+   "start": 700,
+   "end": 703,
+   "emphasis": null
+  },
+  {
+   "scene": "p5",
+   "text": "satellite",
+   "start": 703,
+   "end": 713,
+   "emphasis": null
+  },
+  {
+   "scene": "p5",
+   "text": "names",
+   "start": 713,
+   "end": 720,
+   "emphasis": null
+  },
+  {
+   "scene": "p5",
+   "text": "it",
+   "start": 720,
+   "end": 725,
+   "emphasis": null
+  },
+  {
+   "scene": "p5",
+   "text": "a",
+   "start": 725,
+   "end": 729,
+   "emphasis": null
+  },
+  {
+   "scene": "p5",
+   "text": "moon.",
+   "start": 729,
+   "end": 734,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "surg",
+   "text": "So",
+   "start": 747,
+   "end": 752,
+   "emphasis": null
+  },
+  {
+   "scene": "surg",
+   "text": "you",
+   "start": 752,
+   "end": 755,
+   "emphasis": null
+  },
+  {
+   "scene": "surg",
+   "text": "buy",
+   "start": 755,
+   "end": 758,
+   "emphasis": null
+  },
+  {
+   "scene": "surg",
+   "text": "a",
+   "start": 758,
+   "end": 761,
+   "emphasis": null
+  },
+  {
+   "scene": "surg",
+   "text": "new",
+   "start": 761,
+   "end": 764,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "surg",
+   "text": "cheek.",
+   "start": 764,
+   "end": 770,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "face",
+   "text": "Grandma",
+   "start": 782,
+   "end": 795,
+   "emphasis": null
+  },
+  {
+   "scene": "face",
+   "text": "sees",
+   "start": 795,
+   "end": 801,
+   "emphasis": null
+  },
+  {
+   "scene": "face",
+   "text": "your",
+   "start": 801,
+   "end": 805,
+   "emphasis": null
+  },
+  {
+   "scene": "face",
+   "text": "new",
+   "start": 805,
+   "end": 809,
+   "emphasis": null
+  },
+  {
+   "scene": "face",
+   "text": "face.",
+   "start": 809,
+   "end": 816,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "Anyway.",
+   "start": 838,
+   "end": 847,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "She",
+   "start": 852,
+   "end": 854,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "gives",
+   "start": 854,
+   "end": 859,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 859,
+   "end": 862,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "a",
+   "start": 862,
+   "end": 865,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "hundred",
+   "start": 865,
+   "end": 871,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "dollars.",
+   "start": 871,
+   "end": 879,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 882,
+   "end": 887,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 887,
+   "end": 890,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "get",
+   "start": 890,
+   "end": 893,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "back",
+   "start": 893,
+   "end": 899,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "in",
+   "start": 899,
+   "end": 902,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 902,
+   "end": 905,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "time",
+   "start": 905,
+   "end": 909,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "machine.",
+   "start": 909,
+   "end": 917,
+   "emphasis": null
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 9,
+   "words": [
+    {
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "text": "time",
+     "start": 3,
+     "end": 9,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "end": 16,
+   "words": [
+    {
+     "text": "travel.",
+     "start": 9,
+     "end": 16,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 16,
+   "end": 27,
+   "words": [
+    {
+     "text": "For",
+     "start": 16,
+     "end": 22,
+     "emphasis": null
+    },
+    {
+     "text": "five",
+     "start": 22,
+     "end": 27,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 27,
+   "end": 34,
+   "words": [
+    {
+     "text": "billion",
+     "start": 27,
+     "end": 35,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 34,
+   "end": 53,
+   "words": [
+    {
+     "text": "dollars.",
+     "start": 34,
+     "end": 43,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 53,
+   "end": 69,
+   "words": [
+    {
+     "text": "Grandma",
+     "start": 53,
+     "end": 64,
+     "emphasis": null
+    },
+    {
+     "text": "gives",
+     "start": 64,
+     "end": 69,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 69,
+   "end": 81,
+   "words": [
+    {
+     "text": "you",
+     "start": 69,
+     "end": 73,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 73,
+     "end": 76,
+     "emphasis": null
+    },
+    {
+     "text": "hundred",
+     "start": 76,
+     "end": 81,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 81,
+   "end": 95,
+   "words": [
+    {
+     "text": "bucks",
+     "start": 81,
+     "end": 87,
+     "emphasis": null
+    },
+    {
+     "text": "every",
+     "start": 87,
+     "end": 95,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 95,
+   "end": 108,
+   "words": [
+    {
+     "text": "birthday.",
+     "start": 95,
+     "end": 105,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 108,
+   "end": 120,
+   "words": [
+    {
+     "text": "So",
+     "start": 108,
+     "end": 111,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 111,
+     "end": 114,
+     "emphasis": null
+    },
+    {
+     "text": "skip",
+     "start": 114,
+     "end": 120,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 120,
+   "end": 134,
+   "words": [
+    {
+     "text": "fifty",
+     "start": 120,
+     "end": 127,
+     "emphasis": "gold"
+    },
+    {
+     "text": "million",
+     "start": 127,
+     "end": 134,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 134,
+   "end": 147,
+   "words": [
+    {
+     "text": "of",
+     "start": 134,
+     "end": 138,
+     "emphasis": null
+    },
+    {
+     "text": "them.",
+     "start": 138,
+     "end": 141,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 147,
+   "end": 161,
+   "words": [
+    {
+     "text": "The",
+     "start": 147,
+     "end": 151,
+     "emphasis": null
+    },
+    {
+     "text": "mail",
+     "start": 151,
+     "end": 155,
+     "emphasis": null
+    },
+    {
+     "text": "truck",
+     "start": 155,
+     "end": 161,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 161,
+   "end": 176,
+   "words": [
+    {
+     "text": "line",
+     "start": 161,
+     "end": 168,
+     "emphasis": null
+    },
+    {
+     "text": "wraps",
+     "start": 168,
+     "end": 176,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 176,
+   "end": 186,
+   "words": [
+    {
+     "text": "around",
+     "start": 176,
+     "end": 183,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 183,
+     "end": 186,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 186,
+   "end": 194,
+   "words": [
+    {
+     "text": "planet.",
+     "start": 186,
+     "end": 194,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 194,
+   "end": 211,
+   "words": [
+    {
+     "text": "Twice.",
+     "start": 194,
+     "end": 202,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 211,
+   "end": 227,
+   "words": [
+    {
+     "text": "Every",
+     "start": 211,
+     "end": 219,
+     "emphasis": null
+    },
+    {
+     "text": "card",
+     "start": 219,
+     "end": 227,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 227,
+   "end": 240,
+   "words": [
+    {
+     "text": "says",
+     "start": 227,
+     "end": 234,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 237,
+     "end": 240,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 240,
+   "end": 249,
+   "words": [
+    {
+     "text": "yourself",
+     "start": 240,
+     "end": 249,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 249,
+   "end": 257,
+   "words": [
+    {
+     "text": "something",
+     "start": 249,
+     "end": 257,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 257,
+   "end": 274,
+   "words": [
+    {
+     "text": "nice.",
+     "start": 257,
+     "end": 264,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 276,
+   "end": 292,
+   "words": [
+    {
+     "text": "But",
+     "start": 276,
+     "end": 279,
+     "emphasis": null
+    },
+    {
+     "text": "grandma's",
+     "start": 279,
+     "end": 292,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 292,
+   "end": 313,
+   "words": [
+    {
+     "text": "still",
+     "start": 292,
+     "end": 295,
+     "emphasis": null
+    },
+    {
+     "text": "alive.",
+     "start": 295,
+     "end": 303,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 333,
+   "end": 346,
+   "words": [
+    {
+     "text": "She's",
+     "start": 333,
+     "end": 343,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "been",
+     "start": 343,
+     "end": 346,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 346,
+   "end": 366,
+   "words": [
+    {
+     "text": "waiting.",
+     "start": 346,
+     "end": 356,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 376,
+   "end": 385,
+   "words": [
+    {
+     "text": "And",
+     "start": 376,
+     "end": 379,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 379,
+     "end": 382,
+     "emphasis": null
+    },
+    {
+     "text": "owe",
+     "start": 382,
+     "end": 385,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 385,
+   "end": 397,
+   "words": [
+    {
+     "text": "her",
+     "start": 385,
+     "end": 390,
+     "emphasis": null
+    },
+    {
+     "text": "fifty",
+     "start": 389,
+     "end": 397,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 397,
+   "end": 412,
+   "words": [
+    {
+     "text": "million",
+     "start": 397,
+     "end": 405,
+     "emphasis": "gold"
+    },
+    {
+     "text": "cheek",
+     "start": 405,
+     "end": 412,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 412,
+   "end": 430,
+   "words": [
+    {
+     "text": "pinches.",
+     "start": 412,
+     "end": 421,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 430,
+   "end": 447,
+   "words": [
+    {
+     "text": "She",
+     "start": 430,
+     "end": 435,
+     "emphasis": null
+    },
+    {
+     "text": "cracks",
+     "start": 435,
+     "end": 444,
+     "emphasis": null
+    },
+    {
+     "text": "her",
+     "start": 444,
+     "end": 447,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 447,
+   "end": 463,
+   "words": [
+    {
+     "text": "knuckles.",
+     "start": 447,
+     "end": 454,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 463,
+   "end": 478,
+   "words": [
+    {
+     "text": "Pinch",
+     "start": 463,
+     "end": 469,
+     "emphasis": null
+    },
+    {
+     "text": "one.",
+     "start": 469,
+     "end": 475,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 478,
+   "end": 491,
+   "words": [
+    {
+     "text": "Adorable.",
+     "start": 478,
+     "end": 486,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 491,
+   "end": 503,
+   "words": [
+    {
+     "text": "Pinch",
+     "start": 491,
+     "end": 497,
+     "emphasis": null
+    },
+    {
+     "text": "one",
+     "start": 497,
+     "end": 503,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 503,
+   "end": 513,
+   "words": [
+    {
+     "text": "million.",
+     "start": 503,
+     "end": 510,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 513,
+   "end": 522,
+   "words": [
+    {
+     "text": "Your",
+     "start": 513,
+     "end": 515,
+     "emphasis": null
+    },
+    {
+     "text": "cheek",
+     "start": 515,
+     "end": 522,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 522,
+   "end": 534,
+   "words": [
+    {
+     "text": "reaches",
+     "start": 522,
+     "end": 529,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 529,
+     "end": 534,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 534,
+   "end": 545,
+   "words": [
+    {
+     "text": "shoulder.",
+     "start": 534,
+     "end": 539,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 545,
+   "end": 558,
+   "words": [
+    {
+     "text": "Pinch",
+     "start": 545,
+     "end": 551,
+     "emphasis": null
+    },
+    {
+     "text": "ten",
+     "start": 551,
+     "end": 558,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 558,
+   "end": 569,
+   "words": [
+    {
+     "text": "million.",
+     "start": 558,
+     "end": 566,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 569,
+   "end": 579,
+   "words": [
+    {
+     "text": "She",
+     "start": 569,
+     "end": 572,
+     "emphasis": null
+    },
+    {
+     "text": "calls",
+     "start": 572,
+     "end": 576,
+     "emphasis": null
+    },
+    {
+     "text": "in",
+     "start": 576,
+     "end": 579,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 579,
+   "end": 586,
+   "words": [
+    {
+     "text": "backup",
+     "start": 579,
+     "end": 586,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 586,
+   "end": 607,
+   "words": [
+    {
+     "text": "grandmas.",
+     "start": 586,
+     "end": 599,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 607,
+   "end": 621,
+   "words": [
+    {
+     "text": "Pinch",
+     "start": 607,
+     "end": 614,
+     "emphasis": null
+    },
+    {
+     "text": "forty",
+     "start": 613,
+     "end": 621,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 621,
+   "end": 633,
+   "words": [
+    {
+     "text": "million.",
+     "start": 621,
+     "end": 629,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 633,
+   "end": 642,
+   "words": [
+    {
+     "text": "Your",
+     "start": 633,
+     "end": 635,
+     "emphasis": null
+    },
+    {
+     "text": "cheek",
+     "start": 635,
+     "end": 642,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 642,
+   "end": 656,
+   "words": [
+    {
+     "text": "gets",
+     "start": 642,
+     "end": 648,
+     "emphasis": null
+    },
+    {
+     "text": "its",
+     "start": 648,
+     "end": 652,
+     "emphasis": null
+    },
+    {
+     "text": "own",
+     "start": 652,
+     "end": 656,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 656,
+   "end": 673,
+   "words": [
+    {
+     "text": "zip",
+     "start": 656,
+     "end": 661,
+     "emphasis": "gold"
+    },
+    {
+     "text": "code.",
+     "start": 661,
+     "end": 668,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 673,
+   "end": 688,
+   "words": [
+    {
+     "text": "Pinch",
+     "start": 673,
+     "end": 680,
+     "emphasis": null
+    },
+    {
+     "text": "fifty",
+     "start": 679,
+     "end": 688,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 688,
+   "end": 700,
+   "words": [
+    {
+     "text": "million.",
+     "start": 688,
+     "end": 696,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 700,
+   "end": 713,
+   "words": [
+    {
+     "text": "A",
+     "start": 700,
+     "end": 703,
+     "emphasis": null
+    },
+    {
+     "text": "satellite",
+     "start": 703,
+     "end": 713,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 713,
+   "end": 729,
+   "words": [
+    {
+     "text": "names",
+     "start": 713,
+     "end": 720,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 720,
+     "end": 725,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 725,
+     "end": 729,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 729,
+   "end": 744,
+   "words": [
+    {
+     "text": "moon.",
+     "start": 729,
+     "end": 734,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 747,
+   "end": 758,
+   "words": [
+    {
+     "text": "So",
+     "start": 747,
+     "end": 752,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 752,
+     "end": 755,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 755,
+     "end": 758,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 758,
+   "end": 780,
+   "words": [
+    {
+     "text": "a",
+     "start": 758,
+     "end": 761,
+     "emphasis": null
+    },
+    {
+     "text": "new",
+     "start": 761,
+     "end": 764,
+     "emphasis": "gold"
+    },
+    {
+     "text": "cheek.",
+     "start": 764,
+     "end": 770,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 782,
+   "end": 801,
+   "words": [
+    {
+     "text": "Grandma",
+     "start": 782,
+     "end": 795,
+     "emphasis": null
+    },
+    {
+     "text": "sees",
+     "start": 795,
+     "end": 801,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 801,
+   "end": 826,
+   "words": [
+    {
+     "text": "your",
+     "start": 801,
+     "end": 805,
+     "emphasis": null
+    },
+    {
+     "text": "new",
+     "start": 805,
+     "end": 809,
+     "emphasis": null
+    },
+    {
+     "text": "face.",
+     "start": 809,
+     "end": 816,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 838,
+   "end": 852,
+   "words": [
+    {
+     "text": "Anyway.",
+     "start": 838,
+     "end": 847,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 852,
+   "end": 862,
+   "words": [
+    {
+     "text": "She",
+     "start": 852,
+     "end": 854,
+     "emphasis": null
+    },
+    {
+     "text": "gives",
+     "start": 854,
+     "end": 859,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 859,
+     "end": 862,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 862,
+   "end": 871,
+   "words": [
+    {
+     "text": "a",
+     "start": 862,
+     "end": 865,
+     "emphasis": null
+    },
+    {
+     "text": "hundred",
+     "start": 865,
+     "end": 871,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 871,
+   "end": 882,
+   "words": [
+    {
+     "text": "dollars.",
+     "start": 871,
+     "end": 879,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 882,
+   "end": 893,
+   "words": [
+    {
+     "text": "So",
+     "start": 882,
+     "end": 887,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 887,
+     "end": 890,
+     "emphasis": null
+    },
+    {
+     "text": "get",
+     "start": 890,
+     "end": 893,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 893,
+   "end": 905,
+   "words": [
+    {
+     "text": "back",
+     "start": 893,
+     "end": 899,
+     "emphasis": null
+    },
+    {
+     "text": "in",
+     "start": 899,
+     "end": 902,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 902,
+     "end": 905,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 905,
+   "end": 927,
+   "words": [
+    {
+     "text": "time",
+     "start": 905,
+     "end": 909,
+     "emphasis": null
+    },
+    {
+     "text": "machine.",
+     "start": 909,
+     "end": 917,
+     "emphasis": null
+    }
+   ]
+  }
+ ]
+}
