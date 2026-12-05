@@ -1,0 +1,38 @@
+{
+ "title": "Money Mistakes — The $5,000 TV",
+ "note": "FICTIONAL comedy sketch (3D). Made-up characters; no real people, stores, apps or brands. Maths is illustrative but exact for its assumptions: $5,000 balance, 24% APR, minimum payment = interest + 1% of balance ($25 floor), no new purchases → first payment $150, $5,000 paid after ~3.4 years with $3,311 still owed, $10,509 paid after 10 years, paid off after 19.5 years, $13,886.95 total. Not financial advice.",
+ "musicStop": ["total", "total"],
+ "scenes": [
+  {"id": "buy", "text": "You buy a *five-thousand-dollar* TV. On a credit card.", "pause": 0.15},
+  {"id": "min", "text": "Minimum payment? Only *a hundred fifty bucks.* Easy.", "pause": 0.15},
+  {"id": "sales", "text": "The salesman does a little dance.", "pause": 0.2},
+  {"id": "y3", "text": "Three years later, you've paid *five thousand dollars.* The full price.", "pause": 0.2},
+  {"id": "owe", "text": "You still owe **three thousand.**", "pause": 0.35},
+  {"id": "y6", "text": "Year six. The TV breaks. You keep paying.", "pause": 0.2},
+  {"id": "y10", "text": "Year ten. You've paid *ten thousand.* You now officially own the remote.", "pause": 0.2},
+  {"id": "y15", "text": "Year fifteen. Your kid asks what a TV is.", "pause": 0.2},
+  {"id": "y19", "text": "Nineteen and a half years later. Final payment.", "pause": 0.3},
+  {"id": "total", "text": "Total paid: **almost fourteen thousand dollars.**", "pause": 0.2},
+  {"id": "broken", "text": "For one *broken* TV.", "pause": 0.45},
+  {"id": "up", "text": "Want to upgrade?", "pause": 1.8, "fx": "nerd"}
+ ],
+ "sfx": [
+  ["chaching", "buy", "fivethousanddollar", 0, 0.6],
+  ["swish", "buy", "credit", 0, 0.35],
+  ["ding", "min", "hundred", 0, 0.5],
+  ["boing", "sales", "dance", 0, 0.45],
+  ["swish", "y3", null, 0, 0.35],
+  ["chaching", "y3", "five", 0, 0.5],
+  ["crash", "owe", "three", -0.05, 0.6],
+  ["scratch", "y6", "breaks", 0, 0.5],
+  ["boing", "y6", "keep", 0, 0.4],
+  ["ding", "y10", "remote", 0, 0.55],
+  ["swish", "y15", null, 0, 0.35],
+  ["pop", "y15", "tv", 0, 0.45],
+  ["zoom", "y19", null, 0, 0.45],
+  ["crash", "total", "fourteen", -0.05, 0.6],
+  ["chaching", "total", "dollars", 0, 0.6],
+  ["sadtrombone", "broken", "tv", 0.2, 0.55],
+  ["ding", "up", null, 0, 0.5]
+ ]
+}

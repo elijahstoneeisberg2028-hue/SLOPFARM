@@ -1,0 +1,2090 @@
+{
+ "fps": 30,
+ "end": 860,
+ "scenes": {
+  "hook": 0,
+  "yes": 69,
+  "owe": 153,
+  "call": 223,
+  "no": 274,
+  "fee": 316,
+  "emp": 393,
+  "cow": 436,
+  "run": 499,
+  "none": 544,
+  "real": 604,
+  "lbo": 703,
+  "loop": 748
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "borrow",
+   "start": 4,
+   "end": 10,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 10,
+   "end": 14,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "billion",
+   "start": 14,
+   "end": 21,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "dollars",
+   "start": 21,
+   "end": 29,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "from",
+   "start": 29,
+   "end": 36,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 36,
+   "end": 40,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "bank.",
+   "start": 40,
+   "end": 44,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "To",
+   "start": 44,
+   "end": 49,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "buy",
+   "start": 49,
+   "end": 53,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "the",
+   "start": 53,
+   "end": 56,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "bank.",
+   "start": 56,
+   "end": 62,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "yes",
+   "text": "The",
+   "start": 69,
+   "end": 72,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "loan",
+   "start": 72,
+   "end": 78,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "officer",
+   "start": 78,
+   "end": 85,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "says",
+   "start": 85,
+   "end": 91,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "yes.",
+   "start": 91,
+   "end": 100,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "You",
+   "start": 106,
+   "end": 107,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "fire",
+   "start": 107,
+   "end": 115,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "him.",
+   "start": 115,
+   "end": 121,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "You're",
+   "start": 125,
+   "end": 128,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "his",
+   "start": 128,
+   "end": 131,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "boss",
+   "start": 131,
+   "end": 138,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "now.",
+   "start": 138,
+   "end": 145,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "Now",
+   "start": 153,
+   "end": 157,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "you",
+   "start": 157,
+   "end": 161,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "owe",
+   "start": 161,
+   "end": 163,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "the",
+   "start": 163,
+   "end": 166,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "bank",
+   "start": 166,
+   "end": 172,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "a",
+   "start": 172,
+   "end": 176,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "billion",
+   "start": 176,
+   "end": 183,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "dollars.",
+   "start": 183,
+   "end": 193,
+   "emphasis": null
+  },
+  {
+   "scene": "owe",
+   "text": "You",
+   "start": 198,
+   "end": 201,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "owe",
+   "text": "are",
+   "start": 201,
+   "end": 205,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "owe",
+   "text": "the",
+   "start": 205,
+   "end": 209,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "owe",
+   "text": "bank.",
+   "start": 209,
+   "end": 215,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "call",
+   "text": "So",
+   "start": 223,
+   "end": 228,
+   "emphasis": null
+  },
+  {
+   "scene": "call",
+   "text": "you",
+   "start": 228,
+   "end": 231,
+   "emphasis": null
+  },
+  {
+   "scene": "call",
+   "text": "call",
+   "start": 231,
+   "end": 235,
+   "emphasis": null
+  },
+  {
+   "scene": "call",
+   "text": "yourself",
+   "start": 235,
+   "end": 244,
+   "emphasis": null
+  },
+  {
+   "scene": "call",
+   "text": "to",
+   "start": 244,
+   "end": 248,
+   "emphasis": null
+  },
+  {
+   "scene": "call",
+   "text": "ask",
+   "start": 248,
+   "end": 253,
+   "emphasis": null
+  },
+  {
+   "scene": "call",
+   "text": "for",
+   "start": 253,
+   "end": 258,
+   "emphasis": null
+  },
+  {
+   "scene": "call",
+   "text": "more",
+   "start": 258,
+   "end": 261,
+   "emphasis": null
+  },
+  {
+   "scene": "call",
+   "text": "time.",
+   "start": 261,
+   "end": 269,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "You",
+   "start": 274,
+   "end": 277,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "say",
+   "start": 277,
+   "end": 282,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "no.",
+   "start": 282,
+   "end": 288,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "You're",
+   "start": 292,
+   "end": 296,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "very",
+   "start": 296,
+   "end": 301,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "strict.",
+   "start": 301,
+   "end": 309,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "You",
+   "start": 316,
+   "end": 319,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "charge",
+   "start": 319,
+   "end": 327,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "yourself",
+   "start": 327,
+   "end": 335,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "a",
+   "start": 335,
+   "end": 339,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "late",
+   "start": 339,
+   "end": 342,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "fee.",
+   "start": 342,
+   "end": 349,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "Then",
+   "start": 353,
+   "end": 354,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "pay",
+   "start": 354,
+   "end": 360,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "it",
+   "start": 360,
+   "end": 364,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "to",
+   "start": 364,
+   "end": 367,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "yourself.",
+   "start": 367,
+   "end": 375,
+   "emphasis": null
+  },
+  {
+   "scene": "fee",
+   "text": "Profit!",
+   "start": 375,
+   "end": 386,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "emp",
+   "text": "You",
+   "start": 393,
+   "end": 396,
+   "emphasis": null
+  },
+  {
+   "scene": "emp",
+   "text": "make",
+   "start": 396,
+   "end": 399,
+   "emphasis": null
+  },
+  {
+   "scene": "emp",
+   "text": "yourself",
+   "start": 399,
+   "end": 408,
+   "emphasis": null
+  },
+  {
+   "scene": "emp",
+   "text": "employee",
+   "start": 408,
+   "end": 418,
+   "emphasis": null
+  },
+  {
+   "scene": "emp",
+   "text": "of",
+   "start": 418,
+   "end": 422,
+   "emphasis": null
+  },
+  {
+   "scene": "emp",
+   "text": "the",
+   "start": 422,
+   "end": 424,
+   "emphasis": null
+  },
+  {
+   "scene": "emp",
+   "text": "month.",
+   "start": 424,
+   "end": 429,
+   "emphasis": null
+  },
+  {
+   "scene": "cow",
+   "text": "Your",
+   "start": 436,
+   "end": 440,
+   "emphasis": null
+  },
+  {
+   "scene": "cow",
+   "text": "coworkers",
+   "start": 440,
+   "end": 452,
+   "emphasis": null
+  },
+  {
+   "scene": "cow",
+   "text": "are",
+   "start": 452,
+   "end": 457,
+   "emphasis": null
+  },
+  {
+   "scene": "cow",
+   "text": "thrilled.",
+   "start": 457,
+   "end": 465,
+   "emphasis": null
+  },
+  {
+   "scene": "cow",
+   "text": "You",
+   "start": 469,
+   "end": 472,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "cow",
+   "text": "are",
+   "start": 472,
+   "end": 476,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "cow",
+   "text": "your",
+   "start": 476,
+   "end": 481,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "cow",
+   "text": "coworkers.",
+   "start": 481,
+   "end": 493,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "run",
+   "text": "Then",
+   "start": 499,
+   "end": 504,
+   "emphasis": null
+  },
+  {
+   "scene": "run",
+   "text": "the",
+   "start": 504,
+   "end": 507,
+   "emphasis": null
+  },
+  {
+   "scene": "run",
+   "text": "customers",
+   "start": 507,
+   "end": 516,
+   "emphasis": null
+  },
+  {
+   "scene": "run",
+   "text": "want",
+   "start": 516,
+   "end": 522,
+   "emphasis": null
+  },
+  {
+   "scene": "run",
+   "text": "their",
+   "start": 522,
+   "end": 528,
+   "emphasis": null
+  },
+  {
+   "scene": "run",
+   "text": "money",
+   "start": 528,
+   "end": 533,
+   "emphasis": null
+  },
+  {
+   "scene": "run",
+   "text": "back.",
+   "start": 533,
+   "end": 539,
+   "emphasis": null
+  },
+  {
+   "scene": "none",
+   "text": "There",
+   "start": 544,
+   "end": 548,
+   "emphasis": null
+  },
+  {
+   "scene": "none",
+   "text": "is",
+   "start": 548,
+   "end": 551,
+   "emphasis": null
+  },
+  {
+   "scene": "none",
+   "text": "no",
+   "start": 551,
+   "end": 555,
+   "emphasis": null
+  },
+  {
+   "scene": "none",
+   "text": "money.",
+   "start": 555,
+   "end": 561,
+   "emphasis": null
+  },
+  {
+   "scene": "none",
+   "text": "You",
+   "start": 564,
+   "end": 566,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "none",
+   "text": "spent",
+   "start": 566,
+   "end": 572,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "none",
+   "text": "it",
+   "start": 572,
+   "end": 576,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "none",
+   "text": "buying",
+   "start": 576,
+   "end": 582,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "none",
+   "text": "the",
+   "start": 582,
+   "end": 586,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "none",
+   "text": "bank.",
+   "start": 586,
+   "end": 592,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "real",
+   "text": "Here's",
+   "start": 604,
+   "end": 610,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "the",
+   "start": 610,
+   "end": 613,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "scary",
+   "start": 613,
+   "end": 620,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "part.",
+   "start": 620,
+   "end": 627,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "Buying",
+   "start": 629,
+   "end": 635,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "a",
+   "start": 635,
+   "end": 638,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "company",
+   "start": 638,
+   "end": 645,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "with",
+   "start": 645,
+   "end": 650,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "debt",
+   "start": 650,
+   "end": 656,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "the",
+   "start": 656,
+   "end": 660,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "company",
+   "start": 660,
+   "end": 667,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "has",
+   "start": 667,
+   "end": 671,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "to",
+   "start": 671,
+   "end": 674,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "pay",
+   "start": 674,
+   "end": 677,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "back?",
+   "start": 677,
+   "end": 683,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "That's",
+   "start": 685,
+   "end": 691,
+   "emphasis": null
+  },
+  {
+   "scene": "real",
+   "text": "real.",
+   "start": 691,
+   "end": 694,
+   "emphasis": null
+  },
+  {
+   "scene": "lbo",
+   "text": "It's",
+   "start": 703,
+   "end": 709,
+   "emphasis": null
+  },
+  {
+   "scene": "lbo",
+   "text": "called",
+   "start": 709,
+   "end": 713,
+   "emphasis": null
+  },
+  {
+   "scene": "lbo",
+   "text": "a",
+   "start": 713,
+   "end": 716,
+   "emphasis": null
+  },
+  {
+   "scene": "lbo",
+   "text": "leveraged",
+   "start": 716,
+   "end": 727,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lbo",
+   "text": "buyout.",
+   "start": 727,
+   "end": 736,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "Anyway.",
+   "start": 748,
+   "end": 756,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "You'd",
+   "start": 760,
+   "end": 763,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "like",
+   "start": 763,
+   "end": 766,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "a",
+   "start": 766,
+   "end": 770,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "loan.",
+   "start": 770,
+   "end": 775,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "To",
+   "start": 775,
+   "end": 781,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "buy",
+   "start": 781,
+   "end": 785,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 785,
+   "end": 788,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "bank",
+   "start": 788,
+   "end": 794,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "across",
+   "start": 794,
+   "end": 802,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 802,
+   "end": 807,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "street.",
+   "start": 807,
+   "end": 811,
+   "emphasis": null
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 14,
+   "words": [
+    {
+     "text": "You",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "text": "borrow",
+     "start": 4,
+     "end": 10,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 10,
+     "end": 14,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "end": 21,
+   "words": [
+    {
+     "text": "billion",
+     "start": 14,
+     "end": 21,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 21,
+   "end": 40,
+   "words": [
+    {
+     "text": "dollars",
+     "start": 21,
+     "end": 29,
+     "emphasis": "gold"
+    },
+    {
+     "text": "from",
+     "start": 29,
+     "end": 36,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 36,
+     "end": 40,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 40,
+   "end": 44,
+   "words": [
+    {
+     "text": "bank.",
+     "start": 40,
+     "end": 44,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 44,
+   "end": 56,
+   "words": [
+    {
+     "text": "To",
+     "start": 44,
+     "end": 49,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 49,
+     "end": 53,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 53,
+     "end": 56,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 56,
+   "end": 69,
+   "words": [
+    {
+     "text": "bank.",
+     "start": 56,
+     "end": 62,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 69,
+   "end": 78,
+   "words": [
+    {
+     "text": "The",
+     "start": 69,
+     "end": 72,
+     "emphasis": null
+    },
+    {
+     "text": "loan",
+     "start": 72,
+     "end": 78,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 78,
+   "end": 91,
+   "words": [
+    {
+     "text": "officer",
+     "start": 78,
+     "end": 85,
+     "emphasis": null
+    },
+    {
+     "text": "says",
+     "start": 85,
+     "end": 91,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 91,
+   "end": 106,
+   "words": [
+    {
+     "text": "yes.",
+     "start": 91,
+     "end": 100,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 106,
+   "end": 125,
+   "words": [
+    {
+     "text": "You",
+     "start": 106,
+     "end": 107,
+     "emphasis": null
+    },
+    {
+     "text": "fire",
+     "start": 107,
+     "end": 115,
+     "emphasis": null
+    },
+    {
+     "text": "him.",
+     "start": 115,
+     "end": 121,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 125,
+   "end": 131,
+   "words": [
+    {
+     "text": "You're",
+     "start": 125,
+     "end": 128,
+     "emphasis": null
+    },
+    {
+     "text": "his",
+     "start": 128,
+     "end": 131,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 131,
+   "end": 153,
+   "words": [
+    {
+     "text": "boss",
+     "start": 131,
+     "end": 138,
+     "emphasis": null
+    },
+    {
+     "text": "now.",
+     "start": 138,
+     "end": 145,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 153,
+   "end": 163,
+   "words": [
+    {
+     "text": "Now",
+     "start": 153,
+     "end": 157,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 157,
+     "end": 161,
+     "emphasis": null
+    },
+    {
+     "text": "owe",
+     "start": 161,
+     "end": 163,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 163,
+   "end": 176,
+   "words": [
+    {
+     "text": "the",
+     "start": 163,
+     "end": 166,
+     "emphasis": null
+    },
+    {
+     "text": "bank",
+     "start": 166,
+     "end": 172,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 172,
+     "end": 176,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 176,
+   "end": 183,
+   "words": [
+    {
+     "text": "billion",
+     "start": 176,
+     "end": 183,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 183,
+   "end": 198,
+   "words": [
+    {
+     "text": "dollars.",
+     "start": 183,
+     "end": 193,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 198,
+   "end": 209,
+   "words": [
+    {
+     "text": "You",
+     "start": 198,
+     "end": 201,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "are",
+     "start": 201,
+     "end": 205,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "the",
+     "start": 205,
+     "end": 209,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 209,
+   "end": 223,
+   "words": [
+    {
+     "text": "bank.",
+     "start": 209,
+     "end": 215,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 223,
+   "end": 235,
+   "words": [
+    {
+     "text": "So",
+     "start": 223,
+     "end": 228,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 228,
+     "end": 231,
+     "emphasis": null
+    },
+    {
+     "text": "call",
+     "start": 231,
+     "end": 235,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 235,
+   "end": 248,
+   "words": [
+    {
+     "text": "yourself",
+     "start": 235,
+     "end": 244,
+     "emphasis": null
+    },
+    {
+     "text": "to",
+     "start": 244,
+     "end": 248,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 248,
+   "end": 261,
+   "words": [
+    {
+     "text": "ask",
+     "start": 248,
+     "end": 253,
+     "emphasis": null
+    },
+    {
+     "text": "for",
+     "start": 253,
+     "end": 258,
+     "emphasis": null
+    },
+    {
+     "text": "more",
+     "start": 258,
+     "end": 261,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 261,
+   "end": 274,
+   "words": [
+    {
+     "text": "time.",
+     "start": 261,
+     "end": 269,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 274,
+   "end": 292,
+   "words": [
+    {
+     "text": "You",
+     "start": 274,
+     "end": 277,
+     "emphasis": null
+    },
+    {
+     "text": "say",
+     "start": 277,
+     "end": 282,
+     "emphasis": null
+    },
+    {
+     "text": "no.",
+     "start": 282,
+     "end": 288,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 292,
+   "end": 301,
+   "words": [
+    {
+     "text": "You're",
+     "start": 292,
+     "end": 296,
+     "emphasis": null
+    },
+    {
+     "text": "very",
+     "start": 296,
+     "end": 301,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 301,
+   "end": 316,
+   "words": [
+    {
+     "text": "strict.",
+     "start": 301,
+     "end": 309,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 316,
+   "end": 327,
+   "words": [
+    {
+     "text": "You",
+     "start": 316,
+     "end": 319,
+     "emphasis": null
+    },
+    {
+     "text": "charge",
+     "start": 319,
+     "end": 327,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 327,
+   "end": 339,
+   "words": [
+    {
+     "text": "yourself",
+     "start": 327,
+     "end": 335,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 335,
+     "end": 339,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 339,
+   "end": 353,
+   "words": [
+    {
+     "text": "late",
+     "start": 339,
+     "end": 342,
+     "emphasis": null
+    },
+    {
+     "text": "fee.",
+     "start": 342,
+     "end": 349,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 353,
+   "end": 364,
+   "words": [
+    {
+     "text": "Then",
+     "start": 353,
+     "end": 354,
+     "emphasis": null
+    },
+    {
+     "text": "pay",
+     "start": 354,
+     "end": 360,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 360,
+     "end": 364,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 364,
+   "end": 375,
+   "words": [
+    {
+     "text": "to",
+     "start": 364,
+     "end": 367,
+     "emphasis": null
+    },
+    {
+     "text": "yourself.",
+     "start": 367,
+     "end": 375,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 375,
+   "end": 393,
+   "words": [
+    {
+     "text": "Profit!",
+     "start": 375,
+     "end": 386,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 393,
+   "end": 399,
+   "words": [
+    {
+     "text": "You",
+     "start": 393,
+     "end": 396,
+     "emphasis": null
+    },
+    {
+     "text": "make",
+     "start": 396,
+     "end": 399,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 399,
+   "end": 408,
+   "words": [
+    {
+     "text": "yourself",
+     "start": 399,
+     "end": 408,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 408,
+   "end": 422,
+   "words": [
+    {
+     "text": "employee",
+     "start": 408,
+     "end": 418,
+     "emphasis": null
+    },
+    {
+     "text": "of",
+     "start": 418,
+     "end": 422,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 422,
+   "end": 436,
+   "words": [
+    {
+     "text": "the",
+     "start": 422,
+     "end": 424,
+     "emphasis": null
+    },
+    {
+     "text": "month.",
+     "start": 424,
+     "end": 429,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 436,
+   "end": 452,
+   "words": [
+    {
+     "text": "Your",
+     "start": 436,
+     "end": 440,
+     "emphasis": null
+    },
+    {
+     "text": "coworkers",
+     "start": 440,
+     "end": 452,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 452,
+   "end": 469,
+   "words": [
+    {
+     "text": "are",
+     "start": 452,
+     "end": 457,
+     "emphasis": null
+    },
+    {
+     "text": "thrilled.",
+     "start": 457,
+     "end": 465,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 469,
+   "end": 481,
+   "words": [
+    {
+     "text": "You",
+     "start": 469,
+     "end": 472,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "are",
+     "start": 472,
+     "end": 476,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "your",
+     "start": 476,
+     "end": 481,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 481,
+   "end": 499,
+   "words": [
+    {
+     "text": "coworkers.",
+     "start": 481,
+     "end": 493,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 499,
+   "end": 507,
+   "words": [
+    {
+     "text": "Then",
+     "start": 499,
+     "end": 504,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 504,
+     "end": 507,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 507,
+   "end": 522,
+   "words": [
+    {
+     "text": "customers",
+     "start": 507,
+     "end": 516,
+     "emphasis": null
+    },
+    {
+     "text": "want",
+     "start": 516,
+     "end": 522,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 522,
+   "end": 533,
+   "words": [
+    {
+     "text": "their",
+     "start": 522,
+     "end": 528,
+     "emphasis": null
+    },
+    {
+     "text": "money",
+     "start": 528,
+     "end": 533,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 533,
+   "end": 544,
+   "words": [
+    {
+     "text": "back.",
+     "start": 533,
+     "end": 539,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 544,
+   "end": 555,
+   "words": [
+    {
+     "text": "There",
+     "start": 544,
+     "end": 548,
+     "emphasis": null
+    },
+    {
+     "text": "is",
+     "start": 548,
+     "end": 551,
+     "emphasis": null
+    },
+    {
+     "text": "no",
+     "start": 551,
+     "end": 555,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 555,
+   "end": 564,
+   "words": [
+    {
+     "text": "money.",
+     "start": 555,
+     "end": 561,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 564,
+   "end": 576,
+   "words": [
+    {
+     "text": "You",
+     "start": 564,
+     "end": 566,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "spent",
+     "start": 566,
+     "end": 572,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "it",
+     "start": 572,
+     "end": 576,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 576,
+   "end": 586,
+   "words": [
+    {
+     "text": "buying",
+     "start": 576,
+     "end": 582,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "the",
+     "start": 582,
+     "end": 586,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 586,
+   "end": 602,
+   "words": [
+    {
+     "text": "bank.",
+     "start": 586,
+     "end": 592,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 604,
+   "end": 613,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 604,
+     "end": 610,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 610,
+     "end": 613,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 613,
+   "end": 629,
+   "words": [
+    {
+     "text": "scary",
+     "start": 613,
+     "end": 620,
+     "emphasis": null
+    },
+    {
+     "text": "part.",
+     "start": 620,
+     "end": 627,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 629,
+   "end": 638,
+   "words": [
+    {
+     "text": "Buying",
+     "start": 629,
+     "end": 635,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 635,
+     "end": 638,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 638,
+   "end": 650,
+   "words": [
+    {
+     "text": "company",
+     "start": 638,
+     "end": 645,
+     "emphasis": null
+    },
+    {
+     "text": "with",
+     "start": 645,
+     "end": 650,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 650,
+   "end": 660,
+   "words": [
+    {
+     "text": "debt",
+     "start": 650,
+     "end": 656,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 656,
+     "end": 660,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 660,
+   "end": 674,
+   "words": [
+    {
+     "text": "company",
+     "start": 660,
+     "end": 667,
+     "emphasis": null
+    },
+    {
+     "text": "has",
+     "start": 667,
+     "end": 671,
+     "emphasis": null
+    },
+    {
+     "text": "to",
+     "start": 671,
+     "end": 674,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 674,
+   "end": 685,
+   "words": [
+    {
+     "text": "pay",
+     "start": 674,
+     "end": 677,
+     "emphasis": null
+    },
+    {
+     "text": "back?",
+     "start": 677,
+     "end": 683,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 685,
+   "end": 703,
+   "words": [
+    {
+     "text": "That's",
+     "start": 685,
+     "end": 691,
+     "emphasis": null
+    },
+    {
+     "text": "real.",
+     "start": 691,
+     "end": 694,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 703,
+   "end": 716,
+   "words": [
+    {
+     "text": "It's",
+     "start": 703,
+     "end": 709,
+     "emphasis": null
+    },
+    {
+     "text": "called",
+     "start": 709,
+     "end": 713,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 713,
+     "end": 716,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 716,
+   "end": 727,
+   "words": [
+    {
+     "text": "leveraged",
+     "start": 716,
+     "end": 727,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 727,
+   "end": 746,
+   "words": [
+    {
+     "text": "buyout.",
+     "start": 727,
+     "end": 736,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 748,
+   "end": 760,
+   "words": [
+    {
+     "text": "Anyway.",
+     "start": 748,
+     "end": 756,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 760,
+   "end": 770,
+   "words": [
+    {
+     "text": "You'd",
+     "start": 760,
+     "end": 763,
+     "emphasis": null
+    },
+    {
+     "text": "like",
+     "start": 763,
+     "end": 766,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 766,
+     "end": 770,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 770,
+   "end": 775,
+   "words": [
+    {
+     "text": "loan.",
+     "start": 770,
+     "end": 775,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 775,
+   "end": 788,
+   "words": [
+    {
+     "text": "To",
+     "start": 775,
+     "end": 781,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 781,
+     "end": 785,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 785,
+     "end": 788,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 788,
+   "end": 802,
+   "words": [
+    {
+     "text": "bank",
+     "start": 788,
+     "end": 794,
+     "emphasis": null
+    },
+    {
+     "text": "across",
+     "start": 794,
+     "end": 802,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 802,
+   "end": 821,
+   "words": [
+    {
+     "text": "the",
+     "start": 802,
+     "end": 807,
+     "emphasis": null
+    },
+    {
+     "text": "street.",
+     "start": 807,
+     "end": 811,
+     "emphasis": null
+    }
+   ]
+  }
+ ]
+}

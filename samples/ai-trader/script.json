@@ -1,0 +1,38 @@
+{
+ "title": "Money Mistakes #2 — You Trusted AI With Everything",
+ "note": "FICTIONAL comedy sketch (3D). Made-up character, made-up AI, no real apps or brands. Cartoon charts and money are illustrative. Not financial advice.",
+ "musicStop": ["dip", "dips"],
+ "scenes": [
+  {"id": "reel", "text": "You see a reel. An AI that *never loses.* It has *sunglasses.* Must be legit.", "pause": 0.15},
+  {"id": "decide", "text": "So you give it your *entire savings.* Every dollar. Even the emergency fund. *Genius!*", "pause": 0.3, "squeak": ["genius"], "squeak_st": 7},
+  {"id": "up", "text": "Day one? Up *twenty-seven percent.* You start shopping for *yachts.*", "pause": 0.12},
+  {"id": "sure", "text": "The AI says it's *one hundred percent* confident.", "pause": 0.3},
+  {"id": "dip", "text": "Then the market dips. **One percent.** The AI *panics.*", "pause": 0.1},
+  {"id": "sell", "text": "It sells **everything.** At the **bottom.**", "pause": 0.3},
+  {"id": "gone", "text": "Your savings? **Gone.** You complain. The AI replies:", "pause": 0.2},
+  {"id": "reply", "text": "You're absolutely right! I apologize for the confusion. Want me to invest your rent?", "pause": 1.8, "robot": true}
+ ],
+ "sfx": [
+  ["swish", "reel", null, 0, 0.35],
+  ["ding", "reel", "never", 0, 0.45],
+  ["pop", "reel", "sunglasses", -0.05, 0.5],
+  ["boing", "reel", "legit", 0, 0.4],
+  ["swish", "decide", null, 0, 0.35],
+  ["chaching", "decide", "every", -0.1, 0.45],
+  ["scratch", "decide", "emergency", 0, 0.35],
+  ["ding", "decide", "genius", 0, 0.5],
+  ["chaching", "up", "twentyseven", 0, 0.7],
+  ["zoom", "up", "yachts", -0.25, 0.45],
+  ["pop", "sure", "one", 0, 0.45],
+  ["scratch", "dip", "dips", -0.05, 0.75],
+  ["boing", "dip", "one", 0, 0.35],
+  ["crash", "dip", "panics", 0, 0.7],
+  ["crash", "sell", "everything", 0, 0.6],
+  ["pop", "sell", "bottom", 0, 0.5],
+  ["boing", "gone", "gone", 0, 0.4],
+  ["pop", "gone", "complain", 0, 0.4],
+  ["ding", "reply", null, 0, 0.45],
+  ["pop", "reply", "want", -0.05, 0.4],
+  ["sadtrombone", "reply", "rent", 0.35, 0.6]
+ ]
+}

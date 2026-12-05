@@ -13,7 +13,8 @@ SR, FPS = 48000, 30
 REPO = str(__import__("pathlib").Path(__file__).resolve().parents[2])
 CA = f"{REPO}/public/audio/comedy"
 best = {b["id"]: b for bp in best_p.split(",") for b in json.load(open(bp))}
-scenes = json.load(open(script_p))["scenes"]
+SCRIPT = json.load(open(script_p))
+scenes = SCRIPT["scenes"]
 
 
 def load(path):
@@ -90,6 +91,18 @@ for sc in scenes:
             hi = np.pad(hi, (0, max(0, len(seg) - len(hi))))[: len(seg)]
             fade = np.clip(np.arange(len(seg)) / (0.012 * SR), 0, 1) * np.clip((len(seg) - np.arange(len(seg))) / (0.012 * SR), 0, 1)
             x[a:b] = seg * (1 - fade) + hi * fade * 1.05
+    # character voices from the one narrator take; every effect keeps the length so word timings hold
+    FX = {
+        "robot": (3, "aecho=0.8:0.6:7|13:0.35|0.22,highpass=f=180"),  # cheerful chatbot, metallic
+        "nerd": (4, "highpass=f=320,lowpass=f=5200,equalizer=f=1800:t=q:w=1.2:g=7"),  # high, nasal
+        "shout": (-2, "acompressor=threshold=0.08:ratio=6:makeup=3,aecho=0.8:0.5:45:0.25"),  # big, deeper, room echo
+    }
+    fx = "robot" if sc.get("robot") else sc.get("fx")
+    if fx in FX:
+        semi, chain = FX[fx]
+        f = 2 ** (semi / 12)
+        rb = ff(x, f"asetrate={int(SR * f)},aresample={SR},atempo={1 / f:.5f},{chain}")
+        x = np.pad(rb, (0, max(0, len(x) - len(rb))))[: len(x)].astype(np.float32)
     dur = len(x) / SR
     timed, ok = [], True
     for (w, emph), (a, b) in zip(toks, spans):
@@ -151,7 +164,8 @@ music = np.tile(music, int(np.ceil(n / len(music))) + 1)[:n]
 e = np.convolve(np.abs(v), np.ones(SR // 10) / (SR // 10), mode="same")
 speak = np.convolve((e > 0.01).astype(np.float32), np.ones(int(0.3 * SR)) / int(0.3 * SR), mode="same").clip(0, 1)
 mvol = 0.24 - 0.1 * speak
-crash = word_t("crash", "crashes")
+ms = SCRIPT.get("musicStop", ["crash", "crashes"])
+crash = word_t(ms[0], ms[1])
 k = int(crash * SR)
 mvol[k:] = 0  # the music dies with the market
 fade = np.clip(np.arange(n) / (0.05 * SR), 0, 1)
@@ -164,7 +178,7 @@ def sfx(name):
     return load(p if os.path.exists(p) else f"{REPO}/public/audio/sfx/{name}.wav")
 
 
-EV = [
+EV_LOTTERY = lambda: [
     ("chaching", word_t("win", "million"), 0.75),
     ("swish", word_t("win", "you're"), 0.35),
     ("ding", word_t("win", "no"), 0.35),
@@ -193,6 +207,8 @@ EV = [
     ("scratch", word_t("late", "late") - 0.05, 0.4),
     ("sadtrombone", word_t("late", "late") + 0.3, 0.6),
 ]
+# sound effects can live in script.json: [name, scene, word|null, offset_s, volume]
+EV = [(n_, (word_t(s_, w_) if w_ else cues[s_] / FPS) + off, vol) for n_, s_, w_, off, vol in SCRIPT["sfx"]] if "sfx" in SCRIPT else EV_LOTTERY()
 for name, at, vol in EV:
     if vol <= 0:
         continue

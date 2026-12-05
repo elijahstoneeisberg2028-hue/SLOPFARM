@@ -10,6 +10,11 @@ import {KitCharacters, KitMoney, KitBuildings, KitMarkets} from './compositions/
 import {Ponzi3DSample} from './compositions/Ponzi3DSample';
 import {PonziStory, PONZI_STORY_FRAMES} from './compositions/PonziStory';
 import {LotteryWinner, LOTTERY_FRAMES} from './compositions/LotteryWinner';
+import {AiTrader, AI_TRADER_FRAMES} from './compositions/AiTrader';
+import {Broke2010, BROKE_2010_FRAMES} from './compositions/Broke2010';
+import {Penny, PENNY_FRAMES} from './compositions/Penny';
+import {BankLoan, BANK_LOAN_FRAMES} from './compositions/BankLoan';
+import {MansionCard, MANSION_CARD_FRAMES} from './compositions/MansionCard';
 import {PONZI3D_FRAMES} from './components/three/scenes/Ponzi3D';
 import {PONZI_FRAMES} from './components/sketch/PonziScene';
 import type {EpisodeProps} from './lib/types';
@@ -42,6 +47,11 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="Ponzi3DSample" component={Ponzi3DSample} width={1080} height={1920} fps={30} durationInFrames={PONZI3D_FRAMES} />
 		<Composition id="PonziStory" component={PonziStory} width={1080} height={1920} fps={30} durationInFrames={PONZI_STORY_FRAMES} />
 		<Composition id="LotteryWinner" component={LotteryWinner} width={1080} height={1920} fps={30} durationInFrames={LOTTERY_FRAMES} />
+		<Composition id="AiTrader" component={AiTrader} width={1080} height={1920} fps={30} durationInFrames={AI_TRADER_FRAMES} />
+		<Composition id="Broke2010" component={Broke2010} width={1080} height={1920} fps={30} durationInFrames={BROKE_2010_FRAMES} />
+		<Composition id="Penny" component={Penny} width={1080} height={1920} fps={30} durationInFrames={PENNY_FRAMES} />
+		<Composition id="BankLoan" component={BankLoan} width={1080} height={1920} fps={30} durationInFrames={BANK_LOAN_FRAMES} />
+		<Composition id="MansionCard" component={MansionCard} width={1080} height={1920} fps={30} durationInFrames={MANSION_CARD_FRAMES} />
 		<Composition id="Kit3D-Characters" component={KitCharacters} width={1080} height={1920} fps={30} durationInFrames={240} />
 		<Composition id="Kit3D-Money" component={KitMoney} width={1080} height={1920} fps={30} durationInFrames={240} />
 		<Composition id="Kit3D-Buildings" component={KitBuildings} width={1080} height={1920} fps={30} durationInFrames={240} />

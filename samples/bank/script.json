@@ -1,0 +1,198 @@
+{
+  "title": "Money Mistakes #5 \u00e2\u20ac\u201d You Bought a Bank With Its Own Loan",
+  "note": "FICTIONAL comedy sketch (3D). Made-up characters and a generic made-up bank; no real people, banks or brands. The only real-world claim: buying a company with borrowed money that the bought company then has to repay is real and is called a leveraged buyout (general statement, no specific deal). Not financial advice.",
+  "musicStop": [
+    "none",
+    "no"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You borrow *a billion dollars* from a bank. To buy *the bank.*",
+      "pause": 0.2
+    },
+    {
+      "id": "yes",
+      "text": "The loan officer says yes. You fire him. You're his boss now.",
+      "pause": 0.2
+    },
+    {
+      "id": "owe",
+      "text": "Now you owe the bank a billion dollars. **You are the bank.**",
+      "pause": 0.25
+    },
+    {
+      "id": "call",
+      "text": "So you call yourself to ask for more time.",
+      "pause": 0.15
+    },
+    {
+      "id": "no",
+      "text": "You say no. You're very strict.",
+      "pause": 0.2
+    },
+    {
+      "id": "fee",
+      "text": "You charge yourself a late fee. Then pay it to yourself. *Profit!*",
+      "pause": 0.2,
+      "squeak": [
+        "profit"
+      ]
+    },
+    {
+      "id": "emp",
+      "text": "You make yourself employee of the month.",
+      "pause": 0.2
+    },
+    {
+      "id": "cow",
+      "text": "Your coworkers are thrilled. **You are your coworkers.**"
+    },
+    {
+      "id": "run",
+      "text": "Then the customers want their money back.",
+      "pause": 0.15
+    },
+    {
+      "id": "none",
+      "text": "There is no money. **You spent it buying the bank.**",
+      "pause": 0.35
+    },
+    {
+      "id": "real",
+      "text": "Here's the scary part. Buying a company with debt the company has to pay back? That's real.",
+      "pause": 0.2
+    },
+    {
+      "id": "lbo",
+      "text": "It's called a *leveraged buyout.*",
+      "pause": 0.35
+    },
+    {
+      "id": "loop",
+      "text": "Anyway. You'd like a loan. To buy the bank across the street.",
+      "pause": 1.6
+    }
+  ],
+  "sfx": [
+    [
+      "chaching",
+      "hook",
+      "billion",
+      0,
+      0.6
+    ],
+    [
+      "ding",
+      "hook",
+      "bank",
+      0,
+      0.5
+    ],
+    [
+      "pop",
+      "yes",
+      "yes",
+      0,
+      0.45
+    ],
+    [
+      "swish",
+      "yes",
+      "fire",
+      0,
+      0.4
+    ],
+    [
+      "boing",
+      "owe",
+      "are",
+      0,
+      0.5
+    ],
+    [
+      "ding",
+      "call",
+      "call",
+      0,
+      0.45
+    ],
+    [
+      "scratch",
+      "no",
+      "no",
+      0,
+      0.45
+    ],
+    [
+      "chaching",
+      "fee",
+      "fee",
+      0,
+      0.45
+    ],
+    [
+      "chaching",
+      "fee",
+      "profit",
+      0,
+      0.6
+    ],
+    [
+      "ding",
+      "emp",
+      "employee",
+      0,
+      0.5
+    ],
+    [
+      "swish",
+      "run",
+      null,
+      0,
+      0.35
+    ],
+    [
+      "crash",
+      "none",
+      "spent",
+      -0.05,
+      0.6
+    ],
+    [
+      "zoom",
+      "real",
+      "that's",
+      0,
+      0.5
+    ],
+    [
+      "boing",
+      "lbo",
+      "leveraged",
+      0,
+      0.45
+    ],
+    [
+      "pop",
+      "loop",
+      "bank",
+      0,
+      0.45
+    ],
+    [
+      "sadtrombone",
+      "loop",
+      "street",
+      0.3,
+      0.5
+    ],
+    [
+      "boing",
+      "cow",
+      "coworkers",
+      0,
+      0.5
+    ]
+  ]
+}

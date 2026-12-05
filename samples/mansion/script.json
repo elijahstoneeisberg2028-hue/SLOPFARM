@@ -1,0 +1,257 @@
+{
+  "title": "Money Mistakes #6 - You Bought a Mansion on a Credit Card",
+  "note": "FICTIONAL comedy sketch (3D). Made-up characters, generic numbered cards; no real people, banks, card brands or companies. No real-world finance claims. Not financial advice.",
+  "musicStop": [
+    "loop",
+    "anyway"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You buy a *mansion.* On a **credit card.**",
+      "pause": 0.15
+    },
+    {
+      "id": "bill",
+      "text": "Bill's due. You pay it. With *another* card.",
+      "pause": 0.1
+    },
+    {
+      "id": "chain",
+      "text": "Card two's due. Card three pays it. Card four pays that.",
+      "pause": 0.15
+    },
+    {
+      "id": "wallet",
+      "text": "Your wallet gets thicker. Then a *briefcase.* Then a **filing cabinet.**",
+      "pause": 0.2
+    },
+    {
+      "id": "asst",
+      "text": "You hire an assistant to keep track. You pay him with card nine.",
+      "pause": 0.2
+    },
+    {
+      "id": "fav",
+      "text": "You have a favourite card. It's card seven. *Don't tell the others.*",
+      "pause": 0.2
+    },
+    {
+      "id": "note",
+      "text": "Card twenty sends you a thank-you note.",
+      "pause": 0.2
+    },
+    {
+      "id": "c47",
+      "text": "**Card forty-seven.**",
+      "pause": 0.3
+    },
+    {
+      "id": "room",
+      "text": "The filing cabinet gets its own room. Then its own *garage.*",
+      "pause": 0.15
+    },
+    {
+      "id": "ware",
+      "text": "You rent a warehouse. It's full by *Tuesday.*",
+      "pause": 0.2
+    },
+    {
+      "id": "cm",
+      "text": "So the cards get their own *mansion.*",
+      "pause": 0.1
+    },
+    {
+      "id": "nicer",
+      "text": "Their mansion is **nicer than yours.**",
+      "pause": 0.25
+    },
+    {
+      "id": "ship",
+      "text": "Then a *cruise ship.* The cards are on vacation.",
+      "pause": 0.3
+    },
+    {
+      "id": "loop",
+      "text": "Anyway. The cruise ship needs a mansion. So you buy one. On a credit card.",
+      "pause": 1.6
+    }
+  ],
+  "sfx": [
+    [
+      "chaching",
+      "hook",
+      "mansion",
+      0,
+      0.6
+    ],
+    [
+      "ding",
+      "hook",
+      "credit",
+      0,
+      0.45
+    ],
+    [
+      "swish",
+      "bill",
+      "bill's",
+      0,
+      0.35
+    ],
+    [
+      "chaching",
+      "bill",
+      "another",
+      0,
+      0.45
+    ],
+    [
+      "pop",
+      "chain",
+      "two's",
+      0,
+      0.45
+    ],
+    [
+      "pop",
+      "chain",
+      "three",
+      0,
+      0.45
+    ],
+    [
+      "pop",
+      "chain",
+      "four",
+      0,
+      0.45
+    ],
+    [
+      "boing",
+      "wallet",
+      "briefcase",
+      0,
+      0.4
+    ],
+    [
+      "boing",
+      "wallet",
+      "filing",
+      0,
+      0.5
+    ],
+    [
+      "pop",
+      "asst",
+      "assistant",
+      0,
+      0.4
+    ],
+    [
+      "chaching",
+      "asst",
+      "nine",
+      0,
+      0.35
+    ],
+    [
+      "ding",
+      "fav",
+      "seven",
+      0,
+      0.4
+    ],
+    [
+      "pop",
+      "note",
+      "note",
+      0,
+      0.45
+    ],
+    [
+      "zoom",
+      "c47",
+      "card",
+      -0.25,
+      0.5
+    ],
+    [
+      "crash",
+      "c47",
+      "fortyseven",
+      0.1,
+      0.55
+    ],
+    [
+      "swish",
+      "room",
+      "room",
+      0,
+      0.35
+    ],
+    [
+      "boing",
+      "room",
+      "garage",
+      0,
+      0.45
+    ],
+    [
+      "swish",
+      "ware",
+      "warehouse",
+      0,
+      0.35
+    ],
+    [
+      "scratch",
+      "ware",
+      "tuesday",
+      0,
+      0.45
+    ],
+    [
+      "ding",
+      "cm",
+      "mansion",
+      0,
+      0.4
+    ],
+    [
+      "boing",
+      "nicer",
+      "nicer",
+      0,
+      0.4
+    ],
+    [
+      "zoom",
+      "ship",
+      "cruise",
+      -0.2,
+      0.45
+    ],
+    [
+      "pop",
+      "ship",
+      "vacation",
+      0,
+      0.4
+    ],
+    [
+      "pop",
+      "loop",
+      "one",
+      0,
+      0.45
+    ],
+    [
+      "sadtrombone",
+      "loop",
+      "card",
+      0.3,
+      0.5
+    ]
+  ]
+}

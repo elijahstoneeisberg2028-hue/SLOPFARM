@@ -1,0 +1,275 @@
+{
+ "title": "Money Mistakes #3 — Broke in 2010",
+ "note": "FICTIONAL comedy sketch (3D). Made-up characters and events (the customer is a generic cartoon, not a real person); no real apps or brands. Cartoon prices and money are illustrative. Not financial advice.",
+ "musicStop": [
+  "cash",
+  "cash"
+ ],
+ "scenes": [
+  {
+   "id": "plan",
+   "text": "You time-traveled to buy *Bitcoin.*",
+   "pause": 0.12
+  },
+  {
+   "id": "cheap",
+   "text": "It costs *eight cents.* You're gonna be a *billionaire!*",
+   "pause": 0.2
+  },
+  {
+   "id": "broke",
+   "text": "You check your pockets. **Zero.** You were broke in the future too.",
+   "pause": 0.2
+  },
+  {
+   "id": "fuel",
+   "text": "You spent your last forty bucks on the time machine. It's a washing machine.",
+   "pause": 0.25
+  },
+  {
+   "id": "biz",
+   "text": "So you start a *lemonade stand.* Sorry. An *early-stage startup.*",
+   "pause": 0.2
+  },
+  {
+   "id": "pitch",
+   "text": "Your pitch deck is one slide. It says, *lemons.*",
+   "pause": 0.3
+  },
+  {
+   "id": "cust",
+   "text": "Your first customer wants two lemonades.",
+   "pause": 0.1
+  },
+  {
+   "id": "ask",
+   "text": "Can I pay in Bitcoin? Ten thousand?",
+   "pause": 0.25,
+   "fx": "nerd"
+  },
+  {
+   "id": "think",
+   "text": "You think about it.",
+   "pause": 0.5
+  },
+  {
+   "id": "cash",
+   "text": "**Cash only!**",
+   "pause": 0.5,
+   "fx": "shout"
+  },
+  {
+   "id": "series",
+   "text": "He pays four dollars and leaves. You call it a *Series A.*",
+   "pause": 0.3
+  },
+  {
+   "id": "back",
+   "text": "Back in the present, ten thousand Bitcoin is worth **hundreds of millions.**",
+   "pause": 0.25
+  },
+  {
+   "id": "end",
+   "text": "But hey. The *startup* survived.",
+   "pause": 1.9
+  }
+ ],
+ "sfx": [
+  [
+   "crash",
+   "plan",
+   null,
+   -0.05,
+   0.75
+  ],
+  [
+   "zoom",
+   "plan",
+   "bitcoin",
+   -0.1,
+   0.5
+  ],
+  [
+   "ding",
+   "cheap",
+   "eight",
+   0,
+   0.5
+  ],
+  [
+   "chaching",
+   "cheap",
+   "billionaire",
+   0,
+   0.6
+  ],
+  [
+   "pop",
+   "broke",
+   "pockets",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "broke",
+   "zero",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "broke",
+   "were",
+   -0.1,
+   0.35
+  ],
+  [
+   "pop",
+   "biz",
+   "lemonade",
+   0,
+   0.5
+  ],
+  [
+   "scratch",
+   "biz",
+   "sorry",
+   -0.05,
+   0.4
+  ],
+  [
+   "ding",
+   "biz",
+   "startup",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "cust",
+   null,
+   0,
+   0.35
+  ],
+  [
+   "pop",
+   "ask",
+   null,
+   0,
+   0.4
+  ],
+  [
+   "chaching",
+   "ask",
+   "ten",
+   0,
+   0.45
+  ],
+  [
+   "zoom",
+   "think",
+   "think",
+   0,
+   0.35
+  ],
+  [
+   "crash",
+   "cash",
+   "cash",
+   -0.02,
+   0.6
+  ],
+  [
+   "boing",
+   "cash",
+   "only",
+   0.15,
+   0.4
+  ],
+  [
+   "scratch",
+   "back",
+   null,
+   0,
+   0.6
+  ],
+  [
+   "chaching",
+   "back",
+   "hundreds",
+   0,
+   0.7
+  ],
+  [
+   "pop",
+   "end",
+   "startup",
+   0,
+   0.4
+  ],
+  [
+   "sadtrombone",
+   "end",
+   "survived",
+   0.3,
+   0.6
+  ],
+  [
+   "swish",
+   "fuel",
+   null,
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "fuel",
+   "forty",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "fuel",
+   "washing",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "pitch",
+   "slide",
+   0,
+   0.45
+  ],
+  [
+   "ding",
+   "pitch",
+   "lemons",
+   0,
+   0.55
+  ],
+  [
+   "chaching",
+   "series",
+   "four",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "series",
+   "leaves",
+   0,
+   0.35
+  ],
+  [
+   "ding",
+   "series",
+   "series",
+   0,
+   0.6
+  ]
+ ]
+}

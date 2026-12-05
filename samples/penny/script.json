@@ -1,0 +1,218 @@
+{
+ "title": "Money Mistakes #4 — The Penny",
+ "note": "FICTIONAL comedy sketch (3D). Made-up characters; no real people, apps or brands. The penny-doubling numbers are exact maths (1 cent on day 1, doubled daily: day 31 = $10,737,418.24). Not financial advice.",
+ "musicStop": [
+  "d28",
+  "twentyeight"
+ ],
+ "scenes": [
+  {
+   "id": "offer",
+   "text": "You're offered a *million dollars.* Or one *penny* that doubles every day for a month.",
+   "pause": 0.15
+  },
+  {
+   "id": "take",
+   "text": "You take the million. *Obviously.*",
+   "pause": 0.15
+  },
+  {
+   "id": "friend",
+   "text": "Your friend takes the penny. He keeps it in a tiny safe.",
+   "pause": 0.2
+  },
+  {
+   "id": "d1",
+   "text": "Day one. One cent. You laugh so hard you pull a muscle.",
+   "pause": 0.2
+  },
+  {
+   "id": "d10",
+   "text": "Day ten. *Five dollars.* You buy a *jet ski.*",
+   "pause": 0.15
+  },
+  {
+   "id": "d20",
+   "text": "Day twenty. He has *five thousand.* You buy a *second* jet ski.",
+   "pause": 0.15
+  },
+  {
+   "id": "safe",
+   "text": "He upgrades to a *medium* safe.",
+   "pause": 0.2
+  },
+  {
+   "id": "d27",
+   "text": "Day twenty-seven. Six hundred thousand. Still winning. You name your jet skis.",
+   "pause": 0.25
+  },
+  {
+   "id": "d28",
+   "text": "Day twenty-eight.",
+   "pause": 0.55
+  },
+  {
+   "id": "pass",
+   "text": "**One point three million.**",
+   "pause": 0.25
+  },
+  {
+   "id": "d31",
+   "text": "Day thirty-one. Turns out it's a long month. **Ten point seven million dollars.**",
+   "pause": 0.2
+  },
+  {
+   "id": "what",
+   "text": "What?!",
+   "pause": 0.25,
+   "fx": "nerd"
+  },
+  {
+   "id": "end",
+   "text": "He buys both your jet skis.",
+   "pause": 1.9
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "offer",
+   "million",
+   0,
+   0.6
+  ],
+  [
+   "ding",
+   "offer",
+   "penny",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "take",
+   "obviously",
+   0,
+   0.45
+  ],
+  [
+   "swish",
+   "friend",
+   null,
+   0,
+   0.35
+  ],
+  [
+   "boing",
+   "friend",
+   "tiny",
+   0,
+   0.45
+  ],
+  [
+   "scratch",
+   "d1",
+   "laugh",
+   0,
+   0.3
+  ],
+  [
+   "boing",
+   "d1",
+   "pull",
+   0,
+   0.5
+  ],
+  [
+   "chaching",
+   "d10",
+   "jet",
+   0,
+   0.5
+  ],
+  [
+   "chaching",
+   "d20",
+   "second",
+   0,
+   0.5
+  ],
+  [
+   "ding",
+   "d27",
+   "name",
+   0,
+   0.45
+  ],
+  [
+   "zoom",
+   "d28",
+   null,
+   0,
+   0.5
+  ],
+  [
+   "crash",
+   "pass",
+   null,
+   -0.02,
+   0.6
+  ],
+  [
+   "chaching",
+   "pass",
+   "million",
+   0,
+   0.6
+  ],
+  [
+   "swish",
+   "d31",
+   "turns",
+   0,
+   0.35
+  ],
+  [
+   "crash",
+   "d31",
+   "ten",
+   -0.05,
+   0.6
+  ],
+  [
+   "chaching",
+   "d31",
+   "dollars",
+   0,
+   0.7
+  ],
+  [
+   "boing",
+   "what",
+   null,
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "end",
+   "jet",
+   0,
+   0.45
+  ],
+  [
+   "sadtrombone",
+   "end",
+   "skis",
+   0.3,
+   0.6
+  ],
+  [
+   "pop",
+   "safe",
+   "medium",
+   0,
+   0.5
+  ]
+ ]
+}

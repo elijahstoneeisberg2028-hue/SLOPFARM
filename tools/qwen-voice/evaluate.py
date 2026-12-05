@@ -13,6 +13,9 @@ _mos = None
 def utmos(path):
     """Same method as tools/voice_metrics.py (UTMOS22-strong ONNX, ~10 s windows averaged)."""
     global _mos
+    model = __import__("pathlib").Path(__file__).resolve().parents[2] / "models/utmos/utmos22_strong.onnx"
+    if not model.exists():
+        return float("nan")  # optional: without the UTMOS model, takes are ranked by word accuracy only
     if _mos is None:
         _mos = ort.InferenceSession(str(__import__("pathlib").Path(__file__).resolve().parents[2] / "models/utmos/utmos22_strong.onnx"), providers=["CPUExecutionProvider"])
     x, sr = sf.read(path, dtype="float32", always_2d=True)
@@ -31,7 +34,7 @@ def utmos(path):
 
 
 _asr = None
-NUM = {"50": "fifty", "90": "ninety"}
+NUM = {"10,000": "ten thousand", "10000": "ten thousand", "50": "fifty", "90": "ninety", "100": "one hundred", "27": "twenty seven", "40": "forty", "4": "four", "1": "one"}
 
 
 def norm(t):

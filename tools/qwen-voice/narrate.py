@@ -16,7 +16,8 @@ takes = int(sys.argv[5]) if len(sys.argv) > 5 else 3
 plain = lambda t: re.sub(r"\*+", "", t)
 
 t0 = time.time()
-m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
+GPU = torch.cuda.is_available()
+m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cuda:0" if GPU else "cpu", dtype=torch.bfloat16 if GPU else torch.float32)
 prompt = m.create_voice_clone_prompt(ref_audio=ref, ref_text=ref_text)
 print(json.dumps({"event": "loaded", "s": round(time.time() - t0, 1)}), flush=True)
 

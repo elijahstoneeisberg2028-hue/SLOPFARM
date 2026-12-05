@@ -1,0 +1,8 @@
+{
+ "title": "Money Mistakes #3 — extra lines",
+ "scenes": [
+  {"id": "fuel", "text": "You spent your last forty bucks on the time machine. It's a washing machine.", "pause": 0.25},
+  {"id": "pitch", "text": "Your pitch deck is one slide. It says, *lemons.*", "pause": 0.3},
+  {"id": "series", "text": "He pays four dollars and leaves. You call it a *Series A.*", "pause": 0.3}
+ ]
+}
