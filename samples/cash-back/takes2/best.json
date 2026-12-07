@@ -1,0 +1,14 @@
+[
+ {
+  "id": "eat",
+  "text": "Then Chew-bert eats the receipt. All six miles.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.222,
+  "seconds": 2.72,
+  "wpm": 199,
+  "heard": "Then Schubert eats the receipt, all six miles.",
+  "take": 0,
+  "path": "samples/cash-back/takes2/eat-t0.wav"
+ }
+]

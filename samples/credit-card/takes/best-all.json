@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/credit-card/takes2/hook-t2.wav"
+ },
+ {
+  "id": "rule",
+  "path": "samples/credit-card/takes/rule-t0.wav"
+ },
+ {
+  "id": "pizza",
+  "path": "samples/credit-card/takes/pizza-t0.wav"
+ },
+ {
+  "id": "park",
+  "path": "samples/credit-card/takes/park-t1.wav"
+ },
+ {
+  "id": "hire",
+  "path": "samples/credit-card/takes/hire-t0.wav"
+ },
+ {
+  "id": "night",
+  "path": "samples/credit-card/takes3/night-t0.wav"
+ },
+ {
+  "id": "ship",
+  "path": "samples/credit-card/takes/ship-t0.wav"
+ },
+ {
+  "id": "phone",
+  "path": "samples/credit-card/takes4/phone-t1.wav"
+ },
+ {
+  "id": "bank",
+  "path": "samples/credit-card/takes/bank-t1.wav"
+ },
+ {
+  "id": "owe",
+  "path": "samples/credit-card/takes/owe-t1.wav"
+ },
+ {
+  "id": "bill",
+  "path": "samples/credit-card/takes/bill-t2.wav"
+ },
+ {
+  "id": "eat",
+  "path": "samples/credit-card/takes4/eat-t1.wav"
+ },
+ {
+  "id": "mail",
+  "path": "samples/credit-card/takes/mail-t1.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/credit-card/takes/loop-t1.wav"
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "title": "Money Mistakes #9 - Your Friend Charged You $100 for Being Broke",
+ "scenes": [
+  {
+   "id": "blink",
+   "text": "You blink. *Another hundred.*",
+   "pause": 0.15
+  },
+  {
+   "id": "rent",
+   "text": "He charges you rent. *In your own house.*",
+   "pause": 0.2
+  }
+ ]
+}

@@ -15,6 +15,8 @@ import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { color } from "../../../design/tokens";
 import { MAT, type Vec3 } from "./materials";
+import { DepthBlur, LowPolyPass } from "./Style3D";
+import { ChunkyCtx } from "./Characters3D";
 
 const Environment: React.FC<{ intensity: number }> = ({ intensity }) => {
   const { gl, scene } = useThree();
@@ -63,6 +65,14 @@ export type Stage3DProps = {
   ground?: string;
   children: React.ReactNode;
   style?: React.CSSProperties;
+  /** Faceted low-poly look (flat shading, low-segment round shapes). */
+  lowPoly?: boolean;
+  /** Camera far plane (default 200). */
+  far?: number;
+  /** Background blur 0..1 (depth of field focused on the camera target). Use on close-ups; 0/undefined = sharp. */
+  blur?: number;
+  /** Override the sharp distance (default: camera position → target). */
+  focus?: number;
 };
 
 const dayFloor = new Map<string, THREE.Material>();
@@ -94,7 +104,18 @@ export const Stage3D: React.FC<Stage3DProps> = ({
   ground = "#9CCB86",
   children,
   style,
+  lowPoly = false,
+  far = 200,
+  blur = 0,
+  focus,
 }) => {
+  const focusDist =
+    focus ??
+    Math.hypot(
+      camera.position[0] - camera.target[0],
+      camera.position[1] - camera.target[1],
+      camera.position[2] - camera.target[2],
+    );
   const day = look === "day";
   return (
     <ThreeCanvas
@@ -112,7 +133,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
         position: camera.position,
         fov: camera.fov ?? 35,
         near: 0.1,
-        far: 200,
+        far,
       }}
       style={{ background: "transparent", ...style }}
       onCreated={({ gl }) => {
@@ -175,7 +196,9 @@ export const Stage3D: React.FC<Stage3DProps> = ({
           <planeGeometry args={[floor, floor]} />
         </mesh>
       ) : null}
-      {children}
+      <ChunkyCtx.Provider value={lowPoly}>{children}</ChunkyCtx.Provider>
+      {lowPoly ? <LowPolyPass /> : null}
+      {blur > 0 ? <DepthBlur focus={focusDist} amount={blur} /> : null}
     </ThreeCanvas>
   );
 };

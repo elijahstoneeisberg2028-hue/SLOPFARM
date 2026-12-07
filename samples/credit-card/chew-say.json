@@ -1,0 +1,17 @@
+{
+ "title": "Money Mistakes - Should You Get a Credit Card?",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, Chewbert the goat, a bank caller); no real people, brands or companies; unbranded card and bank. Not financial advice. Format: calm question, rule engine (every chew = a purchase, beep + APPROVED), domino chain, three-layer loop (words, picture, story). Interest line: average US card APR is roughly 20-24% (Bankrate/LendingTree/Fed, autumn 2026). 6 Dec: hook switched from the calm question to the premise statement after Split the Bill's calm question held 50% stayed.",
+ "tempo": 1.2,
+ "scenes": [
+  {
+   "id": "phone",
+   "text": "The bank calls. Suspicious activity. *Chew-bert eats the phone.*",
+   "pause": 0.25
+  },
+  {
+   "id": "eat",
+   "text": "Chew-bert eats the bill. **Approved.**",
+   "pause": 0.35
+  }
+ ]
+}

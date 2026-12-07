@@ -1,0 +1,215 @@
+{
+ "title": "Money Mistakes #9 - Your Friend Charged You $100 for Being Broke",
+ "note": "FICTIONAL comedy sketch (3D). Made-up characters (you, your friend); no real people, brands or companies. One real fact, said as a general fact: two negatives make a positive only when multiplying; debts add. Not financial advice.",
+ "musicStop": [
+  "dark",
+  "then"
+ ],
+ "musicResume": [
+  "flip",
+  "positive"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Your friend charges you *a hundred dollars.* For being **broke.**",
+   "pause": 0.15
+  },
+  {
+   "id": "more",
+   "text": "Now you're *more* broke. **Another hundred.**",
+   "pause": 0.15
+  },
+  {
+   "id": "bill",
+   "text": "A hundred for the bill. A hundred for the envelope.",
+   "pause": 0.15
+  },
+  {
+   "id": "look",
+   "text": "You look away. *A hundred for that.*",
+   "pause": 0.15
+  },
+  {
+   "id": "blink",
+   "text": "You blink. *Another hundred.*",
+   "pause": 0.15
+  },
+  {
+   "id": "acct",
+   "text": "His accountant is also him. *In glasses.*",
+   "pause": 0.2
+  },
+  {
+   "id": "rent",
+   "text": "He charges you rent. *In your own house.*",
+   "pause": 0.2
+  },
+  {
+   "id": "spin",
+   "text": "Minus a million. Minus a **billion.**",
+   "pause": 0.6
+  },
+  {
+   "id": "dark",
+   "text": "Then, at three a.m., you remember math class.",
+   "pause": 0.6,
+   "slow": true
+  },
+  {
+   "id": "flip",
+   "text": "Two negatives make a **positive.**",
+   "pause": 0.4
+  },
+  {
+   "id": "buy",
+   "text": "You're a *billionaire.* So you buy him.",
+   "pause": 0.25
+  },
+  {
+   "id": "fact",
+   "text": "Real fact: that only works when you multiply. Debt just adds up.",
+   "pause": 0.2
+  },
+  {
+   "id": "loop",
+   "text": "Anyway. Now *he's* broke. So you charge him a hundred dollars.",
+   "pause": 1.6
+  }
+ ],
+ "sfx": [
+  [
+   "swish",
+   "hook",
+   null,
+   0,
+   0.55
+  ],
+  [
+   "chaching",
+   "hook",
+   "dollars",
+   0,
+   0.6
+  ],
+  [
+   "boing",
+   "hook",
+   "broke",
+   0.05,
+   0.45
+  ],
+  [
+   "chaching",
+   "more",
+   "another",
+   0.2,
+   0.5
+  ],
+  [
+   "pop",
+   "bill",
+   "bill",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "bill",
+   "envelope",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "look",
+   "away",
+   0,
+   0.4
+  ],
+  [
+   "chaching",
+   "look",
+   "that",
+   0,
+   0.5
+  ],
+  [
+   "ding",
+   "acct",
+   "glasses",
+   0,
+   0.5
+  ],
+  [
+   "zoom",
+   "spin",
+   null,
+   0,
+   0.45
+  ],
+  [
+   "crash",
+   "spin",
+   "billion",
+   0.05,
+   0.7
+  ],
+  [
+   "scratch",
+   "dark",
+   "class",
+   0.3,
+   0.35
+  ],
+  [
+   "boom",
+   "flip",
+   "positive",
+   0,
+   0.85
+  ],
+  [
+   "chaching",
+   "flip",
+   "positive",
+   0.15,
+   0.6
+  ],
+  [
+   "pop",
+   "buy",
+   "him",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "fact",
+   "up",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "loop",
+   "dollars",
+   0,
+   0.55
+  ],
+  [
+   "chaching",
+   "blink",
+   "another",
+   0.15,
+   0.5
+  ],
+  [
+   "pop",
+   "rent",
+   "house",
+   0,
+   0.5
+  ]
+ ]
+}

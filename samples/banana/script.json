@@ -1,0 +1,210 @@
+{
+ "title": "Money Mistakes #8 - Your Bitcoin Password Was on a Banana",
+ "note": "FICTIONAL comedy sketch (3D). Made-up characters (you, monkeys); no real people, brands, exchanges or companies. One real fact, said as a general fact: many Bitcoin are believed lost forever because owners lost passwords or keys. Bitcoin traded around 8 cents in mid-2010. Not financial advice.",
+ "musicStop": [
+  "dark",
+  "then"
+ ],
+ "musicResume": [
+  "buys",
+  "buys"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Your Bitcoin password is worth *four billion dollars.* You wrote it on a **banana.**",
+   "pause": 0.15
+  },
+  {
+   "id": "eat",
+   "text": "A monkey eats the banana.",
+   "pause": 0.45
+  },
+  {
+   "id": "buy",
+   "text": "So you buy the monkey. *Two million dollars.*",
+   "pause": 0.15
+  },
+  {
+   "id": "talk",
+   "text": "The monkey won't talk. So you hire a monkey translator.",
+   "pause": 0.1
+  },
+  {
+   "id": "lawyer",
+   "text": "The translator says the monkey wants a lawyer.",
+   "pause": 0.1
+  },
+  {
+   "id": "bill",
+   "text": "The lawyer is also a monkey. He bills by the banana.",
+   "pause": 0.15
+  },
+  {
+   "id": "owe",
+   "text": "You now owe *nine thousand bananas.*",
+   "pause": 0.6
+  },
+  {
+   "id": "dark",
+   "text": "Then, at three a.m., the monkey starts typing.",
+   "pause": 0.9,
+   "slow": true
+  },
+  {
+   "id": "buys",
+   "text": "He remembers the password. **He buys bananas.**",
+   "pause": 0.2
+  },
+  {
+   "id": "every",
+   "text": "*Every banana on Earth.*",
+   "pause": 0.35
+  },
+  {
+   "id": "fact",
+   "text": "Real fact: millions of Bitcoin are lost forever. Usually not to monkeys.",
+   "pause": 0.3
+  },
+  {
+   "id": "loop",
+   "text": "Anyway. You make a new password. And write it on a banana.",
+   "pause": 1.6
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "hook",
+   "billion",
+   0,
+   0.6
+  ],
+  [
+   "boing",
+   "hook",
+   "banana",
+   0.05,
+   0.45
+  ],
+  [
+   "pop",
+   "eat",
+   "eats",
+   0.05,
+   0.6
+  ],
+  [
+   "scratch",
+   "eat",
+   "banana",
+   0.3,
+   0.5
+  ],
+  [
+   "chaching",
+   "buy",
+   "million",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "talk",
+   null,
+   0,
+   0.35
+  ],
+  [
+   "pop",
+   "talk",
+   "translator",
+   0,
+   0.45
+  ],
+  [
+   "ding",
+   "lawyer",
+   "lawyer",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "bill",
+   "banana",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "owe",
+   "bananas",
+   0.05,
+   0.5
+  ],
+  [
+   "click",
+   "dark",
+   "typing",
+   0.55,
+   0.6
+  ],
+  [
+   "click",
+   "dark",
+   "typing",
+   0.85,
+   0.55
+  ],
+  [
+   "click",
+   "dark",
+   "typing",
+   1.15,
+   0.6
+  ],
+  [
+   "boom",
+   "dark",
+   "typing",
+   1.35,
+   0.8
+  ],
+  [
+   "ding",
+   "buys",
+   "bananas",
+   0,
+   0.55
+  ],
+  [
+   "zoom",
+   "every",
+   null,
+   -0.15,
+   0.45
+  ],
+  [
+   "crash",
+   "every",
+   "earth",
+   0.05,
+   0.8
+  ],
+  [
+   "pop",
+   "fact",
+   "monkeys",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "loop",
+   "banana",
+   0,
+   0.5
+  ]
+ ]
+}

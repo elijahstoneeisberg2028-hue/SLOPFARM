@@ -8,7 +8,7 @@
  *   head.turn looks left/right (+ = to the figure's left), head.tilt nods down.
  * A standing adult is 1.8 tall; origin between the feet; faces +Z.
  */
-import React, {useMemo} from 'react';
+import React, {createContext, useContext, useMemo} from 'react';
 import * as THREE from 'three';
 import {random} from 'remotion';
 import {color} from '../../../design/tokens';
@@ -105,7 +105,10 @@ export const runPose = (phase: number, amount = 1): Pose => {
 /* ------------------------------------------------------------------ outfits */
 export type Outfit = 'generic' | 'businessperson' | 'investor' | 'banker' | 'executive' | 'worker';
 export type Expression = 'neutral' | 'happy' | 'worried' | 'shocked' | 'angry' | 'smug';
-export type Hair = 'none' | 'short' | 'bun' | 'cap';
+export type Hair = 'none' | 'short' | 'bun' | 'cap' | 'long' | 'bob' | 'curly' | 'side' | 'buzz' | 'spiky' | 'ponytail' | 'beanie' | 'bald';
+export type Facial = 'none' | 'beard' | 'mustache' | 'goatee';
+export type HeadShape = 'round' | 'long' | 'wide';
+export type Build = 'regular' | 'slim' | 'wide';
 
 type OutfitSpec = {
 	jacket?: THREE.Material;
@@ -154,14 +157,25 @@ const D = {
 	limbR: 0.052,
 };
 
-const Seg: React.FC<{len: number; r: number; material: THREE.Material; r2?: number}> = ({len, r, material}) => (
-	<mesh position={[0, -len / 2, 0]} castShadow receiveShadow material={material}>
-		<capsuleGeometry args={[r, Math.max(0.001, len - r * 2 + 0.02), 6, 12]} />
-	</mesh>
-);
+/** "Chunky" figures (the Dec 2026 low-poly look): thick six-sided block limbs with flat ends, short sleeves,
+ *  big block hands and a boxy torso. Switched on for everything inside <Stage3D lowPoly>. */
+export const ChunkyCtx = createContext(false);
+const CHUNKY_SKIN = '#D99A6C';
+const CHUNKY_TEE = '#F1F1EE';
+const CHUNKY_PANTS = '#2F3B5C';
+const useChunky = () => useContext(ChunkyCtx);
+
+const Seg: React.FC<{len: number; r: number; material: THREE.Material; r2?: number}> = ({len, r, material}) => {
+	const chunky = useChunky();
+	return (
+		<mesh position={[0, -len / 2, 0]} castShadow receiveShadow material={material}>
+			{chunky ? <cylinderGeometry args={[r * 1.5, r * 1.32, len + 0.03, 6]} /> : <capsuleGeometry args={[r, Math.max(0.001, len - r * 2 + 0.02), 6, 12]} />}
+		</mesh>
+	);
+};
 
 /* ------------------------------------------------------------------ face */
-const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean}> = ({expression, glasses, blink}) => {
+const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean; nose?: THREE.Material}> = ({expression, glasses, blink, nose}) => {
 	const R = D.headR;
 	const z = R * 0.93;
 	const eyeY = 0.012;
@@ -230,6 +244,162 @@ const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean
 				</mesh>
 			) : null}
 			{mouth}
+			{nose ? (
+				<mesh position={[0, -0.018, z + 0.012]} rotation={[-0.25, Math.PI / 4, 0]} material={nose} castShadow>
+					<coneGeometry args={[0.024, 0.055, 4]} />
+				</mesh>
+			) : null}
+		</group>
+	);
+};
+
+/* ------------------------------------------------------------------ hair, facial hair, builds (variety) */
+const BUILD_W: Record<Build, number> = {regular: 1, slim: 0.88, wide: 1.2};
+const HEAD_SCALE: Record<HeadShape, Vec3> = {round: [0.94, 1.05, 0.96], long: [0.86, 1.16, 0.92], wide: [1.06, 0.98, 1.0]};
+const hatMats = new Map<string, THREE.Material>();
+const hatMat = (c: string) => {
+	if (!hatMats.has(c)) hatMats.set(c, mat(c, 0.9));
+	return hatMats.get(c)!;
+};
+/** Extra hair styles (head space: origin at head centre, front +Z). 'short' and 'bun' are drawn by Character itself. */
+const HairExtra: React.FC<{style: Hair; m: THREE.Material; hat: string}> = ({style, m, hat}) => {
+	const R = D.headR;
+	const cap = (rx = -0.3, scaleY = 0.85, theta = 0.52) => (
+		<mesh position={[0, 0.03, -0.012]} rotation={[rx, 0, 0]} material={m} scale={[1.0, scaleY, 1.02]} castShadow>
+			<sphereGeometry args={[R + 0.008, 16, 10, 0, Math.PI * 2, 0, Math.PI * theta]} />
+		</mesh>
+	);
+	switch (style) {
+		case 'long':
+			return (
+				<group>
+					{cap()}
+					<mesh position={[0, -0.09, -0.085]} material={m} castShadow>
+						<boxGeometry args={[0.3, 0.32, 0.09]} />
+					</mesh>
+					{[-1, 1].map((s) => (
+						<mesh key={s} position={[s * 0.138, -0.07, -0.01]} material={m} castShadow>
+							<boxGeometry args={[0.05, 0.28, 0.17]} />
+						</mesh>
+					))}
+				</group>
+			);
+		case 'bob':
+			return (
+				<group>
+					{cap(-0.2, 0.9)}
+					<mesh position={[0, -0.03, -0.07]} material={m} castShadow>
+						<boxGeometry args={[0.31, 0.17, 0.12]} />
+					</mesh>
+					{[-1, 1].map((s) => (
+						<mesh key={s} position={[s * 0.14, -0.03, 0.01]} material={m} castShadow>
+							<boxGeometry args={[0.05, 0.17, 0.2]} />
+						</mesh>
+					))}
+					<mesh position={[0, 0.09, 0.105]} rotation={[0.5, 0, 0]} material={m}>
+						<boxGeometry args={[0.24, 0.05, 0.06]} />
+					</mesh>
+				</group>
+			);
+		case 'curly':
+			return (
+				<group>
+					{cap(-0.25, 0.9)}
+					{Array.from({length: 11}, (_, i) => {
+						const a = (i / 11) * Math.PI * 2;
+						const ring = i % 2 ? 0.1 : 0.06;
+						return (
+							<mesh key={i} position={[Math.sin(a) * ring, 0.12 + (i % 3) * 0.015, Math.cos(a) * ring - 0.02]} material={m} castShadow>
+								<sphereGeometry args={[0.055, 7, 5]} />
+							</mesh>
+						);
+					})}
+				</group>
+			);
+		case 'side':
+			return (
+				<group>
+					{cap(-0.3, 0.85)}
+					<mesh position={[0.03, 0.115, 0.08]} rotation={[0.35, 0, -0.35]} material={m} castShadow>
+						<boxGeometry args={[0.22, 0.05, 0.12]} />
+					</mesh>
+				</group>
+			);
+		case 'buzz':
+			return cap(-0.25, 0.78, 0.46);
+		case 'spiky':
+			return (
+				<group>
+					{cap(-0.3, 0.8)}
+					{Array.from({length: 7}, (_, i) => {
+						const a = ((i - 3) / 3) * 0.9;
+						return (
+							<mesh key={i} position={[Math.sin(a) * 0.08, 0.15, Math.cos(a) * 0.02 - 0.02]} rotation={[-0.2, 0, -a * 0.6]} material={m} castShadow>
+								<coneGeometry args={[0.035, 0.1, 4]} />
+							</mesh>
+						);
+					})}
+				</group>
+			);
+		case 'ponytail':
+			return (
+				<group>
+					{cap(-0.35, 0.85)}
+					<mesh position={[0, 0.02, -0.16]} rotation={[0.5, 0, 0]} material={m} castShadow>
+						<cylinderGeometry args={[0.035, 0.02, 0.2, 6]} />
+					</mesh>
+				</group>
+			);
+		case 'beanie':
+			return (
+				<group>
+					<mesh position={[0, 0.04, -0.01]} rotation={[-0.2, 0, 0]} material={hatMat(hat)} scale={[1.04, 1.0, 1.06]} castShadow>
+						<sphereGeometry args={[R + 0.012, 14, 9, 0, Math.PI * 2, 0, Math.PI * 0.5]} />
+					</mesh>
+					<mesh position={[0, 0.04, -0.01]} rotation={[-0.2, 0, 0]} material={hatMat(hat)} castShadow>
+						<cylinderGeometry args={[R + 0.022, R + 0.022, 0.05, 10]} />
+					</mesh>
+					<mesh position={[0, 0.19, -0.04]} material={hatMat('#F4F1EA')} castShadow>
+						<sphereGeometry args={[0.03, 6, 4]} />
+					</mesh>
+				</group>
+			);
+		case 'bald':
+			return (
+				<mesh position={[0, -0.005, -0.02]} rotation={[0.15, 0, 0]} material={m}>
+					<torusGeometry args={[R - 0.005, 0.022, 4, 12, Math.PI * 1.1]} />
+				</mesh>
+			);
+		default:
+			return null;
+	}
+};
+/** Beard / moustache / goatee in the hair colour (head space). */
+const FacialHair: React.FC<{kind: Facial; m: THREE.Material}> = ({kind, m}) => {
+	if (kind === 'none') return null;
+	const R = D.headR;
+	const z = R * 0.93;
+	const tache = (
+		<mesh position={[0, -0.038, z + 0.004]} material={m}>
+			<boxGeometry args={[0.075, 0.018, 0.02]} />
+		</mesh>
+	);
+	if (kind === 'mustache') return tache;
+	if (kind === 'goatee')
+		return (
+			<group>
+				{tache}
+				<mesh position={[0, -0.105, z - 0.03]} material={m}>
+					<boxGeometry args={[0.05, 0.05, 0.05]} />
+				</mesh>
+			</group>
+		);
+	return (
+		<group>
+			{tache}
+			<mesh material={m} scale={[1.0, 1.06, 1.0]} castShadow>
+				<sphereGeometry args={[R + 0.01, 14, 9, -Math.PI * 0.12, Math.PI * 1.24, Math.PI * 0.66, Math.PI * 0.34]} />
+			</mesh>
 		</group>
 	);
 };
@@ -248,6 +418,13 @@ export type CharacterProps = {
 	/** Tie / accent material override. */
 	accent?: 'gold' | 'crimson' | 'cream';
 	hair?: Hair;
+	/** Facial hair (uses the hair colour). */
+	facial?: Facial;
+	headShape?: HeadShape;
+	/** Body width: slim / regular / wide. */
+	build?: Build;
+	/** Beanie colour for hair="beanie". */
+	hatColor?: string;
 	/** Eyes closed this frame. */
 	blink?: boolean;
 	/** Whole-figure opacity (0..1) for fades. */
@@ -261,7 +438,49 @@ export type CharacterProps = {
 	headProp?: React.ReactNode;
 	/** Hair colour override (default near-black), e.g. '#D9D9DE' for grey. */
 	hairColor?: string;
+	/** Force glasses on/off regardless of outfit. */
+	glasses?: boolean;
+	/** Glossy black leather moto jacket (shiny material, wide collar + lapels, silver zips) over a dark tee. */
+	leather?: boolean;
+	/** Override the trouser colour (otherwise skin/outfit). */
+	legs?: string;
 };
+
+/** Glossy black leather (moto jacket). */
+const LEATHER = new THREE.MeshStandardMaterial({color: new THREE.Color('#0E0E10'), roughness: 0.2, metalness: 0.25, envMapIntensity: 1.6});
+const ZIP = new THREE.MeshStandardMaterial({color: new THREE.Color('#D8DCE2'), roughness: 0.2, metalness: 1, envMapIntensity: 1.4});
+const TEE = new THREE.MeshStandardMaterial({color: new THREE.Color('#202023'), roughness: 0.9});
+
+/** Moto-jacket details on the torso (torso group: waist at origin, front +Z): dark tee in the V, wide glossy lapels,
+ *  a stand-up collar, an off-centre silver zip and two zipped chest pockets. */
+const LeatherDetails: React.FC = () => (
+	<group>
+		{/* tee in the open V */}
+		<mesh position={[0, 0.36, 0.112]} rotation={[0.12, 0, Math.PI]} material={TEE}>
+			<coneGeometry args={[0.075, 0.2, 3]} />
+		</mesh>
+		{/* lapels */}
+		{[-1, 1].map((s) => (
+			<mesh key={s} position={[s * 0.075, 0.37, 0.118]} rotation={[0.18, s * 0.12, s * -0.42]} material={LEATHER} castShadow>
+				<boxGeometry args={[0.085, 0.2, 0.022]} />
+			</mesh>
+		))}
+		{/* stand-up collar */}
+		<mesh position={[0, 0.47, -0.005]} rotation={[0.08, 0, 0]} material={LEATHER} scale={[1, 1, 0.82]}>
+			<cylinderGeometry args={[0.085, 0.1, 0.06, 18, 1, true]} />
+		</mesh>
+		{/* off-centre zip */}
+		<mesh position={[0.045, 0.16, 0.122]} rotation={[0.08, 0, 0.07]} material={ZIP}>
+			<boxGeometry args={[0.008, 0.26, 0.008]} />
+		</mesh>
+		{/* chest pocket zips */}
+		{[-1, 1].map((s) => (
+			<mesh key={`p${s}`} position={[s * 0.09, 0.26, 0.116]} rotation={[0.1, 0, s * 0.5]} material={ZIP}>
+				<boxGeometry args={[0.006, 0.075, 0.006]} />
+			</mesh>
+		))}
+	</group>
+);
 
 const useFaded = (base: THREE.Material, opacity: number, override?: string) =>
 	useMemo(() => {
@@ -293,17 +512,32 @@ export const Character: React.FC<CharacterProps> = ({
 	top,
 	headProp,
 	hairColor,
+	glasses,
+	leather = false,
+	legs,
+	facial = 'none',
+	headShape = 'round',
+	build = 'regular',
+	hatColor = '#C0392B',
 }) => {
 	const o = OUTFITS[outfit];
 	const hairM = useMemo(() => (hairColor ? mat(hairColor, 0.85) : CLOTH.hair), [hairColor]);
 	const q = Math.round(opacity * 20) / 20; // quantise to limit material clones
-	const skinM = useFaded(MAT.clay, q, skin);
-	const jacketM = useFaded(o.jacket ?? o.vest ?? MAT.clay, q, o.jacket || o.vest ? undefined : (top ?? skin));
-	const trouserM = useFaded(o.trousers ?? MAT.clay, q, o.trousers ? undefined : skin);
+	const chunkyNow = useChunky();
+	// chunky look: warm tan skin and a plain white tee unless the scene says otherwise
+	const skinC = skin ?? (chunkyNow ? CHUNKY_SKIN : undefined);
+	const topC = top ?? (chunkyNow && !o.jacket && !o.vest ? CHUNKY_TEE : undefined);
+	const skinM = useFaded(MAT.clay, q, skinC);
+	const jacketBase = useFaded(o.jacket ?? o.vest ?? MAT.clay, q, o.jacket || o.vest ? undefined : (topC ?? skinC));
+	const jacketM = useMemo(() => (leather ? LEATHER : jacketBase), [leather, jacketBase]);
+	const trouserM = useFaded(o.trousers ?? MAT.clay, q, legs ?? (o.trousers ? undefined : chunkyNow ? CHUNKY_PANTS : skinC));
 	const shoeM = useFaded(o.shoes, q);
 	const tieM = accent === 'gold' ? MAT.gold : accent === 'crimson' ? MAT.crimson : accent === 'cream' ? MAT.paper : o.tie;
-	const sleeveM = o.jacket || top ? jacketM : skinM;
+	const sleeveM = o.jacket || topC ? jacketM : skinM;
 	const hairStyle = hair ?? o.hair;
+	const chunky = useChunky();
+	// chunky T-shirt figures: short sleeves, bare forearms
+	const forearmM = chunky && topC && !o.jacket ? skinM : sleeveM;
 
 	const Arm: React.FC<{side: 1 | -1; l: Limb; children?: React.ReactNode}> = ({side, l, children}) => (
 		<group position={[side * D.shoulderX, 0, 0]} rotation={[0, 0, side * l.out]}>
@@ -311,10 +545,10 @@ export const Character: React.FC<CharacterProps> = ({
 				<group rotation={[0, side * (l.twist ?? 0), 0]}>
 				<Seg len={D.upperArm} r={D.limbR + 0.004} material={sleeveM} />
 				<group position={[0, -D.upperArm + 0.02, 0]} rotation={[-l.bend, 0, 0]}>
-					<Seg len={D.forearm} r={D.limbR - 0.004} material={sleeveM} />
+					<Seg len={D.forearm} r={D.limbR - 0.004} material={forearmM} />
 					<group position={[0, -D.forearm, 0]}>
-						<mesh castShadow material={skinM} scale={[0.95, 1.15, 0.8]}>
-							<sphereGeometry args={[0.056, 14, 12]} />
+						<mesh castShadow material={skinM} position={chunky ? [0, -0.03, 0] : [0, 0, 0]} scale={chunky ? [1, 1, 1] : [0.95, 1.15, 0.8]}>
+							{chunky ? <boxGeometry args={[0.085, 0.12, 0.065]} /> : <sphereGeometry args={[0.056, 14, 12]} />}
 						</mesh>
 						{children ? <group position={[0, -0.06, 0.02]}>{children}</group> : null}
 					</group>
@@ -340,19 +574,20 @@ export const Character: React.FC<CharacterProps> = ({
 	const p = pose;
 	return (
 		<group position={position} rotation={[0, facing, 0]} scale={scale}>
-			<group position={[0, p.lift, 0]}>
+			<group position={[0, p.lift, 0]} scale={[BUILD_W[build], 1, BUILD_W[build]]}>
 				<Leg side={-1} l={p.lLeg} />
 				<Leg side={1} l={p.rLeg} />
 				{/* pelvis */}
 				<mesh position={[0, D.hipY + 0.02, 0]} castShadow material={trouserM} scale={[1, 0.75, 0.75]}>
-					<sphereGeometry args={[0.15, 18, 14]} />
+					{chunky ? <cylinderGeometry args={[0.17, 0.15, 0.2, 6]} /> : <sphereGeometry args={[0.15, 18, 14]} />}
 				</mesh>
 				{/* upper body pivots at the waist */}
 				<group position={[0, D.hipY + 0.05, 0]} rotation={[p.spine, 0, 0]}>
 					{/* torso */}
-					<mesh position={[0, 0.25, 0]} castShadow receiveShadow material={o.jacket || o.vest || top ? jacketM : skinM} scale={[1, 1, 0.72]}>
-						<capsuleGeometry args={[0.165, 0.2, 8, 18]} />
+					<mesh position={[0, 0.25, 0]} castShadow receiveShadow material={o.jacket || o.vest || topC ? jacketM : skinM} scale={[1, 1, 0.72]}>
+						{chunky ? <cylinderGeometry args={[0.21, 0.17, 0.52, 6]} /> : <capsuleGeometry args={[0.165, 0.2, 8, 18]} />}
 					</mesh>
+					{leather ? <LeatherDetails /> : null}
 					{o.shirt ? (
 						<group position={[0, 0.36, 0.118]}>
 							<mesh rotation={[0.18, 0, Math.PI]} material={MAT.paper}>
@@ -372,7 +607,7 @@ export const Character: React.FC<CharacterProps> = ({
 					) : null}
 					{/* shoulders + arms */}
 					<group position={[0, D.shoulderY - D.hipY - 0.05, 0]}>
-						<mesh castShadow material={o.jacket || top ? jacketM : skinM} scale={[1.55, 0.45, 0.62]}>
+						<mesh castShadow material={o.jacket || topC ? jacketM : skinM} scale={[1.55, 0.45, 0.62]}>
 							<sphereGeometry args={[0.15, 18, 12]} />
 						</mesh>
 						<Arm side={-1} l={p.lArm}>
@@ -384,19 +619,21 @@ export const Character: React.FC<CharacterProps> = ({
 					</group>
 					{/* neck + head */}
 					<mesh position={[0, D.headY - D.hipY - 0.19, 0]} castShadow material={skinM}>
-						<cylinderGeometry args={[0.045, 0.055, 0.1, 12]} />
+						{chunky ? <cylinderGeometry args={[0.055, 0.062, 0.12, 6]} /> : <cylinderGeometry args={[0.045, 0.055, 0.1, 12]} />}
 					</mesh>
-					<group position={[0, D.headY - D.hipY - 0.05, 0]} rotation={[p.head.tilt, p.head.turn, 0]}>
-						<mesh castShadow receiveShadow material={skinM} scale={[0.94, 1.05, 0.96]}>
+					<group position={[0, D.headY - D.hipY - 0.05, 0]} rotation={[p.head.tilt, p.head.turn, 0]} scale={[1 / BUILD_W[build], 1, 1 / BUILD_W[build]]}>
+						<mesh castShadow receiveShadow material={skinM} scale={HEAD_SCALE[headShape]}>
 							<sphereGeometry args={[D.headR, 28, 22]} />
 						</mesh>
-						<Face expression={expression} glasses={o.glasses} blink={blink} />
+						<Face expression={expression} glasses={glasses ?? o.glasses} blink={blink} nose={chunky ? skinM : undefined} />
 						{headProp}
 						{hairStyle === 'short' ? (
 							<mesh position={[0, 0.035, -0.012]} rotation={[-0.35, 0, 0]} material={hairM} scale={[0.99, 0.82, 1]}>
 								<sphereGeometry args={[D.headR + 0.006, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.5]} />
 							</mesh>
 						) : null}
+						<HairExtra style={hairStyle} m={hairM} hat={hatColor} />
+						<FacialHair kind={facial} m={hairM} />
 						{hairStyle === 'bun' ? (
 							<group>
 								<mesh position={[0, 0.03, -0.015]} rotation={[-0.45, 0, 0]} material={hairM} scale={[1, 0.85, 1]}>
@@ -534,3 +771,46 @@ export const GALLERY_CHARACTERS: GalleryItem[] = [
 	{name: 'banker-smug', label: 'Banker · smug', render: () => <Character outfit="banker" pose={POSES.smug} expression="smug" />},
 	{name: 'crowd', label: 'Crowd', fit: 0.5, render: (f) => <Crowd count={7} center={[0, 0, 0]} spread={[3, 1.6]} frame={f} mode="walk" />},
 ];
+
+/** The Money Mistakes hero in the chunky look: signature yellow tee, jeans, short dark hair. Spread into <Character {...HERO}/>. */
+export const HERO = {outfit: 'generic' as Outfit, top: '#F5C518', legs: '#2E3A55', hair: 'short' as Hair};
+
+/* ------------------------------------------------------------------ random people */
+export const SKIN_TONES = ['#F2CDB0', '#E8B994', '#D99A6C', '#BE8256', '#9A6440', '#6E452C'];
+const HAIR_COLORS = ['#1E1A17', '#1E1A17', '#3B2618', '#6B4423', '#A8743F', '#D8B66A', '#B7B2AA', '#8A2E1E'];
+const TOPS = ['#E74C3C', '#3E7CB1', '#27AE60', '#8E44AD', '#E67E22', '#F4F1EA', '#2C3E50', '#16A085', '#D35480', '#7F8C8D', '#C0392B', '#5DADE2'];
+const PANTS = ['#2E3A55', '#3B3B3B', '#5A4632', '#2C3E50', '#6B6B6B', '#1F2A44', '#7A6A4F'];
+const STYLES: Hair[] = ['short', 'long', 'bob', 'curly', 'side', 'buzz', 'spiky', 'ponytail', 'beanie', 'bald', 'bun'];
+/** A random but repeatable background person (same seed → same person). Spread into <Character {...person('a1')} />.
+ *  Never uses the hero's yellow tee. */
+/** Well-mixed 0..1 hash (FNV-1a + a mulberry32 step): nearby seeds like "cast1"/"cast2" get unrelated values. */
+const hash01 = (str: string) => {
+	let h = 2166136261;
+	for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619);
+	let t = (h += 0x6d2b79f5);
+	t = Math.imul(t ^ (t >>> 15), t | 1);
+	t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+	return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+};
+export const person = (seed: string) => {
+	const r = (k: string) => hash01(`${k}|${seed}|${k}`);
+	const pick = <T,>(arr: readonly T[], k: string): T => arr[Math.floor(r(k) * arr.length)]!;
+	const hair = pick(STYLES, 'hair');
+	const older = r('age') > 0.8;
+	const facialRoll = r('facial');
+	const longHair = hair === 'long' || hair === 'bob' || hair === 'ponytail' || hair === 'bun';
+	const facial: Facial = longHair ? 'none' : facialRoll > 0.8 ? 'beard' : facialRoll > 0.68 ? 'mustache' : facialRoll > 0.6 ? 'goatee' : 'none';
+	return {
+		outfit: 'generic' as Outfit,
+		skin: pick(SKIN_TONES, 'skin'),
+		top: pick(TOPS, 'top'),
+		legs: pick(PANTS, 'legs'),
+		hair,
+		hairColor: older ? '#C9C4BC' : pick(HAIR_COLORS, 'hc'),
+		hatColor: pick(TOPS, 'hat'),
+		facial,
+		headShape: pick<HeadShape>(['round', 'round', 'long', 'wide'], 'head'),
+		build: pick<Build>(['regular', 'regular', 'slim', 'wide'], 'build'),
+		glasses: r('glasses') > 0.78,
+	};
+};

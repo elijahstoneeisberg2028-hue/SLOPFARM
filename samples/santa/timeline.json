@@ -1,0 +1,1030 @@
+{
+ "fps": 30,
+ "end": 598,
+ "scenes": {
+  "hook": 0,
+  "island": 94,
+  "swear": 138,
+  "quit": 183,
+  "riot": 241,
+  "back": 288,
+  "oath": 335,
+  "list": 379,
+  "her": 426,
+  "once": 492,
+  "loop": 532
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You're",
+   "start": 0,
+   "end": 5,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Santa.",
+   "start": 5,
+   "end": 14,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 19,
+   "end": 20,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "told",
+   "start": 20,
+   "end": 24,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 24,
+   "end": 28,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "date",
+   "start": 28,
+   "end": 34,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "how",
+   "start": 34,
+   "end": 37,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "the",
+   "start": 37,
+   "end": 41,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "sleigh",
+   "start": 41,
+   "end": 49,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "flies.",
+   "start": 49,
+   "end": 57,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "She",
+   "start": 61,
+   "end": 64,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "works",
+   "start": 64,
+   "end": 68,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "for",
+   "start": 68,
+   "end": 73,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "the",
+   "start": 73,
+   "end": 75,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "Easter",
+   "start": 75,
+   "end": 80,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "Bunny.",
+   "start": 80,
+   "end": 85,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "island",
+   "text": "Now",
+   "start": 94,
+   "end": 99,
+   "emphasis": null
+  },
+  {
+   "scene": "island",
+   "text": "Easter",
+   "start": 99,
+   "end": 108,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "island",
+   "text": "Island",
+   "start": 108,
+   "end": 116,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "island",
+   "text": "has",
+   "start": 116,
+   "end": 121,
+   "emphasis": null
+  },
+  {
+   "scene": "island",
+   "text": "sleighs.",
+   "start": 121,
+   "end": 133,
+   "emphasis": null
+  },
+  {
+   "scene": "swear",
+   "text": "You",
+   "start": 138,
+   "end": 142,
+   "emphasis": null
+  },
+  {
+   "scene": "swear",
+   "text": "swear",
+   "start": 142,
+   "end": 150,
+   "emphasis": null
+  },
+  {
+   "scene": "swear",
+   "text": "you",
+   "start": 150,
+   "end": 156,
+   "emphasis": null
+  },
+  {
+   "scene": "swear",
+   "text": "told",
+   "start": 156,
+   "end": 161,
+   "emphasis": null
+  },
+  {
+   "scene": "swear",
+   "text": "her",
+   "start": 161,
+   "end": 164,
+   "emphasis": null
+  },
+  {
+   "scene": "swear",
+   "text": "nothing.",
+   "start": 164,
+   "end": 169,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "You",
+   "start": 183,
+   "end": 187,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "quit.",
+   "start": 187,
+   "end": 194,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "You",
+   "start": 199,
+   "end": 200,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "put",
+   "start": 200,
+   "end": 204,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "yourself",
+   "start": 204,
+   "end": 213,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "on",
+   "start": 213,
+   "end": 217,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "the",
+   "start": 217,
+   "end": 220,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "naughty",
+   "start": 220,
+   "end": 226,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "quit",
+   "text": "list.",
+   "start": 226,
+   "end": 233,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "riot",
+   "text": "The",
+   "start": 241,
+   "end": 245,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "riot",
+   "text": "elves",
+   "start": 245,
+   "end": 251,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "riot",
+   "text": "riot.",
+   "start": 256,
+   "end": 261,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "back",
+   "text": "Eleven",
+   "start": 288,
+   "end": 296,
+   "emphasis": null
+  },
+  {
+   "scene": "back",
+   "text": "days",
+   "start": 296,
+   "end": 303,
+   "emphasis": null
+  },
+  {
+   "scene": "back",
+   "text": "later,",
+   "start": 303,
+   "end": 310,
+   "emphasis": null
+  },
+  {
+   "scene": "back",
+   "text": "you're",
+   "start": 314,
+   "end": 318,
+   "emphasis": null
+  },
+  {
+   "scene": "back",
+   "text": "back.",
+   "start": 318,
+   "end": 323,
+   "emphasis": null
+  },
+  {
+   "scene": "oath",
+   "text": "Now",
+   "start": 335,
+   "end": 344,
+   "emphasis": null
+  },
+  {
+   "scene": "oath",
+   "text": "you're",
+   "start": 344,
+   "end": 351,
+   "emphasis": null
+  },
+  {
+   "scene": "oath",
+   "text": "under",
+   "start": 351,
+   "end": 356,
+   "emphasis": null
+  },
+  {
+   "scene": "oath",
+   "text": "oath.",
+   "start": 356,
+   "end": 364,
+   "emphasis": null
+  },
+  {
+   "scene": "list",
+   "text": "You",
+   "start": 379,
+   "end": 382,
+   "emphasis": null
+  },
+  {
+   "scene": "list",
+   "text": "make",
+   "start": 382,
+   "end": 385,
+   "emphasis": null
+  },
+  {
+   "scene": "list",
+   "text": "a",
+   "start": 385,
+   "end": 390,
+   "emphasis": null
+  },
+  {
+   "scene": "list",
+   "text": "list.",
+   "start": 390,
+   "end": 395,
+   "emphasis": null
+  },
+  {
+   "scene": "list",
+   "text": "You",
+   "start": 398,
+   "end": 399,
+   "emphasis": null
+  },
+  {
+   "scene": "list",
+   "text": "check",
+   "start": 399,
+   "end": 404,
+   "emphasis": null
+  },
+  {
+   "scene": "list",
+   "text": "it",
+   "start": 404,
+   "end": 408,
+   "emphasis": null
+  },
+  {
+   "scene": "list",
+   "text": "twice.",
+   "start": 408,
+   "end": 413,
+   "emphasis": null
+  },
+  {
+   "scene": "her",
+   "text": "Did",
+   "start": 426,
+   "end": 430,
+   "emphasis": null
+  },
+  {
+   "scene": "her",
+   "text": "you",
+   "start": 430,
+   "end": 434,
+   "emphasis": null
+  },
+  {
+   "scene": "her",
+   "text": "check",
+   "start": 434,
+   "end": 440,
+   "emphasis": null
+  },
+  {
+   "scene": "her",
+   "text": "her",
+   "start": 440,
+   "end": 446,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "her",
+   "text": "twice?",
+   "start": 446,
+   "end": 452,
+   "emphasis": null
+  },
+  {
+   "scene": "once",
+   "text": "Once.",
+   "start": 492,
+   "end": 495,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 532,
+   "end": 536,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 536,
+   "end": 539,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "call",
+   "start": 539,
+   "end": 544,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "your",
+   "start": 544,
+   "end": 547,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "date.",
+   "start": 547,
+   "end": 552,
+   "emphasis": null
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 19,
+   "words": [
+    {
+     "text": "You're",
+     "start": 0,
+     "end": 5,
+     "emphasis": null
+    },
+    {
+     "text": "Santa.",
+     "start": 5,
+     "end": 14,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 19,
+   "end": 34,
+   "words": [
+    {
+     "text": "You",
+     "start": 19,
+     "end": 20,
+     "emphasis": null
+    },
+    {
+     "text": "told",
+     "start": 20,
+     "end": 24,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 24,
+     "end": 28,
+     "emphasis": null
+    },
+    {
+     "text": "date",
+     "start": 28,
+     "end": 34,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 34,
+   "end": 61,
+   "words": [
+    {
+     "text": "how",
+     "start": 34,
+     "end": 37,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 37,
+     "end": 41,
+     "emphasis": null
+    },
+    {
+     "text": "sleigh",
+     "start": 41,
+     "end": 49,
+     "emphasis": null
+    },
+    {
+     "text": "flies.",
+     "start": 49,
+     "end": 57,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "end": 73,
+   "words": [
+    {
+     "text": "She",
+     "start": 61,
+     "end": 64,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "works",
+     "start": 64,
+     "end": 68,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "for",
+     "start": 68,
+     "end": 73,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 73,
+   "end": 94,
+   "words": [
+    {
+     "text": "the",
+     "start": 73,
+     "end": 75,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "Easter",
+     "start": 75,
+     "end": 80,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "Bunny.",
+     "start": 80,
+     "end": 85,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 94,
+   "end": 116,
+   "words": [
+    {
+     "text": "Now",
+     "start": 94,
+     "end": 99,
+     "emphasis": null
+    },
+    {
+     "text": "Easter",
+     "start": 99,
+     "end": 108,
+     "emphasis": "gold"
+    },
+    {
+     "text": "Island",
+     "start": 108,
+     "end": 116,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 116,
+   "end": 138,
+   "words": [
+    {
+     "text": "has",
+     "start": 116,
+     "end": 121,
+     "emphasis": null
+    },
+    {
+     "text": "sleighs.",
+     "start": 121,
+     "end": 133,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 138,
+   "end": 150,
+   "words": [
+    {
+     "text": "You",
+     "start": 138,
+     "end": 142,
+     "emphasis": null
+    },
+    {
+     "text": "swear",
+     "start": 142,
+     "end": 150,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 150,
+   "end": 179,
+   "words": [
+    {
+     "text": "you",
+     "start": 150,
+     "end": 156,
+     "emphasis": null
+    },
+    {
+     "text": "told",
+     "start": 156,
+     "end": 161,
+     "emphasis": null
+    },
+    {
+     "text": "her",
+     "start": 161,
+     "end": 164,
+     "emphasis": null
+    },
+    {
+     "text": "nothing.",
+     "start": 164,
+     "end": 169,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 183,
+   "end": 199,
+   "words": [
+    {
+     "text": "You",
+     "start": 183,
+     "end": 187,
+     "emphasis": null
+    },
+    {
+     "text": "quit.",
+     "start": 187,
+     "end": 194,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 199,
+   "end": 213,
+   "words": [
+    {
+     "text": "You",
+     "start": 199,
+     "end": 200,
+     "emphasis": null
+    },
+    {
+     "text": "put",
+     "start": 200,
+     "end": 204,
+     "emphasis": null
+    },
+    {
+     "text": "yourself",
+     "start": 204,
+     "end": 213,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 213,
+   "end": 241,
+   "words": [
+    {
+     "text": "on",
+     "start": 213,
+     "end": 217,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 217,
+     "end": 220,
+     "emphasis": null
+    },
+    {
+     "text": "naughty",
+     "start": 220,
+     "end": 226,
+     "emphasis": "gold"
+    },
+    {
+     "text": "list.",
+     "start": 226,
+     "end": 233,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 241,
+   "end": 271,
+   "words": [
+    {
+     "text": "The",
+     "start": 241,
+     "end": 245,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "elves",
+     "start": 245,
+     "end": 251,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "riot.",
+     "start": 256,
+     "end": 261,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 288,
+   "end": 314,
+   "words": [
+    {
+     "text": "Eleven",
+     "start": 288,
+     "end": 296,
+     "emphasis": null
+    },
+    {
+     "text": "days",
+     "start": 296,
+     "end": 303,
+     "emphasis": null
+    },
+    {
+     "text": "later,",
+     "start": 303,
+     "end": 310,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 314,
+   "end": 333,
+   "words": [
+    {
+     "text": "you're",
+     "start": 314,
+     "end": 318,
+     "emphasis": null
+    },
+    {
+     "text": "back.",
+     "start": 318,
+     "end": 323,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 335,
+   "end": 374,
+   "words": [
+    {
+     "text": "Now",
+     "start": 335,
+     "end": 344,
+     "emphasis": null
+    },
+    {
+     "text": "you're",
+     "start": 344,
+     "end": 351,
+     "emphasis": null
+    },
+    {
+     "text": "under",
+     "start": 351,
+     "end": 356,
+     "emphasis": null
+    },
+    {
+     "text": "oath.",
+     "start": 356,
+     "end": 364,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 379,
+   "end": 398,
+   "words": [
+    {
+     "text": "You",
+     "start": 379,
+     "end": 382,
+     "emphasis": null
+    },
+    {
+     "text": "make",
+     "start": 382,
+     "end": 385,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 385,
+     "end": 390,
+     "emphasis": null
+    },
+    {
+     "text": "list.",
+     "start": 390,
+     "end": 395,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 398,
+   "end": 423,
+   "words": [
+    {
+     "text": "You",
+     "start": 398,
+     "end": 399,
+     "emphasis": null
+    },
+    {
+     "text": "check",
+     "start": 399,
+     "end": 404,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 404,
+     "end": 408,
+     "emphasis": null
+    },
+    {
+     "text": "twice.",
+     "start": 408,
+     "end": 413,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 426,
+   "end": 440,
+   "words": [
+    {
+     "text": "Did",
+     "start": 426,
+     "end": 430,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 430,
+     "end": 434,
+     "emphasis": null
+    },
+    {
+     "text": "check",
+     "start": 434,
+     "end": 440,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 440,
+   "end": 462,
+   "words": [
+    {
+     "text": "her",
+     "start": 440,
+     "end": 446,
+     "emphasis": "gold"
+    },
+    {
+     "text": "twice?",
+     "start": 446,
+     "end": 452,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 492,
+   "end": 505,
+   "words": [
+    {
+     "text": "Once.",
+     "start": 492,
+     "end": 495,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 532,
+   "end": 544,
+   "words": [
+    {
+     "text": "So",
+     "start": 532,
+     "end": 536,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 536,
+     "end": 539,
+     "emphasis": null
+    },
+    {
+     "text": "call",
+     "start": 539,
+     "end": 544,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 544,
+   "end": 562,
+   "words": [
+    {
+     "text": "your",
+     "start": 544,
+     "end": 547,
+     "emphasis": null
+    },
+    {
+     "text": "date.",
+     "start": 547,
+     "end": 552,
+     "emphasis": null
+    }
+   ]
+  }
+ ]
+}

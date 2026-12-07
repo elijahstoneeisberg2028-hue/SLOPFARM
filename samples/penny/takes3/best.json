@@ -1,0 +1,14 @@
+[
+ {
+  "id": "safe",
+  "text": "He upgrades to a medium safe.",
+  "file": "safe-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.68,
+  "wpm": 214,
+  "heard": "He upgrades to a medium safe.",
+  "take": 0,
+  "path": "samples/penny/takes3/safe-t0.wav"
+ }
+]

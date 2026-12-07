@@ -1,0 +1,24 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2674.51it/s]
+{"event": "loaded", "s": 9.7}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cow", "file": "cow-t0.wav", "utmos": NaN, "wer": 0.5, "seconds": 2.72, "wpm": 176, "heard": "Your co-workers are thrilled. You are your co-workers.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cow", "file": "cow-t1.wav", "utmos": NaN, "wer": 0.5, "seconds": 2.72, "wpm": 176, "heard": "Your co-workers are thrilled. You are your co-workers.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cow", "file": "cow-t2.wav", "utmos": NaN, "wer": 0.5, "seconds": 2.56, "wpm": 188, "heard": "Your co-workers are thrilled. You are your co-workers.", "take": 2}
+{"event": "done"}

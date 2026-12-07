@@ -1,0 +1,158 @@
+{
+ "title": "Money Mistakes - You Went Back to 2010 With One Dollar",
+ "note": "FICTIONAL comedy sketch (3D), sequel to #3 Broke 2010 (65.6% stayed, 105% avg view). Made-up characters only (you, Chewbert, a cafe boss); no real people, brands or companies. Not financial advice. From the 6 Dec stats: premise statement first (you + money + 2010 by ~1.7 s; frame 0 already shows you in 2010 holding $1 with Chewbert stepping out of the washing-machine time machine behind you), rule-engine callback (Chewbert's chew = a purchase, as in Credit Card), tight domino chain, 4-5 side gags, Chewbert never starts a line (recogniser hears 'Schubert'), one real line, Only two time jumps, both said out loud (to 2010 in line 1, 'back to today' in line 10); show a year tag (2010 / TODAY) under the counter. Three-layer loop: rich Chewbert lends you $1, you go back to 2010 'This time, alone.' -> 'You went back to 2010 with one dollar. Chewbert followed you.' (he followed anyway); last frame = frame 0 (you in 2010 holding $1, Chewbert stepping out of the washing machine behind you); counter YOUR MONEY $1 at both ends. Facts: Bitcoin first traded around $0.08 in July 2010 (1 dollar = ~12.5 BTC); in 2010 Bitcoin was mined on ordinary home CPUs (GPU mining only began late 2010). 'Billionaire' (line 10) holds for any café account over ~$20k at any BTC price above ~$4k. Build check: if the recogniser writes 'twenty ten', add a hear alias so 2010 aligns. Suggested title: 'You Went Back to 2010 With One Dollar'.",
+ "tempo": 1.2,
+ "musicStop": [
+  "broke",
+  "Broke"
+ ],
+ "musicResume": [
+  "job",
+  "job"
+ ],
+ "sfx": [
+  [
+   "zoom",
+   "hook",
+   "followed",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "plan",
+   "twelve",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   "eat",
+   "dollar",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "eat",
+   "wallet",
+   0,
+   0.4
+  ],
+  [
+   "sadtrombone",
+   "broke",
+   "Again",
+   0,
+   0.45
+  ],
+  [
+   "click",
+   "chew",
+   "keyboard",
+   0,
+   0.45
+  ],
+  [
+   "click",
+   "chew",
+   "keyboard",
+   0.08,
+   0.45
+  ],
+  [
+   "click",
+   "chew",
+   "keyboard",
+   0.16,
+   0.45
+  ],
+  [
+   "beep",
+   "chew",
+   "buy",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "spend",
+   "Bitcoin",
+   0,
+   0.5
+  ],
+  [
+   "scratch",
+   "fired",
+   "fired",
+   0,
+   0.45
+  ],
+  [
+   "ding",
+   "fired",
+   "promoted",
+   0,
+   0.45
+  ],
+  [
+   "ding",
+   "fact",
+   "fact",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "home",
+   "billionaire",
+   0,
+   0.5
+  ],
+  [
+   "sadtrombone",
+   "home",
+   "not",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   "lend",
+   "dollar",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "lend",
+   "interest",
+   0,
+   0.4
+  ],
+  [
+   "zoom",
+   "loop",
+   "back",
+   0,
+   0.45
+  ]
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You went back to 2010 with one dollar. *Chew-bert followed you.*",
+   "pause": 0.25
+  },
+  {
+   "id": "chew",
+   "text": "On day one, Chew-bert chews a keyboard. It types: **buy.**",
+   "pause": 0.3
+  },
+  {
+   "id": "home",
+   "text": "You both go back to today. Chew-bert is a **billionaire.** *You are not.*",
+   "pause": 0.35
+  }
+ ]
+}

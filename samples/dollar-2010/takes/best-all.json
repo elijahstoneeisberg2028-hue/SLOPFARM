@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/dollar-2010/takes3/hook-t6.wav"
+ },
+ {
+  "id": "plan",
+  "path": "samples/dollar-2010/takes/plan-t1.wav"
+ },
+ {
+  "id": "eat",
+  "path": "samples/dollar-2010/takes/eat-t3.wav"
+ },
+ {
+  "id": "broke",
+  "path": "samples/dollar-2010/takes/broke-t2.wav"
+ },
+ {
+  "id": "job",
+  "path": "samples/dollar-2010/takes/job-t4.wav"
+ },
+ {
+  "id": "chew",
+  "path": "samples/dollar-2010/takes2/chew-t1.wav"
+ },
+ {
+  "id": "spend",
+  "path": "samples/dollar-2010/takes/spend-t0.wav"
+ },
+ {
+  "id": "fired",
+  "path": "samples/dollar-2010/takes/fired-t1.wav"
+ },
+ {
+  "id": "fact",
+  "path": "samples/dollar-2010/takes/fact-t2.wav"
+ },
+ {
+  "id": "home",
+  "path": "samples/dollar-2010/takes3/home-t4.wav"
+ },
+ {
+  "id": "lend",
+  "path": "samples/dollar-2010/takes/lend-t2.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/dollar-2010/takes/loop-t4.wav"
+ }
+]

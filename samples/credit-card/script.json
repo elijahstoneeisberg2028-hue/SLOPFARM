@@ -1,0 +1,236 @@
+{
+ "title": "Money Mistakes - Should You Get a Credit Card?",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, Chewbert the goat, a bank caller); no real people, brands or companies; unbranded card and bank. Not financial advice. Format: calm question, rule engine (every chew = a purchase, beep + APPROVED), domino chain, three-layer loop (words, picture, story). Interest line: average US card APR is roughly 20-24% (Bankrate/LendingTree/Fed, autumn 2026). 6 Dec: hook switched from the calm question to the premise statement after Split the Bill's calm question held 50% stayed.",
+ "tempo": 1.2,
+ "musicStop": [
+  "night",
+  "three"
+ ],
+ "musicResume": [
+  "ship",
+  "cruise"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Your new credit card arrives. *Chewbert eats it.*",
+   "pause": 0.25
+  },
+  {
+   "id": "rule",
+   "text": "Now every chew goes on your card. Gum. *Four dollars.*",
+   "pause": 0.3
+  },
+  {
+   "id": "pizza",
+   "text": "Gum makes him hungry. **Pizza.**",
+   "pause": 0.25
+  },
+  {
+   "id": "park",
+   "text": "Pizza makes him thirsty. **A water park.**",
+   "pause": 0.35
+  },
+  {
+   "id": "hire",
+   "text": "The water park needs a lifeguard. *He hires you.*",
+   "pause": 0.35
+  },
+  {
+   "id": "night",
+   "text": "Lifeguards need a boat. Three in the morning. *Chew. Chew. Chew.*",
+   "pause": 0.3
+  },
+  {
+   "id": "ship",
+   "text": "**A cruise ship.**",
+   "pause": 0.4
+  },
+  {
+   "id": "phone",
+   "text": "The bank calls. Suspicious activity. *Chewbert eats the phone.*",
+   "pause": 0.25
+  },
+  {
+   "id": "bank",
+   "text": "Then he buys **the bank.**",
+   "pause": 0.4
+  },
+  {
+   "id": "owe",
+   "text": "Now you owe the bank. *The bank is a goat.*",
+   "pause": 0.35
+  },
+  {
+   "id": "bill",
+   "text": "Your bill: **nine billion dollars.** Interest: about twenty percent. *That part's real.*",
+   "pause": 0.3
+  },
+  {
+   "id": "eat",
+   "text": "Chewbert eats the bill. **Approved.**",
+   "pause": 0.35
+  },
+  {
+   "id": "mail",
+   "text": "His bank feels bad. *It mails you a new card.*",
+   "pause": 0.3
+  },
+  {
+   "id": "loop",
+   "text": "So",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "beep",
+   "rule",
+   "dollars",
+   0,
+   0.5
+  ],
+  [
+   "beep",
+   "pizza",
+   "pizza",
+   0,
+   0.5
+  ],
+  [
+   "beep",
+   "park",
+   "park",
+   0,
+   0.5
+  ],
+  [
+   "splash",
+   "park",
+   "park",
+   0.1,
+   0.45
+  ],
+  [
+   "ding",
+   "hire",
+   "you",
+   0,
+   0.4
+  ],
+  [
+   "beep",
+   "night",
+   "chew",
+   0.12,
+   0.45
+  ],
+  [
+   "beep",
+   "night",
+   "chew",
+   0.12,
+   0.45,
+   1
+  ],
+  [
+   "beep",
+   "night",
+   "chew",
+   0.12,
+   0.45,
+   2
+  ],
+  [
+   "horn",
+   "ship",
+   "cruise",
+   0,
+   0.5
+  ],
+  [
+   "beep",
+   "ship",
+   "ship",
+   0,
+   0.45
+  ],
+  [
+   "knock",
+   "phone",
+   "calls",
+   0,
+   0.35
+  ],
+  [
+   "crash",
+   "phone",
+   "phone",
+   0,
+   0.5
+  ],
+  [
+   "beep",
+   "bank",
+   "bank",
+   0,
+   0.5
+  ],
+  [
+   "thunder",
+   "bank",
+   "bank",
+   0.05,
+   0.55
+  ],
+  [
+   "boing",
+   "owe",
+   "goat",
+   0,
+   0.45
+  ],
+  [
+   "sadtrombone",
+   "bill",
+   "dollars",
+   0,
+   0.45
+  ],
+  [
+   "scratch",
+   "eat",
+   "eats",
+   0,
+   0.45
+  ],
+  [
+   "beep",
+   "eat",
+   "approved",
+   0,
+   0.55
+  ],
+  [
+   "chaching",
+   "eat",
+   "approved",
+   0.1,
+   0.4
+  ],
+  [
+   "paper",
+   "mail",
+   "card",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "loop",
+   "so",
+   0,
+   0.4
+  ]
+ ]
+}

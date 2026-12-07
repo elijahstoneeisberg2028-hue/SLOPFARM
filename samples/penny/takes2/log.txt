@@ -1,0 +1,24 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 4000.29it/s]
+{"event": "loaded", "s": 8.9}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d20", "file": "d20-t0.wav", "utmos": NaN, "wer": 0.25, "seconds": 3.28, "wpm": 220, "heard": "Day 20. He has 5,000. You buy a second jet ski.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d20", "file": "d20-t1.wav", "utmos": NaN, "wer": 0.25, "seconds": 3.44, "wpm": 209, "heard": "Day 20, he has 5,000. You buy a second jet ski.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d20", "file": "d20-t2.wav", "utmos": NaN, "wer": 0.25, "seconds": 3.52, "wpm": 205, "heard": "Day 20, he has 5,000, you buy a second jet ski.", "take": 2}
+{"event": "done"}

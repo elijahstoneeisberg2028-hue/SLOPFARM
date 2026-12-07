@@ -14,6 +14,9 @@ torch.set_num_threads(4)
 script, ref, ref_text, out = sys.argv[1:5]
 takes = int(sys.argv[5]) if len(sys.argv) > 5 else 3
 plain = lambda t: re.sub(r"\*+", "", t)
+import os
+SEED = int(os.environ.get("NARRATE_SEED", "1000"))  # a different seed base gives fresh takes of the same line
+ALL = os.environ.get("NARRATE_ALL") == "1"  # keep recording every take instead of stopping at the first perfect one
 
 t0 = time.time()
 GPU = torch.cuda.is_available()
@@ -22,11 +25,11 @@ prompt = m.create_voice_clone_prompt(ref_audio=ref, ref_text=ref_text)
 print(json.dumps({"event": "loaded", "s": round(time.time() - t0, 1)}), flush=True)
 
 result = []
-for sc in json.load(open(script))["scenes"]:
+for sc in json.load(open(script, encoding="utf-8"))["scenes"]:
     text = plain(sc["text"])
     best = None
     for k in range(takes):
-        torch.manual_seed(1000 + k)
+        torch.manual_seed(SEED + k)
         wavs, sr = m.generate_voice_clone(text=text, language="English", voice_clone_prompt=prompt)
         path = f"{out}/{sc['id']}-t{k}.wav"
         sf.write(path, wavs[0], sr)
@@ -37,7 +40,7 @@ for sc in json.load(open(script))["scenes"]:
             best = {**s, "path": path}
         elif best is None or (best["wer"] > 0 and s["wer"] < best["wer"]):
             best = {**s, "path": path}
-        if best["wer"] == 0 and k >= 1:
+        if best["wer"] == 0 and k >= 1 and not ALL:
             break
     result.append({"id": sc["id"], "text": text, **best})
 json.dump(result, open(f"{out}/best.json", "w"), indent=1)

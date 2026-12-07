@@ -1,0 +1,62 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2666.01it/s]
+{"event": "loaded", "s": 8.8}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "plan", "file": "plan-t0.wav", "utmos": NaN, "wer": 0.167, "seconds": 1.68, "wpm": 214, "heard": "Your time traveled to buy Bitcoin.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "plan", "file": "plan-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.92, "wpm": 188, "heard": "You time traveled to buy Bitcoin.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cheap", "file": "cheap-t0.wav", "utmos": NaN, "wer": 0.111, "seconds": 2.64, "wpm": 205, "heard": "It cost eight cents. You're gonna be a billionaire.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cheap", "file": "cheap-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 218, "heard": "It costs eight cents. You're gonna be a billionaire.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "broke", "file": "broke-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.52, "wpm": 205, "heard": "You check your pockets. Zero, you were broke in the future too.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "broke", "file": "broke-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.96, "wpm": 243, "heard": "You check your pockets, zero. You were broke in the future too.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "biz", "file": "biz-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.52, "wpm": 188, "heard": "So you start a lemonade stand. Sorry, an early stage startup.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "biz", "file": "biz-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.36, "wpm": 196, "heard": "So you start a lemonade stand. Sorry, an early stage startup.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cust", "file": "cust-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.32, "wpm": 155, "heard": "Your first customer wants two lemonades.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cust", "file": "cust-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.32, "wpm": 155, "heard": "Your first customer wants two lemonades.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "ask", "file": "ask-t0.wav", "utmos": NaN, "wer": 0.286, "seconds": 1.84, "wpm": 228, "heard": "Can I pay in Bitcoin 10,000?", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "ask", "file": "ask-t1.wav", "utmos": NaN, "wer": 0.286, "seconds": 2.0, "wpm": 210, "heard": "Can I pay in Bitcoin? 10,000?", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "ask", "file": "ask-t2.wav", "utmos": NaN, "wer": 0.286, "seconds": 2.08, "wpm": 202, "heard": "Can I pay in Bitcoin 10,000?", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "think", "file": "think-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.72, "wpm": 333, "heard": "You think about it.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "think", "file": "think-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.88, "wpm": 273, "heard": "You think about it.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cash", "file": "cash-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.8, "wpm": 150, "heard": "Cash only.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cash", "file": "cash-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.04, "wpm": 115, "heard": "Cash only.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "back", "file": "back-t0.wav", "utmos": NaN, "wer": 0.167, "seconds": 3.68, "wpm": 196, "heard": "Back in the present, 10,000 Bitcoin is worth hundreds of millions.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "back", "file": "back-t1.wav", "utmos": NaN, "wer": 0.167, "seconds": 3.44, "wpm": 209, "heard": "Back in the present, 10,000 Bitcoin is worth hundreds of millions.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "back", "file": "back-t2.wav", "utmos": NaN, "wer": 0.167, "seconds": 3.84, "wpm": 188, "heard": "Back in the present, 10,000 Bitcoin is worth hundreds of millions.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "end", "file": "end-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.76, "wpm": 170, "heard": "But hey, the startup survived.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "end", "file": "end-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 188, "heard": "But hey, the startup survived.", "take": 1}
+{"event": "done"}

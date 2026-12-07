@@ -1,0 +1,224 @@
+{
+ "title": "Money Mistakes - Your Bitcoin Password Is Tattooed on a Goat",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, Chewbert the goat, a tattoo artist, a goat catcher, a crowd of goats); no real people, brands or companies. Not financial advice. Built from the 6 Dec stats: premise statement first (you + money + absurd turn by ~2 s, frame 0 already shows the tattooed goat and YOUR BITCOIN $40,000,000), the Banana pattern (fortune stuck somewhere silly, 65% stayed), a tight domino chain with one gag per beat, Chewbert always elevated (tattoo chair, counter, roof, hay stack), one real line, three-layer loop: the last line 'Chewbert holds still. For the tattoo.' flows into 'Your Bitcoin password is tattooed on a goat', last frame = frame 0 (close-up in the tattoo shop), counter back to $40,000,000. Fact: Chainalysis/Ledger estimate roughly 2.3-3.7 million BTC are permanently lost (inactivity-based estimate), so the line says 'probably'. Suggested title: 'Your Bitcoin Password Is Tattooed on a Goat'. Tattoo-machine buzz: public/audio/comedy/buzz.wav (tools/qwen-voice/make_sfx_tattoo.py).",
+ "tempo": 1.2,
+ "musicStop": [
+  "login",
+  "hay"
+ ],
+ "musicResume": [
+  "sell",
+  "back"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Your Bitcoin password is tattooed on a goat. *He won't hold still.*",
+   "pause": 0.25
+  },
+  {
+   "id": "side",
+   "text": "You start typing. He turns. It says: **wrong side.**",
+   "pause": 0.35
+  },
+  {
+   "id": "roof",
+   "text": "He jumps on the counter. *Then the roof.*",
+   "pause": 0.3
+  },
+  {
+   "id": "photo",
+   "text": "You take a photo. *Chewbert eats the phone.*",
+   "pause": 0.3
+  },
+  {
+   "id": "catcher",
+   "text": "You hire a goat catcher. *The goat catches him.*",
+   "pause": 0.35
+  },
+  {
+   "id": "shop",
+   "text": "The tattoo shop copies the design. *Goats line up.*",
+   "pause": 0.3
+  },
+  {
+   "id": "town",
+   "text": "Now **every goat in town** has your password.",
+   "pause": 0.3
+  },
+  {
+   "id": "login",
+   "text": "Three hundred goats log in. **They buy hay.**",
+   "pause": 0.4
+  },
+  {
+   "id": "fact",
+   "text": "Real fact: millions of Bitcoins are probably lost forever. *Yours became hay.*",
+   "pause": 0.3
+  },
+  {
+   "id": "sell",
+   "text": "Who sold them the hay? **Chewbert.** He gives it back.",
+   "pause": 0.35
+  },
+  {
+   "id": "new",
+   "text": "You make a new password.",
+   "pause": 0.15
+  },
+  {
+   "id": "loop",
+   "text": "This time, Chewbert holds still. *For the tattoo.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "boing",
+   "hook",
+   "still",
+   0,
+   0.45
+  ],
+  [
+   "click",
+   "side",
+   "typing",
+   0,
+   0.45
+  ],
+  [
+   "click",
+   "side",
+   "typing",
+   0.09,
+   0.45
+  ],
+  [
+   "click",
+   "side",
+   "typing",
+   0.18,
+   0.45
+  ],
+  [
+   "scratch",
+   "side",
+   "wrong",
+   0,
+   0.5
+  ],
+  [
+   "boing",
+   "roof",
+   "counter",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "roof",
+   "roof",
+   0,
+   0.5
+  ],
+  [
+   "click",
+   "photo",
+   "photo",
+   0,
+   0.5
+  ],
+  [
+   "crash",
+   "photo",
+   "phone",
+   0.05,
+   0.45
+  ],
+  [
+   "swish",
+   "catcher",
+   "catches",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "shop",
+   "line",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   "shop",
+   "line",
+   0.15,
+   0.4
+  ],
+  [
+   "pop",
+   "shop",
+   "line",
+   0.3,
+   0.4
+  ],
+  [
+   "ding",
+   "town",
+   "password",
+   0,
+   0.4
+  ],
+  [
+   "click",
+   "login",
+   "log",
+   0,
+   0.45
+  ],
+  [
+   "click",
+   "login",
+   "log",
+   0.07,
+   0.45
+  ],
+  [
+   "click",
+   "login",
+   "log",
+   0.14,
+   0.45
+  ],
+  [
+   "sadtrombone",
+   "login",
+   "hay",
+   0.1,
+   0.5
+  ],
+  [
+   "ding",
+   "fact",
+   "fact",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "sell",
+   "back",
+   0,
+   0.55
+  ],
+  [
+   "buzz",
+   "loop",
+   "holds",
+   0,
+   0.28
+  ]
+ ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/future-you/takes/hook-t0.wav"
+ },
+ {
+  "id": "jet",
+  "path": "samples/future-you/takes/jet-t0.wav"
+ },
+ {
+  "id": "knock",
+  "path": "samples/future-you/takes/knock-t1.wav"
+ },
+ {
+  "id": "his",
+  "path": "samples/future-you/takes/his-t1.wav"
+ },
+ {
+  "id": "who",
+  "path": "samples/future-you/takes/who-t1.wav"
+ },
+ {
+  "id": "pony",
+  "path": "samples/future-you/takes/pony-t0.wav"
+ },
+ {
+  "id": "old",
+  "path": "samples/future-you/takes/old-t1.wav"
+ },
+ {
+  "id": "dark",
+  "path": "samples/future-you/takes/dark-t1.wav"
+ },
+ {
+  "id": "baby",
+  "path": "samples/future-you/takes/baby-t0.wav"
+ },
+ {
+  "id": "fact",
+  "path": "samples/future-you/takes/fact-t0.wav"
+ },
+ {
+  "id": "fjet",
+  "path": "samples/future-you/takes/fjet-t0.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/future-you/takes/loop-t1.wav"
+ }
+]

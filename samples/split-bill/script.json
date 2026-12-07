@@ -1,0 +1,40 @@
+{
+ "title": "Money Mistakes - Should You Split the Bill?",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, Chewbert the goat, a waiter, a banker); no real people, brands or companies. Not financial advice. New format (6 Dec): calm everyday question first, one notch crazier per beat, voice tempo ~1.2.",
+ "tempo": 1.2,
+ "musicStop": ["wallet", "then"],
+ "musicResume": ["loop", "so"],
+ "scenes": [
+  {"id": "hook", "text": "Should you split the bill *evenly?* You had a salad. **Twelve dollars.**", "pause": 0.05},
+  {"id": "menu", "text": "Chewbert had... *the menu.*", "pause": 0.3},
+  {"id": "split", "text": "Fair is fair. *You split it.*", "pause": 0.15},
+  {"id": "table", "text": "Then he eats the table. *Your half: two legs.*", "pause": 0.4},
+  {"id": "dessert", "text": "The waiter asks about dessert. Chewbert says yes. *Dessert is the kitchen.*", "pause": 0.3},
+  {"id": "restaurant", "text": "Then he eats the restaurant. Your half: **two hundred thousand dollars.**", "pause": 0.3},
+  {"id": "loan", "text": "You need a loan. *The bank says yes.*", "pause": 0.1},
+  {"id": "bank", "text": "Chewbert chews. *That's the bank.*", "pause": 0.4},
+  {"id": "owe", "text": "Now you owe half a restaurant, half a bank, *and two table legs.*", "pause": 0.3},
+  {"id": "bill", "text": "The waiter brings the bill. **Chewbert eats the bill.**", "pause": 0.3},
+  {"id": "free", "text": "No bill. No debt. *Genius!*", "pause": 0.35, "squeak": ["genius"]},
+  {"id": "wallet", "text": "Then he looks at *your wallet.*", "pause": 0.25, "slow": true},
+  {"id": "last", "text": "Chewbert chews. **That's a yes.**", "pause": 0.4},
+  {"id": "loop", "text": "So", "pause": 0}
+ ],
+ "sfx": [
+  ["ding", "hook", "dollars", 0, 0.4],
+  ["creak", "menu", "menu", 0, 0.5],
+  ["crash", "table", "table", 0, 0.6],
+  ["boing", "table", "legs", 0, 0.45],
+  ["pop", "dessert", "kitchen", 0, 0.5],
+  ["boom", "restaurant", "restaurant", 0, 0.6],
+  ["chaching", "restaurant", "dollars", 0, 0.45],
+  ["ding", "loan", "yes", 0, 0.4],
+  ["thunder", "bank", "bank", 0, 0.6],
+  ["sadtrombone", "owe", "legs", 0, 0.5],
+  ["scratch", "bill", "eats", 0, 0.5],
+  ["chaching", "free", "genius", 0, 0.45],
+  ["cricket", "wallet", "wallet", 0, 0.5],
+  ["crash", "last", "yes", 0, 0.5],
+  ["swish", "loop", "so", 0, 0.4]
+ ]
+}

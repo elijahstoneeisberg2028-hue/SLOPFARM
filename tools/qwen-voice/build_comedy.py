@@ -1,7 +1,8 @@
 """Comedy build: fast voice track (pauses squeezed, sped up), word-timed timeline with 1–3 word
 caption pages, and the mix (bouncy music that cuts out on the crash + comedy SFX on words).
 Usage: python build_comedy.py best.json[,more.json] script.json tempo timeline.json outdir
-Scenes may set "squeak": ["word"] (+ "squeak_st": semitones) for a high-pitched word, e.g. "Genius!".
+Scenes may set "squeak": ["word"] (+ "squeak_st": semitones) for a high-pitched word, e.g. "Genius!",
+and "bleep": ["word"] to beep a swear out of the audio and star it in the captions (F***ING).
 """
 import sys, json, re, subprocess, difflib
 import numpy as np, soundfile as sf
@@ -12,8 +13,8 @@ best_p, script_p, tempo, tl_p, out = sys.argv[1], sys.argv[2], float(sys.argv[3]
 SR, FPS = 48000, 30
 REPO = str(__import__("pathlib").Path(__file__).resolve().parents[2])
 CA = f"{REPO}/public/audio/comedy"
-best = {b["id"]: b for bp in best_p.split(",") for b in json.load(open(bp))}
-SCRIPT = json.load(open(script_p))
+best = {b["id"]: b for bp in best_p.split(",") for b in json.load(open(bp, encoding="utf-8"))}
+SCRIPT = json.load(open(script_p, encoding="utf-8"))
 scenes = SCRIPT["scenes"]
 
 
@@ -47,6 +48,55 @@ def nm(w):
     return re.sub(r"[^a-z0-9]", "", w)
 
 
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+SCALES = ((10**12, "trillion"), (10**9, "billion"), (10**6, "million"), (1000, "thousand"))
+
+
+def say_num(n):
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
+    if n < 1000:
+        return ONES[n // 100] + " hundred" + ("" if n % 100 == 0 else " " + say_num(n % 100))
+    for v, name in SCALES:
+        if n >= v:
+            return say_num(n // v) + " " + name + ("" if n % v == 0 else " " + say_num(n % v))
+
+
+# names the recogniser swaps for a real word; a script can add more with "hear": {"heardword": "scriptword"}
+HEAR = {"schubert": "chewbert", "shubert": "chewbert", "chubert": "chewbert", **SCRIPT.get("hear", {})}
+
+
+def spoken(heard):
+    """The recogniser writes '$4', '$9 billion', '20%'; scripts spell them out. Rewrite each heard word the way the
+    script says it (timings unchanged) so the character alignment can match it."""
+    out, pend = [], False
+    for w, s0, e0 in heard:
+        m = re.fullmatch(r"(\$?)(\d[\d,]*)(?:\.(\d+))?(%?)([.,!?;:]*)", w)
+        core, punct = re.fullmatch(r"(.*?)([.,!?;:]*)", w).groups()
+        if m:
+            dollar, num, dec, pct, punct = m.groups()
+            n = int(num.replace(",", ""))
+            txt = say_num(n) + (" point " + " ".join(ONES[int(d)] for d in dec) if dec else "") + (" percent" if pct else "")
+            pend = False
+            if dollar:
+                pend = True  # "dollars" goes after a scale word ("$9 billion") or straight after the number
+                txt_d = txt + (" dollar" if n == 1 and not dec else " dollars")
+            out.append([txt, s0, e0, txt_d if dollar else None, punct])
+            continue
+        if pend and core.lower() in {"thousand", "million", "billion", "trillion"}:
+            out[-1][3] = None
+            out.append([core + " dollars", s0, e0, None, punct])
+            pend = False
+            continue
+        pend = False
+        alias = HEAR.get(re.sub(r"[^a-z]", "", core.lower()))
+        out.append([alias if alias else core, s0, e0, None, punct])
+    return [((d if d else t) + p, s0, e0) for t, s0, e0, d, p in out]
+
+
 voice, words, pages, report = [], [], [], []
 cues = {}
 t = 0.0
@@ -65,7 +115,7 @@ for sc in scenes:
                 toks.append((w, emph))
     y = resample_poly(x, 1, 3).astype(np.float32)
     segs, _ = asr.transcribe(y, beam_size=5, language="en", word_timestamps=True)
-    heard = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
+    heard = spoken([(w.word.strip(), w.start, w.end) for s in segs for w in s.words])
     hs, st, en = "", [], []
     for hw, s0, e0 in heard:
         c = nm(hw)
@@ -75,7 +125,7 @@ for sc in scenes:
         hs += c
     ts, spans = "", []
     for w, _ in toks:
-        c = nm(w)
+        c = nm(spoken([(w, 0, 0)])[0][0])  # script digits ("2010", "$1") are spelled the way the heard side is
         spans.append((len(ts), len(ts) + len(c)))
         ts += c
     cmap = {}
@@ -91,6 +141,15 @@ for sc in scenes:
             hi = np.pad(hi, (0, max(0, len(seg) - len(hi))))[: len(seg)]
             fade = np.clip(np.arange(len(seg)) / (0.012 * SR), 0, 1) * np.clip((len(seg) - np.arange(len(seg))) / (0.012 * SR), 0, 1)
             x[a:b] = seg * (1 - fade) + hi * fade * 1.05
+    # "bleep": ["word"] covers a swear with a TV-style 1 kHz beep (same length, so timings hold)
+    bl = sc.get("bleep", [])
+    is_bleep = lambda c: c in bl or (bool(bl) and c.startswith("f") and c.endswith("ing") and len(c) <= 9)  # ASR may hear "f***ing"/"freaking"
+    for hw, s0, e0 in heard:
+        if is_bleep(nm(hw)):
+            a, b = max(0, int((s0 - 0.02) * SR)), min(len(x), int((e0 + 0.02) * SR))
+            tt = np.arange(b - a) / SR
+            env = np.clip(tt / 0.006, 0, 1) * np.clip((tt[-1] - tt) / 0.006, 0, 1) if b > a else tt
+            x[a:b] = (0.32 * np.sin(2 * np.pi * 1000 * tt) * env).astype(np.float32)
     # character voices from the one narrator take; every effect keeps the length so word timings hold
     FX = {
         "robot": (3, "aecho=0.8:0.6:7|13:0.35|0.22,highpass=f=180"),  # cheerful chatbot, metallic
@@ -119,6 +178,10 @@ for sc in scenes:
             nxt = next((timed[j][2] for j in range(i + 1, len(timed)) if timed[j][2] is not None), t + dur)
             tw[2], tw[3] = prev, (prev + nxt) / 2
     cues[sc["id"]] = round(t * FPS)
+    for tw in timed:  # captions star out bleeped words: fucking -> F***ING
+        if nm(tw[0]) in sc.get("bleep", []):
+            core = re.sub(r"[^A-Za-z]", "", tw[0])
+            tw[0] = core[0].upper() + "*" * 3 + core[4:].upper() + re.sub(r"[A-Za-z]", "", tw[0])
     for w, emph, s0, e0 in timed:
         words.append({"scene": sc["id"], "text": w, "start": round(s0 * FPS), "end": round(e0 * FPS), "emphasis": emph})
     # 1–3 word pages, break after punctuation, ≤14 characters
@@ -212,8 +275,8 @@ EV_LOTTERY = lambda: [
     ("scratch", word_t("late", "late") - 0.05, 0.4),
     ("sadtrombone", word_t("late", "late") + 0.3, 0.6),
 ]
-# sound effects can live in script.json: [name, scene, word|null, offset_s, volume]
-EV = [(n_, (word_t(s_, w_) if w_ else cues[s_] / FPS) + off, vol) for n_, s_, w_, off, vol in SCRIPT["sfx"]] if "sfx" in SCRIPT else EV_LOTTERY()
+# sound effects can live in script.json: [name, scene, word|null, offset_s, volume(, nth occurrence of the word)]
+EV = [(n_, (word_t(s_, w_, rest[0] if rest else 0) if w_ else cues[s_] / FPS) + off, vol) for n_, s_, w_, off, vol, *rest in SCRIPT["sfx"]] if "sfx" in SCRIPT else EV_LOTTERY()
 for name, at, vol in EV:
     if vol <= 0:
         continue

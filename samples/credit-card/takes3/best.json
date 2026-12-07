@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "text": "Your new credit card arrives. Chewbert eats it.",
+  "file": "hook-t5.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 200,
+  "heard": "Your new credit card arrives. Chewbert eats it.",
+  "take": 5,
+  "path": "samples/credit-card/takes3/hook-t5.wav"
+ },
+ {
+  "id": "night",
+  "text": "Lifeguards need a boat. Three in the morning. Chew. Chew. Chew.",
+  "file": "night-t5.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.6,
+  "wpm": 183,
+  "heard": "Lifeguards need a boat. Three in the morning, chew, chew, chew.",
+  "take": 5,
+  "path": "samples/credit-card/takes3/night-t5.wav"
+ },
+ {
+  "id": "phone",
+  "text": "The bank calls. Suspicious activity. Chewbert eats the phone.",
+  "file": "phone-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.52,
+  "wpm": 153,
+  "heard": "The bank calls, suspicious activity. Chewbert eats the phone.",
+  "take": 0,
+  "path": "samples/credit-card/takes3/phone-t0.wav"
+ },
+ {
+  "id": "eat",
+  "text": "Chewbert eats the bill. Approved.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.2,
+  "seconds": 1.84,
+  "wpm": 163,
+  "heard": "Schubert eats the bill approved.",
+  "take": 0,
+  "path": "samples/credit-card/takes3/eat-t0.wav"
+ }
+]

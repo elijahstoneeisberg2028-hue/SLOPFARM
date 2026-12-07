@@ -1,0 +1,37 @@
+{
+ "title": "Money Mistakes - This Vending Machine Sells Vending Machines",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, your neighbor, Chewbert the goat, generic aliens); no real people, brands or companies. Not financial advice.",
+ "musicStop": ["dark", "three"],
+ "musicResume": ["loop", "so"],
+ "scenes": [
+  {"id": "hook", "text": "You put *one dollar* in a vending machine. It gives you... **a vending machine.** *Genius!*", "pause": 0.15, "squeak": ["genius"]},
+  {"id": "chew", "text": "Chewbert chews. *That's a yes.*", "pause": 0.1},
+  {"id": "both", "text": "You put a dollar in both. *Four machines.*", "pause": 0.06},
+  {"id": "lunch", "text": "Sixty-four. By lunch, **a million.**", "pause": 0.06},
+  {"id": "street", "text": "They fill your street.", "pause": 0.06},
+  {"id": "gum", "text": "Your neighbor wanted gum. *He got a vending machine.*", "pause": 0.06},
+  {"id": "city", "text": "They fill the city.", "pause": 0.06},
+  {"id": "power", "text": "They all need power. **The city goes dark.**", "pause": 0.06},
+  {"id": "space", "text": "From space, Earth glows *like a snack.*", "pause": 0.06},
+  {"id": "aliens", "text": "Aliens stop for chips.", "pause": 0.06},
+  {"id": "alienpay", "text": "One dollar. *They get a vending machine.*", "pause": 0.06},
+  {"id": "galaxy", "text": "Now the galaxy is **vending machines.**", "pause": 0.06},
+  {"id": "stars", "text": "Chewbert eats one. *Five stars.*", "pause": 0.06},
+  {"id": "eat", "text": "The whole galaxy eats chips.", "pause": 0.15},
+  {"id": "dark", "text": "Three a.m. **Chewbert stops chewing.**", "pause": 0.25, "slow": true},
+  {"id": "empty", "text": "Every machine is empty. *You own them all.*", "pause": 0.06},
+  {"id": "restock", "text": "Restocking: one dollar each.", "pause": 0.06},
+  {"id": "owe", "text": "You owe **eight quadrillion dollars.**", "pause": 0.15},
+  {"id": "last", "text": "You have *one dollar left.*", "pause": 0.15},
+  {"id": "loop", "text": "So", "pause": 0}
+ ],
+ "sfx": [
+  ["pop", "hook", "dollar", 0, 0.45], ["boom", "hook", "machine", 1, 0.5], ["chaching", "hook", "genius", 0, 0.4],
+  ["pop", "chew", "yes", 0, 0.4], ["boom", "both", "four", 0, 0.45], ["zoom", "lunch", "million", 0, 0.45],
+  ["crash", "street", "street", 0, 0.35], ["boom", "gum", "machine", 0, 0.45], ["swish", "city", "city", 0, 0.4],
+  ["creak", "power", "dark", 0, 0.5], ["ding", "space", "snack", 0, 0.45], ["zoom", "aliens", "aliens", 0, 0.4],
+  ["chaching", "alienpay", "dollar", 0, 0.45], ["swish", "galaxy", "galaxy", 0, 0.4], ["ding", "stars", "stars", 0, 0.45],
+  ["cricket", "eat", "chips", 0, 0.3], ["scratch", "empty", "empty", 0, 0.4], ["knock", "restock", "each", 0, 0.5],
+  ["sadtrombone", "owe", "dollars", 0, 0.35], ["swish", "loop", "so", 0, 0.4]
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "title": "Buy Low, Sell High (Literally) - clean",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, a goat, passengers); no real people, brands or companies. 'Buy low, sell high' is a common saying, taken literally for comedy. Not financial advice.",
+ "musicStop": [
+  "dark",
+  "then"
+ ],
+ "musicResume": [
+  "loop",
+  "anyway"
+ ],
+ "scenes": [
+  {
+   "id": "goat",
+   "text": "Mountain top. *Eight thousand dollars.* Your only customer is a **goat.**",
+   "pause": 0.15
+  },
+  {
+   "id": "moon",
+   "text": "On the moon? **Three hundred million dollars.** Your only customer? **The same goat.**",
+   "pause": 0.25
+  },
+  {
+   "id": "eat",
+   "text": "You eat three hundred million dollars. *It's mostly lettuce.*",
+   "pause": 0.4
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "hook",
+   "high",
+   0,
+   0.5
+  ],
+  [
+   "ding",
+   "hook",
+   "roof",
+   0,
+   0.5
+  ],
+  [
+   "chaching",
+   "rule",
+   "genius",
+   0,
+   0.55
+  ],
+  [
+   "zoom",
+   "higher",
+   "higher",
+   0,
+   0.5
+  ],
+  [
+   "boing",
+   "goat",
+   "goat",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "cash",
+   "cash",
+   0,
+   0.45
+  ],
+  [
+   "zoom",
+   "plane",
+   "plane",
+   0,
+   0.45
+  ],
+  [
+   "swish",
+   "space",
+   "floats",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "self",
+   "bought",
+   0,
+   0.55
+  ],
+  [
+   "pop",
+   "eat",
+   "lettuce",
+   0,
+   0.45
+  ],
+  [
+   "swish",
+   "loop",
+   "rule",
+   0,
+   0.4
+  ],
+  [
+   "boing",
+   "moon",
+   "goat",
+   0,
+   0.5
+  ]
+ ]
+}

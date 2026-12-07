@@ -1,0 +1,26 @@
+[
+ {
+  "id": "waiter",
+  "text": "You type: wait. It sends: waiter. He's also seasick.",
+  "file": "waiter-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.96,
+  "wpm": 182,
+  "heard": "You type wait, it sends waiter. He's also seasick.",
+  "take": 0,
+  "path": "samples/autocorrect/takes2/waiter-t0.wav"
+ },
+ {
+  "id": "moon",
+  "text": "You type: mom. It sends: moon. You own the moon.",
+  "file": "moon-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 221,
+  "heard": "You type mom, it sends moon. You own the moon.",
+  "take": 0,
+  "path": "samples/autocorrect/takes2/moon-t0.wav"
+ }
+]

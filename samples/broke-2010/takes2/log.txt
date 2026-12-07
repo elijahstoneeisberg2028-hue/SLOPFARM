@@ -1,0 +1,30 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2673.66it/s]
+{"event": "loaded", "s": 7.3}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "fuel", "file": "fuel-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.6, "wpm": 233, "heard": "You spent your last 40 bucks on the time machine. It's a washing machine.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "fuel", "file": "fuel-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.6, "wpm": 233, "heard": "You spent your last 40 bucks on the time machine. It's a washing machine.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "pitch", "file": "pitch-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.56, "wpm": 211, "heard": "Your pitch deck is one slide, it says Lemons.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "pitch", "file": "pitch-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.88, "wpm": 188, "heard": "Your pitch deck is one slide. It says Lemons.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "series", "file": "series-t0.wav", "utmos": NaN, "wer": 0.083, "seconds": 2.72, "wpm": 265, "heard": "He pays $4 and leaves, you call it a Series A.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "series", "file": "series-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.12, "wpm": 231, "heard": "He pays four dollars and leaves. You call it a series A.", "take": 1}
+{"event": "done"}

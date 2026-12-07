@@ -1,0 +1,26 @@
+[
+ {
+  "id": "sell",
+  "text": "Chew-bert sold them the hay. He gives it back.",
+  "file": "sell-t0.wav",
+  "utmos": NaN,
+  "wer": 0.2,
+  "seconds": 2.32,
+  "wpm": 259,
+  "heard": "Chewbert sold them the hay. He gives it back.",
+  "take": 0,
+  "path": "samples/tattoo-goat/takes2/sell-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "Chew-bert holds still. For the tattoo.",
+  "file": "loop-t2.wav",
+  "utmos": NaN,
+  "wer": 0.286,
+  "seconds": 1.92,
+  "wpm": 219,
+  "heard": "Chewbert holds still for the tattoo.",
+  "take": 2,
+  "path": "samples/tattoo-goat/takes2/loop-t2.wav"
+ }
+]

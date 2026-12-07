@@ -1,0 +1,26 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2663.05it/s]
+{"event": "loaded", "s": 8.7}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "waiter", "file": "waiter-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.96, "wpm": 182, "heard": "You type wait, it sends waiter. He's also seasick.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "waiter", "file": "waiter-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 199, "heard": "You type wait it sends waiter. He's also seasick.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "moon", "file": "moon-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 221, "heard": "You type mom, it sends moon. You own the moon.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "moon", "file": "moon-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.12, "wpm": 192, "heard": "You type mom, it sends moon, you own the moon.", "take": 1}
+{"event": "done"}

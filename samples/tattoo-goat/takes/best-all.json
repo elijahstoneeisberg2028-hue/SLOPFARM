@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/tattoo-goat/takes/hook-t1.wav"
+ },
+ {
+  "id": "side",
+  "path": "samples/tattoo-goat/takes/side-t0.wav"
+ },
+ {
+  "id": "roof",
+  "path": "samples/tattoo-goat/takes/roof-t0.wav"
+ },
+ {
+  "id": "photo",
+  "path": "samples/tattoo-goat/takes/photo-t2.wav"
+ },
+ {
+  "id": "catcher",
+  "path": "samples/tattoo-goat/takes/catcher-t0.wav"
+ },
+ {
+  "id": "shop",
+  "path": "samples/tattoo-goat/takes/shop-t0.wav"
+ },
+ {
+  "id": "town",
+  "path": "samples/tattoo-goat/takes/town-t0.wav"
+ },
+ {
+  "id": "login",
+  "path": "samples/tattoo-goat/takes/login-t2.wav"
+ },
+ {
+  "id": "fact",
+  "path": "samples/tattoo-goat/takes/fact-t3.wav"
+ },
+ {
+  "id": "sell",
+  "path": "samples/tattoo-goat/takes3/sell-t1.wav"
+ },
+ {
+  "id": "new",
+  "path": "samples/tattoo-goat/takes/new-t0.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/tattoo-goat/takes3/loop-t0.wav"
+ }
+]

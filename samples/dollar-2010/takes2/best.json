@@ -1,0 +1,38 @@
+[
+ {
+  "id": "hook",
+  "text": "You went back to 2010 with one dollar. Chewbert followed you.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.091,
+  "seconds": 3.68,
+  "wpm": 179,
+  "heard": "You went back to 2010 with one dollar. Schubert followed you.",
+  "take": 0,
+  "path": "samples/dollar-2010/takes2/hook-t0.wav"
+ },
+ {
+  "id": "chew",
+  "text": "On day one, Chewbert chews a keyboard. It types: buy.",
+  "file": "chew-t7.wav",
+  "utmos": NaN,
+  "wer": 0.1,
+  "seconds": 3.28,
+  "wpm": 183,
+  "heard": "On day one, Chewbert chews a keyboard. It types, bye.",
+  "take": 7,
+  "path": "samples/dollar-2010/takes2/chew-t7.wav"
+ },
+ {
+  "id": "home",
+  "text": "You both go back to today. Chewbert is a billionaire. You are not.",
+  "file": "home-t1.wav",
+  "utmos": NaN,
+  "wer": 0.077,
+  "seconds": 3.76,
+  "wpm": 207,
+  "heard": "You both go back to today. Schubert is a billionaire. You are not.",
+  "take": 1,
+  "path": "samples/dollar-2010/takes2/home-t1.wav"
+ }
+]

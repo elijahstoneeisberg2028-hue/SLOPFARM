@@ -1,0 +1,33 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+{"event": "loaded", "s": 6.5}
+{"id": "hook", "file": "hook-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.24, "wpm": 214, "heard": "You borrow a billion dollars from future you.", "take": 0}
+{"id": "hook", "file": "hook-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.24, "wpm": 214, "heard": "You borrow a billion dollars from future you.", "take": 1}
+{"id": "jet", "file": "jet-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 199, "heard": "You buy a jet, future you is paying. Genius.", "take": 0}
+{"id": "jet", "file": "jet-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 218, "heard": "You buy a jet, future you is paying genius.", "take": 1}
+{"id": "knock", "file": "knock-t0.wav", "utmos": NaN, "wer": 0.1, "seconds": 3.84, "wpm": 156, "heard": "Then future you Knox. He's 50. He's broke. He's furious.", "take": 0}
+{"id": "knock", "file": "knock-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.6, "wpm": 167, "heard": "Then future you knocks, he's fifty, he's broke, he's furious.", "take": 1}
+{"id": "his", "file": "his-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.08, "wpm": 202, "heard": "so he borrows from his future you.", "take": 0}
+{"id": "his", "file": "his-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.0, "wpm": 210, "heard": "So he borrows from his future you.", "take": 1}
+{"id": "who", "file": "who-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.76, "wpm": 205, "heard": "who borrows from his future you.", "take": 0}
+{"id": "who", "file": "who-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.68, "wpm": 214, "heard": "who borrows from his future you.", "take": 1}
+{"id": "pony", "file": "pony-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.4, "wpm": 250, "heard": "One of them has a ponytail. Nobody talks about it.", "take": 0}
+{"id": "pony", "file": "pony-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 221, "heard": "One of them has a ponytail, nobody talks about it.", "take": 1}
+{"id": "old", "file": "old-t0.wav", "utmos": NaN, "wer": 0.308, "seconds": 2.56, "wpm": 305, "heard": "The last one is 102. He lives in your jet.", "take": 0}
+{"id": "old", "file": "old-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 287, "heard": "The last one is a hundred and two. He lives in your jet.", "take": 1}
+{"id": "dark", "file": "dark-t0.wav", "utmos": NaN, "wer": 0.375, "seconds": 2.48, "wpm": 194, "heard": "Then, at 3am, a baby knocks.", "take": 0}
+{"id": "dark", "file": "dark-t1.wav", "utmos": NaN, "wer": 0.375, "seconds": 2.24, "wpm": 214, "heard": "Then at 3am, a baby knocks.", "take": 1}
+{"id": "dark", "file": "dark-t2.wav", "utmos": NaN, "wer": 0.375, "seconds": 2.24, "wpm": 214, "heard": "Then at 3am, a baby knocks.", "take": 2}
+{"id": "baby", "file": "baby-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.84, "wpm": 196, "heard": "It's you. He wants his allowance.", "take": 0}
+{"id": "baby", "file": "baby-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.0, "wpm": 180, "heard": "It's you. He wants his allowance.", "take": 1}
+{"id": "fact", "file": "fact-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.08, "wpm": 231, "heard": "Real fact, that's just what a loan is.", "take": 0}
+{"id": "fact", "file": "fact-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.16, "wpm": 222, "heard": "Real fact, that's just what a loan is.", "take": 1}
+{"id": "fjet", "file": "fjet-t0.wav", "utmos": NaN, "wer": 0.2, "seconds": 2.24, "wpm": 268, "heard": "Even the jet took out a loan from FutureJet.", "take": 0}
+{"id": "fjet", "file": "fjet-t1.wav", "utmos": NaN, "wer": 0.2, "seconds": 2.4, "wpm": 250, "heard": "Even the jet took out a loan from FutureJet.", "take": 1}
+{"id": "fjet", "file": "fjet-t2.wav", "utmos": NaN, "wer": 0.2, "seconds": 2.32, "wpm": 259, "heard": "Even the jet took out a loan from FutureJet.", "take": 2}
+{"id": "loop", "file": "loop-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.24, "wpm": 187, "heard": "Anyway, you're 50 now, you're broke. So.", "take": 0}
+{"id": "loop", "file": "loop-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 169, "heard": "Anyway, you're 50 now, you're broke, so...", "take": 1}
+{"event": "done"}

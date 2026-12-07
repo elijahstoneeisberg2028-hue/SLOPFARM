@@ -1,0 +1,66 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 3996.48it/s]
+{"event": "loaded", "s": 6.9}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 265, "heard": "You borrow a billion dollars from a bank to buy the bank.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 265, "heard": "You borrow a billion dollars from a bank to buy the bank.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "yes", "file": "yes-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.76, "wpm": 191, "heard": "The loan officer says yes. You fire him. You're his boss now.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "yes", "file": "yes-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.28, "wpm": 220, "heard": "The loan officer says yes, you fire him. You're his boss now.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "owe", "file": "owe-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.88, "wpm": 250, "heard": "Now you owe the bank a billion dollars. You are the bank.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "owe", "file": "owe-t1.wav", "utmos": NaN, "wer": 0.167, "seconds": 3.04, "wpm": 237, "heard": "Now, you owe the bank a billion dollars. You're the bank.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "call", "file": "call-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.16, "wpm": 250, "heard": "so you call yourself to ask for more time.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "call", "file": "call-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.08, "wpm": 260, "heard": "So you call yourself to ask for more time.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "no", "file": "no-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.76, "wpm": 205, "heard": "You say no, you're very strict.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "no", "file": "no-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.76, "wpm": 205, "heard": "You say no. You're very strict.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "fee", "file": "fee-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.2, "wpm": 225, "heard": "You charge yourself a late fee, then pay it to yourself profit.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "fee", "file": "fee-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.44, "wpm": 209, "heard": "You charge yourself a late fee, then pay it to yourself. Profit.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "emp", "file": "emp-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.68, "wpm": 250, "heard": "You make yourself Employee of the Month.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "emp", "file": "emp-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.76, "wpm": 239, "heard": "You make yourself employee of the month.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "run", "file": "run-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.84, "wpm": 228, "heard": "Then the customers want their money back.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "run", "file": "run-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.92, "wpm": 219, "heard": "Then the customers want their money back.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "none", "file": "none-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.32, "wpm": 259, "heard": "There is no money. You spent it buying the bank.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "none", "file": "none-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.32, "wpm": 259, "heard": "There is no money, you spent it buying the bank.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "real", "file": "real-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.4, "wpm": 232, "heard": "Here's the scary part. Buying a company with debt the company has to pay back. That's real.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "real", "file": "real-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.4, "wpm": 232, "heard": "Here's the scary part. Buying a company with debt the company has to pay back. That's real.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "lbo", "file": "lbo-t0.wav", "utmos": NaN, "wer": 0.2, "seconds": 1.52, "wpm": 197, "heard": "It's called a leverage buyout.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "lbo", "file": "lbo-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 188, "heard": "It's called a leveraged buyout.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.04, "wpm": 237, "heard": "Anyway, you'd like a loan to buy the bank across the street.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.96, "wpm": 243, "heard": "Anyway, you'd like a loan to buy the bank across the street.", "take": 1}
+{"event": "done"}

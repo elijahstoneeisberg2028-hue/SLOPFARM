@@ -1,0 +1,72 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2666.44it/s]
+{"event": "loaded", "s": 6.9}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t0.wav", "utmos": NaN, "wer": 0.071, "seconds": 4.24, "wpm": 198, "heard": "Your Bitcoin password is worth $4 billion. You wrote it on a banana.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t1.wav", "utmos": NaN, "wer": 0.071, "seconds": 4.08, "wpm": 206, "heard": "Your Bitcoin password is worth $4 billion. You wrote it on a banana.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t2.wav", "utmos": NaN, "wer": 0.071, "seconds": 3.76, "wpm": 223, "heard": "Your Bitcoin password is worth $4 billion. You wrote it on a banana.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "eat", "file": "eat-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.52, "wpm": 197, "heard": "A monkey eats the banana.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "eat", "file": "eat-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.44, "wpm": 208, "heard": "A monkey eats the banana.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "buy", "file": "buy-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.16, "wpm": 222, "heard": "So you buy the monkey, two million dollars.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "buy", "file": "buy-t1.wav", "utmos": NaN, "wer": 0.125, "seconds": 2.24, "wpm": 214, "heard": "So you buy the monkey, 2 million dollars.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "talk", "file": "talk-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.88, "wpm": 208, "heard": "The monkey won't talk, so you hire a monkey translator.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "talk", "file": "talk-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.96, "wpm": 203, "heard": "The monkey won't talk, so you hire a monkey translator.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "lawyer", "file": "lawyer-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.4, "wpm": 200, "heard": "The translator says the monkey wants a lawyer.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "lawyer", "file": "lawyer-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.08, "wpm": 231, "heard": "The translator says the monkey wants a lawyer.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "bill", "file": "bill-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 243, "heard": "The lawyer is also a monkey. He bills by the banana.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "bill", "file": "bill-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 243, "heard": "The lawyer is also a monkey. He bills by the banana.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "owe", "file": "owe-t0.wav", "utmos": NaN, "wer": 0.333, "seconds": 1.84, "wpm": 196, "heard": "You now owe 9,000 bananas.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "owe", "file": "owe-t1.wav", "utmos": NaN, "wer": 0.333, "seconds": 1.84, "wpm": 196, "heard": "You now owe 9,000 bananas.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "owe", "file": "owe-t2.wav", "utmos": NaN, "wer": 0.333, "seconds": 1.92, "wpm": 188, "heard": "You now owe 9,000 bananas.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "dark", "file": "dark-t0.wav", "utmos": NaN, "wer": 0.111, "seconds": 2.56, "wpm": 211, "heard": "Then, at 3 a.m., the monkey starts typing.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "dark", "file": "dark-t1.wav", "utmos": NaN, "wer": 0.111, "seconds": 2.32, "wpm": 233, "heard": "Then at 3 a.m., the monkey starts typing.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "dark", "file": "dark-t2.wav", "utmos": NaN, "wer": 0.333, "seconds": 2.56, "wpm": 211, "heard": "Then, at 3am, the monkey starts typing.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "buys", "file": "buys-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.4, "wpm": 175, "heard": "He remembers the password. He buys bananas.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "buys", "file": "buys-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.56, "wpm": 164, "heard": "he remembers the password. He buys bananas.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "every", "file": "every-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.12, "wpm": 214, "heard": "every banana on earth.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "every", "file": "every-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.36, "wpm": 176, "heard": "every banana on earth.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "fact", "file": "fact-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.48, "wpm": 161, "heard": "Real fact, millions of bitcoin are lost forever, usually not to monkeys.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "fact", "file": "fact-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.4, "wpm": 164, "heard": "Real fact, millions of bitcoin are lost forever, usually not to monkeys.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.96, "wpm": 243, "heard": "Anyway, you make a new password and write it on a banana.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.04, "wpm": 237, "heard": "Anyway, you make a new password and write it on a banana.", "take": 1}
+{"event": "done"}

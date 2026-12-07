@@ -1,0 +1,26 @@
+[
+ {
+  "id": "sell",
+  "text": "Who sold them the hay? Chewbert. He gives it back.",
+  "file": "sell-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.64,
+  "wpm": 227,
+  "heard": "Who sold them the hay, Chewbert? He gives it back.",
+  "take": 1,
+  "path": "samples/tattoo-goat/takes3/sell-t1.wav"
+ },
+ {
+  "id": "loop",
+  "text": "This time, Chewbert holds still. For the tattoo.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.56,
+  "wpm": 188,
+  "heard": "This time, Chewbert holds still for the tattoo.",
+  "take": 0,
+  "path": "samples/tattoo-goat/takes3/loop-t0.wav"
+ }
+]

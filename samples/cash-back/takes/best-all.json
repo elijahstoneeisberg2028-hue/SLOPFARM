@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/cash-back/takes/hook-t0.wav"
+ },
+ {
+  "id": "fountain",
+  "path": "samples/cash-back/takes/fountain-t0.wav"
+ },
+ {
+  "id": "receipt",
+  "path": "samples/cash-back/takes/receipt-t4.wav"
+ },
+ {
+  "id": "eat",
+  "path": "samples/cash-back/takes2/eat-t1.wav"
+ },
+ {
+  "id": "customer",
+  "path": "samples/cash-back/takes/customer-t3.wav"
+ },
+ {
+  "id": "ask",
+  "path": "samples/cash-back/takes/ask-t1.wav"
+ },
+ {
+  "id": "fires",
+  "path": "samples/cash-back/takes/fires-t3.wav"
+ },
+ {
+  "id": "flies",
+  "path": "samples/cash-back/takes/flies-t5.wav"
+ },
+ {
+  "id": "deposit",
+  "path": "samples/cash-back/takes/deposit-t0.wav"
+ },
+ {
+  "id": "fact",
+  "path": "samples/cash-back/takes/fact-t2.wav"
+ },
+ {
+  "id": "back",
+  "path": "samples/cash-back/takes/back-t0.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/cash-back/takes/loop-t2.wav"
+ }
+]

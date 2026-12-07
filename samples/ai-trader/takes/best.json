@@ -1,0 +1,98 @@
+[
+ {
+  "id": "reel",
+  "text": "You see a reel. An AI that never loses. It has sunglasses. Must be legit.",
+  "file": "reel-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.72,
+  "wpm": 191,
+  "heard": "You see a reel, an AI that never loses. It has sunglasses, must be legit.",
+  "take": 0,
+  "path": "samples/ai-trader/takes/reel-t0.wav"
+ },
+ {
+  "id": "decide",
+  "text": "So you give it your entire savings. Every dollar. Even the emergency fund. Genius!",
+  "file": "decide-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.72,
+  "wpm": 178,
+  "heard": "so you give it your entire savings, every dollar, even the emergency fund. Genius.",
+  "take": 0,
+  "path": "samples/ai-trader/takes/decide-t0.wav"
+ },
+ {
+  "id": "up",
+  "text": "Day one? Up twenty-seven percent. You start shopping for yachts.",
+  "file": "up-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.44,
+  "wpm": 192,
+  "heard": "Day one up 27%. You start shopping for yachts.",
+  "take": 0,
+  "path": "samples/ai-trader/takes/up-t0.wav"
+ },
+ {
+  "id": "sure",
+  "text": "The AI says it's one hundred percent confident.",
+  "file": "sure-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 194,
+  "heard": "The AI says it's 100% confident.",
+  "take": 0,
+  "path": "samples/ai-trader/takes/sure-t0.wav"
+ },
+ {
+  "id": "dip",
+  "text": "Then the market dips. One percent. The AI panics.",
+  "file": "dip-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.6,
+  "wpm": 150,
+  "heard": "Then the market dips, 1%, the AI panics.",
+  "take": 0,
+  "path": "samples/ai-trader/takes/dip-t0.wav"
+ },
+ {
+  "id": "sell",
+  "text": "It sells everything. At the bottom.",
+  "file": "sell-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.76,
+  "wpm": 205,
+  "heard": "It sells everything at the bottom.",
+  "take": 0,
+  "path": "samples/ai-trader/takes/sell-t0.wav"
+ },
+ {
+  "id": "gone",
+  "text": "Your savings? Gone. You complain. The AI replies:",
+  "file": "gone-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 167,
+  "heard": "Your savings gone, you complain, the AI replies.",
+  "take": 0,
+  "path": "samples/ai-trader/takes/gone-t0.wav"
+ },
+ {
+  "id": "reply",
+  "text": "You're absolutely right! I apologize for the confusion. Want me to invest your rent?",
+  "file": "reply-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.24,
+  "wpm": 198,
+  "heard": "You're absolutely right. I apologize for the confusion. Want me to invest your rent?",
+  "take": 0,
+  "path": "samples/ai-trader/takes/reply-t0.wav"
+ }
+]

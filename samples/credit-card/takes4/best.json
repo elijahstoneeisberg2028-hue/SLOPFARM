@@ -1,0 +1,26 @@
+[
+ {
+  "id": "phone",
+  "text": "The bank calls. Suspicious activity. Chew-bert eats the phone.",
+  "file": "phone-t0.wav",
+  "utmos": NaN,
+  "wer": 0.2,
+  "seconds": 3.52,
+  "wpm": 170,
+  "heard": "The bank calls suspicious activity. Schubert eats the phone.",
+  "take": 0,
+  "path": "samples/credit-card/takes4/phone-t0.wav"
+ },
+ {
+  "id": "eat",
+  "text": "Chew-bert eats the bill. Approved.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.333,
+  "seconds": 2.0,
+  "wpm": 180,
+  "heard": "Chewbert eats the bill. Approved.",
+  "take": 0,
+  "path": "samples/credit-card/takes4/eat-t0.wav"
+ }
+]

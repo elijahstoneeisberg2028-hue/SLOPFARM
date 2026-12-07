@@ -1,0 +1,49 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+{"event": "loaded", "s": 6.8}
+{"id": "hook", "file": "hook-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 199, "heard": "You sell next Tuesday for a million dollars, genius.", "take": 0}
+{"id": "hook", "file": "hook-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.64, "wpm": 205, "heard": "You sell next Tuesday for a million dollars, genius.", "take": 1}
+{"id": "skip", "file": "skip-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 150, "heard": "Earth skips Tuesday.", "take": 0}
+{"id": "skip", "file": "skip-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.28, "wpm": 141, "heard": "Earth skips Tuesday.", "take": 1}
+{"id": "trash", "file": "trash-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.36, "wpm": 176, "heard": "Tuesday was trash day.", "take": 0}
+{"id": "trash", "file": "trash-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 200, "heard": "Tuesday was trash day.", "take": 1}
+{"id": "pile", "file": "pile-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 200, "heard": "The trash piles up.", "take": 0}
+{"id": "pile", "file": "pile-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 200, "heard": "The trash piles up.", "take": 1}
+{"id": "moon", "file": "moon-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.04, "wpm": 231, "heard": "It reaches the Moon.", "take": 0}
+{"id": "moon", "file": "moon-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.04, "wpm": 231, "heard": "It reaches the moon.", "take": 1}
+{"id": "sue", "file": "sue-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.12, "wpm": 214, "heard": "The moon sues you.", "take": 0}
+{"id": "sue", "file": "sue-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.12, "wpm": 214, "heard": "The moon sues you.", "take": 1}
+{"id": "hours", "file": "hours-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.96, "wpm": 223, "heard": "It's lawyer bills by the hour, so you buy every hour.", "take": 0}
+{"id": "hours", "file": "hours-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.12, "wpm": 212, "heard": "It's lawyer bills by the hour, so you buy every hour.", "take": 1}
+{"id": "win", "file": "win-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.08, "wpm": 173, "heard": "No hours, no bill, you win.", "take": 0}
+{"id": "win", "file": "win-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.24, "wpm": 161, "heard": "No hours, no bill, you win.", "take": 1}
+{"id": "cheese", "file": "cheese-t0.wav", "utmos": NaN, "wer": 0.125, "seconds": 2.56, "wpm": 188, "heard": "The moon pays in cheese, 10 billion tons.", "take": 0}
+{"id": "cheese", "file": "cheese-t1.wav", "utmos": NaN, "wer": 0.125, "seconds": 2.8, "wpm": 171, "heard": "The moon pays in cheese 10 billion tons.", "take": 1}
+{"id": "cheese", "file": "cheese-t2.wav", "utmos": NaN, "wer": 0.125, "seconds": 2.48, "wpm": 194, "heard": "The moon pays in cheese, 10 billion tons.", "take": 2}
+{"id": "crash", "file": "crash-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.44, "wpm": 125, "heard": "Cheese prices crash.", "take": 0}
+{"id": "crash", "file": "crash-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.36, "wpm": 132, "heard": "Cheese prices crash.", "take": 1}
+{"id": "cows", "file": "cows-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 188, "heard": "The cows lose their jobs.", "take": 0}
+{"id": "cows", "file": "cows-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.44, "wpm": 208, "heard": "The cows lose their jobs.", "take": 1}
+{"id": "milk", "file": "milk-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 150, "heard": "No cows, no milk.", "take": 0}
+{"id": "milk", "file": "milk-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.36, "wpm": 176, "heard": "No cows, no milk.", "take": 1}
+{"id": "latte", "file": "latte-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.52, "wpm": 158, "heard": "No milk, no lattes.", "take": 0}
+{"id": "latte", "file": "latte-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.84, "wpm": 130, "heard": "No milk, no lattes.", "take": 1}
+{"id": "office", "file": "office-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.52, "wpm": 158, "heard": "Every office falls asleep.", "take": 0}
+{"id": "office", "file": "office-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.52, "wpm": 158, "heard": "Every office falls asleep.", "take": 1}
+{"id": "econ", "file": "econ-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 150, "heard": "The economy stops.", "take": 0}
+{"id": "econ", "file": "econ-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 150, "heard": "The economy stops.", "take": 1}
+{"id": "restart", "file": "restart-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.92, "wpm": 184, "heard": "To restart it, the world needs one hour. You own every hour.", "take": 0}
+{"id": "restart", "file": "restart-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.36, "wpm": 214, "heard": "To restart it, the world needs one hour. You own every hour.", "take": 1}
+{"id": "paid", "file": "paid-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 169, "heard": "They pay you a billion dollars. Genius.", "take": 0}
+{"id": "paid", "file": "paid-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 169, "heard": "They pay you a billion dollars. Genius.", "take": 1}
+{"id": "dark", "file": "dark-t0.wav", "utmos": NaN, "wer": 0.143, "seconds": 1.92, "wpm": 219, "heard": "3 a.m. The lawyer bills you.", "take": 0}
+{"id": "dark", "file": "dark-t1.wav", "utmos": NaN, "wer": 0.429, "seconds": 1.6, "wpm": 262, "heard": "3am, the lawyer bills you.", "take": 1}
+{"id": "dark", "file": "dark-t2.wav", "utmos": NaN, "wer": 0.143, "seconds": 2.32, "wpm": 181, "heard": "3 a.m. The lawyer bills you.", "take": 2}
+{"id": "bill", "file": "bill-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.4, "wpm": 175, "heard": "for his time, exactly everything you have.", "take": 0}
+{"id": "bill", "file": "bill-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.4, "wpm": 175, "heard": "For his time, exactly everything you have.", "take": 1}
+{"id": "loop", "file": "loop-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.48, "wpm": 125, "heard": "So...", "take": 0}
+{"id": "loop", "file": "loop-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.56, "wpm": 107, "heard": "So...", "take": 1}
+{"event": "done"}

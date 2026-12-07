@@ -1,0 +1,62 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 4032.98it/s]
+{"event": "loaded", "s": 6.9}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.92, "wpm": 245, "heard": "You're Santa. You told your date how the sleigh flies. She works for the Easter Bunny.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.0, "wpm": 240, "heard": "You're Santa. You told your date how the sleigh flies. She works for the Easter Bunny.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "island", "file": "island-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.76, "wpm": 170, "heard": "Now Easter Island has sleighs.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "island", "file": "island-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.92, "wpm": 156, "heard": "Now Easter Island has sleighs.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "swear", "file": "swear-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.36, "wpm": 265, "heard": "You swear you told her nothing.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "swear", "file": "swear-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 225, "heard": "You swear you told her nothing.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "quit", "file": "quit-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.24, "wpm": 241, "heard": "You quit. You put yourself on the naughty list.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "quit", "file": "quit-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.4, "wpm": 225, "heard": "You quit. You put yourself on the naughty list.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "riot", "file": "riot-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.04, "wpm": 173, "heard": "The Elves' Riot.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "riot", "file": "riot-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 188, "heard": "The Elves' Riot", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "back", "file": "back-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 188, "heard": "Eleven days later, you're back.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "back", "file": "back-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.68, "wpm": 179, "heard": "Eleven days later, you're back!", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "oath", "file": "oath-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 250, "heard": "Now you're under oath.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "oath", "file": "oath-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.12, "wpm": 214, "heard": "Now you're under oath.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "list", "file": "list-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.68, "wpm": 286, "heard": "You make a list, you check it twice.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "list", "file": "list-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.0, "wpm": 240, "heard": "You make a list, you check it twice.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "her", "file": "her-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 250, "heard": "Did you check her twice?", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "her", "file": "her-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 250, "heard": "Did you check her twice?", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "once", "file": "once-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.56, "wpm": 107, "heard": "once.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "once", "file": "once-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.64, "wpm": 94, "heard": "Once.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.04, "wpm": 288, "heard": "So you call your date.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.04, "wpm": 288, "heard": "So you call your date.", "take": 1}
+{"event": "done"}

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/split-bill/takes/hook-t0.wav"
+ },
+ {
+  "id": "menu",
+  "path": "samples/split-bill/takes/menu-t1.wav"
+ },
+ {
+  "id": "split",
+  "path": "samples/split-bill/takes/split-t0.wav"
+ },
+ {
+  "id": "table",
+  "path": "samples/split-bill/takes/table-t0.wav"
+ },
+ {
+  "id": "dessert",
+  "path": "samples/split-bill/takes/dessert-t1.wav"
+ },
+ {
+  "id": "restaurant",
+  "path": "samples/split-bill/takes/restaurant-t0.wav"
+ },
+ {
+  "id": "loan",
+  "path": "samples/split-bill/takes/loan-t0.wav"
+ },
+ {
+  "id": "bank",
+  "path": "samples/split-bill/takes/bank-t0.wav"
+ },
+ {
+  "id": "owe",
+  "path": "samples/split-bill/takes/owe-t0.wav"
+ },
+ {
+  "id": "bill",
+  "path": "samples/split-bill/takes/bill-t1.wav"
+ },
+ {
+  "id": "free",
+  "path": "samples/split-bill/takes/free-t0.wav"
+ },
+ {
+  "id": "wallet",
+  "path": "samples/split-bill/takes/wallet-t0.wav"
+ },
+ {
+  "id": "last",
+  "path": "samples/split-bill/takes/last-t0.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/split-bill/takes/loop-t0.wav"
+ }
+]

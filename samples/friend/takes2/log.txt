@@ -1,0 +1,26 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 3992.67it/s]
+{"event": "loaded", "s": 7.0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "blink", "file": "blink-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.12, "wpm": 214, "heard": "You blink another hundred.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "blink", "file": "blink-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 150, "heard": "You blink. Another hundred.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "rent", "file": "rent-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.0, "wpm": 240, "heard": "He charges you rent in your own house.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "rent", "file": "rent-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.08, "wpm": 231, "heard": "He charges you rent in your own house.", "take": 1}
+{"event": "done"}

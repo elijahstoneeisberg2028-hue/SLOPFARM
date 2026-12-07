@@ -1,0 +1,82 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/vending/takes/hook-t2.wav"
+ },
+ {
+  "id": "chew",
+  "path": "samples/vending/takes/chew-t0.wav"
+ },
+ {
+  "id": "both",
+  "path": "samples/vending/takes/both-t0.wav"
+ },
+ {
+  "id": "lunch",
+  "path": "samples/vending/takes/lunch-t0.wav"
+ },
+ {
+  "id": "street",
+  "path": "samples/vending/takes/street-t1.wav"
+ },
+ {
+  "id": "gum",
+  "path": "samples/vending/takes/gum-t1.wav"
+ },
+ {
+  "id": "city",
+  "path": "samples/vending/takes/city-t1.wav"
+ },
+ {
+  "id": "power",
+  "path": "samples/vending/takes/power-t1.wav"
+ },
+ {
+  "id": "space",
+  "path": "samples/vending/takes/space-t1.wav"
+ },
+ {
+  "id": "aliens",
+  "path": "samples/vending/takes/aliens-t0.wav"
+ },
+ {
+  "id": "alienpay",
+  "path": "samples/vending/takes/alienpay-t0.wav"
+ },
+ {
+  "id": "galaxy",
+  "path": "samples/vending/takes/galaxy-t0.wav"
+ },
+ {
+  "id": "stars",
+  "path": "samples/vending/takes/stars-t1.wav"
+ },
+ {
+  "id": "eat",
+  "path": "samples/vending/takes/eat-t0.wav"
+ },
+ {
+  "id": "dark",
+  "path": "samples/vending/takes/dark-t1.wav"
+ },
+ {
+  "id": "empty",
+  "path": "samples/vending/takes/empty-t1.wav"
+ },
+ {
+  "id": "restock",
+  "path": "samples/vending/takes/restock-t1.wav"
+ },
+ {
+  "id": "owe",
+  "path": "samples/vending/takes/owe-t0.wav"
+ },
+ {
+  "id": "last",
+  "path": "samples/vending/takes/last-t0.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/vending/takes/loop-t0.wav"
+ }
+]

@@ -1,0 +1,199 @@
+{
+ "title": "Money Mistakes #13 - You Borrowed a Billion Dollars From Future You",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, older versions of you, a baby you); no real people, banks or brands. The only real-world point is a general one: a loan means your future self pays for it. Not financial advice.",
+ "musicStop": [
+  "dark",
+  "then"
+ ],
+ "musicResume": [
+  "fact",
+  "real"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You borrow *a billion dollars.* From **future you.**",
+   "pause": 0.25
+  },
+  {
+   "id": "jet",
+   "text": "You buy a jet. Future you is paying. *Genius!*",
+   "pause": 0.2,
+   "squeak": [
+    "genius"
+   ]
+  },
+  {
+   "id": "knock",
+   "text": "Then future you knocks. He's fifty. He's broke. **He's furious.**",
+   "pause": 0.25
+  },
+  {
+   "id": "his",
+   "text": "So he borrows from *his* future you.",
+   "pause": 0.1
+  },
+  {
+   "id": "who",
+   "text": "Who borrows from *his* future you.",
+   "pause": 0.25
+  },
+  {
+   "id": "pony",
+   "text": "One of them has a ponytail. *Nobody talks about it.*",
+   "pause": 0.3
+  },
+  {
+   "id": "old",
+   "text": "The last one is a hundred and two. **He lives in your jet.**",
+   "pause": 0.4
+  },
+  {
+   "id": "dark",
+   "text": "Then, at three a.m., a baby knocks.",
+   "pause": 0.5,
+   "slow": true
+  },
+  {
+   "id": "baby",
+   "text": "It's you. **He wants his allowance.**",
+   "pause": 0.6
+  },
+  {
+   "id": "fact",
+   "text": "Real fact: that's just what a loan is.",
+   "pause": 0.2
+  },
+  {
+   "id": "fjet",
+   "text": "Even the jet took out a loan. **From future jet.**",
+   "pause": 0.4
+  },
+  {
+   "id": "loop",
+   "text": "Anyway. You're fifty now. You're broke. **So**",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "hook",
+   "billion",
+   0,
+   0.6
+  ],
+  [
+   "boing",
+   "hook",
+   "future",
+   0,
+   0.55
+  ],
+  [
+   "zoom",
+   "jet",
+   "jet",
+   0,
+   0.5
+  ],
+  [
+   "chaching",
+   "jet",
+   "genius",
+   0,
+   0.55
+  ],
+  [
+   "knock",
+   "knock",
+   "knocks",
+   0,
+   0.7
+  ],
+  [
+   "scratch",
+   "knock",
+   "furious",
+   0,
+   0.4
+  ],
+  [
+   "swish",
+   "his",
+   "borrows",
+   0,
+   0.4
+  ],
+  [
+   "swish",
+   "who",
+   "borrows",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   "pony",
+   "ponytail",
+   0,
+   0.45
+  ],
+  [
+   "cricket",
+   "pony",
+   "nobody",
+   0.5,
+   0.4
+  ],
+  [
+   "creak",
+   "old",
+   "hundred",
+   0,
+   0.45
+  ],
+  [
+   "ding",
+   "old",
+   "jet",
+   0,
+   0.5
+  ],
+  [
+   "knock",
+   "dark",
+   "knocks",
+   0,
+   0.7
+  ],
+  [
+   "boing",
+   "baby",
+   "allowance",
+   0,
+   0.5
+  ],
+  [
+   "zoom",
+   "fact",
+   "real",
+   0,
+   0.5
+  ],
+  [
+   "boing",
+   "fjet",
+   "future",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "loop",
+   "so",
+   0,
+   0.4
+  ]
+ ]
+}

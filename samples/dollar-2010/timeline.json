@@ -1,0 +1,1968 @@
+{
+ "fps": 30,
+ "end": 943,
+ "scenes": {
+  "hook": 0,
+  "plan": 95,
+  "eat": 174,
+  "broke": 234,
+  "job": 297,
+  "chew": 351,
+  "spend": 439,
+  "fired": 526,
+  "fact": 575,
+  "home": 705,
+  "lend": 794,
+  "loop": 862
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "went",
+   "start": 3,
+   "end": 7,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "back",
+   "start": 7,
+   "end": 14,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "to",
+   "start": 14,
+   "end": 19,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "2010",
+   "start": 19,
+   "end": 37,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "with",
+   "start": 37,
+   "end": 44,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "one",
+   "start": 44,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "dollar.",
+   "start": 49,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Chewbert",
+   "start": 63,
+   "end": 73,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "followed",
+   "start": 73,
+   "end": 81,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "you.",
+   "start": 81,
+   "end": 86,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "plan",
+   "text": "Bitcoin",
+   "start": 95,
+   "end": 103,
+   "emphasis": null
+  },
+  {
+   "scene": "plan",
+   "text": "costs",
+   "start": 103,
+   "end": 113,
+   "emphasis": null
+  },
+  {
+   "scene": "plan",
+   "text": "eight",
+   "start": 113,
+   "end": 121,
+   "emphasis": null
+  },
+  {
+   "scene": "plan",
+   "text": "cents.",
+   "start": 121,
+   "end": 130,
+   "emphasis": null
+  },
+  {
+   "scene": "plan",
+   "text": "One",
+   "start": 135,
+   "end": 139,
+   "emphasis": null
+  },
+  {
+   "scene": "plan",
+   "text": "dollar",
+   "start": 139,
+   "end": 146,
+   "emphasis": null
+  },
+  {
+   "scene": "plan",
+   "text": "buys",
+   "start": 146,
+   "end": 154,
+   "emphasis": null
+  },
+  {
+   "scene": "plan",
+   "text": "twelve.",
+   "start": 154,
+   "end": 161,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "eat",
+   "text": "Then",
+   "start": 174,
+   "end": 178,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "Chewbert",
+   "start": 178,
+   "end": 187,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "eats",
+   "start": 187,
+   "end": 194,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "the",
+   "start": 194,
+   "end": 199,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "dollar.",
+   "start": 199,
+   "end": 207,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "And",
+   "start": 207,
+   "end": 211,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "your",
+   "start": 211,
+   "end": 214,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "wallet.",
+   "start": 214,
+   "end": 223,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "broke",
+   "text": "You're",
+   "start": 234,
+   "end": 240,
+   "emphasis": null
+  },
+  {
+   "scene": "broke",
+   "text": "stuck",
+   "start": 240,
+   "end": 244,
+   "emphasis": null
+  },
+  {
+   "scene": "broke",
+   "text": "in",
+   "start": 244,
+   "end": 249,
+   "emphasis": null
+  },
+  {
+   "scene": "broke",
+   "text": "2010.",
+   "start": 249,
+   "end": 261,
+   "emphasis": null
+  },
+  {
+   "scene": "broke",
+   "text": "Broke.",
+   "start": 269,
+   "end": 276,
+   "emphasis": null
+  },
+  {
+   "scene": "broke",
+   "text": "Again.",
+   "start": 276,
+   "end": 282,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "job",
+   "text": "So",
+   "start": 297,
+   "end": 301,
+   "emphasis": null
+  },
+  {
+   "scene": "job",
+   "text": "you",
+   "start": 301,
+   "end": 304,
+   "emphasis": null
+  },
+  {
+   "scene": "job",
+   "text": "get",
+   "start": 304,
+   "end": 307,
+   "emphasis": null
+  },
+  {
+   "scene": "job",
+   "text": "a",
+   "start": 307,
+   "end": 310,
+   "emphasis": null
+  },
+  {
+   "scene": "job",
+   "text": "job",
+   "start": 310,
+   "end": 316,
+   "emphasis": null
+  },
+  {
+   "scene": "job",
+   "text": "at",
+   "start": 316,
+   "end": 320,
+   "emphasis": null
+  },
+  {
+   "scene": "job",
+   "text": "an",
+   "start": 320,
+   "end": 323,
+   "emphasis": null
+  },
+  {
+   "scene": "job",
+   "text": "internet",
+   "start": 323,
+   "end": 330,
+   "emphasis": null
+  },
+  {
+   "scene": "job",
+   "text": "café.",
+   "start": 330,
+   "end": 339,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "On",
+   "start": 351,
+   "end": 356,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "day",
+   "start": 356,
+   "end": 362,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "one,",
+   "start": 362,
+   "end": 370,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "Chewbert",
+   "start": 375,
+   "end": 381,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "chews",
+   "start": 381,
+   "end": 392,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "a",
+   "start": 392,
+   "end": 395,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "keyboard.",
+   "start": 395,
+   "end": 405,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "It",
+   "start": 408,
+   "end": 410,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "types:",
+   "start": 410,
+   "end": 418,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "buy.",
+   "start": 423,
+   "end": 428,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "spend",
+   "text": "The",
+   "start": 439,
+   "end": 442,
+   "emphasis": null
+  },
+  {
+   "scene": "spend",
+   "text": "café's",
+   "start": 442,
+   "end": 456,
+   "emphasis": null
+  },
+  {
+   "scene": "spend",
+   "text": "whole",
+   "start": 456,
+   "end": 460,
+   "emphasis": null
+  },
+  {
+   "scene": "spend",
+   "text": "bank",
+   "start": 460,
+   "end": 468,
+   "emphasis": null
+  },
+  {
+   "scene": "spend",
+   "text": "account",
+   "start": 468,
+   "end": 475,
+   "emphasis": null
+  },
+  {
+   "scene": "spend",
+   "text": "becomes",
+   "start": 475,
+   "end": 484,
+   "emphasis": null
+  },
+  {
+   "scene": "spend",
+   "text": "Bitcoin.",
+   "start": 484,
+   "end": 498,
+   "emphasis": null
+  },
+  {
+   "scene": "spend",
+   "text": "In",
+   "start": 498,
+   "end": 504,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "spend",
+   "text": "his",
+   "start": 504,
+   "end": 508,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "spend",
+   "text": "name.",
+   "start": 508,
+   "end": 516,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fired",
+   "text": "You",
+   "start": 526,
+   "end": 529,
+   "emphasis": null
+  },
+  {
+   "scene": "fired",
+   "text": "get",
+   "start": 529,
+   "end": 532,
+   "emphasis": null
+  },
+  {
+   "scene": "fired",
+   "text": "fired.",
+   "start": 532,
+   "end": 542,
+   "emphasis": null
+  },
+  {
+   "scene": "fired",
+   "text": "He",
+   "start": 546,
+   "end": 546,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "fired",
+   "text": "gets",
+   "start": 546,
+   "end": 550,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "fired",
+   "text": "promoted.",
+   "start": 550,
+   "end": 559,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "fact",
+   "text": "Real",
+   "start": 575,
+   "end": 581,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "fact:",
+   "start": 581,
+   "end": 590,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "in",
+   "start": 594,
+   "end": 596,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "2010,",
+   "start": 596,
+   "end": 615,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "people",
+   "start": 620,
+   "end": 625,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "mined",
+   "start": 625,
+   "end": 633,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "Bitcoin",
+   "start": 633,
+   "end": 643,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "on",
+   "start": 643,
+   "end": 650,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "regular",
+   "start": 650,
+   "end": 656,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "computers.",
+   "start": 656,
+   "end": 670,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "Like",
+   "start": 675,
+   "end": 678,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fact",
+   "text": "the",
+   "start": 678,
+   "end": 682,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fact",
+   "text": "café's.",
+   "start": 682,
+   "end": 690,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "home",
+   "text": "You",
+   "start": 705,
+   "end": 709,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "both",
+   "start": 709,
+   "end": 713,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "go",
+   "start": 713,
+   "end": 718,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "back",
+   "start": 718,
+   "end": 722,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "to",
+   "start": 722,
+   "end": 726,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "today.",
+   "start": 726,
+   "end": 735,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "Chewbert",
+   "start": 741,
+   "end": 748,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "is",
+   "start": 748,
+   "end": 752,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "a",
+   "start": 752,
+   "end": 756,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "billionaire.",
+   "start": 756,
+   "end": 767,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "home",
+   "text": "You",
+   "start": 772,
+   "end": 774,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "home",
+   "text": "are",
+   "start": 774,
+   "end": 777,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "home",
+   "text": "not.",
+   "start": 777,
+   "end": 783,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lend",
+   "text": "He",
+   "start": 794,
+   "end": 797,
+   "emphasis": null
+  },
+  {
+   "scene": "lend",
+   "text": "lends",
+   "start": 797,
+   "end": 803,
+   "emphasis": null
+  },
+  {
+   "scene": "lend",
+   "text": "you",
+   "start": 803,
+   "end": 807,
+   "emphasis": null
+  },
+  {
+   "scene": "lend",
+   "text": "one",
+   "start": 807,
+   "end": 814,
+   "emphasis": null
+  },
+  {
+   "scene": "lend",
+   "text": "dollar.",
+   "start": 814,
+   "end": 821,
+   "emphasis": null
+  },
+  {
+   "scene": "lend",
+   "text": "At",
+   "start": 821,
+   "end": 826,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lend",
+   "text": "twenty",
+   "start": 826,
+   "end": 831,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lend",
+   "text": "percent",
+   "start": 831,
+   "end": 840,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lend",
+   "text": "interest.",
+   "start": 840,
+   "end": 848,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 862,
+   "end": 866,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 866,
+   "end": 869,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "go",
+   "start": 869,
+   "end": 873,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "back",
+   "start": 873,
+   "end": 878,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "to",
+   "start": 878,
+   "end": 882,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "2010",
+   "start": 882,
+   "end": 898,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "to",
+   "start": 898,
+   "end": 905,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "try",
+   "start": 905,
+   "end": 911,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "again.",
+   "start": 911,
+   "end": 918,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "This",
+   "start": 921,
+   "end": 925,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "time,",
+   "start": 925,
+   "end": 930,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "alone.",
+   "start": 930,
+   "end": 938,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 14,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "went",
+     "start": 3,
+     "end": 7,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "back",
+     "start": 7,
+     "end": 14,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "end": 37,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "to",
+     "start": 14,
+     "end": 19,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "2010",
+     "start": 19,
+     "end": 37,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 37,
+   "end": 63,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "with",
+     "start": 37,
+     "end": 44,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "one",
+     "start": 44,
+     "end": 58,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "dollar.",
+     "start": 49,
+     "end": 58,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 63,
+   "end": 73,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Chewbert",
+     "start": 63,
+     "end": 73,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 73,
+   "end": 95,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "followed",
+     "start": 73,
+     "end": 81,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "you.",
+     "start": 81,
+     "end": 86,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 95,
+   "end": 113,
+   "words": [
+    {
+     "scene": "plan",
+     "text": "Bitcoin",
+     "start": 95,
+     "end": 103,
+     "emphasis": null
+    },
+    {
+     "scene": "plan",
+     "text": "costs",
+     "start": 103,
+     "end": 113,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 113,
+   "end": 135,
+   "words": [
+    {
+     "scene": "plan",
+     "text": "eight",
+     "start": 113,
+     "end": 121,
+     "emphasis": null
+    },
+    {
+     "scene": "plan",
+     "text": "cents.",
+     "start": 121,
+     "end": 130,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 135,
+   "end": 146,
+   "words": [
+    {
+     "scene": "plan",
+     "text": "One",
+     "start": 135,
+     "end": 139,
+     "emphasis": null
+    },
+    {
+     "scene": "plan",
+     "text": "dollar",
+     "start": 139,
+     "end": 146,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 146,
+   "end": 174,
+   "words": [
+    {
+     "scene": "plan",
+     "text": "buys",
+     "start": 146,
+     "end": 154,
+     "emphasis": null
+    },
+    {
+     "scene": "plan",
+     "text": "twelve.",
+     "start": 154,
+     "end": 161,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 174,
+   "end": 187,
+   "words": [
+    {
+     "scene": "eat",
+     "text": "Then",
+     "start": 174,
+     "end": 178,
+     "emphasis": null
+    },
+    {
+     "scene": "eat",
+     "text": "Chewbert",
+     "start": 178,
+     "end": 187,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 187,
+   "end": 207,
+   "words": [
+    {
+     "scene": "eat",
+     "text": "eats",
+     "start": 187,
+     "end": 194,
+     "emphasis": null
+    },
+    {
+     "scene": "eat",
+     "text": "the",
+     "start": 194,
+     "end": 199,
+     "emphasis": null
+    },
+    {
+     "scene": "eat",
+     "text": "dollar.",
+     "start": 199,
+     "end": 207,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 207,
+   "end": 214,
+   "words": [
+    {
+     "scene": "eat",
+     "text": "And",
+     "start": 207,
+     "end": 211,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "eat",
+     "text": "your",
+     "start": 211,
+     "end": 214,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 214,
+   "end": 234,
+   "words": [
+    {
+     "scene": "eat",
+     "text": "wallet.",
+     "start": 214,
+     "end": 223,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 234,
+   "end": 244,
+   "words": [
+    {
+     "scene": "broke",
+     "text": "You're",
+     "start": 234,
+     "end": 240,
+     "emphasis": null
+    },
+    {
+     "scene": "broke",
+     "text": "stuck",
+     "start": 240,
+     "end": 244,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 244,
+   "end": 269,
+   "words": [
+    {
+     "scene": "broke",
+     "text": "in",
+     "start": 244,
+     "end": 249,
+     "emphasis": null
+    },
+    {
+     "scene": "broke",
+     "text": "2010.",
+     "start": 249,
+     "end": 261,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 269,
+   "end": 276,
+   "words": [
+    {
+     "scene": "broke",
+     "text": "Broke.",
+     "start": 269,
+     "end": 276,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 276,
+   "end": 297,
+   "words": [
+    {
+     "scene": "broke",
+     "text": "Again.",
+     "start": 276,
+     "end": 282,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 297,
+   "end": 307,
+   "words": [
+    {
+     "scene": "job",
+     "text": "So",
+     "start": 297,
+     "end": 301,
+     "emphasis": null
+    },
+    {
+     "scene": "job",
+     "text": "you",
+     "start": 301,
+     "end": 304,
+     "emphasis": null
+    },
+    {
+     "scene": "job",
+     "text": "get",
+     "start": 304,
+     "end": 307,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 307,
+   "end": 323,
+   "words": [
+    {
+     "scene": "job",
+     "text": "a",
+     "start": 307,
+     "end": 310,
+     "emphasis": null
+    },
+    {
+     "scene": "job",
+     "text": "job",
+     "start": 310,
+     "end": 316,
+     "emphasis": null
+    },
+    {
+     "scene": "job",
+     "text": "at",
+     "start": 316,
+     "end": 320,
+     "emphasis": null
+    },
+    {
+     "scene": "job",
+     "text": "an",
+     "start": 320,
+     "end": 323,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 323,
+   "end": 351,
+   "words": [
+    {
+     "scene": "job",
+     "text": "internet",
+     "start": 323,
+     "end": 330,
+     "emphasis": null
+    },
+    {
+     "scene": "job",
+     "text": "café.",
+     "start": 330,
+     "end": 339,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 351,
+   "end": 375,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "On",
+     "start": 351,
+     "end": 356,
+     "emphasis": null
+    },
+    {
+     "scene": "chew",
+     "text": "day",
+     "start": 356,
+     "end": 362,
+     "emphasis": null
+    },
+    {
+     "scene": "chew",
+     "text": "one,",
+     "start": 362,
+     "end": 370,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 375,
+   "end": 392,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "Chewbert",
+     "start": 375,
+     "end": 381,
+     "emphasis": null
+    },
+    {
+     "scene": "chew",
+     "text": "chews",
+     "start": 381,
+     "end": 392,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 392,
+   "end": 408,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "a",
+     "start": 392,
+     "end": 395,
+     "emphasis": null
+    },
+    {
+     "scene": "chew",
+     "text": "keyboard.",
+     "start": 395,
+     "end": 405,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 408,
+   "end": 423,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "It",
+     "start": 408,
+     "end": 410,
+     "emphasis": null
+    },
+    {
+     "scene": "chew",
+     "text": "types:",
+     "start": 410,
+     "end": 418,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 423,
+   "end": 439,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "buy.",
+     "start": 423,
+     "end": 428,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 439,
+   "end": 456,
+   "words": [
+    {
+     "scene": "spend",
+     "text": "The",
+     "start": 439,
+     "end": 442,
+     "emphasis": null
+    },
+    {
+     "scene": "spend",
+     "text": "café's",
+     "start": 442,
+     "end": 456,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 456,
+   "end": 468,
+   "words": [
+    {
+     "scene": "spend",
+     "text": "whole",
+     "start": 456,
+     "end": 460,
+     "emphasis": null
+    },
+    {
+     "scene": "spend",
+     "text": "bank",
+     "start": 460,
+     "end": 468,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 468,
+   "end": 475,
+   "words": [
+    {
+     "scene": "spend",
+     "text": "account",
+     "start": 468,
+     "end": 475,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 475,
+   "end": 498,
+   "words": [
+    {
+     "scene": "spend",
+     "text": "becomes",
+     "start": 475,
+     "end": 484,
+     "emphasis": null
+    },
+    {
+     "scene": "spend",
+     "text": "Bitcoin.",
+     "start": 484,
+     "end": 498,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 498,
+   "end": 526,
+   "words": [
+    {
+     "scene": "spend",
+     "text": "In",
+     "start": 498,
+     "end": 504,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "spend",
+     "text": "his",
+     "start": 504,
+     "end": 508,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "spend",
+     "text": "name.",
+     "start": 508,
+     "end": 516,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 526,
+   "end": 546,
+   "words": [
+    {
+     "scene": "fired",
+     "text": "You",
+     "start": 526,
+     "end": 529,
+     "emphasis": null
+    },
+    {
+     "scene": "fired",
+     "text": "get",
+     "start": 529,
+     "end": 532,
+     "emphasis": null
+    },
+    {
+     "scene": "fired",
+     "text": "fired.",
+     "start": 532,
+     "end": 542,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 546,
+   "end": 550,
+   "words": [
+    {
+     "scene": "fired",
+     "text": "He",
+     "start": 546,
+     "end": 546,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "fired",
+     "text": "gets",
+     "start": 546,
+     "end": 550,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 550,
+   "end": 575,
+   "words": [
+    {
+     "scene": "fired",
+     "text": "promoted.",
+     "start": 550,
+     "end": 559,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 575,
+   "end": 594,
+   "words": [
+    {
+     "scene": "fact",
+     "text": "Real",
+     "start": 575,
+     "end": 581,
+     "emphasis": null
+    },
+    {
+     "scene": "fact",
+     "text": "fact:",
+     "start": 581,
+     "end": 590,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 594,
+   "end": 620,
+   "words": [
+    {
+     "scene": "fact",
+     "text": "in",
+     "start": 594,
+     "end": 596,
+     "emphasis": null
+    },
+    {
+     "scene": "fact",
+     "text": "2010,",
+     "start": 596,
+     "end": 615,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 620,
+   "end": 633,
+   "words": [
+    {
+     "scene": "fact",
+     "text": "people",
+     "start": 620,
+     "end": 625,
+     "emphasis": null
+    },
+    {
+     "scene": "fact",
+     "text": "mined",
+     "start": 625,
+     "end": 633,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 633,
+   "end": 650,
+   "words": [
+    {
+     "scene": "fact",
+     "text": "Bitcoin",
+     "start": 633,
+     "end": 643,
+     "emphasis": null
+    },
+    {
+     "scene": "fact",
+     "text": "on",
+     "start": 643,
+     "end": 650,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 650,
+   "end": 656,
+   "words": [
+    {
+     "scene": "fact",
+     "text": "regular",
+     "start": 650,
+     "end": 656,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 656,
+   "end": 675,
+   "words": [
+    {
+     "scene": "fact",
+     "text": "computers.",
+     "start": 656,
+     "end": 670,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 675,
+   "end": 682,
+   "words": [
+    {
+     "scene": "fact",
+     "text": "Like",
+     "start": 675,
+     "end": 678,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "fact",
+     "text": "the",
+     "start": 678,
+     "end": 682,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 682,
+   "end": 705,
+   "words": [
+    {
+     "scene": "fact",
+     "text": "café's.",
+     "start": 682,
+     "end": 690,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 705,
+   "end": 718,
+   "words": [
+    {
+     "scene": "home",
+     "text": "You",
+     "start": 705,
+     "end": 709,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "both",
+     "start": 709,
+     "end": 713,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "go",
+     "start": 713,
+     "end": 718,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 718,
+   "end": 741,
+   "words": [
+    {
+     "scene": "home",
+     "text": "back",
+     "start": 718,
+     "end": 722,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "to",
+     "start": 722,
+     "end": 726,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "today.",
+     "start": 726,
+     "end": 735,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 741,
+   "end": 756,
+   "words": [
+    {
+     "scene": "home",
+     "text": "Chewbert",
+     "start": 741,
+     "end": 748,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "is",
+     "start": 748,
+     "end": 752,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "a",
+     "start": 752,
+     "end": 756,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 756,
+   "end": 772,
+   "words": [
+    {
+     "scene": "home",
+     "text": "billionaire.",
+     "start": 756,
+     "end": 767,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 772,
+   "end": 794,
+   "words": [
+    {
+     "scene": "home",
+     "text": "You",
+     "start": 772,
+     "end": 774,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "home",
+     "text": "are",
+     "start": 774,
+     "end": 777,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "home",
+     "text": "not.",
+     "start": 777,
+     "end": 783,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 794,
+   "end": 807,
+   "words": [
+    {
+     "scene": "lend",
+     "text": "He",
+     "start": 794,
+     "end": 797,
+     "emphasis": null
+    },
+    {
+     "scene": "lend",
+     "text": "lends",
+     "start": 797,
+     "end": 803,
+     "emphasis": null
+    },
+    {
+     "scene": "lend",
+     "text": "you",
+     "start": 803,
+     "end": 807,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 807,
+   "end": 821,
+   "words": [
+    {
+     "scene": "lend",
+     "text": "one",
+     "start": 807,
+     "end": 814,
+     "emphasis": null
+    },
+    {
+     "scene": "lend",
+     "text": "dollar.",
+     "start": 814,
+     "end": 821,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 821,
+   "end": 831,
+   "words": [
+    {
+     "scene": "lend",
+     "text": "At",
+     "start": 821,
+     "end": 826,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "lend",
+     "text": "twenty",
+     "start": 826,
+     "end": 831,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 831,
+   "end": 840,
+   "words": [
+    {
+     "scene": "lend",
+     "text": "percent",
+     "start": 831,
+     "end": 840,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 840,
+   "end": 862,
+   "words": [
+    {
+     "scene": "lend",
+     "text": "interest.",
+     "start": 840,
+     "end": 848,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 862,
+   "end": 873,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "So",
+     "start": 862,
+     "end": 866,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "you",
+     "start": 866,
+     "end": 869,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "go",
+     "start": 869,
+     "end": 873,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 873,
+   "end": 898,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "back",
+     "start": 873,
+     "end": 878,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "to",
+     "start": 878,
+     "end": 882,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "2010",
+     "start": 882,
+     "end": 898,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 898,
+   "end": 921,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "to",
+     "start": 898,
+     "end": 905,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "try",
+     "start": 905,
+     "end": 911,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "again.",
+     "start": 911,
+     "end": 918,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 921,
+   "end": 930,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "This",
+     "start": 921,
+     "end": 925,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "time,",
+     "start": 925,
+     "end": 930,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 930,
+   "end": 943,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "alone.",
+     "start": 930,
+     "end": 938,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

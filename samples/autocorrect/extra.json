@@ -1,0 +1,15 @@
+{
+ "title": "Money Mistakes #10 - Autocorrect Bought You a Yacht",
+ "scenes": [
+  {
+   "id": "waiter",
+   "text": "You type: wait. It sends: *waiter.* He's also seasick.",
+   "pause": 0.2
+  },
+  {
+   "id": "moon",
+   "text": "You type: mom. It sends: *moon.* **You own the moon.**",
+   "pause": 0.3
+  }
+ ]
+}

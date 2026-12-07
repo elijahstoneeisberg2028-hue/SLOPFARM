@@ -1,0 +1,37 @@
+{
+ "title": "Money Mistakes #11 - Santa Under Oath",
+ "note": "FICTIONAL comedy sketch (3D). Made-up characters (Santa, an Easter Bunny agent, elves, a generic senator); no real people, brands or companies named. Not financial advice.",
+ "musicStop": ["oath", "now"],
+ "musicResume": ["loop", "so"],
+ "scenes": [
+  {"id": "hook", "text": "You're Santa. You told your date how the sleigh flies. **She works for the Easter Bunny.**", "pause": 0.2},
+  {"id": "island", "text": "Now *Easter Island* has sleighs.", "pause": 0.15},
+  {"id": "swear", "text": "You swear you told her nothing.", "pause": 0.3},
+  {"id": "quit", "text": "You quit. You put yourself on the *naughty list.*", "pause": 0.25},
+  {"id": "riot", "text": "**The elves riot.**", "pause": 0.9},
+  {"id": "back", "text": "Eleven days later, you're back.", "pause": 0.4},
+  {"id": "oath", "text": "Now you're under oath.", "pause": 0.5, "slow": true},
+  {"id": "list", "text": "You make a list. You check it twice.", "pause": 0.2},
+  {"id": "her", "text": "Did you check *her* twice?", "pause": 1.1, "slow": true},
+  {"id": "once", "text": "Once.", "pause": 0.9},
+  {"id": "loop", "text": "So you call your date.", "pause": 1.5}
+ ],
+ "sfx": [
+  ["swish", "hook", "told", 0, 0.4],
+  ["boing", "hook", "bunny", 0, 0.6],
+  ["zoom", "island", "easter", 0, 0.5],
+  ["splash", "island", "sleighs", 0, 0.4],
+  ["scratch", "swear", "nothing", 0.1, 0.35],
+  ["sadtrombone", "quit", "list", 0.1, 0.3],
+  ["boom", "riot", "elves", 0, 0.8],
+  ["crash", "riot", "riot", 0.1, 0.6],
+  ["thunder", "riot", "riot", 0.35, 0.5],
+  ["boom", "riot", "riot", 0.6, 0.6],
+  ["creak", "back", "back", 0, 0.45],
+  ["stamp", "oath", "oath", 0, 0.6],
+  ["paper", "list", "list", 0, 0.5],
+  ["tick", "her", "twice", 0.2, 0.3],
+  ["cricket", "once", null, 0.45, 0.6],
+  ["ding", "loop", "date", 0, 0.5]
+ ]
+}

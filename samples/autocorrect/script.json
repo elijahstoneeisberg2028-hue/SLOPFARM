@@ -1,0 +1,265 @@
+{
+ "title": "Money Mistakes #10 - Autocorrect Bought You a Yacht",
+ "note": "FICTIONAL comedy sketch (3D). Made-up characters (you, a generic bank, a camel, an orca); no real people, brands, phones or companies. No real-world finance claims. Not financial advice.",
+ "musicStop": [
+  "dark",
+  "then"
+ ],
+ "musicResume": [
+  "loop",
+  "yacht"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You text your bank: yes. Autocorrect sends: *yacht.* **Forty million dollars.**",
+   "pause": 0.15
+  },
+  {
+   "id": "now",
+   "text": "You type: no. It sends: *now.* **Second yacht.**",
+   "pause": 0.15
+  },
+  {
+   "id": "camel",
+   "text": "You type: cancel. It sends: *camel.*",
+   "pause": 0.1
+  },
+  {
+   "id": "sick",
+   "text": "He's seasick.",
+   "pause": 0.3
+  },
+  {
+   "id": "heli",
+   "text": "You type: help. It sends: **helicopter.**",
+   "pause": 0.15
+  },
+  {
+   "id": "orca",
+   "text": "You type: okay. It sends: *orca.* It's in the pool.",
+   "pause": 0.2
+  },
+  {
+   "id": "waiter",
+   "text": "You type: wait. It sends: *waiter.* He's also seasick.",
+   "pause": 0.2
+  },
+  {
+   "id": "moon",
+   "text": "You type: mom. It sends: *moon.* **You own the moon.**",
+   "pause": 0.3
+  },
+  {
+   "id": "police",
+   "text": "You type: please. It sends: *police.* They arrive. On a yacht. **You paid for it.**",
+   "pause": 0.5
+  },
+  {
+   "id": "dark",
+   "text": "Then, at three a.m., the bank texts back.",
+   "pause": 0.4,
+   "slow": true
+  },
+  {
+   "id": "ask",
+   "text": "Was this a mistake?",
+   "pause": 0.6,
+   "slow": true
+  },
+  {
+   "id": "yes",
+   "text": "You type: **yes.**",
+   "pause": 0.5
+  },
+  {
+   "id": "loop",
+   "text": "Autocorrect sends: *yacht.*",
+   "pause": 1.6
+  }
+ ],
+ "sfx": [
+  [
+   "swish",
+   "hook",
+   "sends",
+   0,
+   0.45
+  ],
+  [
+   "horn",
+   "hook",
+   "yacht",
+   0,
+   0.7
+  ],
+  [
+   "chaching",
+   "hook",
+   "dollars",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "now",
+   "sends",
+   0,
+   0.4
+  ],
+  [
+   "horn",
+   "now",
+   "second",
+   0,
+   0.6
+  ],
+  [
+   "swish",
+   "camel",
+   "sends",
+   0,
+   0.4
+  ],
+  [
+   "boing",
+   "camel",
+   "camel",
+   0,
+   0.5
+  ],
+  [
+   "sadtrombone",
+   "sick",
+   "seasick",
+   0.1,
+   0.3
+  ],
+  [
+   "swish",
+   "heli",
+   "sends",
+   0,
+   0.4
+  ],
+  [
+   "chopper",
+   "heli",
+   "helicopter",
+   0,
+   0.55
+  ],
+  [
+   "swish",
+   "orca",
+   "sends",
+   0,
+   0.4
+  ],
+  [
+   "splash",
+   "orca",
+   "orca",
+   0,
+   0.7
+  ],
+  [
+   "swish",
+   "police",
+   "sends",
+   0,
+   0.4
+  ],
+  [
+   "siren",
+   "police",
+   "police",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "police",
+   "paid",
+   0,
+   0.5
+  ],
+  [
+   "creak",
+   "dark",
+   null,
+   0.3,
+   0.35
+  ],
+  [
+   "ding",
+   "ask",
+   null,
+   0,
+   0.6
+  ],
+  [
+   "click",
+   "yes",
+   "yes",
+   0,
+   0.7
+  ],
+  [
+   "boom",
+   "loop",
+   "yacht",
+   0,
+   0.85
+  ],
+  [
+   "horn",
+   "loop",
+   "yacht",
+   0.1,
+   0.7
+  ],
+  [
+   "swish",
+   "waiter",
+   "sends",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   "waiter",
+   "waiter",
+   0,
+   0.5
+  ],
+  [
+   "sadtrombone",
+   "waiter",
+   "seasick",
+   0.1,
+   0.25
+  ],
+  [
+   "swish",
+   "moon",
+   "sends",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "moon",
+   "moon",
+   0,
+   0.5
+  ],
+  [
+   "chaching",
+   "moon",
+   "own",
+   0.2,
+   0.55
+  ]
+ ]
+}

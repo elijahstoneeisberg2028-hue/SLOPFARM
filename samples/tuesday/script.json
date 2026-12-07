@@ -1,0 +1,256 @@
+{
+ "title": "Money Mistakes - You Sold Tuesday for $1 Million",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, a lawyer, a talking moon, cows, a mayor-free world); no real people, brands or companies. Not financial advice.",
+ "musicStop": [
+  "dark",
+  "three"
+ ],
+ "musicResume": [
+  "loop",
+  "so"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You sell next Tuesday for *a million dollars.* *Genius!*",
+   "pause": 0.15,
+   "squeak": [
+    "genius"
+   ]
+  },
+  {
+   "id": "skip",
+   "text": "Earth skips Tuesday.",
+   "pause": 0.06
+  },
+  {
+   "id": "trash",
+   "text": "Tuesday was *trash day.*",
+   "pause": 0.06
+  },
+  {
+   "id": "pile",
+   "text": "The trash piles up.",
+   "pause": 0.06
+  },
+  {
+   "id": "moon",
+   "text": "It reaches **the moon.**",
+   "pause": 0.06
+  },
+  {
+   "id": "sue",
+   "text": "The moon sues you.",
+   "pause": 0.06
+  },
+  {
+   "id": "hours",
+   "text": "Its lawyer bills by the hour. **So you buy every hour.**",
+   "pause": 0.06
+  },
+  {
+   "id": "win",
+   "text": "No hours. No bill. *You win.*",
+   "pause": 0.06
+  },
+  {
+   "id": "cheese",
+   "text": "The moon pays in cheese. **Ten billion tons.**",
+   "pause": 0.06
+  },
+  {
+   "id": "crash",
+   "text": "Cheese prices crash.",
+   "pause": 0.06
+  },
+  {
+   "id": "cows",
+   "text": "**The cows lose their jobs.**",
+   "pause": 0.06
+  },
+  {
+   "id": "milk",
+   "text": "No cows, no milk.",
+   "pause": 0.06
+  },
+  {
+   "id": "latte",
+   "text": "No milk, *no lattes.*",
+   "pause": 0.06
+  },
+  {
+   "id": "office",
+   "text": "Every office falls asleep.",
+   "pause": 0.06
+  },
+  {
+   "id": "econ",
+   "text": "**The economy stops.**",
+   "pause": 0.15
+  },
+  {
+   "id": "restart",
+   "text": "To restart it, the world needs one hour. *You own every hour.*",
+   "pause": 0.06
+  },
+  {
+   "id": "paid",
+   "text": "They pay you **a billion dollars.** *Genius!*",
+   "pause": 0.3,
+   "squeak": [
+    "genius"
+   ]
+  },
+  {
+   "id": "dark",
+   "text": "Three a.m. **The lawyer bills you.**",
+   "pause": 0.25,
+   "slow": true
+  },
+  {
+   "id": "bill",
+   "text": "For his time. **Exactly everything you have.**",
+   "pause": 0.15
+  },
+  {
+   "id": "loop",
+   "text": "So",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "hook",
+   "million",
+   0,
+   0.55
+  ],
+  [
+   "swish",
+   "skip",
+   "skips",
+   0,
+   0.4
+  ],
+  [
+   "click",
+   "trash",
+   "trash",
+   0,
+   0.5
+  ],
+  [
+   "crash",
+   "pile",
+   "piles",
+   0,
+   0.35
+  ],
+  [
+   "boing",
+   "moon",
+   "moon",
+   0,
+   0.5
+  ],
+  [
+   "knock",
+   "sue",
+   "sues",
+   0,
+   0.6
+  ],
+  [
+   "chaching",
+   "hours",
+   "every",
+   0,
+   0.5
+  ],
+  [
+   "ding",
+   "win",
+   "win",
+   0,
+   0.5
+  ],
+  [
+   "boom",
+   "cheese",
+   "tons",
+   0,
+   0.5
+  ],
+  [
+   "scratch",
+   "crash",
+   "crash",
+   0,
+   0.4
+  ],
+  [
+   "sadtrombone",
+   "cows",
+   "jobs",
+   0,
+   0.35
+  ],
+  [
+   "pop",
+   "milk",
+   "milk",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "latte",
+   "lattes",
+   0,
+   0.45
+  ],
+  [
+   "cricket",
+   "office",
+   "asleep",
+   0,
+   0.4
+  ],
+  [
+   "creak",
+   "econ",
+   "stops",
+   0,
+   0.5
+  ],
+  [
+   "zoom",
+   "restart",
+   "own",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "paid",
+   "billion",
+   0,
+   0.6
+  ],
+  [
+   "knock",
+   "dark",
+   "bills",
+   0,
+   0.5
+  ],
+  [
+   "swish",
+   "loop",
+   "so",
+   0,
+   0.4
+  ]
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "title": "Money Mistakes - Your Money Got a Job",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, a walking dollar bill, coworkers, Chewbert the goat); no real people, brands or companies. Not financial advice.",
+ "musicStop": [
+  "broke",
+  "broke"
+ ],
+ "musicResume": [
+  "loop",
+  "so"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You make your money *work for you.* Your dollar gets **a job.** *Genius!*",
+   "pause": 0.35,
+   "squeak": [
+    "genius"
+   ]
+  },
+  {
+   "id": "chew",
+   "text": "Chewbert chews. *That's a yes.*",
+   "pause": 0.1
+  },
+  {
+   "id": "hired",
+   "text": "It gets hired at *your* office.",
+   "pause": 0.06
+  },
+  {
+   "id": "promo",
+   "text": "Day two: **promoted.**",
+   "pause": 0.06
+  },
+  {
+   "id": "boss",
+   "text": "Day three: it's *your boss.*",
+   "pause": 0.06
+  },
+  {
+   "id": "meeting",
+   "text": "It calls a meeting. *About you.*",
+   "pause": 0.25
+  },
+  {
+   "id": "fired",
+   "text": "You're **fired.** It keeps your chair.",
+   "pause": 0.45
+  },
+  {
+   "id": "home",
+   "text": "You go home. *It bought your building.*",
+   "pause": 0.4
+  },
+  {
+   "id": "rent",
+   "text": "Rent is due. *To your dollar.*",
+   "pause": 0.06
+  },
+  {
+   "id": "mayor",
+   "text": "It runs for mayor. *Its face is already on every bill.*",
+   "pause": 0.35
+  },
+  {
+   "id": "print",
+   "text": "It prints more of itself.",
+   "pause": 0.45
+  },
+  {
+   "id": "trillion",
+   "text": "Now there are **a trillion** of it. Every one has a job.",
+   "pause": 0.4
+  },
+  {
+   "id": "coffee",
+   "text": "A coffee costs **a million dollars.**",
+   "pause": 0.5
+  },
+  {
+   "id": "goat",
+   "text": "Chewbert works for it too. *He eats his paycheck.*",
+   "pause": 0.3
+  },
+  {
+   "id": "broke",
+   "text": "You're broke. **You need a loan.**",
+   "pause": 0.3,
+   "slow": true
+  },
+  {
+   "id": "ask",
+   "text": "You ask your dollar.",
+   "pause": 0.1
+  },
+  {
+   "id": "last",
+   "text": "It looks at you and says: **get a job.**",
+   "pause": 0.55
+  },
+  {
+   "id": "loop",
+   "text": "So",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "hook",
+   "job",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "hook",
+   "genius",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   "chew",
+   "yes",
+   0,
+   0.4
+  ],
+  [
+   "click",
+   "hired",
+   "office",
+   0,
+   0.45
+  ],
+  [
+   "ding",
+   "promo",
+   "promoted",
+   0,
+   0.45
+  ],
+  [
+   "boom",
+   "boss",
+   "boss",
+   0,
+   0.45
+  ],
+  [
+   "knock",
+   "meeting",
+   "you",
+   0,
+   0.45
+  ],
+  [
+   "crash",
+   "fired",
+   "fired",
+   0,
+   0.4
+  ],
+  [
+   "creak",
+   "home",
+   "building",
+   0,
+   0.45
+  ],
+  [
+   "knock",
+   "rent",
+   "dollar",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "mayor",
+   "bill",
+   0,
+   0.4
+  ],
+  [
+   "zoom",
+   "print",
+   "itself",
+   0,
+   0.4
+  ],
+  [
+   "boom",
+   "trillion",
+   "trillion",
+   0,
+   0.45
+  ],
+  [
+   "sadtrombone",
+   "coffee",
+   "dollars",
+   0,
+   0.35
+  ],
+  [
+   "pop",
+   "goat",
+   "paycheck",
+   0,
+   0.4
+  ],
+  [
+   "cricket",
+   "broke",
+   "loan",
+   0,
+   0.3
+  ],
+  [
+   "scratch",
+   "last",
+   "job",
+   0,
+   0.4
+  ],
+  [
+   "swish",
+   "loop",
+   "so",
+   0,
+   0.4
+  ]
+ ]
+}

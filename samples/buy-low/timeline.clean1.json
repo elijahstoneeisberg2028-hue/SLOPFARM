@@ -1,0 +1,1581 @@
+{
+ "fps": 30,
+ "end": 836,
+ "scenes": {
+  "hook": 0,
+  "rule": 99,
+  "higher": 162,
+  "goat": 185,
+  "cash": 272,
+  "plane": 303,
+  "space": 381,
+  "moon": 452,
+  "self": 552,
+  "dark": 631,
+  "eat": 707,
+  "loop": 789
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "Buy",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "low,",
+   "start": 4,
+   "end": 11,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "sell",
+   "start": 18,
+   "end": 21,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "high.",
+   "start": 21,
+   "end": 29,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "So",
+   "start": 32,
+   "end": 34,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 34,
+   "end": 37,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "buy",
+   "start": 37,
+   "end": 41,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 41,
+   "end": 46,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "sandwich",
+   "start": 46,
+   "end": 53,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "in",
+   "start": 53,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 58,
+   "end": 61,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "basement.",
+   "start": 61,
+   "end": 68,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "And",
+   "start": 68,
+   "end": 74,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "sell",
+   "start": 74,
+   "end": 79,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "it",
+   "start": 79,
+   "end": 82,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "on",
+   "start": 82,
+   "end": 85,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "the",
+   "start": 85,
+   "end": 88,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "roof.",
+   "start": 88,
+   "end": 92,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "The",
+   "start": 99,
+   "end": 102,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "higher",
+   "start": 102,
+   "end": 107,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "you",
+   "start": 107,
+   "end": 112,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "go,",
+   "start": 112,
+   "end": 117,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "the",
+   "start": 120,
+   "end": 122,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "more",
+   "start": 122,
+   "end": 126,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "it",
+   "start": 126,
+   "end": 130,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "costs.",
+   "start": 130,
+   "end": 141,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "Genius!",
+   "start": 147,
+   "end": 150,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "higher",
+   "text": "So",
+   "start": 162,
+   "end": 167,
+   "emphasis": null
+  },
+  {
+   "scene": "higher",
+   "text": "you",
+   "start": 167,
+   "end": 170,
+   "emphasis": null
+  },
+  {
+   "scene": "higher",
+   "text": "go",
+   "start": 170,
+   "end": 174,
+   "emphasis": null
+  },
+  {
+   "scene": "higher",
+   "text": "higher.",
+   "start": 174,
+   "end": 182,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "Mountain",
+   "start": 185,
+   "end": 202,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "top.",
+   "start": 198,
+   "end": 202,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "$8,000.",
+   "start": 202,
+   "end": 226,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "Your",
+   "start": 230,
+   "end": 233,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "only",
+   "start": 233,
+   "end": 241,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "customer",
+   "start": 241,
+   "end": 252,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "is",
+   "start": 252,
+   "end": 258,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "a",
+   "start": 258,
+   "end": 262,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "goat.",
+   "start": 262,
+   "end": 267,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "cash",
+   "text": "He",
+   "start": 272,
+   "end": 275,
+   "emphasis": null
+  },
+  {
+   "scene": "cash",
+   "text": "pays",
+   "start": 275,
+   "end": 281,
+   "emphasis": null
+  },
+  {
+   "scene": "cash",
+   "text": "cash.",
+   "start": 281,
+   "end": 289,
+   "emphasis": null
+  },
+  {
+   "scene": "plane",
+   "text": "On",
+   "start": 303,
+   "end": 308,
+   "emphasis": null
+  },
+  {
+   "scene": "plane",
+   "text": "a",
+   "start": 308,
+   "end": 312,
+   "emphasis": null
+  },
+  {
+   "scene": "plane",
+   "text": "plane?",
+   "start": 312,
+   "end": 318,
+   "emphasis": null
+  },
+  {
+   "scene": "plane",
+   "text": "$35,000.",
+   "start": 318,
+   "end": 339,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "plane",
+   "text": "Still",
+   "start": 346,
+   "end": 349,
+   "emphasis": null
+  },
+  {
+   "scene": "plane",
+   "text": "cheaper",
+   "start": 349,
+   "end": 356,
+   "emphasis": null
+  },
+  {
+   "scene": "plane",
+   "text": "than",
+   "start": 356,
+   "end": 361,
+   "emphasis": null
+  },
+  {
+   "scene": "plane",
+   "text": "airport",
+   "start": 361,
+   "end": 368,
+   "emphasis": null
+  },
+  {
+   "scene": "plane",
+   "text": "food.",
+   "start": 368,
+   "end": 373,
+   "emphasis": null
+  },
+  {
+   "scene": "space",
+   "text": "In",
+   "start": 381,
+   "end": 386,
+   "emphasis": null
+  },
+  {
+   "scene": "space",
+   "text": "space?",
+   "start": 386,
+   "end": 396,
+   "emphasis": null
+  },
+  {
+   "scene": "space",
+   "text": "$400,000.",
+   "start": 396,
+   "end": 421,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "space",
+   "text": "It",
+   "start": 425,
+   "end": 427,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "space",
+   "text": "floats",
+   "start": 427,
+   "end": 434,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "space",
+   "text": "away.",
+   "start": 434,
+   "end": 441,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "moon",
+   "text": "On",
+   "start": 452,
+   "end": 456,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "the",
+   "start": 456,
+   "end": 460,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "moon?",
+   "start": 460,
+   "end": 466,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "$300,000,000.",
+   "start": 466,
+   "end": 495,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "moon",
+   "text": "Your",
+   "start": 500,
+   "end": 505,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "only",
+   "start": 505,
+   "end": 513,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "customer?",
+   "start": 513,
+   "end": 523,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "The",
+   "start": 529,
+   "end": 530,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "moon",
+   "text": "same",
+   "start": 530,
+   "end": 538,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "moon",
+   "text": "goat.",
+   "start": 538,
+   "end": 544,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "self",
+   "text": "He's",
+   "start": 552,
+   "end": 559,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "broke",
+   "start": 559,
+   "end": 562,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "now.",
+   "start": 562,
+   "end": 569,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "So",
+   "start": 573,
+   "end": 575,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "you",
+   "start": 575,
+   "end": 577,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "sell",
+   "start": 577,
+   "end": 583,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "it",
+   "start": 583,
+   "end": 585,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "to",
+   "start": 585,
+   "end": 588,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "yourself.",
+   "start": 588,
+   "end": 597,
+   "emphasis": null
+  },
+  {
+   "scene": "self",
+   "text": "You",
+   "start": 600,
+   "end": 602,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "self",
+   "text": "just",
+   "start": 602,
+   "end": 606,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "self",
+   "text": "bought",
+   "start": 606,
+   "end": 611,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "self",
+   "text": "high.",
+   "start": 611,
+   "end": 618,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "dark",
+   "text": "Then,",
+   "start": 631,
+   "end": 638,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "at",
+   "start": 638,
+   "end": 644,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "3 A.M.,",
+   "start": 644,
+   "end": 662,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "you",
+   "start": 670,
+   "end": 673,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "get",
+   "start": 673,
+   "end": 679,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "hungry.",
+   "start": 679,
+   "end": 689,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "You",
+   "start": 707,
+   "end": 711,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "eat",
+   "start": 711,
+   "end": 715,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "$300 MILLION.",
+   "start": 715,
+   "end": 745,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "It's",
+   "start": 750,
+   "end": 758,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "mostly",
+   "start": 758,
+   "end": 765,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "lettuce.",
+   "start": 765,
+   "end": 772,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "Anyway.",
+   "start": 789,
+   "end": 796,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "You're",
+   "start": 801,
+   "end": 805,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "still",
+   "start": 805,
+   "end": 808,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "hungry.",
+   "start": 808,
+   "end": 815,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "And",
+   "start": 819,
+   "end": 821,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 821,
+   "end": 824,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "rule",
+   "start": 824,
+   "end": 828,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "is",
+   "start": 828,
+   "end": 835,
+   "emphasis": null
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "words": [
+    {
+     "text": "Buy",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "text": "low,",
+     "start": 4,
+     "end": 11,
+     "emphasis": null
+    }
+   ],
+   "end": 18
+  },
+  {
+   "start": 18,
+   "words": [
+    {
+     "text": "sell",
+     "start": 18,
+     "end": 21,
+     "emphasis": null
+    },
+    {
+     "text": "high.",
+     "start": 21,
+     "end": 29,
+     "emphasis": null
+    }
+   ],
+   "end": 32
+  },
+  {
+   "start": 32,
+   "words": [
+    {
+     "text": "So",
+     "start": 32,
+     "end": 34,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 34,
+     "end": 37,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 37,
+     "end": 41,
+     "emphasis": null
+    }
+   ],
+   "end": 41
+  },
+  {
+   "start": 41,
+   "words": [
+    {
+     "text": "a",
+     "start": 41,
+     "end": 46,
+     "emphasis": null
+    },
+    {
+     "text": "sandwich",
+     "start": 46,
+     "end": 53,
+     "emphasis": null
+    }
+   ],
+   "end": 53
+  },
+  {
+   "start": 53,
+   "words": [
+    {
+     "text": "in",
+     "start": 53,
+     "end": 58,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 58,
+     "end": 61,
+     "emphasis": null
+    },
+    {
+     "text": "basement.",
+     "start": 61,
+     "end": 68,
+     "emphasis": null
+    }
+   ],
+   "end": 68
+  },
+  {
+   "start": 68,
+   "words": [
+    {
+     "text": "And",
+     "start": 68,
+     "end": 74,
+     "emphasis": null
+    },
+    {
+     "text": "sell",
+     "start": 74,
+     "end": 79,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 79,
+     "end": 82,
+     "emphasis": null
+    }
+   ],
+   "end": 82
+  },
+  {
+   "start": 82,
+   "words": [
+    {
+     "text": "on",
+     "start": 82,
+     "end": 85,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 85,
+     "end": 88,
+     "emphasis": null
+    },
+    {
+     "text": "roof.",
+     "start": 88,
+     "end": 92,
+     "emphasis": null
+    }
+   ],
+   "end": 99
+  },
+  {
+   "start": 99,
+   "words": [
+    {
+     "text": "The",
+     "start": 99,
+     "end": 102,
+     "emphasis": null
+    },
+    {
+     "text": "higher",
+     "start": 102,
+     "end": 107,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 107,
+     "end": 112,
+     "emphasis": null
+    },
+    {
+     "text": "go,",
+     "start": 112,
+     "end": 117,
+     "emphasis": null
+    }
+   ],
+   "end": 120
+  },
+  {
+   "start": 120,
+   "words": [
+    {
+     "text": "the",
+     "start": 120,
+     "end": 122,
+     "emphasis": null
+    },
+    {
+     "text": "more",
+     "start": 122,
+     "end": 126,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 126,
+     "end": 130,
+     "emphasis": null
+    },
+    {
+     "text": "costs.",
+     "start": 130,
+     "end": 141,
+     "emphasis": null
+    }
+   ],
+   "end": 147
+  },
+  {
+   "start": 147,
+   "words": [
+    {
+     "text": "Genius!",
+     "start": 147,
+     "end": 150,
+     "emphasis": "gold"
+    }
+   ],
+   "end": 162
+  },
+  {
+   "start": 162,
+   "words": [
+    {
+     "text": "So",
+     "start": 162,
+     "end": 167,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 167,
+     "end": 170,
+     "emphasis": null
+    },
+    {
+     "text": "go",
+     "start": 170,
+     "end": 174,
+     "emphasis": null
+    },
+    {
+     "text": "higher.",
+     "start": 174,
+     "end": 182,
+     "emphasis": null
+    }
+   ],
+   "end": 185
+  },
+  {
+   "start": 185,
+   "words": [
+    {
+     "text": "Mountain",
+     "start": 185,
+     "end": 202,
+     "emphasis": null
+    },
+    {
+     "text": "top.",
+     "start": 198,
+     "end": 202,
+     "emphasis": null
+    }
+   ],
+   "end": 202
+  },
+  {
+   "start": 202,
+   "words": [
+    {
+     "text": "$8,000.",
+     "start": 202,
+     "end": 226,
+     "emphasis": "gold"
+    }
+   ],
+   "end": 230
+  },
+  {
+   "start": 230,
+   "words": [
+    {
+     "text": "Your",
+     "start": 230,
+     "end": 233,
+     "emphasis": null
+    },
+    {
+     "text": "only",
+     "start": 233,
+     "end": 241,
+     "emphasis": null
+    },
+    {
+     "text": "customer",
+     "start": 241,
+     "end": 252,
+     "emphasis": null
+    }
+   ],
+   "end": 252
+  },
+  {
+   "start": 252,
+   "words": [
+    {
+     "text": "is",
+     "start": 252,
+     "end": 258,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 258,
+     "end": 262,
+     "emphasis": null
+    },
+    {
+     "text": "goat.",
+     "start": 262,
+     "end": 267,
+     "emphasis": "crimson"
+    }
+   ],
+   "end": 272
+  },
+  {
+   "start": 272,
+   "words": [
+    {
+     "text": "He",
+     "start": 272,
+     "end": 275,
+     "emphasis": null
+    },
+    {
+     "text": "pays",
+     "start": 275,
+     "end": 281,
+     "emphasis": null
+    },
+    {
+     "text": "cash.",
+     "start": 281,
+     "end": 289,
+     "emphasis": null
+    }
+   ],
+   "end": 303
+  },
+  {
+   "start": 303,
+   "words": [
+    {
+     "text": "On",
+     "start": 303,
+     "end": 308,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 308,
+     "end": 312,
+     "emphasis": null
+    },
+    {
+     "text": "plane?",
+     "start": 312,
+     "end": 318,
+     "emphasis": null
+    }
+   ],
+   "end": 318
+  },
+  {
+   "start": 318,
+   "words": [
+    {
+     "text": "$35,000.",
+     "start": 318,
+     "end": 339,
+     "emphasis": "gold"
+    }
+   ],
+   "end": 346
+  },
+  {
+   "start": 346,
+   "words": [
+    {
+     "text": "Still",
+     "start": 346,
+     "end": 349,
+     "emphasis": null
+    },
+    {
+     "text": "cheaper",
+     "start": 349,
+     "end": 356,
+     "emphasis": null
+    },
+    {
+     "text": "than",
+     "start": 356,
+     "end": 361,
+     "emphasis": null
+    }
+   ],
+   "end": 361
+  },
+  {
+   "start": 361,
+   "words": [
+    {
+     "text": "airport",
+     "start": 361,
+     "end": 368,
+     "emphasis": null
+    },
+    {
+     "text": "food.",
+     "start": 368,
+     "end": 373,
+     "emphasis": null
+    }
+   ],
+   "end": 381
+  },
+  {
+   "start": 381,
+   "words": [
+    {
+     "text": "In",
+     "start": 381,
+     "end": 386,
+     "emphasis": null
+    },
+    {
+     "text": "space?",
+     "start": 386,
+     "end": 396,
+     "emphasis": null
+    }
+   ],
+   "end": 396
+  },
+  {
+   "start": 396,
+   "words": [
+    {
+     "text": "$400,000.",
+     "start": 396,
+     "end": 421,
+     "emphasis": "gold"
+    }
+   ],
+   "end": 425
+  },
+  {
+   "start": 425,
+   "words": [
+    {
+     "text": "It",
+     "start": 425,
+     "end": 427,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "floats",
+     "start": 427,
+     "end": 434,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "away.",
+     "start": 434,
+     "end": 441,
+     "emphasis": "crimson"
+    }
+   ],
+   "end": 452
+  },
+  {
+   "start": 452,
+   "words": [
+    {
+     "text": "On",
+     "start": 452,
+     "end": 456,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 456,
+     "end": 460,
+     "emphasis": null
+    },
+    {
+     "text": "moon?",
+     "start": 460,
+     "end": 466,
+     "emphasis": null
+    }
+   ],
+   "end": 466
+  },
+  {
+   "start": 466,
+   "words": [
+    {
+     "text": "$300,000,000.",
+     "start": 466,
+     "end": 495,
+     "emphasis": "crimson"
+    }
+   ],
+   "end": 500
+  },
+  {
+   "start": 500,
+   "words": [
+    {
+     "text": "Your",
+     "start": 500,
+     "end": 505,
+     "emphasis": null
+    },
+    {
+     "text": "only",
+     "start": 505,
+     "end": 513,
+     "emphasis": null
+    },
+    {
+     "text": "customer?",
+     "start": 513,
+     "end": 523,
+     "emphasis": null
+    }
+   ],
+   "end": 529
+  },
+  {
+   "start": 529,
+   "words": [
+    {
+     "text": "The",
+     "start": 529,
+     "end": 530,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "same",
+     "start": 530,
+     "end": 538,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "goat.",
+     "start": 538,
+     "end": 544,
+     "emphasis": "crimson"
+    }
+   ],
+   "end": 552
+  },
+  {
+   "start": 552,
+   "words": [
+    {
+     "text": "He's",
+     "start": 552,
+     "end": 559,
+     "emphasis": null
+    },
+    {
+     "text": "broke",
+     "start": 559,
+     "end": 562,
+     "emphasis": null
+    },
+    {
+     "text": "now.",
+     "start": 562,
+     "end": 569,
+     "emphasis": null
+    }
+   ],
+   "end": 573
+  },
+  {
+   "start": 573,
+   "words": [
+    {
+     "text": "So",
+     "start": 573,
+     "end": 575,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 575,
+     "end": 577,
+     "emphasis": null
+    },
+    {
+     "text": "sell",
+     "start": 577,
+     "end": 583,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 583,
+     "end": 585,
+     "emphasis": null
+    }
+   ],
+   "end": 585
+  },
+  {
+   "start": 585,
+   "words": [
+    {
+     "text": "to",
+     "start": 585,
+     "end": 588,
+     "emphasis": null
+    },
+    {
+     "text": "yourself.",
+     "start": 588,
+     "end": 597,
+     "emphasis": null
+    }
+   ],
+   "end": 600
+  },
+  {
+   "start": 600,
+   "words": [
+    {
+     "text": "You",
+     "start": 600,
+     "end": 602,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "just",
+     "start": 602,
+     "end": 606,
+     "emphasis": "crimson"
+    }
+   ],
+   "end": 606
+  },
+  {
+   "start": 606,
+   "words": [
+    {
+     "text": "bought",
+     "start": 606,
+     "end": 611,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "high.",
+     "start": 611,
+     "end": 618,
+     "emphasis": "crimson"
+    }
+   ],
+   "end": 631
+  },
+  {
+   "start": 631,
+   "words": [
+    {
+     "text": "Then,",
+     "start": 631,
+     "end": 638,
+     "emphasis": null
+    }
+   ],
+   "end": 638
+  },
+  {
+   "start": 638,
+   "words": [
+    {
+     "text": "at",
+     "start": 638,
+     "end": 644,
+     "emphasis": null
+    },
+    {
+     "text": "3 A.M.,",
+     "start": 644,
+     "end": 662,
+     "emphasis": null
+    }
+   ],
+   "end": 670
+  },
+  {
+   "start": 670,
+   "words": [
+    {
+     "text": "you",
+     "start": 670,
+     "end": 673,
+     "emphasis": null
+    },
+    {
+     "text": "get",
+     "start": 673,
+     "end": 679,
+     "emphasis": null
+    },
+    {
+     "text": "hungry.",
+     "start": 679,
+     "end": 689,
+     "emphasis": null
+    }
+   ],
+   "end": 707
+  },
+  {
+   "start": 707,
+   "words": [
+    {
+     "text": "You",
+     "start": 707,
+     "end": 711,
+     "emphasis": null
+    },
+    {
+     "text": "eat",
+     "start": 711,
+     "end": 715,
+     "emphasis": null
+    }
+   ],
+   "end": 715
+  },
+  {
+   "start": 715,
+   "words": [
+    {
+     "text": "$300 MILLION.",
+     "start": 715,
+     "end": 745,
+     "emphasis": null
+    }
+   ],
+   "end": 750
+  },
+  {
+   "start": 750,
+   "words": [
+    {
+     "text": "It's",
+     "start": 750,
+     "end": 758,
+     "emphasis": "gold"
+    },
+    {
+     "text": "mostly",
+     "start": 758,
+     "end": 765,
+     "emphasis": "gold"
+    },
+    {
+     "text": "lettuce.",
+     "start": 765,
+     "end": 772,
+     "emphasis": "gold"
+    }
+   ],
+   "end": 789
+  },
+  {
+   "start": 789,
+   "words": [
+    {
+     "text": "Anyway.",
+     "start": 789,
+     "end": 796,
+     "emphasis": null
+    }
+   ],
+   "end": 801
+  },
+  {
+   "start": 801,
+   "words": [
+    {
+     "text": "You're",
+     "start": 801,
+     "end": 805,
+     "emphasis": null
+    },
+    {
+     "text": "still",
+     "start": 805,
+     "end": 808,
+     "emphasis": null
+    },
+    {
+     "text": "hungry.",
+     "start": 808,
+     "end": 815,
+     "emphasis": null
+    }
+   ],
+   "end": 819
+  },
+  {
+   "start": 819,
+   "words": [
+    {
+     "text": "And",
+     "start": 819,
+     "end": 821,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 821,
+     "end": 824,
+     "emphasis": null
+    },
+    {
+     "text": "rule",
+     "start": 824,
+     "end": 828,
+     "emphasis": null
+    },
+    {
+     "text": "is",
+     "start": 828,
+     "end": 835,
+     "emphasis": null
+    }
+   ],
+   "end": 836
+  }
+ ]
+}

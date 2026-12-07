@@ -16,6 +16,23 @@ import {Penny, PENNY_FRAMES} from './compositions/Penny';
 import {BankLoan, BANK_LOAN_FRAMES} from './compositions/BankLoan';
 import {MansionCard, MANSION_CARD_FRAMES} from './compositions/MansionCard';
 import {Grandma, GRANDMA_FRAMES} from './compositions/Grandma';
+import {BananaPassword, BANANA_FRAMES} from './compositions/BananaPassword';
+import {FriendBroke, FRIEND_FRAMES} from './compositions/FriendBroke';
+import {AutocorrectYacht, AUTOCORRECT_FRAMES} from './compositions/AutocorrectYacht';
+import {SantaOath, SANTA_FRAMES} from './compositions/SantaOath';
+import {BuyLowSellHigh, BUYLOW_FRAMES} from './compositions/BuyLowSellHigh';
+import {FutureYou, FUTUREYOU_FRAMES} from './compositions/FutureYou';
+import {SoldTuesday, TUESDAY_FRAMES} from './compositions/SoldTuesday';
+import {SoldTuesdayStyleTest, STYLE_TEST_FRAMES} from './compositions/SoldTuesdayStyleTest';
+import {VendingMachines, VENDING_FRAMES} from './compositions/VendingMachines';
+import {MoneyJob, MONEY_JOB_FRAMES} from './compositions/MoneyJob';
+import {SplitBill, SPLIT_BILL_FRAMES} from './compositions/SplitBill';
+import {CreditCard, CREDIT_CARD_FRAMES} from './compositions/CreditCard';
+import {TattooGoat, TATTOO_GOAT_FRAMES} from './compositions/TattooGoat';
+import {Dollar2010, DOLLAR_2010_FRAMES} from './compositions/Dollar2010';
+import {CashBack, CASH_BACK_FRAMES} from './compositions/CashBack';
+import {RoomsShowcase, ROOMS_SHOWCASE_FRAMES} from './compositions/RoomsShowcase';
+import {CastShowcase, CAST_FRAMES} from './compositions/CastShowcase';
 import {PONZI3D_FRAMES} from './components/three/scenes/Ponzi3D';
 import {PONZI_FRAMES} from './components/sketch/PonziScene';
 import type {EpisodeProps} from './lib/types';
@@ -54,6 +71,23 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="BankLoan" component={BankLoan} width={1080} height={1920} fps={30} durationInFrames={BANK_LOAN_FRAMES} />
 		<Composition id="MansionCard" component={MansionCard} width={1080} height={1920} fps={30} durationInFrames={MANSION_CARD_FRAMES} />
 		<Composition id="Grandma" component={Grandma} width={1080} height={1920} fps={30} durationInFrames={GRANDMA_FRAMES} />
+		<Composition id="BananaPassword" component={BananaPassword} width={1080} height={1920} fps={30} durationInFrames={BANANA_FRAMES} />
+		<Composition id="FriendBroke" component={FriendBroke} width={1080} height={1920} fps={30} durationInFrames={FRIEND_FRAMES} />
+		<Composition id="AutocorrectYacht" component={AutocorrectYacht} width={1080} height={1920} fps={30} durationInFrames={AUTOCORRECT_FRAMES} />
+		<Composition id="SantaOath" component={SantaOath} width={1080} height={1920} fps={30} durationInFrames={SANTA_FRAMES} />
+		<Composition id="BuyLowSellHigh" component={BuyLowSellHigh} width={1080} height={1920} fps={30} durationInFrames={BUYLOW_FRAMES} />
+		<Composition id="FutureYou" component={FutureYou} width={1080} height={1920} fps={30} durationInFrames={FUTUREYOU_FRAMES} />
+		<Composition id="SoldTuesday" component={SoldTuesday} width={1080} height={1920} fps={30} durationInFrames={TUESDAY_FRAMES} />
+		<Composition id="SoldTuesdayStyleTest" component={SoldTuesdayStyleTest} width={1080} height={1920} fps={30} durationInFrames={STYLE_TEST_FRAMES} />
+		<Composition id="VendingMachines" component={VendingMachines} width={1080} height={1920} fps={30} durationInFrames={VENDING_FRAMES} />
+		<Composition id="MoneyJob" component={MoneyJob} width={1080} height={1920} fps={30} durationInFrames={MONEY_JOB_FRAMES} />
+		<Composition id="SplitBill" component={SplitBill} width={1080} height={1920} fps={30} durationInFrames={SPLIT_BILL_FRAMES} />
+		<Composition id="CreditCard" component={CreditCard} width={1080} height={1920} fps={30} durationInFrames={CREDIT_CARD_FRAMES} />
+		<Composition id="TattooGoat" component={TattooGoat} width={1080} height={1920} fps={30} durationInFrames={TATTOO_GOAT_FRAMES} />
+		<Composition id="Dollar2010" component={Dollar2010} width={1080} height={1920} fps={30} durationInFrames={DOLLAR_2010_FRAMES} />
+			<Composition id="CashBack" component={CashBack} width={1080} height={1920} fps={30} durationInFrames={CASH_BACK_FRAMES} />
+		<Composition id="RoomsShowcase" component={RoomsShowcase} width={1080} height={1920} fps={30} durationInFrames={ROOMS_SHOWCASE_FRAMES} />
+		<Composition id="CastShowcase" component={CastShowcase} width={1080} height={1920} fps={30} durationInFrames={CAST_FRAMES} />
 		<Composition id="Kit3D-Characters" component={KitCharacters} width={1080} height={1920} fps={30} durationInFrames={240} />
 		<Composition id="Kit3D-Money" component={KitMoney} width={1080} height={1920} fps={30} durationInFrames={240} />
 		<Composition id="Kit3D-Buildings" component={KitBuildings} width={1080} height={1920} fps={30} durationInFrames={240} />

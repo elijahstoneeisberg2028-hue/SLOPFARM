@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/money-job/takes/hook-t0.wav"
+ },
+ {
+  "id": "chew",
+  "path": "samples/money-job/takes/chew-t0.wav"
+ },
+ {
+  "id": "hired",
+  "path": "samples/money-job/takes/hired-t0.wav"
+ },
+ {
+  "id": "promo",
+  "path": "samples/money-job/takes/promo-t0.wav"
+ },
+ {
+  "id": "boss",
+  "path": "samples/money-job/takes/boss-t1.wav"
+ },
+ {
+  "id": "meeting",
+  "path": "samples/money-job/takes/meeting-t0.wav"
+ },
+ {
+  "id": "fired",
+  "path": "samples/money-job/takes/fired-t0.wav"
+ },
+ {
+  "id": "home",
+  "path": "samples/money-job/takes/home-t0.wav"
+ },
+ {
+  "id": "rent",
+  "path": "samples/money-job/takes/rent-t0.wav"
+ },
+ {
+  "id": "mayor",
+  "path": "samples/money-job/takes/mayor-t0.wav"
+ },
+ {
+  "id": "print",
+  "path": "samples/money-job/takes/print-t0.wav"
+ },
+ {
+  "id": "trillion",
+  "path": "samples/money-job/takes/trillion-t0.wav"
+ },
+ {
+  "id": "coffee",
+  "path": "samples/money-job/takes/coffee-t0.wav"
+ },
+ {
+  "id": "goat",
+  "path": "samples/money-job/takes/goat-t1.wav"
+ },
+ {
+  "id": "broke",
+  "path": "samples/money-job/takes/broke-t0.wav"
+ },
+ {
+  "id": "ask",
+  "path": "samples/money-job/takes/ask-t0.wav"
+ },
+ {
+  "id": "last",
+  "path": "samples/money-job/takes/last-t0.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/money-job/takes/loop-t0.wav"
+ }
+]

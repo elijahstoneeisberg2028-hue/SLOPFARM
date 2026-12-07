@@ -1,0 +1,14 @@
+[
+ {
+  "id": "hook",
+  "text": "Your new credit card arrives. Chewbert eats it.",
+  "file": "hook-t2.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.24,
+  "wpm": 214,
+  "heard": "Your new credit card arrives, Chewbert eats it.",
+  "take": 2,
+  "path": "samples/credit-card/takes2/hook-t2.wav"
+ }
+]

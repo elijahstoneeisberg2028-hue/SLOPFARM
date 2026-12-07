@@ -1,0 +1,66 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 3993.62it/s]
+{"event": "loaded", "s": 6.6}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t0.wav", "utmos": NaN, "wer": 0.273, "seconds": 4.32, "wpm": 153, "heard": "You text your bank, yes, autocorrectsends, yacht, $40 million.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t1.wav", "utmos": NaN, "wer": 0.091, "seconds": 4.56, "wpm": 145, "heard": "You text your bank, yes. Autocorrect sends yacht, $40 million.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t2.wav", "utmos": NaN, "wer": 0.091, "seconds": 4.16, "wpm": 159, "heard": "You text your bank, yes, autocorrect, sends yacht, $40 million.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "now", "file": "now-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.04, "wpm": 158, "heard": "You type no, it sends now second yacht.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "now", "file": "now-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 176, "heard": "You type, no, it sends now second yacht.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "camel", "file": "camel-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.0, "wpm": 180, "heard": "You type cancel, it sends camel.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "camel", "file": "camel-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 145, "heard": "You type, cancel, it sends, camel.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "sick", "file": "sick-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.72, "wpm": 167, "heard": "He's seasick.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "sick", "file": "sick-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 125, "heard": "He's seasick.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "heli", "file": "heli-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.24, "wpm": 161, "heard": "You type help, it sends helicopter.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "heli", "file": "heli-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.4, "wpm": 150, "heard": "You type, help, it sends helicopter.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "orca", "file": "orca-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.04, "wpm": 197, "heard": "You type okay, it sends ORCA. It's in the pool.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "orca", "file": "orca-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.28, "wpm": 183, "heard": "You type, okay. It sends ORCA, it's in the pool.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "police", "file": "police-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.08, "wpm": 221, "heard": "You type please, it sends police. They arrive on a yacht. You paid for it.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "police", "file": "police-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.8, "wpm": 188, "heard": "You type please, it sends police, they arrive on a yacht, you paid for it.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "dark", "file": "dark-t0.wav", "utmos": NaN, "wer": 0.333, "seconds": 2.24, "wpm": 241, "heard": "Then at 3am the bank texts back.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "dark", "file": "dark-t1.wav", "utmos": NaN, "wer": 0.222, "seconds": 2.32, "wpm": 233, "heard": "Then at 3 a.m., the bank techs back.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "dark", "file": "dark-t2.wav", "utmos": NaN, "wer": 0.444, "seconds": 2.4, "wpm": 225, "heard": "Then at 3am, the bank tech's back.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "ask", "file": "ask-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 250, "heard": "Was this a mistake?", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "ask", "file": "ask-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.04, "wpm": 231, "heard": "Was this a mistake?", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "yes", "file": "yes-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 188, "heard": "You type yes?", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "yes", "file": "yes-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 150, "heard": "You type, yes.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.52, "wpm": 118, "heard": "Autocorrect sends yacht.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.84, "wpm": 98, "heard": "Autocorrect sends yacht.", "take": 1}
+{"event": "done"}

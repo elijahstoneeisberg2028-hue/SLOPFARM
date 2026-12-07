@@ -1,0 +1,17 @@
+{
+ "title": "Money Mistakes - Your Bitcoin Password Is Tattooed on a Goat",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, Chewbert the goat, a tattoo artist, a goat catcher, a crowd of goats); no real people, brands or companies. Not financial advice. Built from the 6 Dec stats: premise statement first (you + money + absurd turn by ~2 s, frame 0 already shows the tattooed goat and YOUR BITCOIN $40,000,000), the Banana pattern (fortune stuck somewhere silly, 65% stayed), a tight domino chain with one gag per beat, Chewbert always elevated (tattoo chair, counter, roof, hay stack), one real line, three-layer loop: the last line 'Chewbert holds still. For the tattoo.' flows into 'Your Bitcoin password is tattooed on a goat', last frame = frame 0 (close-up in the tattoo shop), counter back to $40,000,000. Fact: Chainalysis/Ledger estimate roughly 2.3-3.7 million BTC are permanently lost (inactivity-based estimate), so the line says 'probably'. Suggested title: 'Your Bitcoin Password Is Tattooed on a Goat'. Tattoo-machine buzz: public/audio/comedy/buzz.wav (tools/qwen-voice/make_sfx_tattoo.py).",
+ "tempo": 1.2,
+ "scenes": [
+  {
+   "id": "sell",
+   "text": "Who sold them the hay? **Chewbert.** He gives it back.",
+   "pause": 0.35
+  },
+  {
+   "id": "loop",
+   "text": "This time, Chewbert holds still. *For the tattoo.*",
+   "pause": 0
+  }
+ ]
+}

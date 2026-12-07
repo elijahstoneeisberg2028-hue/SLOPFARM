@@ -1,0 +1,22 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2670.68it/s]
+{"event": "loaded", "s": 8.6}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "safe", "file": "safe-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.68, "wpm": 214, "heard": "He upgrades to a medium safe.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "safe", "file": "safe-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.84, "wpm": 196, "heard": "He upgrades to a medium safe.", "take": 1}
+{"event": "done"}

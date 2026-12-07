@@ -1,0 +1,124 @@
+{
+ "title": "Buy Low, Sell High (Literally) - v3 hook",
+ "note": "FICTIONAL comedy sketch (3D). Only made-up characters (you, a goat, passengers); no real people, brands or companies. 'Buy low, sell high' is a common saying, taken literally for comedy. Not financial advice.",
+ "musicStop": [
+  "dark",
+  "then"
+ ],
+ "musicResume": [
+  "loop",
+  "anyway"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "**You** buy a sandwich for *one dollar.* You sell it for **three hundred million.** Buy low, sell high. *Literally.* First stop: the roof.",
+   "pause": 0.2
+  },
+  {
+   "id": "fact",
+   "text": "Real fact: that's how bubbles work. **Whoever buys last, loses.**",
+   "pause": 0.35
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "hook",
+   "high",
+   0,
+   0.5
+  ],
+  [
+   "ding",
+   "hook",
+   "roof",
+   0,
+   0.5
+  ],
+  [
+   "chaching",
+   "rule",
+   "genius",
+   0,
+   0.55
+  ],
+  [
+   "zoom",
+   "higher",
+   "higher",
+   0,
+   0.5
+  ],
+  [
+   "boing",
+   "goat",
+   "goat",
+   0,
+   0.5
+  ],
+  [
+   "pop",
+   "cash",
+   "cash",
+   0,
+   0.45
+  ],
+  [
+   "zoom",
+   "plane",
+   "plane",
+   0,
+   0.45
+  ],
+  [
+   "swish",
+   "space",
+   "floats",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "self",
+   "bought",
+   0,
+   0.55
+  ],
+  [
+   "pop",
+   "eat",
+   "lettuce",
+   0,
+   0.45
+  ],
+  [
+   "swish",
+   "loop",
+   "rule",
+   0,
+   0.4
+  ],
+  [
+   "boing",
+   "moon",
+   "goat",
+   0,
+   0.5
+  ],
+  [
+   "boing",
+   "hook",
+   "literally",
+   0,
+   0.5
+  ],
+  [
+   "zoom",
+   "fact",
+   "real",
+   0,
+   0.45
+  ]
+ ]
+}

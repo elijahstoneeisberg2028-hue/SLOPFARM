@@ -1,0 +1,82 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/tuesday/takes/hook-t1.wav"
+ },
+ {
+  "id": "skip",
+  "path": "samples/tuesday/takes/skip-t0.wav"
+ },
+ {
+  "id": "trash",
+  "path": "samples/tuesday/takes/trash-t1.wav"
+ },
+ {
+  "id": "pile",
+  "path": "samples/tuesday/takes/pile-t0.wav"
+ },
+ {
+  "id": "moon",
+  "path": "samples/tuesday/takes/moon-t1.wav"
+ },
+ {
+  "id": "sue",
+  "path": "samples/tuesday/takes/sue-t0.wav"
+ },
+ {
+  "id": "hours",
+  "path": "samples/tuesday/takes/hours-t0.wav"
+ },
+ {
+  "id": "win",
+  "path": "samples/tuesday/takes/win-t0.wav"
+ },
+ {
+  "id": "cheese",
+  "path": "samples/tuesday/takes/cheese-t2.wav"
+ },
+ {
+  "id": "crash",
+  "path": "samples/tuesday/takes/crash-t1.wav"
+ },
+ {
+  "id": "cows",
+  "path": "samples/tuesday/takes/cows-t1.wav"
+ },
+ {
+  "id": "milk",
+  "path": "samples/tuesday/takes/milk-t1.wav"
+ },
+ {
+  "id": "latte",
+  "path": "samples/tuesday/takes/latte-t0.wav"
+ },
+ {
+  "id": "office",
+  "path": "samples/tuesday/takes/office-t0.wav"
+ },
+ {
+  "id": "econ",
+  "path": "samples/tuesday/takes/econ-t0.wav"
+ },
+ {
+  "id": "restart",
+  "path": "samples/tuesday/takes/restart-t1.wav"
+ },
+ {
+  "id": "paid",
+  "path": "samples/tuesday/takes/paid-t0.wav"
+ },
+ {
+  "id": "dark",
+  "path": "samples/tuesday/takes/dark-t0.wav"
+ },
+ {
+  "id": "bill",
+  "path": "samples/tuesday/takes/bill-t1.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/tuesday/takes/loop-t0.wav"
+ }
+]

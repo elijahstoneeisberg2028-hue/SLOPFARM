@@ -1,0 +1,26 @@
+[
+ {
+  "id": "blink",
+  "text": "You blink. Another hundred.",
+  "file": "blink-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.12,
+  "wpm": 214,
+  "heard": "You blink another hundred.",
+  "take": 0,
+  "path": "samples/friend/takes2/blink-t0.wav"
+ },
+ {
+  "id": "rent",
+  "text": "He charges you rent. In your own house.",
+  "file": "rent-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.0,
+  "wpm": 240,
+  "heard": "He charges you rent in your own house.",
+  "take": 0,
+  "path": "samples/friend/takes2/rent-t0.wav"
+ }
+]

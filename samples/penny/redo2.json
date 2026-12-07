@@ -1,0 +1,10 @@
+{
+ "title": "redo",
+ "scenes": [
+  {
+   "id": "safe",
+   "text": "He upgrades to a *medium* safe.",
+   "pause": 0.2
+  }
+ ]
+}

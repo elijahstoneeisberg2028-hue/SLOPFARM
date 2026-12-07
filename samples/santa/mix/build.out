@@ -1,0 +1,86 @@
+{
+ "total": 19.94,
+ "frames": 598,
+ "wpm": 202,
+ "cues": {
+  "hook": 0,
+  "island": 94,
+  "swear": 138,
+  "quit": 183,
+  "riot": 241,
+  "back": 288,
+  "oath": 335,
+  "list": 379,
+  "her": 426,
+  "once": 492,
+  "loop": 532
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "seconds": 2.93,
+   "aligned": true,
+   "heard": "You're Santa. You told your date how the sleigh flies. She works for the Easter Bunny."
+  },
+  {
+   "id": "island",
+   "seconds": 1.32,
+   "aligned": true,
+   "heard": "Now Easter Island has sleighs."
+  },
+  {
+   "id": "swear",
+   "seconds": 1.19,
+   "aligned": true,
+   "heard": "You swear you told her nothing."
+  },
+  {
+   "id": "quit",
+   "seconds": 1.71,
+   "aligned": true,
+   "heard": "You quit. You put yourself on the naughty list."
+  },
+  {
+   "id": "riot",
+   "seconds": 0.67,
+   "aligned": true,
+   "heard": "The Elves' Riot."
+  },
+  {
+   "id": "back",
+   "seconds": 1.17,
+   "aligned": true,
+   "heard": "Eleven days later, you're back."
+  },
+  {
+   "id": "oath",
+   "seconds": 0.96,
+   "aligned": true,
+   "heard": "Now you're under oath."
+  },
+  {
+   "id": "list",
+   "seconds": 1.36,
+   "aligned": true,
+   "heard": "You make a list, you check it twice."
+  },
+  {
+   "id": "her",
+   "seconds": 1.11,
+   "aligned": true,
+   "heard": "Did you check her twice?"
+  },
+  {
+   "id": "once",
+   "seconds": 0.41,
+   "aligned": true,
+   "heard": "once."
+  },
+  {
+   "id": "loop",
+   "seconds": 0.72,
+   "aligned": true,
+   "heard": "So you call your date."
+  }
+ ]
+}

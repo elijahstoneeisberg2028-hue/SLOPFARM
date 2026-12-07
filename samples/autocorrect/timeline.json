@@ -1,0 +1,1552 @@
+{
+ "fps": 30,
+ "end": 847,
+ "scenes": {
+  "hook": 0,
+  "now": 99,
+  "camel": 168,
+  "sick": 215,
+  "heli": 239,
+  "orca": 292,
+  "waiter": 365,
+  "moon": 434,
+  "police": 510,
+  "dark": 609,
+  "ask": 685,
+  "yes": 727,
+  "loop": 766
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "text",
+   "start": 4,
+   "end": 10,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 10,
+   "end": 13,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "bank:",
+   "start": 13,
+   "end": 20,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "yes.",
+   "start": 27,
+   "end": 30,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Autocorrect",
+   "start": 37,
+   "end": 47,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "sends:",
+   "start": 47,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "yacht.",
+   "start": 58,
+   "end": 65,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "Forty",
+   "start": 68,
+   "end": 74,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "million",
+   "start": 74,
+   "end": 83,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "dollars.",
+   "start": 83,
+   "end": 89,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "now",
+   "text": "You",
+   "start": 99,
+   "end": 102,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "type:",
+   "start": 102,
+   "end": 108,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "no.",
+   "start": 108,
+   "end": 118,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "It",
+   "start": 124,
+   "end": 126,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "sends:",
+   "start": 126,
+   "end": 135,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "now.",
+   "start": 135,
+   "end": 146,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "now",
+   "text": "Second",
+   "start": 146,
+   "end": 156,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "now",
+   "text": "yacht.",
+   "start": 156,
+   "end": 163,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "camel",
+   "text": "You",
+   "start": 168,
+   "end": 171,
+   "emphasis": null
+  },
+  {
+   "scene": "camel",
+   "text": "type:",
+   "start": 171,
+   "end": 177,
+   "emphasis": null
+  },
+  {
+   "scene": "camel",
+   "text": "cancel.",
+   "start": 177,
+   "end": 189,
+   "emphasis": null
+  },
+  {
+   "scene": "camel",
+   "text": "It",
+   "start": 193,
+   "end": 195,
+   "emphasis": null
+  },
+  {
+   "scene": "camel",
+   "text": "sends:",
+   "start": 195,
+   "end": 201,
+   "emphasis": null
+  },
+  {
+   "scene": "camel",
+   "text": "camel.",
+   "start": 201,
+   "end": 210,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "sick",
+   "text": "He's",
+   "start": 215,
+   "end": 223,
+   "emphasis": null
+  },
+  {
+   "scene": "sick",
+   "text": "seasick.",
+   "start": 224,
+   "end": 231,
+   "emphasis": null
+  },
+  {
+   "scene": "heli",
+   "text": "You",
+   "start": 239,
+   "end": 242,
+   "emphasis": null
+  },
+  {
+   "scene": "heli",
+   "text": "type:",
+   "start": 242,
+   "end": 248,
+   "emphasis": null
+  },
+  {
+   "scene": "heli",
+   "text": "help.",
+   "start": 248,
+   "end": 254,
+   "emphasis": null
+  },
+  {
+   "scene": "heli",
+   "text": "It",
+   "start": 259,
+   "end": 261,
+   "emphasis": null
+  },
+  {
+   "scene": "heli",
+   "text": "sends:",
+   "start": 261,
+   "end": 270,
+   "emphasis": null
+  },
+  {
+   "scene": "heli",
+   "text": "helicopter.",
+   "start": 270,
+   "end": 277,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "orca",
+   "text": "You",
+   "start": 292,
+   "end": 295,
+   "emphasis": null
+  },
+  {
+   "scene": "orca",
+   "text": "type:",
+   "start": 295,
+   "end": 302,
+   "emphasis": null
+  },
+  {
+   "scene": "orca",
+   "text": "okay.",
+   "start": 302,
+   "end": 311,
+   "emphasis": null
+  },
+  {
+   "scene": "orca",
+   "text": "It",
+   "start": 316,
+   "end": 318,
+   "emphasis": null
+  },
+  {
+   "scene": "orca",
+   "text": "sends:",
+   "start": 318,
+   "end": 327,
+   "emphasis": null
+  },
+  {
+   "scene": "orca",
+   "text": "orca.",
+   "start": 327,
+   "end": 337,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "orca",
+   "text": "It's",
+   "start": 342,
+   "end": 345,
+   "emphasis": null
+  },
+  {
+   "scene": "orca",
+   "text": "in",
+   "start": 345,
+   "end": 348,
+   "emphasis": null
+  },
+  {
+   "scene": "orca",
+   "text": "the",
+   "start": 348,
+   "end": 351,
+   "emphasis": null
+  },
+  {
+   "scene": "orca",
+   "text": "pool.",
+   "start": 351,
+   "end": 356,
+   "emphasis": null
+  },
+  {
+   "scene": "waiter",
+   "text": "You",
+   "start": 365,
+   "end": 368,
+   "emphasis": null
+  },
+  {
+   "scene": "waiter",
+   "text": "type:",
+   "start": 368,
+   "end": 374,
+   "emphasis": null
+  },
+  {
+   "scene": "waiter",
+   "text": "wait.",
+   "start": 374,
+   "end": 380,
+   "emphasis": null
+  },
+  {
+   "scene": "waiter",
+   "text": "It",
+   "start": 384,
+   "end": 385,
+   "emphasis": null
+  },
+  {
+   "scene": "waiter",
+   "text": "sends:",
+   "start": 385,
+   "end": 394,
+   "emphasis": null
+  },
+  {
+   "scene": "waiter",
+   "text": "waiter.",
+   "start": 394,
+   "end": 405,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "waiter",
+   "text": "He's",
+   "start": 408,
+   "end": 412,
+   "emphasis": null
+  },
+  {
+   "scene": "waiter",
+   "text": "also",
+   "start": 412,
+   "end": 418,
+   "emphasis": null
+  },
+  {
+   "scene": "waiter",
+   "text": "seasick.",
+   "start": 418,
+   "end": 429,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "You",
+   "start": 434,
+   "end": 438,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "type:",
+   "start": 438,
+   "end": 444,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "mom.",
+   "start": 444,
+   "end": 454,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "It",
+   "start": 460,
+   "end": 461,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "sends:",
+   "start": 461,
+   "end": 468,
+   "emphasis": null
+  },
+  {
+   "scene": "moon",
+   "text": "moon.",
+   "start": 468,
+   "end": 477,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "moon",
+   "text": "You",
+   "start": 484,
+   "end": 486,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "moon",
+   "text": "own",
+   "start": 486,
+   "end": 491,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "moon",
+   "text": "the",
+   "start": 491,
+   "end": 495,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "moon",
+   "text": "moon.",
+   "start": 495,
+   "end": 500,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "police",
+   "text": "You",
+   "start": 510,
+   "end": 513,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "type:",
+   "start": 513,
+   "end": 518,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "please.",
+   "start": 518,
+   "end": 528,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "It",
+   "start": 534,
+   "end": 535,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "sends:",
+   "start": 535,
+   "end": 544,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "police.",
+   "start": 549,
+   "end": 555,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "police",
+   "text": "They",
+   "start": 560,
+   "end": 562,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "arrive.",
+   "start": 562,
+   "end": 568,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "On",
+   "start": 568,
+   "end": 571,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "a",
+   "start": 571,
+   "end": 574,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "yacht.",
+   "start": 574,
+   "end": 579,
+   "emphasis": null
+  },
+  {
+   "scene": "police",
+   "text": "You",
+   "start": 582,
+   "end": 584,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "police",
+   "text": "paid",
+   "start": 584,
+   "end": 588,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "police",
+   "text": "for",
+   "start": 588,
+   "end": 594,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "police",
+   "text": "it.",
+   "start": 592,
+   "end": 600,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "dark",
+   "text": "Then,",
+   "start": 609,
+   "end": 617,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "at",
+   "start": 617,
+   "end": 621,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "three",
+   "start": 622,
+   "end": 629,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "a.m.,",
+   "start": 629,
+   "end": 640,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "the",
+   "start": 643,
+   "end": 645,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "bank",
+   "start": 645,
+   "end": 653,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "texts",
+   "start": 653,
+   "end": 663,
+   "emphasis": null
+  },
+  {
+   "scene": "dark",
+   "text": "back.",
+   "start": 663,
+   "end": 671,
+   "emphasis": null
+  },
+  {
+   "scene": "ask",
+   "text": "Was",
+   "start": 685,
+   "end": 690,
+   "emphasis": null
+  },
+  {
+   "scene": "ask",
+   "text": "this",
+   "start": 690,
+   "end": 694,
+   "emphasis": null
+  },
+  {
+   "scene": "ask",
+   "text": "a",
+   "start": 694,
+   "end": 698,
+   "emphasis": null
+  },
+  {
+   "scene": "ask",
+   "text": "mistake?",
+   "start": 698,
+   "end": 706,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "You",
+   "start": 727,
+   "end": 731,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "type:",
+   "start": 731,
+   "end": 739,
+   "emphasis": null
+  },
+  {
+   "scene": "yes",
+   "text": "yes.",
+   "start": 739,
+   "end": 748,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "loop",
+   "text": "Autocorrect",
+   "start": 766,
+   "end": 779,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "sends:",
+   "start": 779,
+   "end": 789,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "yacht.",
+   "start": 789,
+   "end": 796,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 27,
+   "words": [
+    {
+     "text": "You",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "text": "text",
+     "start": 4,
+     "end": 10,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 10,
+     "end": 13,
+     "emphasis": null
+    },
+    {
+     "text": "bank:",
+     "start": 13,
+     "end": 20,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 27,
+   "end": 37,
+   "words": [
+    {
+     "text": "yes.",
+     "start": 27,
+     "end": 30,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 37,
+   "end": 58,
+   "words": [
+    {
+     "text": "Autocorrect",
+     "start": 37,
+     "end": 47,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 47,
+     "end": 58,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 58,
+   "end": 68,
+   "words": [
+    {
+     "text": "yacht.",
+     "start": 58,
+     "end": 65,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 68,
+   "end": 99,
+   "words": [
+    {
+     "text": "Forty",
+     "start": 68,
+     "end": 74,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "million",
+     "start": 74,
+     "end": 83,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "dollars.",
+     "start": 83,
+     "end": 89,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 99,
+   "end": 108,
+   "words": [
+    {
+     "text": "You",
+     "start": 99,
+     "end": 102,
+     "emphasis": null
+    },
+    {
+     "text": "type:",
+     "start": 102,
+     "end": 108,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 108,
+   "end": 124,
+   "words": [
+    {
+     "text": "no.",
+     "start": 108,
+     "end": 118,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 124,
+   "end": 135,
+   "words": [
+    {
+     "text": "It",
+     "start": 124,
+     "end": 126,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 126,
+     "end": 135,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 135,
+   "end": 146,
+   "words": [
+    {
+     "text": "now.",
+     "start": 135,
+     "end": 146,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 146,
+   "end": 168,
+   "words": [
+    {
+     "text": "Second",
+     "start": 146,
+     "end": 156,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "yacht.",
+     "start": 156,
+     "end": 163,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 168,
+   "end": 177,
+   "words": [
+    {
+     "text": "You",
+     "start": 168,
+     "end": 171,
+     "emphasis": null
+    },
+    {
+     "text": "type:",
+     "start": 171,
+     "end": 177,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 177,
+   "end": 193,
+   "words": [
+    {
+     "text": "cancel.",
+     "start": 177,
+     "end": 189,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 193,
+   "end": 201,
+   "words": [
+    {
+     "text": "It",
+     "start": 193,
+     "end": 195,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 195,
+     "end": 201,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 201,
+   "end": 215,
+   "words": [
+    {
+     "text": "camel.",
+     "start": 201,
+     "end": 210,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 215,
+   "end": 239,
+   "words": [
+    {
+     "text": "He's",
+     "start": 215,
+     "end": 223,
+     "emphasis": null
+    },
+    {
+     "text": "seasick.",
+     "start": 224,
+     "end": 231,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 239,
+   "end": 248,
+   "words": [
+    {
+     "text": "You",
+     "start": 239,
+     "end": 242,
+     "emphasis": null
+    },
+    {
+     "text": "type:",
+     "start": 242,
+     "end": 248,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 248,
+   "end": 259,
+   "words": [
+    {
+     "text": "help.",
+     "start": 248,
+     "end": 254,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 259,
+   "end": 270,
+   "words": [
+    {
+     "text": "It",
+     "start": 259,
+     "end": 261,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 261,
+     "end": 270,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 270,
+   "end": 287,
+   "words": [
+    {
+     "text": "helicopter.",
+     "start": 270,
+     "end": 277,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 292,
+   "end": 302,
+   "words": [
+    {
+     "text": "You",
+     "start": 292,
+     "end": 295,
+     "emphasis": null
+    },
+    {
+     "text": "type:",
+     "start": 295,
+     "end": 302,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 302,
+   "end": 316,
+   "words": [
+    {
+     "text": "okay.",
+     "start": 302,
+     "end": 311,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 316,
+   "end": 327,
+   "words": [
+    {
+     "text": "It",
+     "start": 316,
+     "end": 318,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 318,
+     "end": 327,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 327,
+   "end": 342,
+   "words": [
+    {
+     "text": "orca.",
+     "start": 327,
+     "end": 337,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 342,
+   "end": 365,
+   "words": [
+    {
+     "text": "It's",
+     "start": 342,
+     "end": 345,
+     "emphasis": null
+    },
+    {
+     "text": "in",
+     "start": 345,
+     "end": 348,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 348,
+     "end": 351,
+     "emphasis": null
+    },
+    {
+     "text": "pool.",
+     "start": 351,
+     "end": 356,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 365,
+   "end": 374,
+   "words": [
+    {
+     "text": "You",
+     "start": 365,
+     "end": 368,
+     "emphasis": null
+    },
+    {
+     "text": "type:",
+     "start": 368,
+     "end": 374,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 374,
+   "end": 384,
+   "words": [
+    {
+     "text": "wait.",
+     "start": 374,
+     "end": 380,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 384,
+   "end": 394,
+   "words": [
+    {
+     "text": "It",
+     "start": 384,
+     "end": 385,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 385,
+     "end": 394,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 394,
+   "end": 408,
+   "words": [
+    {
+     "text": "waiter.",
+     "start": 394,
+     "end": 405,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 408,
+   "end": 434,
+   "words": [
+    {
+     "text": "He's",
+     "start": 408,
+     "end": 412,
+     "emphasis": null
+    },
+    {
+     "text": "also",
+     "start": 412,
+     "end": 418,
+     "emphasis": null
+    },
+    {
+     "text": "seasick.",
+     "start": 418,
+     "end": 429,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 434,
+   "end": 444,
+   "words": [
+    {
+     "text": "You",
+     "start": 434,
+     "end": 438,
+     "emphasis": null
+    },
+    {
+     "text": "type:",
+     "start": 438,
+     "end": 444,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 444,
+   "end": 460,
+   "words": [
+    {
+     "text": "mom.",
+     "start": 444,
+     "end": 454,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 460,
+   "end": 468,
+   "words": [
+    {
+     "text": "It",
+     "start": 460,
+     "end": 461,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 461,
+     "end": 468,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 468,
+   "end": 484,
+   "words": [
+    {
+     "text": "moon.",
+     "start": 468,
+     "end": 477,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 484,
+   "end": 510,
+   "words": [
+    {
+     "text": "You",
+     "start": 484,
+     "end": 486,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "own",
+     "start": 486,
+     "end": 491,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "the",
+     "start": 491,
+     "end": 495,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "moon.",
+     "start": 495,
+     "end": 500,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 510,
+   "end": 518,
+   "words": [
+    {
+     "text": "You",
+     "start": 510,
+     "end": 513,
+     "emphasis": null
+    },
+    {
+     "text": "type:",
+     "start": 513,
+     "end": 518,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 518,
+   "end": 534,
+   "words": [
+    {
+     "text": "please.",
+     "start": 518,
+     "end": 528,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 534,
+   "end": 549,
+   "words": [
+    {
+     "text": "It",
+     "start": 534,
+     "end": 535,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 535,
+     "end": 544,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 549,
+   "end": 560,
+   "words": [
+    {
+     "text": "police.",
+     "start": 549,
+     "end": 555,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 560,
+   "end": 568,
+   "words": [
+    {
+     "text": "They",
+     "start": 560,
+     "end": 562,
+     "emphasis": null
+    },
+    {
+     "text": "arrive.",
+     "start": 562,
+     "end": 568,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 568,
+   "end": 582,
+   "words": [
+    {
+     "text": "On",
+     "start": 568,
+     "end": 571,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 571,
+     "end": 574,
+     "emphasis": null
+    },
+    {
+     "text": "yacht.",
+     "start": 574,
+     "end": 579,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 582,
+   "end": 609,
+   "words": [
+    {
+     "text": "You",
+     "start": 582,
+     "end": 584,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "paid",
+     "start": 584,
+     "end": 588,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "for",
+     "start": 588,
+     "end": 594,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "it.",
+     "start": 592,
+     "end": 600,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 609,
+   "end": 617,
+   "words": [
+    {
+     "text": "Then,",
+     "start": 609,
+     "end": 617,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 617,
+   "end": 643,
+   "words": [
+    {
+     "text": "at",
+     "start": 617,
+     "end": 621,
+     "emphasis": null
+    },
+    {
+     "text": "three",
+     "start": 622,
+     "end": 629,
+     "emphasis": null
+    },
+    {
+     "text": "a.m.,",
+     "start": 629,
+     "end": 640,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 643,
+   "end": 681,
+   "words": [
+    {
+     "text": "the",
+     "start": 643,
+     "end": 645,
+     "emphasis": null
+    },
+    {
+     "text": "bank",
+     "start": 645,
+     "end": 653,
+     "emphasis": null
+    },
+    {
+     "text": "texts",
+     "start": 653,
+     "end": 663,
+     "emphasis": null
+    },
+    {
+     "text": "back.",
+     "start": 663,
+     "end": 671,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 685,
+   "end": 716,
+   "words": [
+    {
+     "text": "Was",
+     "start": 685,
+     "end": 690,
+     "emphasis": null
+    },
+    {
+     "text": "this",
+     "start": 690,
+     "end": 694,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 694,
+     "end": 698,
+     "emphasis": null
+    },
+    {
+     "text": "mistake?",
+     "start": 698,
+     "end": 706,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 727,
+   "end": 739,
+   "words": [
+    {
+     "text": "You",
+     "start": 727,
+     "end": 731,
+     "emphasis": null
+    },
+    {
+     "text": "type:",
+     "start": 731,
+     "end": 739,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 739,
+   "end": 758,
+   "words": [
+    {
+     "text": "yes.",
+     "start": 739,
+     "end": 748,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 766,
+   "end": 789,
+   "words": [
+    {
+     "text": "Autocorrect",
+     "start": 766,
+     "end": 779,
+     "emphasis": null
+    },
+    {
+     "text": "sends:",
+     "start": 779,
+     "end": 789,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 789,
+   "end": 806,
+   "words": [
+    {
+     "text": "yacht.",
+     "start": 789,
+     "end": 796,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

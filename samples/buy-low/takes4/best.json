@@ -1,0 +1,26 @@
+[
+ {
+  "id": "hook",
+  "text": "You buy a sandwich for one dollar. You sell it for three hundred million. Buy low, sell high. Literally. First stop: the roof.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.13,
+  "seconds": 6.72,
+  "wpm": 205,
+  "heard": "You buy a sandwich for $1, you sell it for $300 million, buy low, sell high, literally, first stop the roof.",
+  "take": 0,
+  "path": "samples/buy-low/takes4/hook-t0.wav"
+ },
+ {
+  "id": "fact",
+  "text": "Real fact: that's how bubbles work. Whoever buys last, loses.",
+  "file": "fact-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.84,
+  "wpm": 156,
+  "heard": "Real fact, that's how bubbles work. Whoever buys last loses.",
+  "take": 0,
+  "path": "samples/buy-low/takes4/fact-t0.wav"
+ }
+]

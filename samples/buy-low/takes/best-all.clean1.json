@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/buy-low/takes/hook-t1.wav"
+ },
+ {
+  "id": "rule",
+  "path": "samples/buy-low/takes/rule-t0.wav"
+ },
+ {
+  "id": "higher",
+  "path": "samples/buy-low/takes/higher-t0.wav"
+ },
+ {
+  "id": "goat",
+  "path": "samples/buy-low/takes3/goat-t3.wav"
+ },
+ {
+  "id": "cash",
+  "path": "samples/buy-low/takes/cash-t0.wav"
+ },
+ {
+  "id": "plane",
+  "path": "samples/buy-low/takes/plane-t2.wav"
+ },
+ {
+  "id": "space",
+  "path": "samples/buy-low/takes/space-t1.wav"
+ },
+ {
+  "id": "moon",
+  "path": "samples/buy-low/takes3/moon-t1.wav"
+ },
+ {
+  "id": "self",
+  "path": "samples/buy-low/takes/self-t0.wav"
+ },
+ {
+  "id": "dark",
+  "path": "samples/buy-low/takes/dark-t1.wav"
+ },
+ {
+  "id": "eat",
+  "path": "samples/buy-low/takes3/eat-t3.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/buy-low/takes/loop-t1.wav"
+ }
+]

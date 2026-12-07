@@ -1,0 +1,37 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+{"event": "loaded", "s": 8.0}
+{"id": "hook", "file": "hook-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.4, "wpm": 245, "heard": "Buy low, sell high, so you buy a sandwich in a basement and sell it on the roof.", "take": 0}
+{"id": "hook", "file": "hook-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.4, "wpm": 245, "heard": "Buy low, sell high. So you buy a sandwich in a basement and sell it on the roof.", "take": 1}
+{"id": "rule", "file": "rule-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.56, "wpm": 211, "heard": "The higher you go, the more it costs. Genius!", "take": 0}
+{"id": "rule", "file": "rule-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.96, "wpm": 182, "heard": "The higher you go, the more it costs. Genius!", "take": 1}
+{"id": "higher", "file": "higher-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 250, "heard": "So you go higher.", "take": 0}
+{"id": "higher", "file": "higher-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 250, "heard": "So you go higher.", "take": 1}
+{"id": "goat", "file": "goat-t0.wav", "utmos": NaN, "wer": 0.417, "seconds": 4.16, "wpm": 173, "heard": "Mountaintop $8,000. Your only customer is a fucking goat.", "take": 0}
+{"id": "goat", "file": "goat-t1.wav", "utmos": NaN, "wer": 0.25, "seconds": 3.76, "wpm": 191, "heard": "Mountain Top $8,000. Your only customer is a fucking goat.", "take": 1}
+{"id": "goat", "file": "goat-t2.wav", "utmos": NaN, "wer": 0.417, "seconds": 4.16, "wpm": 173, "heard": "Mountaintop $8,000. Your only customer is a fucking goat.", "take": 2}
+{"id": "cash", "file": "cash-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 188, "heard": "He pays cash.", "take": 0}
+{"id": "cash", "file": "cash-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.96, "wpm": 188, "heard": "He pays cash.", "take": 1}
+{"id": "plane", "file": "plane-t0.wav", "utmos": NaN, "wer": 0.273, "seconds": 3.6, "wpm": 183, "heard": "On a plane, $35,000. Still cheaper than airport food.", "take": 0}
+{"id": "plane", "file": "plane-t1.wav", "utmos": NaN, "wer": 0.273, "seconds": 3.6, "wpm": 183, "heard": "On a plane? $35,000 still cheaper than airport food?", "take": 1}
+{"id": "plane", "file": "plane-t2.wav", "utmos": NaN, "wer": 0.273, "seconds": 3.44, "wpm": 192, "heard": "On a plane? $35,000. Still cheaper than airport food.", "take": 2}
+{"id": "space", "file": "space-t0.wav", "utmos": NaN, "wer": 0.375, "seconds": 2.8, "wpm": 171, "heard": "In space, 400,000, it floats away.", "take": 0}
+{"id": "space", "file": "space-t1.wav", "utmos": NaN, "wer": 0.375, "seconds": 3.04, "wpm": 158, "heard": "In space, 400,000. It floats away.", "take": 1}
+{"id": "space", "file": "space-t2.wav", "utmos": NaN, "wer": 0.375, "seconds": 2.48, "wpm": 194, "heard": "In space, 400,000, it floats away.", "take": 2}
+{"id": "moon", "file": "moon-t0.wav", "utmos": NaN, "wer": 0.231, "seconds": 4.4, "wpm": 177, "heard": "On the moon, $300 million. Your only customer, the fucking goat.", "take": 0}
+{"id": "moon", "file": "moon-t1.wav", "utmos": NaN, "wer": 0.154, "seconds": 4.8, "wpm": 162, "heard": "On the moon, 300 million dollars, your only customer, the fucking GOAT.", "take": 1}
+{"id": "moon", "file": "moon-t2.wav", "utmos": NaN, "wer": 0.154, "seconds": 4.24, "wpm": 184, "heard": "On the moon, 300 million dollars, your only customer, the fucking GOAT.", "take": 2}
+{"id": "self", "file": "self-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.2, "wpm": 244, "heard": "He's broke now, so you sell it to yourself. You just bought high.", "take": 0}
+{"id": "self", "file": "self-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.36, "wpm": 232, "heard": "He's broke now, so you sell it to yourself. You just bought high.", "take": 1}
+{"id": "dark", "file": "dark-t0.wav", "utmos": NaN, "wer": 0.375, "seconds": 2.0, "wpm": 240, "heard": "Then at 3am, you get hungry.", "take": 0}
+{"id": "dark", "file": "dark-t1.wav", "utmos": NaN, "wer": 0.125, "seconds": 2.24, "wpm": 214, "heard": "Then at 3 a.m. you get hungry.", "take": 1}
+{"id": "dark", "file": "dark-t2.wav", "utmos": NaN, "wer": 0.375, "seconds": 1.92, "wpm": 250, "heard": "Then at 3am, you get hungry.", "take": 2}
+{"id": "eat", "file": "eat-t0.wav", "utmos": NaN, "wer": 0.2, "seconds": 3.04, "wpm": 197, "heard": "You eat 300 million dollars, it's mostly fucking lettuce.", "take": 0}
+{"id": "eat", "file": "eat-t1.wav", "utmos": NaN, "wer": 0.2, "seconds": 3.36, "wpm": 179, "heard": "You eat 300 million dollars, it's mostly fucking lettuce.", "take": 1}
+{"id": "eat", "file": "eat-t2.wav", "utmos": NaN, "wer": 0.3, "seconds": 3.36, "wpm": 179, "heard": "You eat $300 million. It's mostly fucking lettuce.", "take": 2}
+{"id": "loop", "file": "loop-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 194, "heard": "Anyway, you're still hungry, and the rule is...", "take": 0}
+{"id": "loop", "file": "loop-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.4, "wpm": 200, "heard": "Anyway, you're still hungry, and the rule is...", "take": 1}
+{"event": "done"}

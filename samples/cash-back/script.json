@@ -1,0 +1,210 @@
+{
+ "title": "Money Mistakes - Cash Back",
+ "note": "FICTIONAL comedy (3D). Made-up characters only (you, Chewbert, a cashier, a bank teller); no brands. Literal-phrase premise: \"cash back\" fired out of a register. Frame 0 is already mid-explosion (coins blasting, you ragdolling through the shop window) with a boom at t=0; the loop line \"Slower, please.\" leads into the same blast, last frame = frame 0. Chewbert never starts a line. Real fact: cash back at a checkout is a withdrawal from your own bank account. Suggested title: \"The Store Offered Cash Back. Very Fast Cash Back.\"",
+ "tempo": 1.2,
+ "sfx": [
+  [
+   "boom",
+   "hook",
+   "The",
+   0,
+   0.7
+  ],
+  [
+   "crash",
+   "hook",
+   "The",
+   0.08,
+   0.5
+  ],
+  [
+   "chaching",
+   "hook",
+   "The",
+   0.15,
+   0.35
+  ],
+  [
+   "zoom",
+   "hook",
+   "fast",
+   0,
+   0.4
+  ],
+  [
+   "splash",
+   "fountain",
+   "fountain",
+   0,
+   0.5
+  ],
+  [
+   "click",
+   "receipt",
+   "receipt",
+   0,
+   0.45
+  ],
+  [
+   "zoom",
+   "receipt",
+   "miles",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "eat",
+   "eats",
+   0,
+   0.45
+  ],
+  [
+   "boing",
+   "eat",
+   "miles",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "customer",
+   "customer",
+   0,
+   0.4
+  ],
+  [
+   "chaching",
+   "ask",
+   "Everything",
+   0,
+   0.45
+  ],
+  [
+   "boom",
+   "fires",
+   "fires",
+   0,
+   0.55
+  ],
+  [
+   "boing",
+   "fires",
+   "heavy",
+   0,
+   0.45
+  ],
+  [
+   "swish",
+   "flies",
+   "flies",
+   0,
+   0.45
+  ],
+  [
+   "crash",
+   "flies",
+   "bank",
+   0,
+   0.5
+  ],
+  [
+   "chaching",
+   "deposit",
+   "deposit",
+   0,
+   0.5
+  ],
+  [
+   "ding",
+   "fact",
+   "fact",
+   0,
+   0.35
+  ],
+  [
+   "sadtrombone",
+   "fact",
+   "account",
+   0,
+   0.4
+  ],
+  [
+   "knock",
+   "back",
+   "complain",
+   0,
+   0.4
+  ]
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "The store offered cash back. **Very fast** cash back.",
+   "pause": 0.25
+  },
+  {
+   "id": "fountain",
+   "text": "You land in the fountain. *Next to your change.*",
+   "pause": 0.5
+  },
+  {
+   "id": "receipt",
+   "text": "You ask for a receipt. It prints for **six miles.**",
+   "pause": 0.3
+  },
+  {
+   "id": "eat",
+   "text": "Then Chewbert eats the receipt. *All six miles.*",
+   "pause": 0.5
+  },
+  {
+   "id": "customer",
+   "text": "Now the store thinks *he's* the customer.",
+   "pause": 0.25
+  },
+  {
+   "id": "ask",
+   "text": "He asks for cash back. **Everything.**",
+   "pause": 0.3
+  },
+  {
+   "id": "fires",
+   "text": "The register fires at him. He doesn't move. *Goats are heavy.*",
+   "pause": 0.6
+  },
+  {
+   "id": "flies",
+   "text": "It flies across town. *Into the bank.*",
+   "pause": 0.55
+  },
+  {
+   "id": "deposit",
+   "text": "The bank calls it a **deposit.**",
+   "pause": 0.55
+  },
+  {
+   "id": "fact",
+   "text": "Real fact: cash back is just your own money, from your own account.",
+   "pause": 0.3
+  },
+  {
+   "id": "back",
+   "text": "So you go back to the store. *To complain.*",
+   "pause": 0.2
+  },
+  {
+   "id": "loop",
+   "text": "And ask for cash back. *Slower, please.*",
+   "pause": 0
+  }
+ ],
+ "musicStop": [
+  "deposit",
+  "deposit"
+ ],
+ "musicResume": [
+  "back",
+  "so"
+ ]
+}

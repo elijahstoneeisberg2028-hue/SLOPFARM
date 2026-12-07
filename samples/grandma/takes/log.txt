@@ -1,0 +1,84 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 3994.58it/s]
+{"event": "loaded", "s": 7.2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.08, "wpm": 202, "heard": "You time travel for five billion dollars.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "hook", "file": "hook-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.56, "wpm": 164, "heard": "You time travel for five billion dollars.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "math", "file": "math-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 4.16, "wpm": 216, "heard": "Grandma gives you a hundred bucks every birthday, so you skip 50 million of them.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "math", "file": "math-t1.wav", "utmos": NaN, "wer": 0.133, "seconds": 4.24, "wpm": 212, "heard": "Grandma gives you $100 every birthday, so you skip 50 million of them.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "mail", "file": "mail-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 199, "heard": "The mail truck line wraps around the planet twice.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "mail", "file": "mail-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.64, "wpm": 205, "heard": "The mail truck line wraps around the planet twice.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cards", "file": "cards-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.56, "wpm": 164, "heard": "Every card says, buy yourself something nice.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "cards", "file": "cards-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 169, "heard": "Every card says, buy yourself something nice.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "alive", "file": "alive-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.44, "wpm": 167, "heard": "But Grandma's still alive.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "alive", "file": "alive-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.36, "wpm": 176, "heard": "But Grandma's still alive.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "wait", "file": "wait-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.04, "wpm": 173, "heard": "She's been waiting.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "wait", "file": "wait-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.88, "wpm": 205, "heard": "She's been waiting.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "owe", "file": "owe-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.16, "wpm": 222, "heard": "and you owe her 50 million cheek pinches.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "owe", "file": "owe-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.16, "wpm": 222, "heard": "and you owe her 50 million cheek pinches.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "crack", "file": "crack-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.28, "wpm": 188, "heard": "She cracks her knuckles.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "crack", "file": "crack-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.12, "wpm": 214, "heard": "She cracks her knuckles.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p1", "file": "p1-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 150, "heard": "Pinch One. Adorable.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p1", "file": "p1-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 112, "heard": "Pinch One. Adorable.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p2", "file": "p2-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.24, "wpm": 214, "heard": "Pinch one million, your cheek reaches your shoulder.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p2", "file": "p2-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.48, "wpm": 194, "heard": "Pinch one million. Your cheek reaches your shoulder.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p3", "file": "p3-t0.wav", "utmos": NaN, "wer": 0.125, "seconds": 2.72, "wpm": 176, "heard": "Pinch 10 million, she calls in backup grandmas.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p3", "file": "p3-t1.wav", "utmos": NaN, "wer": 0.5, "seconds": 2.56, "wpm": 188, "heard": "Pinch 10 million she calls and back up grandmas.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p3", "file": "p3-t2.wav", "utmos": NaN, "wer": 0.125, "seconds": 2.64, "wpm": 182, "heard": "Pinch 10 million. She calls in backup grandmas.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p4", "file": "p4-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 221, "heard": "Pinch 40 million, your cheek gets its own zip code.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p4", "file": "p4-t1.wav", "utmos": NaN, "wer": 0.1, "seconds": 2.48, "wpm": 242, "heard": "Pinch 40 million, your cheat gets its own zip code.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p5", "file": "p5-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.96, "wpm": 182, "heard": "Pinch 50 million. A satellite names it a moon.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "p5", "file": "p5-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.64, "wpm": 205, "heard": "Pinch 50 million, a satellite names it a moon.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "surg", "file": "surg-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 300, "heard": "So you buy a new cheek?", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "surg", "file": "surg-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.2, "wpm": 300, "heard": "So you buy a new cheek.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "face", "file": "face-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.76, "wpm": 170, "heard": "Grandma sees your new face.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "face", "file": "face-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.44, "wpm": 208, "heard": "Grandma sees your new face.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.68, "wpm": 245, "heard": "Anyway, she gives you a hundred dollars so you get back in the time machine.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "loop", "file": "loop-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.68, "wpm": 245, "heard": "Anyway, she gives you a hundred dollars, so you get back in the time machine.", "take": 1}
+{"event": "done"}

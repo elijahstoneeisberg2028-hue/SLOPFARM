@@ -1,0 +1,38 @@
+[
+ {
+  "id": "goat",
+  "text": "Mountain top. Eight thousand dollars. Your only customer is a goat.",
+  "file": "goat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.455,
+  "seconds": 3.6,
+  "wpm": 183,
+  "heard": "Mountaintop, $8,000 your only customer, is a goat.",
+  "take": 0,
+  "path": "samples/buy-low/takes3/goat-t0.wav"
+ },
+ {
+  "id": "moon",
+  "text": "On the moon? Three hundred million dollars. Your only customer? The same goat.",
+  "file": "moon-t1.wav",
+  "utmos": NaN,
+  "wer": 0.154,
+  "seconds": 4.48,
+  "wpm": 174,
+  "heard": "On the moon, 300 million dollars. Your only customer, the same goat.",
+  "take": 1,
+  "path": "samples/buy-low/takes3/moon-t1.wav"
+ },
+ {
+  "id": "eat",
+  "text": "You eat three hundred million dollars. It's mostly lettuce.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.222,
+  "seconds": 2.88,
+  "wpm": 188,
+  "heard": "You eat 300 million dollars, it's mostly lettuce.",
+  "take": 0,
+  "path": "samples/buy-low/takes3/eat-t0.wav"
+ }
+]

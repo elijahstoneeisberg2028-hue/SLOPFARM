@@ -1,0 +1,78 @@
+'sox' is not recognized as an internal or external command,
+operable program or batch file.
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2666.01it/s]
+{"event": "loaded", "s": 7.8}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "offer", "file": "offer-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.76, "wpm": 239, "heard": "You're offered a million dollars, or one penny that doubles every day for a month.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "offer", "file": "offer-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.92, "wpm": 230, "heard": "you're offered a million dollars or one penny that doubles every day for a month.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "take", "file": "take-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.68, "wpm": 179, "heard": "You take the million, obviously.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "take", "file": "take-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.44, "wpm": 208, "heard": "You take the million, obviously.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "friend", "file": "friend-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.8, "wpm": 257, "heard": "Your friend takes the penny, he keeps it in a tiny safe.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "friend", "file": "friend-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.88, "wpm": 250, "heard": "Your friend takes the penny, he keeps it in a tiny safe.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d1", "file": "d1-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 3.36, "wpm": 214, "heard": "Day one, one cent. You laugh so hard you pull a muscle.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d1", "file": "d1-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 2.72, "wpm": 265, "heard": "Day one one cent, you laugh so hard you pull a muscle.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d10", "file": "d10-t0.wav", "utmos": NaN, "wer": 0.333, "seconds": 2.8, "wpm": 193, "heard": "Day 10, $5, you buy a jet ski.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d10", "file": "d10-t1.wav", "utmos": NaN, "wer": 0.333, "seconds": 2.24, "wpm": 241, "heard": "Day 10, $5, you buy a jet ski.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d10", "file": "d10-t2.wav", "utmos": NaN, "wer": 0.333, "seconds": 2.64, "wpm": 205, "heard": "Day 10, $5, you buy a jet ski.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d20", "file": "d20-t0.wav", "utmos": NaN, "wer": 0.3, "seconds": 2.96, "wpm": 203, "heard": "Day 25,000, you buy a second jet ski.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d20", "file": "d20-t1.wav", "utmos": NaN, "wer": 0.3, "seconds": 2.64, "wpm": 227, "heard": "Day 25,000, you buy a second jet ski.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d20", "file": "d20-t2.wav", "utmos": NaN, "wer": 0.3, "seconds": 2.96, "wpm": 203, "heard": "Day 25,000. You buy a second jet ski.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d27", "file": "d27-t0.wav", "utmos": NaN, "wer": 0.231, "seconds": 4.0, "wpm": 195, "heard": "Day 27, 600,000 still winning you name your jet skis.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d27", "file": "d27-t1.wav", "utmos": NaN, "wer": 0.231, "seconds": 4.32, "wpm": 181, "heard": "Day 27, 600,000. Still winning, you name your jet skis.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d27", "file": "d27-t2.wav", "utmos": NaN, "wer": 0.231, "seconds": 4.56, "wpm": 171, "heard": "Day 27, 600,000, still winning, you name your jet skis.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d28", "file": "d28-t0.wav", "utmos": NaN, "wer": 0.667, "seconds": 0.96, "wpm": 188, "heard": "Day 28", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d28", "file": "d28-t1.wav", "utmos": NaN, "wer": 0.667, "seconds": 0.96, "wpm": 188, "heard": "Day 28", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d28", "file": "d28-t2.wav", "utmos": NaN, "wer": 0.667, "seconds": 1.2, "wpm": 150, "heard": "Day 28", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "pass", "file": "pass-t0.wav", "utmos": NaN, "wer": 0.5, "seconds": 1.2, "wpm": 200, "heard": "1.3 million.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "pass", "file": "pass-t1.wav", "utmos": NaN, "wer": 0.5, "seconds": 1.28, "wpm": 188, "heard": "1.3 million.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "pass", "file": "pass-t2.wav", "utmos": NaN, "wer": 0.5, "seconds": 1.36, "wpm": 176, "heard": "1.3 million.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d31", "file": "d31-t0.wav", "utmos": NaN, "wer": 0.357, "seconds": 4.56, "wpm": 184, "heard": "Day 31. Turns out it's a long month. $10.7 million.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d31", "file": "d31-t1.wav", "utmos": NaN, "wer": 0.357, "seconds": 3.92, "wpm": 214, "heard": "Day 31 turns out it's a long month, $10.7 million.", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "d31", "file": "d31-t2.wav", "utmos": NaN, "wer": 0.286, "seconds": 4.16, "wpm": 202, "heard": "Day 31, turns out it's a long month, 10.7 million dollars.", "take": 2}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "what", "file": "what-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.56, "wpm": 107, "heard": "WHAT?!", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "what", "file": "what-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 0.56, "wpm": 107, "heard": "What?", "take": 1}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "end", "file": "end-t0.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.76, "wpm": 205, "heard": "He buys both your jet skis.", "take": 0}
+Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.
+{"id": "end", "file": "end-t1.wav", "utmos": NaN, "wer": 0.0, "seconds": 1.6, "wpm": 225, "heard": "He buys both your jet skis.", "take": 1}
+{"event": "done"}

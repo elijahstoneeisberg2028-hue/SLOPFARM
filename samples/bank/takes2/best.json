@@ -1,0 +1,14 @@
+[
+ {
+  "id": "cow",
+  "text": "Your coworkers are thrilled. You are your coworkers.",
+  "file": "cow-t0.wav",
+  "utmos": NaN,
+  "wer": 0.5,
+  "seconds": 2.72,
+  "wpm": 176,
+  "heard": "Your co-workers are thrilled. You are your co-workers.",
+  "take": 0,
+  "path": "samples/bank/takes2/cow-t0.wav"
+ }
+]
