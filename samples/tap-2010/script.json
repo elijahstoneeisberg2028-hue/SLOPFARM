@@ -1,0 +1,133 @@
+{
+ "title": "Money Mistakes - You Went Back to 2010 to Buy Bitcoin. You Forgot 2010 Money",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.2,
+ "musicStop": [
+  "genius",
+  "Genius"
+ ],
+ "musicResume": [
+  "eats",
+  "He"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You went back to 2010 to buy Bitcoin. *You tap your phone to pay.*",
+   "pause": 0.3
+  },
+  {
+   "id": "stare",
+   "text": "Nothing happens. *It's 2010.*",
+   "pause": 0.3
+  },
+  {
+   "id": "card",
+   "text": "You try your card. *Your bank doesn't exist yet.*",
+   "pause": 0.25
+  },
+  {
+   "id": "cash",
+   "text": "You try cash. *Your bills are from the future.*",
+   "pause": 0.25
+  },
+  {
+   "id": "fake",
+   "text": "He calls it fake money. **You get arrested.**",
+   "pause": 0.3
+  },
+  {
+   "id": "jail",
+   "text": "Your cellmate is Chewbert. *He has one real dollar.*",
+   "pause": 0.3
+  },
+  {
+   "id": "genius",
+   "text": "You trade him your phone for it. **Genius.**",
+   "pause": 0.5
+  },
+  {
+   "id": "eats",
+   "text": "He eats the phone. *Then the dollar.*",
+   "pause": 0.35
+  },
+  {
+   "id": "today",
+   "text": "Today, that dollar would be twelve million. *He's still chewing.*",
+   "pause": 0.35
+  },
+  {
+   "id": "loop",
+   "text": "So you go back again. *This time with your watch.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "beep",
+   "hook",
+   "You",
+   0,
+   0.45
+  ],
+  [
+   "buzz",
+   "stare",
+   "happens",
+   0,
+   0.35
+  ],
+  [
+   "buzz",
+   "card",
+   "bank",
+   0,
+   0.3
+  ],
+  [
+   "siren",
+   "fake",
+   "arrested",
+   0,
+   0.3
+  ],
+  [
+   "knock",
+   "jail",
+   "cellmate",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "genius",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "crash",
+   "eats",
+   "dollar",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "today",
+   "million",
+   0,
+   0.45
+  ],
+  [
+   "beep",
+   "loop",
+   "watch",
+   0,
+   0.4
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ }
+}

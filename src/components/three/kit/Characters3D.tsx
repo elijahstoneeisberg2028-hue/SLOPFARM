@@ -175,18 +175,24 @@ const Seg: React.FC<{len: number; r: number; material: THREE.Material; r2?: numb
 };
 
 /* ------------------------------------------------------------------ face */
-const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean; nose?: THREE.Material}> = ({expression, glasses, blink, nose}) => {
+const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean; nose?: THREE.Material; talk?: number}> = ({expression, glasses, blink, nose, talk = 0}) => {
 	const R = D.headR;
 	const z = R * 0.93;
 	const eyeY = 0.012;
 	const eyeX = 0.052;
 	const shocked = expression === 'shocked';
 	const happy = expression === 'happy' || expression === 'smug';
-	const eyeScale: Vec3 = blink ? [1.1, 0.15, 0.6] : shocked ? [1.25, 1.45, 0.6] : happy ? [1, 0.55, 0.6] : [1, 1.15, 0.6];
+	const eyeScale: Vec3 = blink ? [1.1, 0.15, 0.6] : shocked ? [1.45, 1.75, 0.6] : happy ? [1.05, 0.5, 0.6] : expression === 'angry' ? [1.1, 0.75, 0.6] : [1, 1.15, 0.6];
 	// brows: [rotation of left brow, height]
-	const browRot = expression === 'worried' ? -0.35 : expression === 'angry' ? 0.4 : expression === 'shocked' ? -0.15 : expression === 'smug' ? 0.12 : 0;
-	const browY = expression === 'shocked' ? 0.068 : expression === 'worried' ? 0.058 : 0.052;
+	const browRot = expression === 'worried' ? -0.45 : expression === 'angry' ? 0.55 : expression === 'shocked' ? -0.2 : expression === 'smug' ? 0.18 : 0;
+	const browY = expression === 'shocked' ? 0.08 : expression === 'worried' ? 0.062 : expression === 'angry' ? 0.044 : 0.052;
 	const mouth = (() => {
+		if (talk > 0.05)
+			return (
+				<mesh position={[0, -0.06, z - 0.01]} scale={[0.9 + 0.2 * talk, 0.25 + 1.1 * talk, 0.5]} material={MAT.ink}>
+					<sphereGeometry args={[0.03, 14, 10]} />
+				</mesh>
+			);
 		switch (expression) {
 			case 'happy':
 				return (
@@ -444,6 +450,12 @@ export type CharacterProps = {
 	leather?: boolean;
 	/** Override the trouser colour (otherwise skin/outfit). */
 	legs?: string;
+	/** body parts that have been 'paid' away (comedy): hidden limbs / nose */
+	missing?: {lArm?: boolean; rArm?: boolean; lLeg?: boolean; rLeg?: boolean; nose?: boolean};
+	/** Mouth open 0..1 (talking / shouting; see talkAt). Overrides the expression's mouth when > 0.05. */
+	talk?: number;
+	/** Squash & stretch: + stretches tall/thin, - squashes short/wide (volume kept). Use react() for a pop. */
+	squash?: number;
 };
 
 /** Glossy black leather (moto jacket). */
@@ -511,6 +523,7 @@ export const Character: React.FC<CharacterProps> = ({
 	leftHand,
 	top,
 	headProp,
+	missing = {},
 	hairColor,
 	glasses,
 	leather = false,
@@ -519,6 +532,8 @@ export const Character: React.FC<CharacterProps> = ({
 	headShape = 'round',
 	build = 'regular',
 	hatColor = '#C0392B',
+	talk = 0,
+	squash = 0,
 }) => {
 	const o = OUTFITS[outfit];
 	const hairM = useMemo(() => (hairColor ? mat(hairColor, 0.85) : CLOTH.hair), [hairColor]);
@@ -573,10 +588,10 @@ export const Character: React.FC<CharacterProps> = ({
 
 	const p = pose;
 	return (
-		<group position={position} rotation={[0, facing, 0]} scale={scale}>
+		<group position={position} rotation={[0, facing, 0]} scale={[scale / Math.sqrt(1 + squash), scale * (1 + squash), scale / Math.sqrt(1 + squash)]}>
 			<group position={[0, p.lift, 0]} scale={[BUILD_W[build], 1, BUILD_W[build]]}>
-				<Leg side={-1} l={p.lLeg} />
-				<Leg side={1} l={p.rLeg} />
+				{missing.lLeg ? null : <Leg side={-1} l={p.lLeg} />}
+				{missing.rLeg ? null : <Leg side={1} l={p.rLeg} />}
 				{/* pelvis */}
 				<mesh position={[0, D.hipY + 0.02, 0]} castShadow material={trouserM} scale={[1, 0.75, 0.75]}>
 					{chunky ? <cylinderGeometry args={[0.17, 0.15, 0.2, 6]} /> : <sphereGeometry args={[0.15, 18, 14]} />}
@@ -610,12 +625,16 @@ export const Character: React.FC<CharacterProps> = ({
 						<mesh castShadow material={o.jacket || topC ? jacketM : skinM} scale={[1.55, 0.45, 0.62]}>
 							<sphereGeometry args={[0.15, 18, 12]} />
 						</mesh>
-						<Arm side={-1} l={p.lArm}>
-							{leftHand}
-						</Arm>
-						<Arm side={1} l={p.rArm}>
-							{rightHand}
-						</Arm>
+						{missing.lArm ? null : (
+							<Arm side={-1} l={p.lArm}>
+								{leftHand}
+							</Arm>
+						)}
+						{missing.rArm ? null : (
+							<Arm side={1} l={p.rArm}>
+								{rightHand}
+							</Arm>
+						)}
 					</group>
 					{/* neck + head */}
 					<mesh position={[0, D.headY - D.hipY - 0.19, 0]} castShadow material={skinM}>
@@ -625,7 +644,7 @@ export const Character: React.FC<CharacterProps> = ({
 						<mesh castShadow receiveShadow material={skinM} scale={HEAD_SCALE[headShape]}>
 							<sphereGeometry args={[D.headR, 28, 22]} />
 						</mesh>
-						<Face expression={expression} glasses={glasses ?? o.glasses} blink={blink} nose={chunky ? skinM : undefined} />
+						<Face expression={expression} glasses={glasses ?? o.glasses} blink={blink} nose={chunky && !missing.nose ? skinM : undefined} talk={talk} />
 						{headProp}
 						{hairStyle === 'short' ? (
 							<mesh position={[0, 0.035, -0.012]} rotation={[-0.35, 0, 0]} material={hairM} scale={[0.99, 0.82, 1]}>
@@ -813,4 +832,27 @@ export const person = (seed: string) => {
 		build: pick<Build>(['regular', 'regular', 'slim', 'wide'], 'build'),
 		glasses: r('glasses') > 0.78,
 	};
+};
+
+/** Mouth-open 0..1 while the narration speaks, from timeline word timings (a rough syllable flap per word).
+ *  scenes: only flap during these scene ids (e.g. the lines this character "says"); omit = every word. */
+export const talkAt = (tl: {words: Array<{text: string; start: number; end: number; scene?: string}>; scenes?: Record<string, number>}, frame: number, scenes?: string[]): number => {
+	const w = tl.words.find((x) => frame >= x.start && frame < x.end + 1);
+	if (!w) return 0;
+	if (scenes && tl.scenes) {
+		const ids = Object.entries(tl.scenes).sort((a, b) => a[1] - b[1]);
+		let cur = ids[0]![0];
+		for (const [id, f0] of ids) if (w.start >= f0) cur = id;
+		if (!scenes.includes(cur)) return 0;
+	}
+	const syl = Math.max(1, (w.text.toLowerCase().match(/[aeiouy]+/g) ?? []).length);
+	const u = (frame - w.start) / Math.max(1, w.end - w.start);
+	return 0.25 + 0.75 * Math.abs(Math.sin(Math.PI * syl * Math.min(1, u)));
+};
+/** Cartoon reaction pop for `squash`: quick squash (anticipation), big stretch, wobbly settle. 0 outside ~18 frames. */
+export const react = (frame: number, at: number, amount = 1): number => {
+	const t = frame - at;
+	if (t < -3 || t > 18) return 0;
+	if (t < 0) return -0.12 * amount * ((t + 3) / 3);
+	return amount * 0.22 * Math.exp(-t / 5) * Math.cos(t * 0.9);
 };

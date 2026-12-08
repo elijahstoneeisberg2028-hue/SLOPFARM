@@ -1,0 +1,118 @@
+{
+ "title": "Money Mistakes - You Bought a Speed Bump to Charge a Toll",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.2,
+ "musicStop": [
+  "deed",
+  "owns"
+ ],
+ "musicResume": [
+  "loop",
+  "crawl"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You buy a speed bump on the highway. *To charge a toll.* **Genius.**",
+   "pause": 0.35
+  },
+  {
+   "id": "launch",
+   "text": "Cars launch into orbit. *Coins rain into your bucket.*",
+   "pause": 0.35
+  },
+  {
+   "id": "more",
+   "text": "You buy ten more. *Traffic backs up forty miles.*",
+   "pause": 0.35
+  },
+  {
+   "id": "hotdogs",
+   "text": "So you sell hot dogs. *Forty dollars each.*",
+   "pause": 0.35
+  },
+  {
+   "id": "inspector",
+   "text": "Then the road inspector shows up. *It's Chewbert.*",
+   "pause": 0.35
+  },
+  {
+   "id": "deed",
+   "text": "You show him your deed. *He owns the dirt underneath.*",
+   "pause": 0.35
+  },
+  {
+   "id": "saw",
+   "text": "He saws out your square. *You drop into a sinkhole.*",
+   "pause": 0.35
+  },
+  {
+   "id": "loop",
+   "text": "You crawl out broke, steal his last speed bump, *which is why*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "ding",
+   "hook",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "zoom",
+   "launch",
+   "orbit",
+   0,
+   0.3
+  ],
+  [
+   "chaching",
+   "launch",
+   "Coins",
+   0,
+   0.3
+  ],
+  [
+   "pop",
+   "more",
+   "ten",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "hotdogs",
+   "Forty",
+   0,
+   0.25
+  ],
+  [
+   "scratch",
+   "inspector",
+   "Chewbert",
+   0,
+   0.3
+  ],
+  [
+   "crash",
+   "saw",
+   "drop",
+   0,
+   0.35
+  ],
+  [
+   "swish",
+   "loop",
+   "steal",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ },
+ "comp": "SpeedBump",
+ "out": "money-mistakes-35-speed-bump"
+}

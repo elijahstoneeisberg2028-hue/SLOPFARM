@@ -1,0 +1,1667 @@
+{
+ "fps": 30,
+ "end": 1033,
+ "scenes": {
+  "origin": 0,
+  "empire": 131,
+  "control": 219,
+  "portal": 299,
+  "discovery": 402,
+  "solution": 506,
+  "reset": 605,
+  "twist": 694,
+  "encounter": 770,
+  "mission": 882,
+  "loop": 990
+ },
+ "words": [
+  {
+   "scene": "origin",
+   "text": "2012.",
+   "start": 0,
+   "end": 16,
+   "emphasis": null
+  },
+  {
+   "scene": "origin",
+   "text": "You",
+   "start": 16,
+   "end": 23,
+   "emphasis": null
+  },
+  {
+   "scene": "origin",
+   "text": "buy",
+   "start": 23,
+   "end": 28,
+   "emphasis": null
+  },
+  {
+   "scene": "origin",
+   "text": "one",
+   "start": 28,
+   "end": 34,
+   "emphasis": null
+  },
+  {
+   "scene": "origin",
+   "text": "Bitcoin.",
+   "start": 34,
+   "end": 47,
+   "emphasis": null
+  },
+  {
+   "scene": "origin",
+   "text": "Chewbert",
+   "start": 47,
+   "end": 59,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "origin",
+   "text": "buys",
+   "start": 59,
+   "end": 67,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "origin",
+   "text": "the",
+   "start": 67,
+   "end": 71,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "origin",
+   "text": "other",
+   "start": 71,
+   "end": 76,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "origin",
+   "text": "twenty-one",
+   "start": 76,
+   "end": 88,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "origin",
+   "text": "million.",
+   "start": 88,
+   "end": 95,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "empire",
+   "text": "He",
+   "start": 131,
+   "end": 134,
+   "emphasis": null
+  },
+  {
+   "scene": "empire",
+   "text": "buys",
+   "start": 134,
+   "end": 140,
+   "emphasis": null
+  },
+  {
+   "scene": "empire",
+   "text": "every",
+   "start": 140,
+   "end": 150,
+   "emphasis": null
+  },
+  {
+   "scene": "empire",
+   "text": "bank.",
+   "start": 150,
+   "end": 160,
+   "emphasis": null
+  },
+  {
+   "scene": "empire",
+   "text": "Then",
+   "start": 165,
+   "end": 168,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "empire",
+   "text": "every",
+   "start": 168,
+   "end": 176,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "empire",
+   "text": "government.",
+   "start": 176,
+   "end": 184,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "control",
+   "text": "Soon",
+   "start": 219,
+   "end": 227,
+   "emphasis": null
+  },
+  {
+   "scene": "control",
+   "text": "he",
+   "start": 231,
+   "end": 233,
+   "emphasis": null
+  },
+  {
+   "scene": "control",
+   "text": "owns",
+   "start": 233,
+   "end": 239,
+   "emphasis": null
+  },
+  {
+   "scene": "control",
+   "text": "everything.",
+   "start": 239,
+   "end": 251,
+   "emphasis": null
+  },
+  {
+   "scene": "control",
+   "text": "And",
+   "start": 251,
+   "end": 257,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "control",
+   "text": "everyone.",
+   "start": 257,
+   "end": 266,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "portal",
+   "text": "You",
+   "start": 299,
+   "end": 302,
+   "emphasis": null
+  },
+  {
+   "scene": "portal",
+   "text": "try",
+   "start": 302,
+   "end": 307,
+   "emphasis": null
+  },
+  {
+   "scene": "portal",
+   "text": "to",
+   "start": 307,
+   "end": 311,
+   "emphasis": null
+  },
+  {
+   "scene": "portal",
+   "text": "stop",
+   "start": 311,
+   "end": 318,
+   "emphasis": null
+  },
+  {
+   "scene": "portal",
+   "text": "him.",
+   "start": 318,
+   "end": 322,
+   "emphasis": null
+  },
+  {
+   "scene": "portal",
+   "text": "He",
+   "start": 325,
+   "end": 327,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "portal",
+   "text": "opens",
+   "start": 327,
+   "end": 333,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "portal",
+   "text": "a",
+   "start": 333,
+   "end": 337,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "portal",
+   "text": "portal",
+   "start": 337,
+   "end": 343,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "portal",
+   "text": "to",
+   "start": 343,
+   "end": 349,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "portal",
+   "text": "every",
+   "start": 349,
+   "end": 355,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "portal",
+   "text": "universe.",
+   "start": 355,
+   "end": 366,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "discovery",
+   "text": "Then",
+   "start": 402,
+   "end": 408,
+   "emphasis": null
+  },
+  {
+   "scene": "discovery",
+   "text": "you",
+   "start": 408,
+   "end": 411,
+   "emphasis": null
+  },
+  {
+   "scene": "discovery",
+   "text": "find",
+   "start": 411,
+   "end": 418,
+   "emphasis": null
+  },
+  {
+   "scene": "discovery",
+   "text": "it.",
+   "start": 418,
+   "end": 423,
+   "emphasis": null
+  },
+  {
+   "scene": "discovery",
+   "text": "Genius.",
+   "start": 426,
+   "end": 433,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "discovery",
+   "text": "The",
+   "start": 441,
+   "end": 443,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "discovery",
+   "text": "original",
+   "start": 443,
+   "end": 452,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "discovery",
+   "text": "Bitcoin",
+   "start": 452,
+   "end": 461,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "discovery",
+   "text": "block.",
+   "start": 461,
+   "end": 468,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "solution",
+   "text": "Destroy",
+   "start": 506,
+   "end": 517,
+   "emphasis": null
+  },
+  {
+   "scene": "solution",
+   "text": "it,",
+   "start": 517,
+   "end": 523,
+   "emphasis": null
+  },
+  {
+   "scene": "solution",
+   "text": "and",
+   "start": 526,
+   "end": 527,
+   "emphasis": null
+  },
+  {
+   "scene": "solution",
+   "text": "Chewbert",
+   "start": 527,
+   "end": 536,
+   "emphasis": null
+  },
+  {
+   "scene": "solution",
+   "text": "disappears.",
+   "start": 536,
+   "end": 550,
+   "emphasis": null
+  },
+  {
+   "scene": "solution",
+   "text": "So",
+   "start": 557,
+   "end": 560,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "solution",
+   "text": "you",
+   "start": 560,
+   "end": 563,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "solution",
+   "text": "do.",
+   "start": 563,
+   "end": 570,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reset",
+   "text": "The",
+   "start": 605,
+   "end": 608,
+   "emphasis": null
+  },
+  {
+   "scene": "reset",
+   "text": "world",
+   "start": 608,
+   "end": 616,
+   "emphasis": null
+  },
+  {
+   "scene": "reset",
+   "text": "resets.",
+   "start": 616,
+   "end": 631,
+   "emphasis": null
+  },
+  {
+   "scene": "reset",
+   "text": "But",
+   "start": 634,
+   "end": 636,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reset",
+   "text": "you",
+   "start": 636,
+   "end": 640,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reset",
+   "text": "remember",
+   "start": 640,
+   "end": 648,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reset",
+   "text": "everything.",
+   "start": 648,
+   "end": 657,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "twist",
+   "text": "Then",
+   "start": 694,
+   "end": 698,
+   "emphasis": null
+  },
+  {
+   "scene": "twist",
+   "text": "you",
+   "start": 698,
+   "end": 701,
+   "emphasis": null
+  },
+  {
+   "scene": "twist",
+   "text": "see",
+   "start": 701,
+   "end": 706,
+   "emphasis": null
+  },
+  {
+   "scene": "twist",
+   "text": "it.",
+   "start": 706,
+   "end": 709,
+   "emphasis": null
+  },
+  {
+   "scene": "twist",
+   "text": "It",
+   "start": 710,
+   "end": 712,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "twist",
+   "text": "was",
+   "start": 712,
+   "end": 714,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "twist",
+   "text": "only",
+   "start": 714,
+   "end": 721,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "twist",
+   "text": "one",
+   "start": 721,
+   "end": 727,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "twist",
+   "text": "copy.",
+   "start": 727,
+   "end": 736,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "Another",
+   "start": 770,
+   "end": 779,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "you",
+   "start": 779,
+   "end": 784,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "stumbles",
+   "start": 784,
+   "end": 793,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "out",
+   "start": 793,
+   "end": 799,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "of",
+   "start": 799,
+   "end": 802,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "a",
+   "start": 802,
+   "end": 803,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "portal.",
+   "start": 803,
+   "end": 812,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "He",
+   "start": 816,
+   "end": 817,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "has",
+   "start": 817,
+   "end": 821,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "no",
+   "start": 821,
+   "end": 826,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "idea",
+   "start": 826,
+   "end": 835,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "what's",
+   "start": 835,
+   "end": 844,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "coming.",
+   "start": 844,
+   "end": 849,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mission",
+   "text": "You",
+   "start": 882,
+   "end": 885,
+   "emphasis": null
+  },
+  {
+   "scene": "mission",
+   "text": "give",
+   "start": 885,
+   "end": 890,
+   "emphasis": null
+  },
+  {
+   "scene": "mission",
+   "text": "him",
+   "start": 890,
+   "end": 893,
+   "emphasis": null
+  },
+  {
+   "scene": "mission",
+   "text": "one",
+   "start": 893,
+   "end": 897,
+   "emphasis": null
+  },
+  {
+   "scene": "mission",
+   "text": "instruction.",
+   "start": 897,
+   "end": 909,
+   "emphasis": null
+  },
+  {
+   "scene": "mission",
+   "text": "Buy",
+   "start": 915,
+   "end": 918,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mission",
+   "text": "one",
+   "start": 918,
+   "end": 925,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mission",
+   "text": "Bitcoin.",
+   "start": 925,
+   "end": 935,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mission",
+   "text": "Stop",
+   "start": 943,
+   "end": 946,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mission",
+   "text": "Chewbert.",
+   "start": 946,
+   "end": 957,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "He",
+   "start": 990,
+   "end": 993,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "asks,",
+   "start": 993,
+   "end": 1003,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "when?",
+   "start": 1003,
+   "end": 1015,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "You",
+   "start": 1015,
+   "end": 1022,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "whisper:",
+   "start": 1022,
+   "end": 1030,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 16,
+   "words": [
+    {
+     "scene": "origin",
+     "text": "2012.",
+     "start": 0,
+     "end": 16,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 16,
+   "end": 28,
+   "words": [
+    {
+     "scene": "origin",
+     "text": "You",
+     "start": 16,
+     "end": 23,
+     "emphasis": null
+    },
+    {
+     "scene": "origin",
+     "text": "buy",
+     "start": 23,
+     "end": 28,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 28,
+   "end": 47,
+   "words": [
+    {
+     "scene": "origin",
+     "text": "one",
+     "start": 28,
+     "end": 34,
+     "emphasis": null
+    },
+    {
+     "scene": "origin",
+     "text": "Bitcoin.",
+     "start": 34,
+     "end": 47,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 47,
+   "end": 67,
+   "words": [
+    {
+     "scene": "origin",
+     "text": "Chewbert",
+     "start": 47,
+     "end": 59,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "origin",
+     "text": "buys",
+     "start": 59,
+     "end": 67,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 67,
+   "end": 76,
+   "words": [
+    {
+     "scene": "origin",
+     "text": "the",
+     "start": 67,
+     "end": 71,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "origin",
+     "text": "other",
+     "start": 71,
+     "end": 76,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 76,
+   "end": 131,
+   "words": [
+    {
+     "scene": "origin",
+     "text": "twenty-one",
+     "start": 76,
+     "end": 88,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "origin",
+     "text": "million.",
+     "start": 88,
+     "end": 95,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 131,
+   "end": 140,
+   "words": [
+    {
+     "scene": "empire",
+     "text": "He",
+     "start": 131,
+     "end": 134,
+     "emphasis": null
+    },
+    {
+     "scene": "empire",
+     "text": "buys",
+     "start": 134,
+     "end": 140,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 140,
+   "end": 165,
+   "words": [
+    {
+     "scene": "empire",
+     "text": "every",
+     "start": 140,
+     "end": 150,
+     "emphasis": null
+    },
+    {
+     "scene": "empire",
+     "text": "bank.",
+     "start": 150,
+     "end": 160,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 165,
+   "end": 176,
+   "words": [
+    {
+     "scene": "empire",
+     "text": "Then",
+     "start": 165,
+     "end": 168,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "empire",
+     "text": "every",
+     "start": 168,
+     "end": 176,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 176,
+   "end": 219,
+   "words": [
+    {
+     "scene": "empire",
+     "text": "government.",
+     "start": 176,
+     "end": 184,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 219,
+   "end": 239,
+   "words": [
+    {
+     "scene": "control",
+     "text": "Soon",
+     "start": 219,
+     "end": 227,
+     "emphasis": null
+    },
+    {
+     "scene": "control",
+     "text": "he",
+     "start": 231,
+     "end": 233,
+     "emphasis": null
+    },
+    {
+     "scene": "control",
+     "text": "owns",
+     "start": 233,
+     "end": 239,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 239,
+   "end": 251,
+   "words": [
+    {
+     "scene": "control",
+     "text": "everything.",
+     "start": 239,
+     "end": 251,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 251,
+   "end": 299,
+   "words": [
+    {
+     "scene": "control",
+     "text": "And",
+     "start": 251,
+     "end": 257,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "control",
+     "text": "everyone.",
+     "start": 257,
+     "end": 266,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 299,
+   "end": 307,
+   "words": [
+    {
+     "scene": "portal",
+     "text": "You",
+     "start": 299,
+     "end": 302,
+     "emphasis": null
+    },
+    {
+     "scene": "portal",
+     "text": "try",
+     "start": 302,
+     "end": 307,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 307,
+   "end": 325,
+   "words": [
+    {
+     "scene": "portal",
+     "text": "to",
+     "start": 307,
+     "end": 311,
+     "emphasis": null
+    },
+    {
+     "scene": "portal",
+     "text": "stop",
+     "start": 311,
+     "end": 318,
+     "emphasis": null
+    },
+    {
+     "scene": "portal",
+     "text": "him.",
+     "start": 318,
+     "end": 322,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 325,
+   "end": 333,
+   "words": [
+    {
+     "scene": "portal",
+     "text": "He",
+     "start": 325,
+     "end": 327,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "portal",
+     "text": "opens",
+     "start": 327,
+     "end": 333,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 333,
+   "end": 343,
+   "words": [
+    {
+     "scene": "portal",
+     "text": "a",
+     "start": 333,
+     "end": 337,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "portal",
+     "text": "portal",
+     "start": 337,
+     "end": 343,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 343,
+   "end": 402,
+   "words": [
+    {
+     "scene": "portal",
+     "text": "to",
+     "start": 343,
+     "end": 349,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "portal",
+     "text": "every",
+     "start": 349,
+     "end": 355,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "portal",
+     "text": "universe.",
+     "start": 355,
+     "end": 366,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 402,
+   "end": 411,
+   "words": [
+    {
+     "scene": "discovery",
+     "text": "Then",
+     "start": 402,
+     "end": 408,
+     "emphasis": null
+    },
+    {
+     "scene": "discovery",
+     "text": "you",
+     "start": 408,
+     "end": 411,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 411,
+   "end": 426,
+   "words": [
+    {
+     "scene": "discovery",
+     "text": "find",
+     "start": 411,
+     "end": 418,
+     "emphasis": null
+    },
+    {
+     "scene": "discovery",
+     "text": "it.",
+     "start": 418,
+     "end": 423,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 426,
+   "end": 441,
+   "words": [
+    {
+     "scene": "discovery",
+     "text": "Genius.",
+     "start": 426,
+     "end": 433,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 441,
+   "end": 452,
+   "words": [
+    {
+     "scene": "discovery",
+     "text": "The",
+     "start": 441,
+     "end": 443,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "discovery",
+     "text": "original",
+     "start": 443,
+     "end": 452,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 452,
+   "end": 506,
+   "words": [
+    {
+     "scene": "discovery",
+     "text": "Bitcoin",
+     "start": 452,
+     "end": 461,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "discovery",
+     "text": "block.",
+     "start": 461,
+     "end": 468,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 506,
+   "end": 526,
+   "words": [
+    {
+     "scene": "solution",
+     "text": "Destroy",
+     "start": 506,
+     "end": 517,
+     "emphasis": null
+    },
+    {
+     "scene": "solution",
+     "text": "it,",
+     "start": 517,
+     "end": 523,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 526,
+   "end": 536,
+   "words": [
+    {
+     "scene": "solution",
+     "text": "and",
+     "start": 526,
+     "end": 527,
+     "emphasis": null
+    },
+    {
+     "scene": "solution",
+     "text": "Chewbert",
+     "start": 527,
+     "end": 536,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 536,
+   "end": 557,
+   "words": [
+    {
+     "scene": "solution",
+     "text": "disappears.",
+     "start": 536,
+     "end": 550,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 557,
+   "end": 605,
+   "words": [
+    {
+     "scene": "solution",
+     "text": "So",
+     "start": 557,
+     "end": 560,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "solution",
+     "text": "you",
+     "start": 560,
+     "end": 563,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "solution",
+     "text": "do.",
+     "start": 563,
+     "end": 570,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 605,
+   "end": 616,
+   "words": [
+    {
+     "scene": "reset",
+     "text": "The",
+     "start": 605,
+     "end": 608,
+     "emphasis": null
+    },
+    {
+     "scene": "reset",
+     "text": "world",
+     "start": 608,
+     "end": 616,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 616,
+   "end": 634,
+   "words": [
+    {
+     "scene": "reset",
+     "text": "resets.",
+     "start": 616,
+     "end": 631,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 634,
+   "end": 640,
+   "words": [
+    {
+     "scene": "reset",
+     "text": "But",
+     "start": 634,
+     "end": 636,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "reset",
+     "text": "you",
+     "start": 636,
+     "end": 640,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 640,
+   "end": 648,
+   "words": [
+    {
+     "scene": "reset",
+     "text": "remember",
+     "start": 640,
+     "end": 648,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 648,
+   "end": 694,
+   "words": [
+    {
+     "scene": "reset",
+     "text": "everything.",
+     "start": 648,
+     "end": 657,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 694,
+   "end": 701,
+   "words": [
+    {
+     "scene": "twist",
+     "text": "Then",
+     "start": 694,
+     "end": 698,
+     "emphasis": null
+    },
+    {
+     "scene": "twist",
+     "text": "you",
+     "start": 698,
+     "end": 701,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 701,
+   "end": 710,
+   "words": [
+    {
+     "scene": "twist",
+     "text": "see",
+     "start": 701,
+     "end": 706,
+     "emphasis": null
+    },
+    {
+     "scene": "twist",
+     "text": "it.",
+     "start": 706,
+     "end": 709,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 710,
+   "end": 714,
+   "words": [
+    {
+     "scene": "twist",
+     "text": "It",
+     "start": 710,
+     "end": 712,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "twist",
+     "text": "was",
+     "start": 712,
+     "end": 714,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 714,
+   "end": 770,
+   "words": [
+    {
+     "scene": "twist",
+     "text": "only",
+     "start": 714,
+     "end": 721,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "twist",
+     "text": "one",
+     "start": 721,
+     "end": 727,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "twist",
+     "text": "copy.",
+     "start": 727,
+     "end": 736,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 770,
+   "end": 784,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "Another",
+     "start": 770,
+     "end": 779,
+     "emphasis": null
+    },
+    {
+     "scene": "encounter",
+     "text": "you",
+     "start": 779,
+     "end": 784,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 784,
+   "end": 799,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "stumbles",
+     "start": 784,
+     "end": 793,
+     "emphasis": null
+    },
+    {
+     "scene": "encounter",
+     "text": "out",
+     "start": 793,
+     "end": 799,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 799,
+   "end": 816,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "of",
+     "start": 799,
+     "end": 802,
+     "emphasis": null
+    },
+    {
+     "scene": "encounter",
+     "text": "a",
+     "start": 802,
+     "end": 803,
+     "emphasis": null
+    },
+    {
+     "scene": "encounter",
+     "text": "portal.",
+     "start": 803,
+     "end": 812,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 816,
+   "end": 835,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "He",
+     "start": 816,
+     "end": 817,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "encounter",
+     "text": "has",
+     "start": 817,
+     "end": 821,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "encounter",
+     "text": "no",
+     "start": 821,
+     "end": 826,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "encounter",
+     "text": "idea",
+     "start": 826,
+     "end": 835,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 835,
+   "end": 882,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "what's",
+     "start": 835,
+     "end": 844,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "encounter",
+     "text": "coming.",
+     "start": 844,
+     "end": 849,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 882,
+   "end": 893,
+   "words": [
+    {
+     "scene": "mission",
+     "text": "You",
+     "start": 882,
+     "end": 885,
+     "emphasis": null
+    },
+    {
+     "scene": "mission",
+     "text": "give",
+     "start": 885,
+     "end": 890,
+     "emphasis": null
+    },
+    {
+     "scene": "mission",
+     "text": "him",
+     "start": 890,
+     "end": 893,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 893,
+   "end": 915,
+   "words": [
+    {
+     "scene": "mission",
+     "text": "one",
+     "start": 893,
+     "end": 897,
+     "emphasis": null
+    },
+    {
+     "scene": "mission",
+     "text": "instruction.",
+     "start": 897,
+     "end": 909,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 915,
+   "end": 943,
+   "words": [
+    {
+     "scene": "mission",
+     "text": "Buy",
+     "start": 915,
+     "end": 918,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "mission",
+     "text": "one",
+     "start": 918,
+     "end": 925,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "mission",
+     "text": "Bitcoin.",
+     "start": 925,
+     "end": 935,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 943,
+   "end": 990,
+   "words": [
+    {
+     "scene": "mission",
+     "text": "Stop",
+     "start": 943,
+     "end": 946,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "mission",
+     "text": "Chewbert.",
+     "start": 946,
+     "end": 957,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 990,
+   "end": 1003,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "He",
+     "start": 990,
+     "end": 993,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "asks,",
+     "start": 993,
+     "end": 1003,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 1003,
+   "end": 1015,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "when?",
+     "start": 1003,
+     "end": 1015,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 1015,
+   "end": 1033,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "You",
+     "start": 1015,
+     "end": 1022,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "whisper:",
+     "start": 1022,
+     "end": 1030,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

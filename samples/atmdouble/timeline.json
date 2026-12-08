@@ -1,0 +1,990 @@
+{
+ "fps": 30,
+ "end": 485,
+ "scenes": {
+  "hook": 0,
+  "chew": 69,
+  "inflation": 132,
+  "button": 200,
+  "vanish": 265,
+  "encounter": 325,
+  "warning": 387,
+  "loop": 442
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "An",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "ATM",
+   "start": 4,
+   "end": 15,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "doubles",
+   "start": 15,
+   "end": 25,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 25,
+   "end": 30,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "money.",
+   "start": 30,
+   "end": 35,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 39,
+   "end": 41,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "put",
+   "start": 41,
+   "end": 44,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "in",
+   "start": 44,
+   "end": 49,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "everything.",
+   "start": 49,
+   "end": 54,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "chew",
+   "text": "Chewbert",
+   "start": 69,
+   "end": 79,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "buys",
+   "start": 79,
+   "end": 87,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "it.",
+   "start": 87,
+   "end": 91,
+   "emphasis": null
+  },
+  {
+   "scene": "chew",
+   "text": "Then",
+   "start": 94,
+   "end": 96,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "chew",
+   "text": "ten",
+   "start": 96,
+   "end": 114,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "chew",
+   "text": "thousand",
+   "start": 101,
+   "end": 114,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "chew",
+   "text": "more.",
+   "start": 114,
+   "end": 120,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "inflation",
+   "text": "Now",
+   "start": 132,
+   "end": 137,
+   "emphasis": null
+  },
+  {
+   "scene": "inflation",
+   "text": "a",
+   "start": 137,
+   "end": 141,
+   "emphasis": null
+  },
+  {
+   "scene": "inflation",
+   "text": "sandwich",
+   "start": 141,
+   "end": 149,
+   "emphasis": null
+  },
+  {
+   "scene": "inflation",
+   "text": "costs",
+   "start": 149,
+   "end": 158,
+   "emphasis": null
+  },
+  {
+   "scene": "inflation",
+   "text": "twelve",
+   "start": 158,
+   "end": 168,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "inflation",
+   "text": "million",
+   "start": 168,
+   "end": 177,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "inflation",
+   "text": "dollars.",
+   "start": 173,
+   "end": 177,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "button",
+   "text": "The",
+   "start": 200,
+   "end": 204,
+   "emphasis": null
+  },
+  {
+   "scene": "button",
+   "text": "original",
+   "start": 204,
+   "end": 212,
+   "emphasis": null
+  },
+  {
+   "scene": "button",
+   "text": "has",
+   "start": 212,
+   "end": 218,
+   "emphasis": null
+  },
+  {
+   "scene": "button",
+   "text": "one",
+   "start": 218,
+   "end": 226,
+   "emphasis": null
+  },
+  {
+   "scene": "button",
+   "text": "red",
+   "start": 226,
+   "end": 232,
+   "emphasis": null
+  },
+  {
+   "scene": "button",
+   "text": "button.",
+   "start": 232,
+   "end": 240,
+   "emphasis": null
+  },
+  {
+   "scene": "button",
+   "text": "You",
+   "start": 242,
+   "end": 244,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "button",
+   "text": "press",
+   "start": 244,
+   "end": 249,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "button",
+   "text": "it.",
+   "start": 249,
+   "end": 253,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "vanish",
+   "text": "Every",
+   "start": 265,
+   "end": 271,
+   "emphasis": null
+  },
+  {
+   "scene": "vanish",
+   "text": "dollar",
+   "start": 271,
+   "end": 279,
+   "emphasis": null
+  },
+  {
+   "scene": "vanish",
+   "text": "disappears.",
+   "start": 279,
+   "end": 295,
+   "emphasis": null
+  },
+  {
+   "scene": "vanish",
+   "text": "But",
+   "start": 300,
+   "end": 302,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "vanish",
+   "text": "you",
+   "start": 302,
+   "end": 305,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "vanish",
+   "text": "remember.",
+   "start": 305,
+   "end": 313,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "Then",
+   "start": 325,
+   "end": 329,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "you",
+   "start": 329,
+   "end": 332,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "see",
+   "start": 332,
+   "end": 337,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "another",
+   "start": 337,
+   "end": 343,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "you.",
+   "start": 343,
+   "end": 350,
+   "emphasis": null
+  },
+  {
+   "scene": "encounter",
+   "text": "Five",
+   "start": 355,
+   "end": 358,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "dollars",
+   "start": 358,
+   "end": 364,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "in",
+   "start": 364,
+   "end": 369,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "encounter",
+   "text": "hand.",
+   "start": 369,
+   "end": 376,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "warning",
+   "text": "You",
+   "start": 387,
+   "end": 392,
+   "emphasis": null
+  },
+  {
+   "scene": "warning",
+   "text": "scream:",
+   "start": 392,
+   "end": 401,
+   "emphasis": null
+  },
+  {
+   "scene": "warning",
+   "text": "don't",
+   "start": 408,
+   "end": 416,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "warning",
+   "text": "press",
+   "start": 416,
+   "end": 420,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "warning",
+   "text": "green!",
+   "start": 420,
+   "end": 428,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "He",
+   "start": 442,
+   "end": 445,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "nods.",
+   "start": 445,
+   "end": 456,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "Then",
+   "start": 461,
+   "end": 464,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "presses",
+   "start": 464,
+   "end": 473,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "green.",
+   "start": 473,
+   "end": 481,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 15,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "An",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "ATM",
+     "start": 4,
+     "end": 15,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 15,
+   "end": 39,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "doubles",
+     "start": 15,
+     "end": 25,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "your",
+     "start": 25,
+     "end": 30,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "money.",
+     "start": 30,
+     "end": 35,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 39,
+   "end": 49,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 39,
+     "end": 41,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "put",
+     "start": 41,
+     "end": 44,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "in",
+     "start": 44,
+     "end": 49,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 49,
+   "end": 69,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "everything.",
+     "start": 49,
+     "end": 54,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 69,
+   "end": 79,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "Chewbert",
+     "start": 69,
+     "end": 79,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 79,
+   "end": 94,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "buys",
+     "start": 79,
+     "end": 87,
+     "emphasis": null
+    },
+    {
+     "scene": "chew",
+     "text": "it.",
+     "start": 87,
+     "end": 91,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 94,
+   "end": 101,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "Then",
+     "start": 94,
+     "end": 96,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "chew",
+     "text": "ten",
+     "start": 96,
+     "end": 114,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 101,
+   "end": 132,
+   "words": [
+    {
+     "scene": "chew",
+     "text": "thousand",
+     "start": 101,
+     "end": 114,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "chew",
+     "text": "more.",
+     "start": 114,
+     "end": 120,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 132,
+   "end": 149,
+   "words": [
+    {
+     "scene": "inflation",
+     "text": "Now",
+     "start": 132,
+     "end": 137,
+     "emphasis": null
+    },
+    {
+     "scene": "inflation",
+     "text": "a",
+     "start": 137,
+     "end": 141,
+     "emphasis": null
+    },
+    {
+     "scene": "inflation",
+     "text": "sandwich",
+     "start": 141,
+     "end": 149,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 149,
+   "end": 158,
+   "words": [
+    {
+     "scene": "inflation",
+     "text": "costs",
+     "start": 149,
+     "end": 158,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 158,
+   "end": 200,
+   "words": [
+    {
+     "scene": "inflation",
+     "text": "twelve",
+     "start": 158,
+     "end": 168,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "inflation",
+     "text": "million",
+     "start": 168,
+     "end": 177,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "inflation",
+     "text": "dollars.",
+     "start": 173,
+     "end": 177,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 200,
+   "end": 212,
+   "words": [
+    {
+     "scene": "button",
+     "text": "The",
+     "start": 200,
+     "end": 204,
+     "emphasis": null
+    },
+    {
+     "scene": "button",
+     "text": "original",
+     "start": 204,
+     "end": 212,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 212,
+   "end": 226,
+   "words": [
+    {
+     "scene": "button",
+     "text": "has",
+     "start": 212,
+     "end": 218,
+     "emphasis": null
+    },
+    {
+     "scene": "button",
+     "text": "one",
+     "start": 218,
+     "end": 226,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 226,
+   "end": 242,
+   "words": [
+    {
+     "scene": "button",
+     "text": "red",
+     "start": 226,
+     "end": 232,
+     "emphasis": null
+    },
+    {
+     "scene": "button",
+     "text": "button.",
+     "start": 232,
+     "end": 240,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 242,
+   "end": 265,
+   "words": [
+    {
+     "scene": "button",
+     "text": "You",
+     "start": 242,
+     "end": 244,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "button",
+     "text": "press",
+     "start": 244,
+     "end": 249,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "button",
+     "text": "it.",
+     "start": 249,
+     "end": 253,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 265,
+   "end": 279,
+   "words": [
+    {
+     "scene": "vanish",
+     "text": "Every",
+     "start": 265,
+     "end": 271,
+     "emphasis": null
+    },
+    {
+     "scene": "vanish",
+     "text": "dollar",
+     "start": 271,
+     "end": 279,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 279,
+   "end": 300,
+   "words": [
+    {
+     "scene": "vanish",
+     "text": "disappears.",
+     "start": 279,
+     "end": 295,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 300,
+   "end": 305,
+   "words": [
+    {
+     "scene": "vanish",
+     "text": "But",
+     "start": 300,
+     "end": 302,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "vanish",
+     "text": "you",
+     "start": 302,
+     "end": 305,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 305,
+   "end": 325,
+   "words": [
+    {
+     "scene": "vanish",
+     "text": "remember.",
+     "start": 305,
+     "end": 313,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 325,
+   "end": 337,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "Then",
+     "start": 325,
+     "end": 329,
+     "emphasis": null
+    },
+    {
+     "scene": "encounter",
+     "text": "you",
+     "start": 329,
+     "end": 332,
+     "emphasis": null
+    },
+    {
+     "scene": "encounter",
+     "text": "see",
+     "start": 332,
+     "end": 337,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 337,
+   "end": 355,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "another",
+     "start": 337,
+     "end": 343,
+     "emphasis": null
+    },
+    {
+     "scene": "encounter",
+     "text": "you.",
+     "start": 343,
+     "end": 350,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 355,
+   "end": 364,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "Five",
+     "start": 355,
+     "end": 358,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "encounter",
+     "text": "dollars",
+     "start": 358,
+     "end": 364,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 364,
+   "end": 387,
+   "words": [
+    {
+     "scene": "encounter",
+     "text": "in",
+     "start": 364,
+     "end": 369,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "encounter",
+     "text": "hand.",
+     "start": 369,
+     "end": 376,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 387,
+   "end": 408,
+   "words": [
+    {
+     "scene": "warning",
+     "text": "You",
+     "start": 387,
+     "end": 392,
+     "emphasis": null
+    },
+    {
+     "scene": "warning",
+     "text": "scream:",
+     "start": 392,
+     "end": 401,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 408,
+   "end": 420,
+   "words": [
+    {
+     "scene": "warning",
+     "text": "don't",
+     "start": 408,
+     "end": 416,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "warning",
+     "text": "press",
+     "start": 416,
+     "end": 420,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 420,
+   "end": 442,
+   "words": [
+    {
+     "scene": "warning",
+     "text": "green!",
+     "start": 420,
+     "end": 428,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 442,
+   "end": 461,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "He",
+     "start": 442,
+     "end": 445,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "nods.",
+     "start": 445,
+     "end": 456,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 461,
+   "end": 473,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "Then",
+     "start": 461,
+     "end": 464,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "presses",
+     "start": 464,
+     "end": 473,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 473,
+   "end": 485,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "green.",
+     "start": 473,
+     "end": 481,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

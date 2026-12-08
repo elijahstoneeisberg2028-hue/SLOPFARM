@@ -1,0 +1,109 @@
+{
+ "title": "Money Mistakes - Your New Phone Cost an Arm and a Leg",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.0,
+ "musicStop": [
+  "genius1",
+  "Genius"
+ ],
+ "musicResume": [
+  "insurance",
+  "He"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Your new phone cost an arm and a leg. *Worth it.*",
+   "pause": 0.35
+  },
+  {
+   "id": "case",
+   "text": "The cashier is Chewbert. *He wants your other arm. For the case.*",
+   "pause": 0.3
+  },
+  {
+   "id": "genius1",
+   "text": "You pay. Now you can't hold the phone. **Genius.**",
+   "pause": 0.5
+  },
+  {
+   "id": "insurance",
+   "text": "He says the screen will break. *Insurance is one leg.*",
+   "pause": 0.3
+  },
+  {
+   "id": "genius2",
+   "text": "You can't walk. You can't fall. You can't break it. **Genius.**",
+   "pause": 0.5
+  },
+  {
+   "id": "face",
+   "text": "Then the phone locks. *It needs your face.*",
+   "pause": 0.3
+  },
+  {
+   "id": "deal",
+   "text": "He offers a deal. *Trade in your face for the new model.*",
+   "pause": 0.35
+  },
+  {
+   "id": "loop",
+   "text": "You say yes. *Worth it.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "hook",
+   "Your",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "case",
+   "case",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "genius1",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "crash",
+   "insurance",
+   "leg",
+   0,
+   0.35
+  ],
+  [
+   "ding",
+   "genius2",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "buzz",
+   "face",
+   "locks",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "loop",
+   "Worth",
+   0,
+   0.4
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ }
+}

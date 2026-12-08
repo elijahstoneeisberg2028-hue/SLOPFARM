@@ -1,0 +1,86 @@
+[
+ {
+  "id": "hook",
+  "text": "Your money ran away. You chase it down the street.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 242,
+  "heard": "Your money ran away, you chase it down the street.",
+  "take": 0,
+  "path": "samples/runaway/takes/hook-t0.wav"
+ },
+ {
+  "id": "fast",
+  "text": "It's faster than you. It's wearing sneakers.",
+  "file": "fast-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.32,
+  "wpm": 181,
+  "heard": "It's faster than you. It's wearing sneakers.",
+  "take": 0,
+  "path": "samples/runaway/takes/fast-t0.wav"
+ },
+ {
+  "id": "fence",
+  "text": "You build a fence. It climbs over.",
+  "file": "fence-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.76,
+  "wpm": 239,
+  "heard": "You build a fence, it climbs over.",
+  "take": 0,
+  "path": "samples/runaway/takes/fence-t0.wav"
+ },
+ {
+  "id": "goat",
+  "text": "You hire a goat to catch it. He's very fast.",
+  "file": "goat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.64,
+  "wpm": 227,
+  "heard": "you hire a goat to catch it. He's very fast.",
+  "take": 0,
+  "path": "samples/runaway/takes/goat-t0.wav"
+ },
+ {
+  "id": "genius",
+  "text": "You tell him to guard it. Genius.",
+  "file": "genius-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.84,
+  "wpm": 228,
+  "heard": "You tell him to guard it. Genius.",
+  "take": 0,
+  "path": "samples/runaway/takes/genius-t0.wav"
+ },
+ {
+  "id": "eat",
+  "text": "He guards it with his mouth. Now it's inside him.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 242,
+  "heard": "He guards it with his mouth, now it's inside him.",
+  "take": 0,
+  "path": "samples/runaway/takes/eat-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "Now the goat runs away. With your money.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.0,
+  "wpm": 240,
+  "heard": "Now the goat runs away with your money.",
+  "take": 0,
+  "path": "samples/runaway/takes/loop-t0.wav"
+ }
+]

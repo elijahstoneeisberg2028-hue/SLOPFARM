@@ -1,0 +1,26 @@
+[
+ {
+  "id": "dog",
+  "text": "The ATM still has tiny legs. He walks it like a dog.",
+  "file": "dog-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.28,
+  "wpm": 220,
+  "heard": "The ATM still has tiny legs. He walks it like a dog.",
+  "take": 0,
+  "path": "samples/atm-tip/takes2/dog-t0.wav"
+ },
+ {
+  "id": "bed",
+  "text": "He puts a coin slot on your bed. Naps cost extra.",
+  "file": "bed-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.96,
+  "wpm": 223,
+  "heard": "He puts a coin slot on your bed, naps cost extra.",
+  "take": 0,
+  "path": "samples/atm-tip/takes2/bed-t0.wav"
+ }
+]

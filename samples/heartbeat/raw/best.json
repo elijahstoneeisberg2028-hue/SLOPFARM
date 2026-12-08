@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "You get fifty grand every time your heart skips a beat. Genius.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.44,
+  "wpm": 209,
+  "heard": "You get 50 grand every time your heart skips a beat. Genius.",
+  "take": 0,
+  "path": "samples/heartbeat/raw/hook-t0.wav"
+ },
+ {
+  "id": "movies",
+  "text": "So you watch horror movies. All day.",
+  "file": "movies-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.6,
+  "wpm": 262,
+  "heard": "so you watch horror movies all day.",
+  "take": 0,
+  "path": "samples/heartbeat/raw/movies-t0.wav"
+ },
+ {
+  "id": "scares",
+  "text": "Jumpscare. Fifty grand. Jumpscare. Fifty grand.",
+  "file": "scares-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.04,
+  "wpm": 118,
+  "heard": "Jumpscare. 50 grand. Jumpscare. 50 grand.",
+  "take": 0,
+  "path": "samples/heartbeat/raw/scares-t0.wav"
+ },
+ {
+  "id": "agent",
+  "text": "Then the insurance agent shows up. It's Chewbert.",
+  "file": "agent-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 200,
+  "heard": "then the insurance agent shows up. It's Chewbert.",
+  "take": 0,
+  "path": "samples/heartbeat/raw/agent-t0.wav"
+ },
+ {
+  "id": "coaster",
+  "text": "He takes you on a ten story roller coaster. Your heart doesn't skip.",
+  "file": "coaster-t2.wav",
+  "utmos": NaN,
+  "wer": 0.077,
+  "seconds": 3.28,
+  "wpm": 238,
+  "heard": "He takes you on a 10-story roller coaster your heart doesn't skip.",
+  "take": 2,
+  "path": "samples/heartbeat/raw/coaster-t2.wav"
+ },
+ {
+  "id": "bill",
+  "text": "At the top, he hands you a bill. A medical bill. Ninety million dollars.",
+  "file": "bill-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.92,
+  "wpm": 214,
+  "heard": "At the top, he hands you a bill. A medical bill. 90 million dollars.",
+  "take": 0,
+  "path": "samples/heartbeat/raw/bill-t0.wav"
+ },
+ {
+  "id": "attack",
+  "text": "You practically have a heart attack.",
+  "file": "attack-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.52,
+  "wpm": 237,
+  "heard": "you practically have a heart attack.",
+  "take": 0,
+  "path": "samples/heartbeat/raw/attack-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "Your heart skips a beat, which is why",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.68,
+  "wpm": 286,
+  "heard": "Your heart skips a beat, which is why.",
+  "take": 0,
+  "path": "samples/heartbeat/raw/loop-t0.wav"
+ }
+]

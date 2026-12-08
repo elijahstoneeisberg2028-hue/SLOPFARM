@@ -1,0 +1,145 @@
+{
+ "title": "Money Mistakes - You Bought Bitcoin in 2012. Chewbert Bought the Rest.",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.2,
+ "musicStop": [
+  "discovery",
+  "Genius"
+ ],
+ "musicResume": [
+  "solution",
+  "Destroy"
+ ],
+ "scenes": [
+  {
+   "id": "origin",
+   "text": "2012. You buy one Bitcoin. *Chewbert buys the other twenty-one million.*",
+   "pause": 1.05
+  },
+  {
+   "id": "empire",
+   "text": "He buys every bank. *Then every government.*",
+   "pause": 1.05
+  },
+  {
+   "id": "control",
+   "text": "Soon he owns everything. *And everyone.*",
+   "pause": 1.05
+  },
+  {
+   "id": "portal",
+   "text": "You try to stop him. *He opens a portal to every universe.*",
+   "pause": 1.05
+  },
+  {
+   "id": "discovery",
+   "text": "Then you find it. **Genius.** *The original Bitcoin block.*",
+   "pause": 1.2
+  },
+  {
+   "id": "solution",
+   "text": "Destroy it, and Chewbert disappears. *So you do.*",
+   "pause": 1.05
+  },
+  {
+   "id": "reset",
+   "text": "The world resets. *But you remember everything.*",
+   "pause": 1.05
+  },
+  {
+   "id": "twist",
+   "text": "Then you see it. *It was only one copy.*",
+   "pause": 1.05
+  },
+  {
+   "id": "encounter",
+   "text": "Another you stumbles out of a portal. *He has no idea what's coming.*",
+   "pause": 1.05
+  },
+  {
+   "id": "mission",
+   "text": "You give him one instruction. *Buy one Bitcoin. Stop Chewbert.*",
+   "pause": 1.05
+  },
+  {
+   "id": "loop",
+   "text": "He asks, when? *You whisper:*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "beep",
+   "origin",
+   "Bitcoin",
+   0,
+   0.3
+  ],
+  [
+   "chaching",
+   "empire",
+   "bank",
+   0,
+   0.3
+  ],
+  [
+   "pop",
+   "control",
+   "everything",
+   0,
+   0.3
+  ],
+  [
+   "zoom",
+   "portal",
+   "portal",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "discovery",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "crash",
+   "solution",
+   "Destroy",
+   0,
+   0.35
+  ],
+  [
+   "swish",
+   "reset",
+   "resets",
+   0,
+   0.3
+  ],
+  [
+   "scratch",
+   "twist",
+   "copy",
+   0,
+   0.3
+  ],
+  [
+   "pop",
+   "encounter",
+   "portal",
+   0,
+   0.3
+  ],
+  [
+   "beep",
+   "mission",
+   "Bitcoin",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ }
+}

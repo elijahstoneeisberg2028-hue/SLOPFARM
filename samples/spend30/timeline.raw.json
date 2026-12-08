@@ -1,0 +1,1054 @@
+{
+ "fps": 30,
+ "end": 625,
+ "scenes": {
+  "hook": 0,
+  "mansion": 112,
+  "yacht": 180,
+  "island": 232,
+  "goat": 286,
+  "genius": 374,
+  "eat": 482,
+  "loop": 542
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "have",
+   "start": 4,
+   "end": 9,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "thirty",
+   "start": 9,
+   "end": 16,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "seconds",
+   "start": 16,
+   "end": 27,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "to",
+   "start": 27,
+   "end": 34,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "spend",
+   "start": 34,
+   "end": 41,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "ten",
+   "start": 41,
+   "end": 50,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "million",
+   "start": 50,
+   "end": 61,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "dollars.",
+   "start": 56,
+   "end": 61,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Starting",
+   "start": 61,
+   "end": 81,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "now.",
+   "start": 81,
+   "end": 92,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mansion",
+   "text": "You",
+   "start": 112,
+   "end": 115,
+   "emphasis": null
+  },
+  {
+   "scene": "mansion",
+   "text": "buy",
+   "start": 115,
+   "end": 120,
+   "emphasis": null
+  },
+  {
+   "scene": "mansion",
+   "text": "a",
+   "start": 120,
+   "end": 125,
+   "emphasis": null
+  },
+  {
+   "scene": "mansion",
+   "text": "mansion.",
+   "start": 125,
+   "end": 135,
+   "emphasis": null
+  },
+  {
+   "scene": "mansion",
+   "text": "It",
+   "start": 140,
+   "end": 142,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mansion",
+   "text": "costs",
+   "start": 142,
+   "end": 148,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mansion",
+   "text": "one",
+   "start": 148,
+   "end": 155,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "mansion",
+   "text": "dollar.",
+   "start": 155,
+   "end": 165,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "yacht",
+   "text": "You",
+   "start": 180,
+   "end": 183,
+   "emphasis": null
+  },
+  {
+   "scene": "yacht",
+   "text": "buy",
+   "start": 183,
+   "end": 188,
+   "emphasis": null
+  },
+  {
+   "scene": "yacht",
+   "text": "a",
+   "start": 188,
+   "end": 193,
+   "emphasis": null
+  },
+  {
+   "scene": "yacht",
+   "text": "yacht.",
+   "start": 193,
+   "end": 202,
+   "emphasis": null
+  },
+  {
+   "scene": "yacht",
+   "text": "One",
+   "start": 208,
+   "end": 211,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "yacht",
+   "text": "dollar.",
+   "start": 211,
+   "end": 219,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "island",
+   "text": "You",
+   "start": 232,
+   "end": 235,
+   "emphasis": null
+  },
+  {
+   "scene": "island",
+   "text": "buy",
+   "start": 235,
+   "end": 240,
+   "emphasis": null
+  },
+  {
+   "scene": "island",
+   "text": "an",
+   "start": 240,
+   "end": 245,
+   "emphasis": null
+  },
+  {
+   "scene": "island",
+   "text": "island.",
+   "start": 245,
+   "end": 254,
+   "emphasis": null
+  },
+  {
+   "scene": "island",
+   "text": "One",
+   "start": 260,
+   "end": 264,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "island",
+   "text": "dollar.",
+   "start": 264,
+   "end": 273,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "Everything",
+   "start": 286,
+   "end": 298,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "costs",
+   "start": 298,
+   "end": 311,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "one",
+   "start": 311,
+   "end": 322,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "dollar.",
+   "start": 322,
+   "end": 334,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "Except",
+   "start": 334,
+   "end": 346,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "the",
+   "start": 346,
+   "end": 352,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "goat.",
+   "start": 352,
+   "end": 357,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "genius",
+   "text": "The",
+   "start": 374,
+   "end": 379,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "goat",
+   "start": 379,
+   "end": 386,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "costs",
+   "start": 386,
+   "end": 397,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "ten",
+   "start": 397,
+   "end": 405,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "million.",
+   "start": 405,
+   "end": 416,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "You",
+   "start": 424,
+   "end": 426,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "buy",
+   "start": 426,
+   "end": 434,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "him.",
+   "start": 434,
+   "end": 442,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "Genius.",
+   "start": 449,
+   "end": 454,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "eat",
+   "text": "He",
+   "start": 482,
+   "end": 486,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "eats",
+   "start": 486,
+   "end": 493,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "the",
+   "start": 493,
+   "end": 499,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "money.",
+   "start": 499,
+   "end": 507,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "Time",
+   "start": 513,
+   "end": 518,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "is",
+   "start": 518,
+   "end": 522,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "up.",
+   "start": 522,
+   "end": 527,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 542,
+   "end": 547,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 547,
+   "end": 552,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "win",
+   "start": 552,
+   "end": 556,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "ten",
+   "start": 556,
+   "end": 563,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "million",
+   "start": 563,
+   "end": 572,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "again.",
+   "start": 572,
+   "end": 585,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "You",
+   "start": 591,
+   "end": 593,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "have",
+   "start": 593,
+   "end": 599,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "thirty",
+   "start": 599,
+   "end": 608,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "seconds.",
+   "start": 608,
+   "end": 619,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 9,
+   "words": [
+    {
+     "text": "You",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "text": "have",
+     "start": 4,
+     "end": 9,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "end": 27,
+   "words": [
+    {
+     "text": "thirty",
+     "start": 9,
+     "end": 16,
+     "emphasis": null
+    },
+    {
+     "text": "seconds",
+     "start": 16,
+     "end": 27,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 27,
+   "end": 50,
+   "words": [
+    {
+     "text": "to",
+     "start": 27,
+     "end": 34,
+     "emphasis": null
+    },
+    {
+     "text": "spend",
+     "start": 34,
+     "end": 41,
+     "emphasis": null
+    },
+    {
+     "text": "ten",
+     "start": 41,
+     "end": 50,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 50,
+   "end": 56,
+   "words": [
+    {
+     "text": "million",
+     "start": 50,
+     "end": 61,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 56,
+   "end": 61,
+   "words": [
+    {
+     "text": "dollars.",
+     "start": 56,
+     "end": 61,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "end": 102,
+   "words": [
+    {
+     "text": "Starting",
+     "start": 61,
+     "end": 81,
+     "emphasis": "gold"
+    },
+    {
+     "text": "now.",
+     "start": 81,
+     "end": 92,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 112,
+   "end": 125,
+   "words": [
+    {
+     "text": "You",
+     "start": 112,
+     "end": 115,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 115,
+     "end": 120,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 120,
+     "end": 125,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 125,
+   "end": 140,
+   "words": [
+    {
+     "text": "mansion.",
+     "start": 125,
+     "end": 135,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 140,
+   "end": 155,
+   "words": [
+    {
+     "text": "It",
+     "start": 140,
+     "end": 142,
+     "emphasis": "gold"
+    },
+    {
+     "text": "costs",
+     "start": 142,
+     "end": 148,
+     "emphasis": "gold"
+    },
+    {
+     "text": "one",
+     "start": 148,
+     "end": 155,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 155,
+   "end": 175,
+   "words": [
+    {
+     "text": "dollar.",
+     "start": 155,
+     "end": 165,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 180,
+   "end": 193,
+   "words": [
+    {
+     "text": "You",
+     "start": 180,
+     "end": 183,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 183,
+     "end": 188,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 188,
+     "end": 193,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 193,
+   "end": 208,
+   "words": [
+    {
+     "text": "yacht.",
+     "start": 193,
+     "end": 202,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 208,
+   "end": 229,
+   "words": [
+    {
+     "text": "One",
+     "start": 208,
+     "end": 211,
+     "emphasis": "gold"
+    },
+    {
+     "text": "dollar.",
+     "start": 211,
+     "end": 219,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 232,
+   "end": 245,
+   "words": [
+    {
+     "text": "You",
+     "start": 232,
+     "end": 235,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 235,
+     "end": 240,
+     "emphasis": null
+    },
+    {
+     "text": "an",
+     "start": 240,
+     "end": 245,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 245,
+   "end": 260,
+   "words": [
+    {
+     "text": "island.",
+     "start": 245,
+     "end": 254,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 260,
+   "end": 283,
+   "words": [
+    {
+     "text": "One",
+     "start": 260,
+     "end": 264,
+     "emphasis": "gold"
+    },
+    {
+     "text": "dollar.",
+     "start": 264,
+     "end": 273,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 286,
+   "end": 298,
+   "words": [
+    {
+     "text": "Everything",
+     "start": 286,
+     "end": 298,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 298,
+   "end": 322,
+   "words": [
+    {
+     "text": "costs",
+     "start": 298,
+     "end": 311,
+     "emphasis": null
+    },
+    {
+     "text": "one",
+     "start": 311,
+     "end": 322,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 322,
+   "end": 334,
+   "words": [
+    {
+     "text": "dollar.",
+     "start": 322,
+     "end": 334,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 334,
+   "end": 352,
+   "words": [
+    {
+     "text": "Except",
+     "start": 334,
+     "end": 346,
+     "emphasis": "gold"
+    },
+    {
+     "text": "the",
+     "start": 346,
+     "end": 352,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 352,
+   "end": 367,
+   "words": [
+    {
+     "text": "goat.",
+     "start": 352,
+     "end": 357,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 374,
+   "end": 397,
+   "words": [
+    {
+     "text": "The",
+     "start": 374,
+     "end": 379,
+     "emphasis": null
+    },
+    {
+     "text": "goat",
+     "start": 379,
+     "end": 386,
+     "emphasis": null
+    },
+    {
+     "text": "costs",
+     "start": 386,
+     "end": 397,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 397,
+   "end": 424,
+   "words": [
+    {
+     "text": "ten",
+     "start": 397,
+     "end": 405,
+     "emphasis": null
+    },
+    {
+     "text": "million.",
+     "start": 405,
+     "end": 416,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 424,
+   "end": 449,
+   "words": [
+    {
+     "text": "You",
+     "start": 424,
+     "end": 426,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 426,
+     "end": 434,
+     "emphasis": null
+    },
+    {
+     "text": "him.",
+     "start": 434,
+     "end": 442,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 449,
+   "end": 464,
+   "words": [
+    {
+     "text": "Genius.",
+     "start": 449,
+     "end": 454,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 482,
+   "end": 499,
+   "words": [
+    {
+     "text": "He",
+     "start": 482,
+     "end": 486,
+     "emphasis": null
+    },
+    {
+     "text": "eats",
+     "start": 486,
+     "end": 493,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 493,
+     "end": 499,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 499,
+   "end": 513,
+   "words": [
+    {
+     "text": "money.",
+     "start": 499,
+     "end": 507,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 513,
+   "end": 537,
+   "words": [
+    {
+     "text": "Time",
+     "start": 513,
+     "end": 518,
+     "emphasis": "gold"
+    },
+    {
+     "text": "is",
+     "start": 518,
+     "end": 522,
+     "emphasis": "gold"
+    },
+    {
+     "text": "up.",
+     "start": 522,
+     "end": 527,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 542,
+   "end": 556,
+   "words": [
+    {
+     "text": "So",
+     "start": 542,
+     "end": 547,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 547,
+     "end": 552,
+     "emphasis": null
+    },
+    {
+     "text": "win",
+     "start": 552,
+     "end": 556,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 556,
+   "end": 572,
+   "words": [
+    {
+     "text": "ten",
+     "start": 556,
+     "end": 563,
+     "emphasis": null
+    },
+    {
+     "text": "million",
+     "start": 563,
+     "end": 572,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 572,
+   "end": 591,
+   "words": [
+    {
+     "text": "again.",
+     "start": 572,
+     "end": 585,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 591,
+   "end": 599,
+   "words": [
+    {
+     "text": "You",
+     "start": 591,
+     "end": 593,
+     "emphasis": "gold"
+    },
+    {
+     "text": "have",
+     "start": 593,
+     "end": 599,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 599,
+   "end": 608,
+   "words": [
+    {
+     "text": "thirty",
+     "start": 599,
+     "end": 608,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 608,
+   "end": 625,
+   "words": [
+    {
+     "text": "seconds.",
+     "start": 608,
+     "end": 619,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/goat-btc/takes/hook-t0.wav"
+ },
+ {
+  "id": "who",
+  "path": "samples/goat-btc/takes/who-t3.wav"
+ },
+ {
+  "id": "plan",
+  "path": "samples/goat-btc/takes/plan-t2.wav"
+ },
+ {
+  "id": "fence",
+  "path": "samples/goat-btc/takes/fence-t4.wav"
+ },
+ {
+  "id": "wedding",
+  "path": "samples/goat-btc/takes/wedding-t4.wav"
+ },
+ {
+  "id": "peak",
+  "path": "samples/goat-btc/takes/peak-t2.wav"
+ },
+ {
+  "id": "detector",
+  "path": "samples/goat-btc/takes/detector-t2.wav"
+ },
+ {
+  "id": "today",
+  "path": "samples/goat-btc/takes/today-t2.wav"
+ },
+ {
+  "id": "wins",
+  "path": "samples/goat-btc/takes/wins-t1.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/goat-btc/takes/loop-t0.wav"
+ }
+]

@@ -128,3 +128,100 @@ export const DepthBlur: React.FC<{focus: number; amount?: number}> = ({focus, am
 	}, 1);
 	return null;
 };
+
+/* ───────── POLISH: one post stack for the "premium" look ───────── */
+import {UnrealBloomPass} from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import {ShaderPass} from 'three/examples/jsm/postprocessing/ShaderPass.js';
+
+export type PolishOpts = {
+	/** glow on bright things (lamps, lit windows, coins, sky highlights). 0 = off. */
+	bloom?: number;
+	/** depth-of-field background blur 0..1 (focus = Stage3D focus/target distance). */
+	blur?: number;
+	/** vignette 0..1 */
+	vignette?: number;
+	/** film grain 0..1 */
+	grain?: number;
+	/** colour grade: warm highlights / teal shadows strength 0..1 */
+	grade?: number;
+	/** screen-space motion blur: dir = pixels of smear this frame [x, y] (from cameraBlur), zoom = radial smear. */
+	motion?: {dx: number; dy: number; zoom: number};
+};
+export const POLISH: PolishOpts = {bloom: 0.3, vignette: 0.3, grain: 0.2, grade: 0.45};
+
+const FinishShader = {
+	uniforms: {tDiffuse: {value: null}, res: {value: new THREE.Vector2(1080, 1920)}, dir: {value: new THREE.Vector2()}, zoom: {value: 0}, vig: {value: 0}, grain: {value: 0}, grade: {value: 0}, seed: {value: 0}},
+	vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+	fragmentShader: `
+uniform sampler2D tDiffuse; uniform vec2 res; uniform vec2 dir; uniform float zoom; uniform float vig; uniform float grain; uniform float grade; uniform float seed;
+varying vec2 vUv;
+float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + seed) * 43758.5453); }
+void main(){
+  vec2 uv = vUv;
+  vec4 c = vec4(0.0);
+  vec2 d = dir / res;
+  vec2 rz = (uv - 0.5) * zoom;
+  float n = (length(dir) > 0.5 || abs(zoom) > 0.002) ? 12.0 : 1.0;
+  for (int i = 0; i < 12; i++) {
+    if (float(i) >= n) break;
+    float t = n > 1.0 ? (float(i) / (n - 1.0) - 0.5) : 0.0;
+    c += texture2D(tDiffuse, uv + d * t + rz * t);
+  }
+  c /= n;
+  vec3 col = c.rgb;
+  float l = dot(col, vec3(0.299, 0.587, 0.114));
+  col = mix(col, col * mix(vec3(0.92, 1.0, 1.06), vec3(1.07, 1.0, 0.9), smoothstep(0.2, 0.8, l)), grade);
+  col = mix(vec3(l), col, 1.0 + 0.12 * grade);
+  col = (col - 0.5) * (1.0 + 0.12 * grade) + 0.5;
+  float v = smoothstep(0.85, 0.25, length((uv - 0.5) * vec2(0.9, 1.1)));
+  col *= mix(1.0, v, vig);
+  col += (h(uv * res) - 0.5) * 0.06 * grain;
+  gl_FragColor = vec4(col, c.a);
+}`,
+};
+
+/** Renders the frame through bloom / depth blur / motion blur / grade / vignette / grain. Replaces DepthBlur. */
+export const Polish: React.FC<{opts: PolishOpts; focus: number}> = ({opts, focus}) => {
+	const gl = useThree((s) => s.gl);
+	const scene = useThree((s) => s.scene);
+	const camera = useThree((s) => s.camera);
+	const size = useThree((s) => s.size);
+	const frame = useCurrentFrame();
+	const fx = useMemo(() => {
+		const rt = new THREE.WebGLRenderTarget(size.width, size.height, {type: THREE.HalfFloatType, samples: 4});
+		const composer = new EffectComposer(gl, rt);
+		composer.setPixelRatio(1);
+		composer.setSize(size.width, size.height);
+		composer.addPass(new RenderPass(scene, camera));
+		const bokeh = new BokehPass(scene, camera, {focus, aperture: 0.004, maxblur: 0.007});
+		composer.addPass(bokeh);
+		const bloom = new UnrealBloomPass(new THREE.Vector2(size.width / 2, size.height / 2), 0.3, 0.35, 1.15);
+		composer.addPass(bloom);
+		composer.addPass(new OutputPass());
+		const fin = new ShaderPass(FinishShader);
+		composer.addPass(fin);
+		return {composer, bokeh, bloom, fin};
+		// eslint-disable-next-line react-hooks/exhaustive-deps
+	}, [gl, scene, camera, size.width, size.height]);
+	useEffect(() => () => fx.composer.dispose(), [fx]);
+	const b = opts.blur ?? 0;
+	fx.bokeh.enabled = b > 0;
+	const u = (fx.bokeh as unknown as {uniforms: Record<string, {value: number}>}).uniforms;
+	u.focus!.value = focus;
+	u.aperture!.value = 0.006 * b;
+	u.maxblur!.value = 0.014 * b;
+	fx.bloom.enabled = (opts.bloom ?? 0) > 0;
+	fx.bloom.strength = opts.bloom ?? 0;
+	const fu = fx.fin.uniforms as Record<string, {value: unknown}>;
+	(fu.res!.value as THREE.Vector2).set(size.width, size.height);
+	(fu.dir!.value as THREE.Vector2).set(opts.motion?.dx ?? 0, opts.motion?.dy ?? 0);
+	fu.zoom!.value = opts.motion?.zoom ?? 0;
+	fu.vig!.value = opts.vignette ?? 0;
+	fu.grain!.value = opts.grain ?? 0;
+	fu.grade!.value = opts.grade ?? 0;
+	fu.seed!.value = (frame % 97) * 0.731;
+	useFrame(() => {
+		fx.composer.render();
+	}, 1);
+	return null;
+};

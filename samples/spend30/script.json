@@ -1,0 +1,116 @@
+{
+ "title": "Money Mistakes - Thirty Seconds to Spend Ten Million",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.0,
+ "musicStop": [
+  "genius",
+  "Genius"
+ ],
+ "musicResume": [
+  "eat",
+  "He"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You have thirty seconds to spend ten million dollars. *Starting now.*",
+   "pause": 0.6
+  },
+  {
+   "id": "mansion",
+   "text": "You buy a mansion. *It costs one dollar.*",
+   "pause": 0.4
+  },
+  {
+   "id": "yacht",
+   "text": "You buy a yacht. *One dollar.*",
+   "pause": 0.35
+  },
+  {
+   "id": "island",
+   "text": "You buy an island. *One dollar.*",
+   "pause": 0.35
+  },
+  {
+   "id": "goat",
+   "text": "Everything costs one dollar. *Except the goat.*",
+   "pause": 0.45
+  },
+  {
+   "id": "genius",
+   "text": "The goat costs ten million. You buy him. **Genius.**",
+   "pause": 0.65
+  },
+  {
+   "id": "eat",
+   "text": "He eats the money. *Time is up.*",
+   "pause": 0.5
+  },
+  {
+   "id": "loop",
+   "text": "So you win ten million again. *You have thirty seconds.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "beep",
+   "hook",
+   "Starting",
+   0,
+   0.4
+  ],
+  [
+   "chaching",
+   "mansion",
+   "dollar",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "yacht",
+   "dollar",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "island",
+   "dollar",
+   0,
+   0.35
+  ],
+  [
+   "knock",
+   "goat",
+   "goat",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "genius",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "crash",
+   "eat",
+   "eats",
+   0,
+   0.35
+  ],
+  [
+   "beep",
+   "loop",
+   "thirty",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "title": "Money Mistakes - The ATM That Doubles Your Money",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.2,
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "An ATM doubles your money. *You put in everything.*",
+   "pause": 0.35
+  },
+  {
+   "id": "chew",
+   "text": "Chewbert buys it. *Then ten thousand more.*",
+   "pause": 0.35
+  },
+  {
+   "id": "inflation",
+   "text": "Now a sandwich costs *twelve million dollars.*",
+   "pause": 0.35
+  },
+  {
+   "id": "button",
+   "text": "The original has one red button. *You press it.*",
+   "pause": 0.35
+  },
+  {
+   "id": "vanish",
+   "text": "Every dollar disappears. *But you remember.*",
+   "pause": 0.35
+  },
+  {
+   "id": "encounter",
+   "text": "Then you see another you. *Five dollars in hand.*",
+   "pause": 0.35
+  },
+  {
+   "id": "warning",
+   "text": "You scream: *don't press green!*",
+   "pause": 0.35
+  },
+  {
+   "id": "loop",
+   "text": "He nods. *Then presses green.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "chaching",
+   "hook",
+   "everything",
+   0,
+   0.3
+  ],
+  [
+   "pop",
+   "chew",
+   "thousand",
+   0,
+   0.3
+  ],
+  [
+   "boing",
+   "inflation",
+   "million",
+   0,
+   0.3
+  ],
+  [
+   "crash",
+   "button",
+   "press",
+   0,
+   0.35
+  ],
+  [
+   "swish",
+   "vanish",
+   "disappears",
+   0,
+   0.3
+  ],
+  [
+   "scratch",
+   "warning",
+   "green",
+   0,
+   0.3
+  ],
+  [
+   "beep",
+   "loop",
+   "green",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ },
+ "musicStop": [
+  "button",
+  "press"
+ ],
+ "musicResume": [
+  "encounter",
+  "Then"
+ ]
+}

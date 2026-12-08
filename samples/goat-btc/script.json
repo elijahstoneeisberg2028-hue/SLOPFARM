@@ -1,0 +1,316 @@
+{
+ "title": "Money Mistakes - You Went Back to 2010 and Bought Bitcoin. Then the Laptop Got Eaten",
+ "note": "FICTIONAL comedy. Made-up characters only; no brands.",
+ "tempo": 1.2,
+ "musicStop": [
+  "wins",
+  "law"
+ ],
+ "musicResume": [
+  "loop",
+  "So"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You went back to 2010 and bought Bitcoin for eight cents. *Then the laptop got eaten.*",
+   "pause": 0.25
+  },
+  {
+   "id": "who",
+   "text": "By Chewbert. *The whole laptop.*",
+   "pause": 0.25
+  },
+  {
+   "id": "plan",
+   "text": "Your Bitcoin is now inside a goat. **So you guard the goat.**",
+   "pause": 0.3
+  },
+  {
+   "id": "fence",
+   "text": "2013. He eats a fence. *Bitcoin hits a thousand.*",
+   "pause": 0.25
+  },
+  {
+   "id": "wedding",
+   "text": "2017. Your wedding. He eats the cake. *And the groom.*",
+   "pause": 0.35
+  },
+  {
+   "id": "peak",
+   "text": "Bitcoin hits twenty thousand. **You can't sell. It's in the goat.**",
+   "pause": 0.3
+  },
+  {
+   "id": "detector",
+   "text": "You try a metal detector. *It finds your car keys. Also in the goat.*",
+   "pause": 0.3
+  },
+  {
+   "id": "today",
+   "text": "Today, the goat is worth a billion dollars. *He's running for mayor.*",
+   "pause": 0.3
+  },
+  {
+   "id": "wins",
+   "text": "He wins. His first law: **no time machines.**",
+   "pause": 0.35
+  },
+  {
+   "id": "loop",
+   "text": "So you sneak back to 2010 to try again. *You bring a new laptop.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "zoom",
+   "hook",
+   "You",
+   0,
+   0.5
+  ],
+  [
+   "boom",
+   "hook",
+   "You",
+   0.02,
+   0.45
+  ],
+  [
+   "swish",
+   "hook",
+   "bought",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "hook",
+   "cents",
+   0,
+   0.4
+  ],
+  [
+   "crash",
+   "hook",
+   "eaten",
+   0,
+   0.5
+  ],
+  [
+   "boing",
+   "hook",
+   "eaten",
+   0.15,
+   0.35
+  ],
+  [
+   "ding",
+   "who",
+   "Chewbert",
+   0,
+   0.35
+  ],
+  [
+   "buzz",
+   "who",
+   "laptop",
+   0,
+   0.35
+  ],
+  [
+   "pop",
+   "plan",
+   "goat",
+   0,
+   0.4
+  ],
+  [
+   "horn",
+   "plan",
+   "guard",
+   0,
+   0.35
+  ],
+  [
+   "swish",
+   "plan",
+   "goat",
+   0,
+   0.35,
+   1
+  ],
+  [
+   "crash",
+   "fence",
+   "fence",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "fence",
+   "thousand",
+   0,
+   0.45
+  ],
+  [
+   "zoom",
+   "fence",
+   "2013",
+   0,
+   0.35
+  ],
+  [
+   "zoom",
+   "wedding",
+   "2017",
+   0,
+   0.35
+  ],
+  [
+   "ding",
+   "wedding",
+   "wedding",
+   0,
+   0.35
+  ],
+  [
+   "splash",
+   "wedding",
+   "cake",
+   0,
+   0.4
+  ],
+  [
+   "cricket",
+   "wedding",
+   "groom",
+   0.2,
+   0.3
+  ],
+  [
+   "boing",
+   "wedding",
+   "groom",
+   0.7,
+   0.4
+  ],
+  [
+   "chaching",
+   "peak",
+   "thousand",
+   0,
+   0.5
+  ],
+  [
+   "scratch",
+   "peak",
+   "sell",
+   0,
+   0.4
+  ],
+  [
+   "sadtrombone",
+   "peak",
+   "goat",
+   0,
+   0.35
+  ],
+  [
+   "beep",
+   "detector",
+   "detector",
+   0,
+   0.4
+  ],
+  [
+   "beep",
+   "detector",
+   "keys",
+   0,
+   0.45
+  ],
+  [
+   "beep",
+   "detector",
+   "keys",
+   0.15,
+   0.45
+  ],
+  [
+   "beep",
+   "detector",
+   "goat",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "today",
+   "billion",
+   0,
+   0.5
+  ],
+  [
+   "horn",
+   "today",
+   "mayor",
+   0,
+   0.4
+  ],
+  [
+   "siren",
+   "today",
+   "mayor",
+   0.1,
+   0.25
+  ],
+  [
+   "knock",
+   "wins",
+   "wins",
+   0,
+   0.45
+  ],
+  [
+   "thunder",
+   "wins",
+   "law",
+   0,
+   0.35
+  ],
+  [
+   "crash",
+   "wins",
+   "machines",
+   0,
+   0.45
+  ],
+  [
+   "swish",
+   "loop",
+   "sneak",
+   0,
+   0.35
+  ],
+  [
+   "zoom",
+   "loop",
+   "2010",
+   0,
+   0.4
+  ],
+  [
+   "pop",
+   "loop",
+   "laptop",
+   0,
+   0.4
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ }
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "hook",
+  "text": "Your ATM gave you one billion dollars. Then it asked for a tip.",
+  "file": "hook-t3.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.28,
+  "wpm": 238,
+  "heard": "Your ATM gave you one billion dollars, then it asked for a tip.",
+  "take": 3,
+  "path": "samples/atm-tip/takes/hook-t3.wav"
+ },
+ {
+  "id": "no",
+  "text": "You press 'no tip.' The ATM sighs.",
+  "file": "no-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 169,
+  "heard": "You press no tip, the ATM sighs.",
+  "take": 1,
+  "path": "samples/atm-tip/takes/no-t1.wav"
+ },
+ {
+  "id": "home",
+  "text": "Then it follows you home. On tiny legs.",
+  "file": "home-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 194,
+  "heard": "Then it follows you home on tiny legs.",
+  "take": 0,
+  "path": "samples/atm-tip/takes/home-t0.wav"
+ },
+ {
+  "id": "reveal",
+  "text": "It opens. It's Chewbert.",
+  "file": "reveal-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.44,
+  "wpm": 167,
+  "heard": "It opens. It's Chewbert.",
+  "take": 0,
+  "path": "samples/atm-tip/takes/reveal-t0.wav"
+ },
+ {
+  "id": "couch",
+  "text": "He moves in. Bathroom fee: one million dollars.",
+  "file": "couch-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 176,
+  "heard": "He moves in, bathroom fee, one million dollars.",
+  "take": 0,
+  "path": "samples/atm-tip/takes/couch-t0.wav"
+ },
+ {
+  "id": "doorbell",
+  "text": "Ringing your own doorbell? Two million.",
+  "file": "doorbell-t3.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.32,
+  "wpm": 155,
+  "heard": "Ringing your own doorbell? Two million.",
+  "take": 3,
+  "path": "samples/atm-tip/takes/doorbell-t3.wav"
+ },
+ {
+  "id": "fridge",
+  "text": "Your fridge has a PIN now. He ate the fridge.",
+  "file": "fridge-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 221,
+  "heard": "Your fridge has a pin now. He ate the fridge.",
+  "take": 1,
+  "path": "samples/atm-tip/takes/fridge-t1.wav"
+ },
+ {
+  "id": "rent",
+  "text": "Rent's due. He offers a loan. At nine hundred percent.",
+  "file": "rent-t0.wav",
+  "utmos": NaN,
+  "wer": 0.2,
+  "seconds": 2.64,
+  "wpm": 227,
+  "heard": "Rent's due. He offers a loan at 900%.",
+  "take": 0,
+  "path": "samples/atm-tip/takes/rent-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So you try a new ATM. It gives you one billion dollars.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.36,
+  "wpm": 214,
+  "heard": "So you try a new ATM, it gives you one billion dollars.",
+  "take": 0,
+  "path": "samples/atm-tip/takes/loop-t0.wav"
+ }
+]

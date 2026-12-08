@@ -1,0 +1,187 @@
+{
+ "title": "Money Mistakes - Your Heart Skips a Beat",
+ "note": "FICTIONAL comedy. Made-up characters and insurance company; no brands. No death, no self-harm: heart only 'skips a beat'.",
+ "comp": "Heartbeat",
+ "out": "money-mistakes-37-heartbeat",
+ "seed": 37,
+ "tempo": 1.2,
+ "musicStop": [
+  "bill",
+  "Ninety"
+ ],
+ "musicResume": [
+  "loop",
+  "skips"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You get fifty grand every time your heart skips a beat. **Genius.**",
+   "pause": 0.3
+  },
+  {
+   "id": "movies",
+   "text": "So you watch horror movies. *All day.*",
+   "pause": 0.3
+  },
+  {
+   "id": "scares",
+   "text": "Jumpscare. Fifty grand. *Jumpscare. Fifty grand.*",
+   "pause": 0.3
+  },
+  {
+   "id": "agent",
+   "text": "Then the insurance agent shows up. *It's Chewbert.*",
+   "pause": 0.3
+  },
+  {
+   "id": "coaster",
+   "text": "He takes you on a ten story roller coaster. *Your heart doesn't skip.*",
+   "pause": 0.3
+  },
+  {
+   "id": "bill",
+   "text": "At the top, he hands you a bill. A medical bill. *Ninety million dollars.*",
+   "pause": 0.3
+  },
+  {
+   "id": "attack",
+   "text": "You *practically* have a heart attack.",
+   "pause": 0.3
+  },
+  {
+   "id": "loop",
+   "text": "Your heart skips a beat, *which is why*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "beep",
+   "hook",
+   "You",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "hook",
+   "fifty",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "hook",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "thunder",
+   "movies",
+   "horror",
+   0,
+   0.3
+  ],
+  [
+   "boom",
+   "scares",
+   "Jumpscare",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "scares",
+   "grand",
+   0,
+   0.3
+  ],
+  [
+   "boom",
+   "scares",
+   "Jumpscare",
+   0,
+   0.35,
+   1
+  ],
+  [
+   "chaching",
+   "scares",
+   "grand",
+   0,
+   0.3,
+   1
+  ],
+  [
+   "knock",
+   "agent",
+   "Chewbert",
+   0,
+   0.3
+  ],
+  [
+   "creak",
+   "coaster",
+   "coaster",
+   0,
+   0.3
+  ],
+  [
+   "cricket",
+   "coaster",
+   "skip",
+   0.1,
+   0.3
+  ],
+  [
+   "paper",
+   "bill",
+   "bill",
+   0,
+   0.3
+  ],
+  [
+   "siren",
+   "attack",
+   "attack",
+   0,
+   0.3
+  ],
+  [
+   "beep",
+   "loop",
+   "why",
+   0.25,
+   0.4
+  ],
+  [
+   "scratch",
+   "bill",
+   "Ninety",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert",
+  "jump scare": "jumpscare"
+ },
+ "post": {
+  "title": "You Get $50,000 Every Time Your Heart Skips a Beat",
+  "description": "Your insurance pays fifty grand every time your heart skips a beat. Genius. 💓\n\nThen the insurance agent shows up. It's Chewbert. 🐐\n\nWatch to the end. It loops. 👇\n\nMoney Mistakes — a fictional comedy sketch. All characters and events are made up. Not financial advice.\n\n#shorts #comedy #moneymistakes",
+  "tags": [
+   "money mistakes",
+   "heart skips a beat",
+   "insurance",
+   "horror movie",
+   "jumpscare",
+   "roller coaster",
+   "chewbert",
+   "goat",
+   "comedy",
+   "shorts"
+  ]
+ }
+}

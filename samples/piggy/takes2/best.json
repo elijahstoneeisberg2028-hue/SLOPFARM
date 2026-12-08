@@ -1,0 +1,26 @@
+[
+ {
+  "id": "fact",
+  "text": "The babies start a group chat. You're not in it.",
+  "file": "fact-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.32,
+  "wpm": 259,
+  "heard": "The babies start a group chat. You're not in it.",
+  "take": 0,
+  "path": "samples/piggy/takes2/fact-t0.wav"
+ },
+ {
+  "id": "flood",
+  "text": "You name them all Kevin. All nine thousand.",
+  "file": "flood-t0.wav",
+  "utmos": NaN,
+  "wer": 0.25,
+  "seconds": 2.24,
+  "wpm": 214,
+  "heard": "You name them all, Kevin. All 9,000.",
+  "take": 0,
+  "path": "samples/piggy/takes2/flood-t0.wav"
+ }
+]

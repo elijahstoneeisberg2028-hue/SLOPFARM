@@ -1,0 +1,104 @@
+{
+ "title": "Money Mistakes - Your Money Ran Away",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.0,
+ "musicStop": [
+  "genius",
+  "Genius"
+ ],
+ "musicResume": [
+  "eat",
+  "He"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Your money ran away. *You chase it down the street.*",
+   "pause": 0.6499999999999999
+  },
+  {
+   "id": "fast",
+   "text": "It's faster than you. *It's wearing sneakers.*",
+   "pause": 0.6
+  },
+  {
+   "id": "fence",
+   "text": "You build a fence. *It climbs over.*",
+   "pause": 0.6
+  },
+  {
+   "id": "goat",
+   "text": "You hire a goat to catch it. *He's very fast.*",
+   "pause": 0.6499999999999999
+  },
+  {
+   "id": "genius",
+   "text": "You tell him to guard it. **Genius.**",
+   "pause": 0.85
+  },
+  {
+   "id": "eat",
+   "text": "He guards it with his mouth. *Now it's inside him.*",
+   "pause": 0.7
+  },
+  {
+   "id": "loop",
+   "text": "Now the goat runs away. *With your money.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "beep",
+   "hook",
+   "ran",
+   0,
+   0.3
+  ],
+  [
+   "buzz",
+   "fast",
+   "sneakers",
+   0,
+   0.3
+  ],
+  [
+   "knock",
+   "fence",
+   "fence",
+   0,
+   0.4
+  ],
+  [
+   "chaching",
+   "goat",
+   "fast",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "genius",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "crash",
+   "eat",
+   "mouth",
+   0,
+   0.35
+  ],
+  [
+   "beep",
+   "loop",
+   "money",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ }
+}

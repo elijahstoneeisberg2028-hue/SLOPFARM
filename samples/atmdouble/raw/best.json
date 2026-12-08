@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "An ATM doubles your money. You put in everything.",
+  "file": "hook-t2.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 199,
+  "heard": "An ATM doubles your money. You put in everything.",
+  "take": 2,
+  "path": "samples/atmdouble/raw/hook-t2.wav"
+ },
+ {
+  "id": "chew",
+  "text": "Chewbert buys it. Then ten thousand more.",
+  "file": "chew-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.64,
+  "wpm": 159,
+  "heard": "Chewbert buys it, then 10,000 more.",
+  "take": 1,
+  "path": "samples/atmdouble/raw/chew-t1.wav"
+ },
+ {
+  "id": "inflation",
+  "text": "Now a sandwich costs twelve million dollars.",
+  "file": "inflation-t1.wav",
+  "utmos": NaN,
+  "wer": 0.143,
+  "seconds": 2.72,
+  "wpm": 154,
+  "heard": "Now a sandwich costs 12 million dollars.",
+  "take": 1,
+  "path": "samples/atmdouble/raw/inflation-t1.wav"
+ },
+ {
+  "id": "button",
+  "text": "The original has one red button. You press it.",
+  "file": "button-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 218,
+  "heard": "The original has one red button, you press it.",
+  "take": 0,
+  "path": "samples/atmdouble/raw/button-t0.wav"
+ },
+ {
+  "id": "vanish",
+  "text": "Every dollar disappears. But you remember.",
+  "file": "vanish-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.32,
+  "wpm": 155,
+  "heard": "Every dollar disappears, but you remember.",
+  "take": 0,
+  "path": "samples/atmdouble/raw/vanish-t0.wav"
+ },
+ {
+  "id": "encounter",
+  "text": "Then you see another you. Five dollars in hand.",
+  "file": "encounter-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 193,
+  "heard": "Then you see another you, five dollars in hand.",
+  "take": 0,
+  "path": "samples/atmdouble/raw/encounter-t0.wav"
+ },
+ {
+  "id": "warning",
+  "text": "You scream: don't press green!",
+  "file": "warning-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.84,
+  "wpm": 163,
+  "heard": "You scream, don't press green.",
+  "take": 0,
+  "path": "samples/atmdouble/raw/warning-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "He nods. Then presses green.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.16,
+  "wpm": 139,
+  "heard": "He nods, then presses green.",
+  "take": 0,
+  "path": "samples/atmdouble/raw/loop-t0.wav"
+ }
+]

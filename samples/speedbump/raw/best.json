@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "You buy a speed bump on the highway. To charge a toll. Genius.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.84,
+  "wpm": 203,
+  "heard": "You buy a speed bump on the highway to charge a toll. Genius.",
+  "take": 0,
+  "path": "samples/speedbump/raw/hook-t0.wav"
+ },
+ {
+  "id": "launch",
+  "text": "Cars launch into orbit. Coins rain into your bucket.",
+  "file": "launch-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 193,
+  "heard": "Cars launch into orbit, coins rain into your bucket.",
+  "take": 0,
+  "path": "samples/speedbump/raw/launch-t0.wav"
+ },
+ {
+  "id": "more",
+  "text": "You buy ten more. Traffic backs up forty miles.",
+  "file": "more-t0.wav",
+  "utmos": NaN,
+  "wer": 0.111,
+  "seconds": 2.48,
+  "wpm": 218,
+  "heard": "You buy 10 more, traffic backs up 40 miles.",
+  "take": 0,
+  "path": "samples/speedbump/raw/more-t0.wav"
+ },
+ {
+  "id": "hotdogs",
+  "text": "So you sell hot dogs. Forty dollars each.",
+  "file": "hotdogs-t0.wav",
+  "utmos": NaN,
+  "wer": 0.125,
+  "seconds": 2.32,
+  "wpm": 207,
+  "heard": "So you sell hot dogs $40 each.",
+  "take": 0,
+  "path": "samples/speedbump/raw/hotdogs-t0.wav"
+ },
+ {
+  "id": "inspector",
+  "text": "Then the road inspector shows up. It's Chewbert.",
+  "file": "inspector-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 200,
+  "heard": "Then the road inspector shows up, it's Chewbert.",
+  "take": 1,
+  "path": "samples/speedbump/raw/inspector-t1.wav"
+ },
+ {
+  "id": "deed",
+  "text": "You show him your deed. He owns the dirt underneath.",
+  "file": "deed-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.56,
+  "wpm": 234,
+  "heard": "You show him your deed, he owns the dirt underneath.",
+  "take": 0,
+  "path": "samples/speedbump/raw/deed-t0.wav"
+ },
+ {
+  "id": "saw",
+  "text": "He saws out your square. You drop into a sinkhole.",
+  "file": "saw-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 208,
+  "heard": "He saws out your square you drop into a sinkhole",
+  "take": 0,
+  "path": "samples/speedbump/raw/saw-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "You crawl out broke, steal his last speed bump, which is why",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.68,
+  "wpm": 196,
+  "heard": "You crawl out broke, steal his last speed bump, which is why",
+  "take": 0,
+  "path": "samples/speedbump/raw/loop-t0.wav"
+ }
+]

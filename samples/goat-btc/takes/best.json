@@ -1,0 +1,122 @@
+[
+ {
+  "id": "hook",
+  "text": "You went back to 2010 and bought Bitcoin for eight cents. Then the laptop got eaten.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.56,
+  "wpm": 211,
+  "heard": "You went back to 2010 and bought Bitcoin for eight cents. Then the laptop got eaten.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/hook-t0.wav"
+ },
+ {
+  "id": "who",
+  "text": "By Chewbert. The whole laptop.",
+  "file": "who-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.76,
+  "wpm": 170,
+  "heard": "by Chewbert, the whole laptop.",
+  "take": 1,
+  "path": "samples/goat-btc/takes/who-t1.wav"
+ },
+ {
+  "id": "plan",
+  "text": "Your Bitcoin is now inside a goat. So you guard the goat.",
+  "file": "plan-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.96,
+  "wpm": 243,
+  "heard": "Your Bitcoin is now inside a goat, so you guard the goat.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/plan-t0.wav"
+ },
+ {
+  "id": "fence",
+  "text": "2013. He eats a fence. Bitcoin hits a thousand.",
+  "file": "fence-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.04,
+  "wpm": 178,
+  "heard": "2013 he eats a fence, Bitcoin hits a thousand.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/fence-t0.wav"
+ },
+ {
+  "id": "wedding",
+  "text": "2017. Your wedding. He eats the cake. And the groom.",
+  "file": "wedding-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.36,
+  "wpm": 179,
+  "heard": "2017, your wedding, he eats the cake, and the groom.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/wedding-t0.wav"
+ },
+ {
+  "id": "peak",
+  "text": "Bitcoin hits twenty thousand. You can't sell. It's in the goat.",
+  "file": "peak-t0.wav",
+  "utmos": NaN,
+  "wer": 0.182,
+  "seconds": 3.2,
+  "wpm": 206,
+  "heard": "Bitcoin hits 20,000 you can't sell, it's in the GOAT.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/peak-t0.wav"
+ },
+ {
+  "id": "detector",
+  "text": "You try a metal detector. It finds your car keys. Also in the goat.",
+  "file": "detector-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.28,
+  "wpm": 256,
+  "heard": "You try a metal detector. It finds your car keys also in the GOAT.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/detector-t0.wav"
+ },
+ {
+  "id": "today",
+  "text": "Today, the goat is worth a billion dollars. He's running for mayor.",
+  "file": "today-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.2,
+  "wpm": 225,
+  "heard": "Today, the goat is worth a billion dollars. He's running for mayor.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/today-t0.wav"
+ },
+ {
+  "id": "wins",
+  "text": "He wins. His first law: no time machines.",
+  "file": "wins-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.64,
+  "wpm": 182,
+  "heard": "He wins his first law, no time machines.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/wins-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So you sneak back to 2010 to try again. You bring a new laptop.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.36,
+  "wpm": 250,
+  "heard": "So you sneak back to 2010 to try again. You bring a new laptop.",
+  "take": 0,
+  "path": "samples/goat-btc/takes/loop-t0.wav"
+ }
+]

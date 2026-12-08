@@ -1,0 +1,46 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/atm-tip/takes/hook-t2.wav"
+ },
+ {
+  "id": "no",
+  "path": "samples/atm-tip/takes/no-t1.wav"
+ },
+ {
+  "id": "home",
+  "path": "samples/atm-tip/takes/home-t2.wav"
+ },
+ {
+  "id": "reveal",
+  "path": "samples/atm-tip/takes/reveal-t0.wav"
+ },
+ {
+  "id": "couch",
+  "path": "samples/atm-tip/takes/couch-t4.wav"
+ },
+ {
+  "id": "doorbell",
+  "path": "samples/atm-tip/takes/doorbell-t3.wav"
+ },
+ {
+  "id": "dog",
+  "path": "samples/atm-tip/takes2/dog-t4.wav"
+ },
+ {
+  "id": "fridge",
+  "path": "samples/atm-tip/takes/fridge-t4.wav"
+ },
+ {
+  "id": "bed",
+  "path": "samples/atm-tip/takes2/bed-t1.wav"
+ },
+ {
+  "id": "rent",
+  "path": "samples/atm-tip/takes/rent-t3.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/atm-tip/takes/loop-t0.wav"
+ }
+]

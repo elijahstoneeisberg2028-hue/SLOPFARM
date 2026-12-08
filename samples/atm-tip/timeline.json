@@ -1,0 +1,1675 @@
+{
+ "fps": 30,
+ "end": 744,
+ "scenes": {
+  "hook": 0,
+  "no": 92,
+  "home": 156,
+  "reveal": 213,
+  "couch": 251,
+  "doorbell": 328,
+  "dog": 382,
+  "fridge": 464,
+  "bed": 526,
+  "rent": 599,
+  "loop": 666
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "Your",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "ATM",
+   "start": 4,
+   "end": 16,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "gave",
+   "start": 16,
+   "end": 23,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 23,
+   "end": 28,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "one",
+   "start": 28,
+   "end": 34,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "billion",
+   "start": 34,
+   "end": 45,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "dollars.",
+   "start": 39,
+   "end": 45,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Then",
+   "start": 58,
+   "end": 63,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "it",
+   "start": 63,
+   "end": 66,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "asked",
+   "start": 66,
+   "end": 71,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "for",
+   "start": 71,
+   "end": 76,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 76,
+   "end": 79,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "tip.",
+   "start": 79,
+   "end": 83,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "no",
+   "text": "You",
+   "start": 92,
+   "end": 95,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "press",
+   "start": 95,
+   "end": 101,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "'no",
+   "start": 101,
+   "end": 107,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "tip.'",
+   "start": 107,
+   "end": 114,
+   "emphasis": null
+  },
+  {
+   "scene": "no",
+   "text": "The",
+   "start": 119,
+   "end": 120,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "no",
+   "text": "ATM",
+   "start": 120,
+   "end": 131,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "no",
+   "text": "sighs.",
+   "start": 131,
+   "end": 146,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "home",
+   "text": "Then",
+   "start": 156,
+   "end": 161,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "it",
+   "start": 161,
+   "end": 164,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "follows",
+   "start": 164,
+   "end": 171,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "you",
+   "start": 171,
+   "end": 176,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "home.",
+   "start": 176,
+   "end": 180,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "On",
+   "start": 180,
+   "end": 185,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "home",
+   "text": "tiny",
+   "start": 185,
+   "end": 193,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "home",
+   "text": "legs.",
+   "start": 193,
+   "end": 202,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reveal",
+   "text": "It",
+   "start": 213,
+   "end": 216,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "opens.",
+   "start": 216,
+   "end": 225,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "It's",
+   "start": 229,
+   "end": 234,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "reveal",
+   "text": "Chewbert.",
+   "start": 234,
+   "end": 241,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "couch",
+   "text": "He",
+   "start": 251,
+   "end": 254,
+   "emphasis": null
+  },
+  {
+   "scene": "couch",
+   "text": "moves",
+   "start": 254,
+   "end": 259,
+   "emphasis": null
+  },
+  {
+   "scene": "couch",
+   "text": "in.",
+   "start": 259,
+   "end": 266,
+   "emphasis": null
+  },
+  {
+   "scene": "couch",
+   "text": "Bathroom",
+   "start": 269,
+   "end": 279,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "couch",
+   "text": "fee:",
+   "start": 279,
+   "end": 284,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "couch",
+   "text": "one",
+   "start": 291,
+   "end": 295,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "couch",
+   "text": "million",
+   "start": 295,
+   "end": 305,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "couch",
+   "text": "dollars.",
+   "start": 305,
+   "end": 315,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "doorbell",
+   "text": "Ringing",
+   "start": 328,
+   "end": 336,
+   "emphasis": null
+  },
+  {
+   "scene": "doorbell",
+   "text": "your",
+   "start": 336,
+   "end": 340,
+   "emphasis": null
+  },
+  {
+   "scene": "doorbell",
+   "text": "own",
+   "start": 340,
+   "end": 346,
+   "emphasis": null
+  },
+  {
+   "scene": "doorbell",
+   "text": "doorbell?",
+   "start": 346,
+   "end": 358,
+   "emphasis": null
+  },
+  {
+   "scene": "doorbell",
+   "text": "Two",
+   "start": 362,
+   "end": 365,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "doorbell",
+   "text": "million.",
+   "start": 365,
+   "end": 369,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "dog",
+   "text": "The",
+   "start": 382,
+   "end": 385,
+   "emphasis": null
+  },
+  {
+   "scene": "dog",
+   "text": "ATM",
+   "start": 385,
+   "end": 394,
+   "emphasis": null
+  },
+  {
+   "scene": "dog",
+   "text": "still",
+   "start": 394,
+   "end": 402,
+   "emphasis": null
+  },
+  {
+   "scene": "dog",
+   "text": "has",
+   "start": 402,
+   "end": 408,
+   "emphasis": null
+  },
+  {
+   "scene": "dog",
+   "text": "tiny",
+   "start": 408,
+   "end": 415,
+   "emphasis": null
+  },
+  {
+   "scene": "dog",
+   "text": "legs.",
+   "start": 415,
+   "end": 424,
+   "emphasis": null
+  },
+  {
+   "scene": "dog",
+   "text": "He",
+   "start": 428,
+   "end": 430,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "dog",
+   "text": "walks",
+   "start": 430,
+   "end": 439,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "dog",
+   "text": "it",
+   "start": 439,
+   "end": 442,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "dog",
+   "text": "like",
+   "start": 442,
+   "end": 445,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "dog",
+   "text": "a",
+   "start": 445,
+   "end": 449,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "dog",
+   "text": "dog.",
+   "start": 449,
+   "end": 456,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fridge",
+   "text": "Your",
+   "start": 464,
+   "end": 469,
+   "emphasis": null
+  },
+  {
+   "scene": "fridge",
+   "text": "fridge",
+   "start": 469,
+   "end": 475,
+   "emphasis": null
+  },
+  {
+   "scene": "fridge",
+   "text": "has",
+   "start": 475,
+   "end": 480,
+   "emphasis": null
+  },
+  {
+   "scene": "fridge",
+   "text": "a",
+   "start": 480,
+   "end": 483,
+   "emphasis": null
+  },
+  {
+   "scene": "fridge",
+   "text": "PIN",
+   "start": 483,
+   "end": 488,
+   "emphasis": null
+  },
+  {
+   "scene": "fridge",
+   "text": "now.",
+   "start": 488,
+   "end": 495,
+   "emphasis": null
+  },
+  {
+   "scene": "fridge",
+   "text": "He",
+   "start": 497,
+   "end": 500,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fridge",
+   "text": "ate",
+   "start": 500,
+   "end": 503,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fridge",
+   "text": "the",
+   "start": 503,
+   "end": 508,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fridge",
+   "text": "fridge.",
+   "start": 508,
+   "end": 513,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bed",
+   "text": "He",
+   "start": 526,
+   "end": 529,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "puts",
+   "start": 529,
+   "end": 533,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "a",
+   "start": 533,
+   "end": 538,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "coin",
+   "start": 538,
+   "end": 542,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "slot",
+   "start": 542,
+   "end": 549,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "on",
+   "start": 549,
+   "end": 553,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "your",
+   "start": 553,
+   "end": 556,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "bed.",
+   "start": 556,
+   "end": 564,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "Naps",
+   "start": 566,
+   "end": 574,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bed",
+   "text": "cost",
+   "start": 574,
+   "end": 581,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bed",
+   "text": "extra.",
+   "start": 581,
+   "end": 590,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "rent",
+   "text": "Rent's",
+   "start": 599,
+   "end": 608,
+   "emphasis": null
+  },
+  {
+   "scene": "rent",
+   "text": "due.",
+   "start": 608,
+   "end": 611,
+   "emphasis": null
+  },
+  {
+   "scene": "rent",
+   "text": "He",
+   "start": 613,
+   "end": 615,
+   "emphasis": null
+  },
+  {
+   "scene": "rent",
+   "text": "offers",
+   "start": 615,
+   "end": 623,
+   "emphasis": null
+  },
+  {
+   "scene": "rent",
+   "text": "a",
+   "start": 623,
+   "end": 629,
+   "emphasis": null
+  },
+  {
+   "scene": "rent",
+   "text": "loan.",
+   "start": 629,
+   "end": 633,
+   "emphasis": null
+  },
+  {
+   "scene": "rent",
+   "text": "At",
+   "start": 633,
+   "end": 638,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "rent",
+   "text": "nine",
+   "start": 638,
+   "end": 655,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "rent",
+   "text": "hundred",
+   "start": 641,
+   "end": 655,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "rent",
+   "text": "percent.",
+   "start": 648,
+   "end": 655,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 666,
+   "end": 671,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 671,
+   "end": 673,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "try",
+   "start": 673,
+   "end": 678,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "a",
+   "start": 678,
+   "end": 681,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "new",
+   "start": 681,
+   "end": 684,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "ATM.",
+   "start": 684,
+   "end": 696,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "It",
+   "start": 701,
+   "end": 704,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "gives",
+   "start": 704,
+   "end": 708,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 708,
+   "end": 713,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "one",
+   "start": 713,
+   "end": 718,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "billion",
+   "start": 718,
+   "end": 728,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "dollars.",
+   "start": 728,
+   "end": 739,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 16,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Your",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "ATM",
+     "start": 4,
+     "end": 16,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 16,
+   "end": 28,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "gave",
+     "start": 16,
+     "end": 23,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "you",
+     "start": 23,
+     "end": 28,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 28,
+   "end": 58,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "one",
+     "start": 28,
+     "end": 34,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "billion",
+     "start": 34,
+     "end": 45,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "dollars.",
+     "start": 39,
+     "end": 45,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 58,
+   "end": 71,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Then",
+     "start": 58,
+     "end": 63,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "it",
+     "start": 63,
+     "end": 66,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "asked",
+     "start": 66,
+     "end": 71,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 71,
+   "end": 92,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "for",
+     "start": 71,
+     "end": 76,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "a",
+     "start": 76,
+     "end": 79,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "tip.",
+     "start": 79,
+     "end": 83,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 92,
+   "end": 101,
+   "words": [
+    {
+     "scene": "no",
+     "text": "You",
+     "start": 92,
+     "end": 95,
+     "emphasis": null
+    },
+    {
+     "scene": "no",
+     "text": "press",
+     "start": 95,
+     "end": 101,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 101,
+   "end": 119,
+   "words": [
+    {
+     "scene": "no",
+     "text": "'no",
+     "start": 101,
+     "end": 107,
+     "emphasis": null
+    },
+    {
+     "scene": "no",
+     "text": "tip.'",
+     "start": 107,
+     "end": 114,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 119,
+   "end": 156,
+   "words": [
+    {
+     "scene": "no",
+     "text": "The",
+     "start": 119,
+     "end": 120,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "no",
+     "text": "ATM",
+     "start": 120,
+     "end": 131,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "no",
+     "text": "sighs.",
+     "start": 131,
+     "end": 146,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 156,
+   "end": 171,
+   "words": [
+    {
+     "scene": "home",
+     "text": "Then",
+     "start": 156,
+     "end": 161,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "it",
+     "start": 161,
+     "end": 164,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "follows",
+     "start": 164,
+     "end": 171,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 171,
+   "end": 180,
+   "words": [
+    {
+     "scene": "home",
+     "text": "you",
+     "start": 171,
+     "end": 176,
+     "emphasis": null
+    },
+    {
+     "scene": "home",
+     "text": "home.",
+     "start": 176,
+     "end": 180,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 180,
+   "end": 213,
+   "words": [
+    {
+     "scene": "home",
+     "text": "On",
+     "start": 180,
+     "end": 185,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "home",
+     "text": "tiny",
+     "start": 185,
+     "end": 193,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "home",
+     "text": "legs.",
+     "start": 193,
+     "end": 202,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 213,
+   "end": 229,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "It",
+     "start": 213,
+     "end": 216,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "opens.",
+     "start": 216,
+     "end": 225,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 229,
+   "end": 251,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "It's",
+     "start": 229,
+     "end": 234,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "reveal",
+     "text": "Chewbert.",
+     "start": 234,
+     "end": 241,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 251,
+   "end": 269,
+   "words": [
+    {
+     "scene": "couch",
+     "text": "He",
+     "start": 251,
+     "end": 254,
+     "emphasis": null
+    },
+    {
+     "scene": "couch",
+     "text": "moves",
+     "start": 254,
+     "end": 259,
+     "emphasis": null
+    },
+    {
+     "scene": "couch",
+     "text": "in.",
+     "start": 259,
+     "end": 266,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 269,
+   "end": 291,
+   "words": [
+    {
+     "scene": "couch",
+     "text": "Bathroom",
+     "start": 269,
+     "end": 279,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "couch",
+     "text": "fee:",
+     "start": 279,
+     "end": 284,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 291,
+   "end": 305,
+   "words": [
+    {
+     "scene": "couch",
+     "text": "one",
+     "start": 291,
+     "end": 295,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "couch",
+     "text": "million",
+     "start": 295,
+     "end": 305,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 305,
+   "end": 328,
+   "words": [
+    {
+     "scene": "couch",
+     "text": "dollars.",
+     "start": 305,
+     "end": 315,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 328,
+   "end": 340,
+   "words": [
+    {
+     "scene": "doorbell",
+     "text": "Ringing",
+     "start": 328,
+     "end": 336,
+     "emphasis": null
+    },
+    {
+     "scene": "doorbell",
+     "text": "your",
+     "start": 336,
+     "end": 340,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 340,
+   "end": 362,
+   "words": [
+    {
+     "scene": "doorbell",
+     "text": "own",
+     "start": 340,
+     "end": 346,
+     "emphasis": null
+    },
+    {
+     "scene": "doorbell",
+     "text": "doorbell?",
+     "start": 346,
+     "end": 358,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 362,
+   "end": 382,
+   "words": [
+    {
+     "scene": "doorbell",
+     "text": "Two",
+     "start": 362,
+     "end": 365,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "doorbell",
+     "text": "million.",
+     "start": 365,
+     "end": 369,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 382,
+   "end": 402,
+   "words": [
+    {
+     "scene": "dog",
+     "text": "The",
+     "start": 382,
+     "end": 385,
+     "emphasis": null
+    },
+    {
+     "scene": "dog",
+     "text": "ATM",
+     "start": 385,
+     "end": 394,
+     "emphasis": null
+    },
+    {
+     "scene": "dog",
+     "text": "still",
+     "start": 394,
+     "end": 402,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 402,
+   "end": 428,
+   "words": [
+    {
+     "scene": "dog",
+     "text": "has",
+     "start": 402,
+     "end": 408,
+     "emphasis": null
+    },
+    {
+     "scene": "dog",
+     "text": "tiny",
+     "start": 408,
+     "end": 415,
+     "emphasis": null
+    },
+    {
+     "scene": "dog",
+     "text": "legs.",
+     "start": 415,
+     "end": 424,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 428,
+   "end": 442,
+   "words": [
+    {
+     "scene": "dog",
+     "text": "He",
+     "start": 428,
+     "end": 430,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "dog",
+     "text": "walks",
+     "start": 430,
+     "end": 439,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "dog",
+     "text": "it",
+     "start": 439,
+     "end": 442,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 442,
+   "end": 464,
+   "words": [
+    {
+     "scene": "dog",
+     "text": "like",
+     "start": 442,
+     "end": 445,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "dog",
+     "text": "a",
+     "start": 445,
+     "end": 449,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "dog",
+     "text": "dog.",
+     "start": 449,
+     "end": 456,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 464,
+   "end": 475,
+   "words": [
+    {
+     "scene": "fridge",
+     "text": "Your",
+     "start": 464,
+     "end": 469,
+     "emphasis": null
+    },
+    {
+     "scene": "fridge",
+     "text": "fridge",
+     "start": 469,
+     "end": 475,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 475,
+   "end": 497,
+   "words": [
+    {
+     "scene": "fridge",
+     "text": "has",
+     "start": 475,
+     "end": 480,
+     "emphasis": null
+    },
+    {
+     "scene": "fridge",
+     "text": "a",
+     "start": 480,
+     "end": 483,
+     "emphasis": null
+    },
+    {
+     "scene": "fridge",
+     "text": "PIN",
+     "start": 483,
+     "end": 488,
+     "emphasis": null
+    },
+    {
+     "scene": "fridge",
+     "text": "now.",
+     "start": 488,
+     "end": 495,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 497,
+   "end": 503,
+   "words": [
+    {
+     "scene": "fridge",
+     "text": "He",
+     "start": 497,
+     "end": 500,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "fridge",
+     "text": "ate",
+     "start": 500,
+     "end": 503,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 503,
+   "end": 526,
+   "words": [
+    {
+     "scene": "fridge",
+     "text": "the",
+     "start": 503,
+     "end": 508,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "fridge",
+     "text": "fridge.",
+     "start": 508,
+     "end": 513,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 526,
+   "end": 538,
+   "words": [
+    {
+     "scene": "bed",
+     "text": "He",
+     "start": 526,
+     "end": 529,
+     "emphasis": null
+    },
+    {
+     "scene": "bed",
+     "text": "puts",
+     "start": 529,
+     "end": 533,
+     "emphasis": null
+    },
+    {
+     "scene": "bed",
+     "text": "a",
+     "start": 533,
+     "end": 538,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 538,
+   "end": 549,
+   "words": [
+    {
+     "scene": "bed",
+     "text": "coin",
+     "start": 538,
+     "end": 542,
+     "emphasis": null
+    },
+    {
+     "scene": "bed",
+     "text": "slot",
+     "start": 542,
+     "end": 549,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 549,
+   "end": 566,
+   "words": [
+    {
+     "scene": "bed",
+     "text": "on",
+     "start": 549,
+     "end": 553,
+     "emphasis": null
+    },
+    {
+     "scene": "bed",
+     "text": "your",
+     "start": 553,
+     "end": 556,
+     "emphasis": null
+    },
+    {
+     "scene": "bed",
+     "text": "bed.",
+     "start": 556,
+     "end": 564,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 566,
+   "end": 599,
+   "words": [
+    {
+     "scene": "bed",
+     "text": "Naps",
+     "start": 566,
+     "end": 574,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "bed",
+     "text": "cost",
+     "start": 574,
+     "end": 581,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "bed",
+     "text": "extra.",
+     "start": 581,
+     "end": 590,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 599,
+   "end": 613,
+   "words": [
+    {
+     "scene": "rent",
+     "text": "Rent's",
+     "start": 599,
+     "end": 608,
+     "emphasis": null
+    },
+    {
+     "scene": "rent",
+     "text": "due.",
+     "start": 608,
+     "end": 611,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 613,
+   "end": 633,
+   "words": [
+    {
+     "scene": "rent",
+     "text": "He",
+     "start": 613,
+     "end": 615,
+     "emphasis": null
+    },
+    {
+     "scene": "rent",
+     "text": "offers",
+     "start": 615,
+     "end": 623,
+     "emphasis": null
+    },
+    {
+     "scene": "rent",
+     "text": "a",
+     "start": 623,
+     "end": 629,
+     "emphasis": null
+    },
+    {
+     "scene": "rent",
+     "text": "loan.",
+     "start": 629,
+     "end": 633,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 633,
+   "end": 648,
+   "words": [
+    {
+     "scene": "rent",
+     "text": "At",
+     "start": 633,
+     "end": 638,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "rent",
+     "text": "nine",
+     "start": 638,
+     "end": 655,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "rent",
+     "text": "hundred",
+     "start": 641,
+     "end": 655,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 648,
+   "end": 666,
+   "words": [
+    {
+     "scene": "rent",
+     "text": "percent.",
+     "start": 648,
+     "end": 655,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 666,
+   "end": 678,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "So",
+     "start": 666,
+     "end": 671,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "you",
+     "start": 671,
+     "end": 673,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "try",
+     "start": 673,
+     "end": 678,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 678,
+   "end": 701,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "a",
+     "start": 678,
+     "end": 681,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "new",
+     "start": 681,
+     "end": 684,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "ATM.",
+     "start": 684,
+     "end": 696,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 701,
+   "end": 713,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "It",
+     "start": 701,
+     "end": 704,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "gives",
+     "start": 704,
+     "end": 708,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "you",
+     "start": 708,
+     "end": 713,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 713,
+   "end": 744,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "one",
+     "start": 713,
+     "end": 718,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "billion",
+     "start": 718,
+     "end": 728,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "dollars.",
+     "start": 728,
+     "end": 739,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

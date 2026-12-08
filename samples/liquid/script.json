@@ -1,0 +1,104 @@
+{
+ "title": "Money Mistakes - Your Assets Are Liquid",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.0,
+ "musicStop": [
+  "genius",
+  "Genius"
+ ],
+ "musicResume": [
+  "eat",
+  "The"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Your assets are liquid. *Your house is a puddle.*",
+   "pause": 0.75
+  },
+  {
+   "id": "car",
+   "text": "Your car is a puddle. *So is your watch.*",
+   "pause": 0.7
+  },
+  {
+   "id": "bucket",
+   "text": "You scoop it into a bucket. *A goat walks over.*",
+   "pause": 0.75
+  },
+  {
+   "id": "genius",
+   "text": "You hide it in the freezer. **Genius.**",
+   "pause": 0.95
+  },
+  {
+   "id": "eat",
+   "text": "The goat opens the freezer. *He drinks everything.*",
+   "pause": 0.8
+  },
+  {
+   "id": "see",
+   "text": "Now your house is inside a goat. *He's burping gold.*",
+   "pause": 0.8
+  },
+  {
+   "id": "loop",
+   "text": "So you buy a new house. *It starts to melt.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "buzz",
+   "hook",
+   "puddle",
+   0,
+   0.3
+  ],
+  [
+   "crash",
+   "car",
+   "puddle",
+   0,
+   0.3
+  ],
+  [
+   "knock",
+   "bucket",
+   "goat",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "genius",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "crash",
+   "eat",
+   "drinks",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "see",
+   "gold",
+   0,
+   0.4
+  ],
+  [
+   "beep",
+   "loop",
+   "melt",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ }
+}

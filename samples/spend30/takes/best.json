@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "You have thirty seconds to spend ten million dollars. Starting now.",
+  "file": "hook-t2.wav",
+  "utmos": NaN,
+  "wer": 0.182,
+  "seconds": 3.36,
+  "wpm": 196,
+  "heard": "You have 30 seconds to spend 10 million dollars starting now.",
+  "take": 2,
+  "path": "samples/spend30/takes/hook-t2.wav"
+ },
+ {
+  "id": "mansion",
+  "text": "You buy a mansion. It costs one dollar.",
+  "file": "mansion-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.16,
+  "wpm": 222,
+  "heard": "You buy a mansion, it costs one dollar.",
+  "take": 1,
+  "path": "samples/spend30/takes/mansion-t1.wav"
+ },
+ {
+  "id": "yacht",
+  "text": "You buy a yacht. One dollar.",
+  "file": "yacht-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.52,
+  "wpm": 237,
+  "heard": "You buy a yacht, one dollar.",
+  "take": 0,
+  "path": "samples/spend30/takes/yacht-t0.wav"
+ },
+ {
+  "id": "island",
+  "text": "You buy an island. One dollar.",
+  "file": "island-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.68,
+  "wpm": 214,
+  "heard": "You buy an island, one dollar.",
+  "take": 0,
+  "path": "samples/spend30/takes/island-t0.wav"
+ },
+ {
+  "id": "goat",
+  "text": "Everything costs one dollar. Except the goat.",
+  "file": "goat-t2.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.56,
+  "wpm": 164,
+  "heard": "Everything costs one dollar, except the goat.",
+  "take": 2,
+  "path": "samples/spend30/takes/goat-t2.wav"
+ },
+ {
+  "id": "genius",
+  "text": "The goat costs ten million. You buy him. Genius.",
+  "file": "genius-t0.wav",
+  "utmos": NaN,
+  "wer": 0.111,
+  "seconds": 3.36,
+  "wpm": 161,
+  "heard": "The goat costs 10 million, you buy him. Genius.",
+  "take": 0,
+  "path": "samples/spend30/takes/genius-t0.wav"
+ },
+ {
+  "id": "eat",
+  "text": "He eats the money. Time is up.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.6,
+  "wpm": 262,
+  "heard": "He eats the money. Time is up.",
+  "take": 0,
+  "path": "samples/spend30/takes/eat-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So you win ten million again. You have thirty seconds.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.2,
+  "seconds": 2.56,
+  "wpm": 234,
+  "heard": "so you win 10 million again. You have 30 seconds.",
+  "take": 0,
+  "path": "samples/spend30/takes/loop-t0.wav"
+ }
+]

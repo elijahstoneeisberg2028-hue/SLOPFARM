@@ -1,0 +1,104 @@
+{
+ "title": "Money Mistakes - Your Portfolio Needs a Haircut",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "tempo": 1.0,
+ "musicStop": [
+  "genius",
+  "Genius"
+ ],
+ "musicResume": [
+  "shred",
+  "He"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Your advisor says your portfolio needs a haircut. *So you go to a barber.*",
+   "pause": 1.05
+  },
+  {
+   "id": "goat",
+   "text": "You ask for ninety percent off. *The barber is a goat.*",
+   "pause": 1.05
+  },
+  {
+   "id": "snip",
+   "text": "He cuts ninety percent. *Of your hair.*",
+   "pause": 1.05
+  },
+  {
+   "id": "genius",
+   "text": "You bring him your stocks too. **Genius.**",
+   "pause": 1.2
+  },
+  {
+   "id": "shred",
+   "text": "He cuts them in half. *Then in half again.*",
+   "pause": 1.05
+  },
+  {
+   "id": "confetti",
+   "text": "Now your portfolio is confetti. *And you are bald.*",
+   "pause": 1.05
+  },
+  {
+   "id": "loop",
+   "text": "So you buy new stocks. *Your hair grows back.*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "beep",
+   "hook",
+   "barber",
+   0,
+   0.3
+  ],
+  [
+   "knock",
+   "goat",
+   "goat",
+   0,
+   0.4
+  ],
+  [
+   "buzz",
+   "snip",
+   "hair",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "genius",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "crash",
+   "shred",
+   "again",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "confetti",
+   "bald",
+   0,
+   0.3
+  ],
+  [
+   "beep",
+   "loop",
+   "grows",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "title": "Money Mistakes - You Sold Your Gravity",
+ "note": "FICTIONAL comedy. Made-up characters and agencies; no brands.",
+ "comp": "Gravity", "out": "money-mistakes-36-gravity", "seed": 36,
+ "tempo": 1.2,
+ "musicStop": ["snip", "cuts"], "musicResume": ["orbit", "briefcase"],
+ "scenes": [
+  {"id": "hook", "text": "You sold your gravity for fifty thousand dollars. **Genius.**", "pause": 0.3},
+  {"id": "tape", "text": "You tape bowling balls to your feet. *Just to stay down.*", "pause": 0.3},
+  {"id": "hustle", "text": "The space agency pays you ten grand a minute. *To test space food.*", "pause": 0.3},
+  {"id": "repo", "text": "Then you miss one payment. *The repo agent is Chewbert.*", "pause": 0.3},
+  {"id": "snip", "text": "He cuts the tape. *You shoot through the roof.*", "pause": 0.3},
+  {"id": "orbit", "text": "Your briefcase floats off into space. *You're broke.*", "pause": 0.3},
+  {"id": "loop", "text": "You drift back home through the hole, *which is why*", "pause": 0}
+ ],
+ "sfx": [["ding","hook","Genius",0.05,0.3],["pop","tape","bowling",0,0.3],["chaching","hustle","ten",0,0.3],["scratch","repo","Chewbert",0,0.3],["crash","snip","roof",0,0.35],["zoom","snip","shoot",0,0.3],["sadtrombone","orbit","broke",0,0.25],["swish","loop","drift",0,0.3]],
+ "hear": {"chewbird": "chewbert"},
+ "post": {"title": "You Sold Your Gravity for $50,000", "description": "You sold your gravity for fifty thousand dollars. Genius. 🪐\n\nThen the repo agent shows up. It's Chewbert. 🐐\n\nWatch to the end. It loops. 👇\n\nMoney Mistakes — a fictional comedy sketch. All characters and events are made up. Not financial advice.\n\n#shorts #comedy #moneymistakes", "tags": ["money mistakes","gravity","zero gravity","space","repo","chewbert","goat","comedy","shorts"]}
+}

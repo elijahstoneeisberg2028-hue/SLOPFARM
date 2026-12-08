@@ -15,7 +15,7 @@ import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { color } from "../../../design/tokens";
 import { MAT, type Vec3 } from "./materials";
-import { DepthBlur, LowPolyPass } from "./Style3D";
+import { DepthBlur, LowPolyPass, Polish, type PolishOpts } from "./Style3D";
 import { ChunkyCtx } from "./Characters3D";
 
 const Environment: React.FC<{ intensity: number }> = ({ intensity }) => {
@@ -71,6 +71,8 @@ export type Stage3DProps = {
   far?: number;
   /** Background blur 0..1 (depth of field focused on the camera target). Use on close-ups; 0/undefined = sharp. */
   blur?: number;
+  /** Premium post stack (bloom, motion blur, grade, vignette, grain); see POLISH in Style3D. Replaces `blur` when set. */
+  polish?: PolishOpts;
   /** Override the sharp distance (default: camera position → target). */
   focus?: number;
 };
@@ -108,6 +110,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
   far = 200,
   blur = 0,
   focus,
+  polish,
 }) => {
   const focusDist =
     focus ??
@@ -198,7 +201,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
       ) : null}
       <ChunkyCtx.Provider value={lowPoly}>{children}</ChunkyCtx.Provider>
       {lowPoly ? <LowPolyPass /> : null}
-      {blur > 0 ? <DepthBlur focus={focusDist} amount={blur} /> : null}
+      {polish ? <Polish opts={{ blur, ...polish }} focus={focusDist} /> : blur > 0 ? <DepthBlur focus={focusDist} amount={blur} /> : null}
     </ThreeCanvas>
   );
 };

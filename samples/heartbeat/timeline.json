@@ -1,0 +1,1246 @@
+{
+ "fps": 30,
+ "end": 539,
+ "scenes": {
+  "hook": 0,
+  "movies": 82,
+  "scares": 129,
+  "agent": 201,
+  "coaster": 264,
+  "bill": 353,
+  "attack": 454,
+  "loop": 500
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "get",
+   "start": 3,
+   "end": 7,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "fifty",
+   "start": 7,
+   "end": 14,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "grand",
+   "start": 14,
+   "end": 21,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "every",
+   "start": 21,
+   "end": 28,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "time",
+   "start": 28,
+   "end": 33,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 33,
+   "end": 37,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "heart",
+   "start": 37,
+   "end": 43,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "skips",
+   "start": 43,
+   "end": 50,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 50,
+   "end": 54,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "beat.",
+   "start": 54,
+   "end": 59,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Genius.",
+   "start": 62,
+   "end": 66,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "movies",
+   "text": "So",
+   "start": 82,
+   "end": 86,
+   "emphasis": null
+  },
+  {
+   "scene": "movies",
+   "text": "you",
+   "start": 86,
+   "end": 89,
+   "emphasis": null
+  },
+  {
+   "scene": "movies",
+   "text": "watch",
+   "start": 89,
+   "end": 93,
+   "emphasis": null
+  },
+  {
+   "scene": "movies",
+   "text": "horror",
+   "start": 93,
+   "end": 100,
+   "emphasis": null
+  },
+  {
+   "scene": "movies",
+   "text": "movies.",
+   "start": 100,
+   "end": 108,
+   "emphasis": null
+  },
+  {
+   "scene": "movies",
+   "text": "All",
+   "start": 108,
+   "end": 113,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "movies",
+   "text": "day.",
+   "start": 113,
+   "end": 120,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "scares",
+   "text": "Jumpscare.",
+   "start": 129,
+   "end": 143,
+   "emphasis": null
+  },
+  {
+   "scene": "scares",
+   "text": "Fifty",
+   "start": 143,
+   "end": 151,
+   "emphasis": null
+  },
+  {
+   "scene": "scares",
+   "text": "grand.",
+   "start": 151,
+   "end": 160,
+   "emphasis": null
+  },
+  {
+   "scene": "scares",
+   "text": "Jumpscare.",
+   "start": 164,
+   "end": 175,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "scares",
+   "text": "Fifty",
+   "start": 175,
+   "end": 181,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "scares",
+   "text": "grand.",
+   "start": 181,
+   "end": 190,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "agent",
+   "text": "Then",
+   "start": 201,
+   "end": 206,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "the",
+   "start": 206,
+   "end": 210,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "insurance",
+   "start": 210,
+   "end": 218,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "agent",
+   "start": 218,
+   "end": 226,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "shows",
+   "start": 226,
+   "end": 233,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "up.",
+   "start": 233,
+   "end": 240,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "It's",
+   "start": 243,
+   "end": 248,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "agent",
+   "text": "Chewbert.",
+   "start": 248,
+   "end": 254,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "coaster",
+   "text": "He",
+   "start": 264,
+   "end": 267,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "takes",
+   "start": 267,
+   "end": 274,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "you",
+   "start": 274,
+   "end": 277,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "on",
+   "start": 277,
+   "end": 281,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "a",
+   "start": 281,
+   "end": 285,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "ten",
+   "start": 285,
+   "end": 288,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "story",
+   "start": 288,
+   "end": 297,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "roller",
+   "start": 297,
+   "end": 316,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "coaster.",
+   "start": 305,
+   "end": 316,
+   "emphasis": null
+  },
+  {
+   "scene": "coaster",
+   "text": "Your",
+   "start": 320,
+   "end": 322,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "coaster",
+   "text": "heart",
+   "start": 322,
+   "end": 328,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "coaster",
+   "text": "doesn't",
+   "start": 328,
+   "end": 338,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "coaster",
+   "text": "skip.",
+   "start": 338,
+   "end": 343,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bill",
+   "text": "At",
+   "start": 353,
+   "end": 356,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "the",
+   "start": 356,
+   "end": 359,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "top,",
+   "start": 359,
+   "end": 367,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "he",
+   "start": 370,
+   "end": 372,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "hands",
+   "start": 372,
+   "end": 377,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "you",
+   "start": 377,
+   "end": 381,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "a",
+   "start": 381,
+   "end": 384,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "bill.",
+   "start": 384,
+   "end": 389,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "A",
+   "start": 394,
+   "end": 395,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "medical",
+   "start": 395,
+   "end": 403,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "bill.",
+   "start": 403,
+   "end": 412,
+   "emphasis": null
+  },
+  {
+   "scene": "bill",
+   "text": "Ninety",
+   "start": 417,
+   "end": 422,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bill",
+   "text": "million",
+   "start": 422,
+   "end": 432,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bill",
+   "text": "dollars.",
+   "start": 432,
+   "end": 440,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "attack",
+   "text": "You",
+   "start": 454,
+   "end": 457,
+   "emphasis": null
+  },
+  {
+   "scene": "attack",
+   "text": "practically",
+   "start": 457,
+   "end": 469,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "attack",
+   "text": "have",
+   "start": 469,
+   "end": 475,
+   "emphasis": null
+  },
+  {
+   "scene": "attack",
+   "text": "a",
+   "start": 475,
+   "end": 478,
+   "emphasis": null
+  },
+  {
+   "scene": "attack",
+   "text": "heart",
+   "start": 478,
+   "end": 482,
+   "emphasis": null
+  },
+  {
+   "scene": "attack",
+   "text": "attack.",
+   "start": 482,
+   "end": 488,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "Your",
+   "start": 500,
+   "end": 503,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "heart",
+   "start": 503,
+   "end": 508,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "skips",
+   "start": 508,
+   "end": 515,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "a",
+   "start": 515,
+   "end": 519,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "beat,",
+   "start": 519,
+   "end": 524,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "which",
+   "start": 526,
+   "end": 529,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "is",
+   "start": 529,
+   "end": 533,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "why",
+   "start": 533,
+   "end": 537,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 14,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "get",
+     "start": 3,
+     "end": 7,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "fifty",
+     "start": 7,
+     "end": 14,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "end": 33,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "grand",
+     "start": 14,
+     "end": 21,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "every",
+     "start": 21,
+     "end": 28,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "time",
+     "start": 28,
+     "end": 33,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 33,
+   "end": 50,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "your",
+     "start": 33,
+     "end": 37,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "heart",
+     "start": 37,
+     "end": 43,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "skips",
+     "start": 43,
+     "end": 50,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 50,
+   "end": 62,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "a",
+     "start": 50,
+     "end": 54,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "beat.",
+     "start": 54,
+     "end": 59,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 62,
+   "end": 82,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Genius.",
+     "start": 62,
+     "end": 66,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 82,
+   "end": 93,
+   "words": [
+    {
+     "scene": "movies",
+     "text": "So",
+     "start": 82,
+     "end": 86,
+     "emphasis": null
+    },
+    {
+     "scene": "movies",
+     "text": "you",
+     "start": 86,
+     "end": 89,
+     "emphasis": null
+    },
+    {
+     "scene": "movies",
+     "text": "watch",
+     "start": 89,
+     "end": 93,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 93,
+   "end": 108,
+   "words": [
+    {
+     "scene": "movies",
+     "text": "horror",
+     "start": 93,
+     "end": 100,
+     "emphasis": null
+    },
+    {
+     "scene": "movies",
+     "text": "movies.",
+     "start": 100,
+     "end": 108,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 108,
+   "end": 129,
+   "words": [
+    {
+     "scene": "movies",
+     "text": "All",
+     "start": 108,
+     "end": 113,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "movies",
+     "text": "day.",
+     "start": 113,
+     "end": 120,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 129,
+   "end": 143,
+   "words": [
+    {
+     "scene": "scares",
+     "text": "Jumpscare.",
+     "start": 129,
+     "end": 143,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 143,
+   "end": 164,
+   "words": [
+    {
+     "scene": "scares",
+     "text": "Fifty",
+     "start": 143,
+     "end": 151,
+     "emphasis": null
+    },
+    {
+     "scene": "scares",
+     "text": "grand.",
+     "start": 151,
+     "end": 160,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 164,
+   "end": 175,
+   "words": [
+    {
+     "scene": "scares",
+     "text": "Jumpscare.",
+     "start": 164,
+     "end": 175,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 175,
+   "end": 201,
+   "words": [
+    {
+     "scene": "scares",
+     "text": "Fifty",
+     "start": 175,
+     "end": 181,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "scares",
+     "text": "grand.",
+     "start": 181,
+     "end": 190,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 201,
+   "end": 218,
+   "words": [
+    {
+     "scene": "agent",
+     "text": "Then",
+     "start": 201,
+     "end": 206,
+     "emphasis": null
+    },
+    {
+     "scene": "agent",
+     "text": "the",
+     "start": 206,
+     "end": 210,
+     "emphasis": null
+    },
+    {
+     "scene": "agent",
+     "text": "insurance",
+     "start": 210,
+     "end": 218,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 218,
+   "end": 243,
+   "words": [
+    {
+     "scene": "agent",
+     "text": "agent",
+     "start": 218,
+     "end": 226,
+     "emphasis": null
+    },
+    {
+     "scene": "agent",
+     "text": "shows",
+     "start": 226,
+     "end": 233,
+     "emphasis": null
+    },
+    {
+     "scene": "agent",
+     "text": "up.",
+     "start": 233,
+     "end": 240,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 243,
+   "end": 264,
+   "words": [
+    {
+     "scene": "agent",
+     "text": "It's",
+     "start": 243,
+     "end": 248,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "agent",
+     "text": "Chewbert.",
+     "start": 248,
+     "end": 254,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 264,
+   "end": 277,
+   "words": [
+    {
+     "scene": "coaster",
+     "text": "He",
+     "start": 264,
+     "end": 267,
+     "emphasis": null
+    },
+    {
+     "scene": "coaster",
+     "text": "takes",
+     "start": 267,
+     "end": 274,
+     "emphasis": null
+    },
+    {
+     "scene": "coaster",
+     "text": "you",
+     "start": 274,
+     "end": 277,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 277,
+   "end": 288,
+   "words": [
+    {
+     "scene": "coaster",
+     "text": "on",
+     "start": 277,
+     "end": 281,
+     "emphasis": null
+    },
+    {
+     "scene": "coaster",
+     "text": "a",
+     "start": 281,
+     "end": 285,
+     "emphasis": null
+    },
+    {
+     "scene": "coaster",
+     "text": "ten",
+     "start": 285,
+     "end": 288,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 288,
+   "end": 320,
+   "words": [
+    {
+     "scene": "coaster",
+     "text": "story",
+     "start": 288,
+     "end": 297,
+     "emphasis": null
+    },
+    {
+     "scene": "coaster",
+     "text": "roller",
+     "start": 297,
+     "end": 316,
+     "emphasis": null
+    },
+    {
+     "scene": "coaster",
+     "text": "coaster.",
+     "start": 305,
+     "end": 316,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 320,
+   "end": 338,
+   "words": [
+    {
+     "scene": "coaster",
+     "text": "Your",
+     "start": 320,
+     "end": 322,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "coaster",
+     "text": "heart",
+     "start": 322,
+     "end": 328,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "coaster",
+     "text": "doesn't",
+     "start": 328,
+     "end": 338,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 338,
+   "end": 353,
+   "words": [
+    {
+     "scene": "coaster",
+     "text": "skip.",
+     "start": 338,
+     "end": 343,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 353,
+   "end": 370,
+   "words": [
+    {
+     "scene": "bill",
+     "text": "At",
+     "start": 353,
+     "end": 356,
+     "emphasis": null
+    },
+    {
+     "scene": "bill",
+     "text": "the",
+     "start": 356,
+     "end": 359,
+     "emphasis": null
+    },
+    {
+     "scene": "bill",
+     "text": "top,",
+     "start": 359,
+     "end": 367,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 370,
+   "end": 381,
+   "words": [
+    {
+     "scene": "bill",
+     "text": "he",
+     "start": 370,
+     "end": 372,
+     "emphasis": null
+    },
+    {
+     "scene": "bill",
+     "text": "hands",
+     "start": 372,
+     "end": 377,
+     "emphasis": null
+    },
+    {
+     "scene": "bill",
+     "text": "you",
+     "start": 377,
+     "end": 381,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 381,
+   "end": 394,
+   "words": [
+    {
+     "scene": "bill",
+     "text": "a",
+     "start": 381,
+     "end": 384,
+     "emphasis": null
+    },
+    {
+     "scene": "bill",
+     "text": "bill.",
+     "start": 384,
+     "end": 389,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 394,
+   "end": 417,
+   "words": [
+    {
+     "scene": "bill",
+     "text": "A",
+     "start": 394,
+     "end": 395,
+     "emphasis": null
+    },
+    {
+     "scene": "bill",
+     "text": "medical",
+     "start": 395,
+     "end": 403,
+     "emphasis": null
+    },
+    {
+     "scene": "bill",
+     "text": "bill.",
+     "start": 403,
+     "end": 412,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 417,
+   "end": 432,
+   "words": [
+    {
+     "scene": "bill",
+     "text": "Ninety",
+     "start": 417,
+     "end": 422,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "bill",
+     "text": "million",
+     "start": 422,
+     "end": 432,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 432,
+   "end": 454,
+   "words": [
+    {
+     "scene": "bill",
+     "text": "dollars.",
+     "start": 432,
+     "end": 440,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 454,
+   "end": 469,
+   "words": [
+    {
+     "scene": "attack",
+     "text": "You",
+     "start": 454,
+     "end": 457,
+     "emphasis": null
+    },
+    {
+     "scene": "attack",
+     "text": "practically",
+     "start": 457,
+     "end": 469,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 469,
+   "end": 482,
+   "words": [
+    {
+     "scene": "attack",
+     "text": "have",
+     "start": 469,
+     "end": 475,
+     "emphasis": null
+    },
+    {
+     "scene": "attack",
+     "text": "a",
+     "start": 475,
+     "end": 478,
+     "emphasis": null
+    },
+    {
+     "scene": "attack",
+     "text": "heart",
+     "start": 478,
+     "end": 482,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 482,
+   "end": 500,
+   "words": [
+    {
+     "scene": "attack",
+     "text": "attack.",
+     "start": 482,
+     "end": 488,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 500,
+   "end": 515,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "Your",
+     "start": 500,
+     "end": 503,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "heart",
+     "start": 503,
+     "end": 508,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "skips",
+     "start": 508,
+     "end": 515,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 515,
+   "end": 526,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "a",
+     "start": 515,
+     "end": 519,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "beat,",
+     "start": 519,
+     "end": 524,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 526,
+   "end": 539,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "which",
+     "start": 526,
+     "end": 529,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "is",
+     "start": 529,
+     "end": 533,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "why",
+     "start": 533,
+     "end": 537,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

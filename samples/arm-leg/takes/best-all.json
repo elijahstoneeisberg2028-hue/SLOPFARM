@@ -1,0 +1,34 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/arm-leg/takes/hook-t0.wav"
+ },
+ {
+  "id": "case",
+  "path": "samples/arm-leg/takes/case-t0.wav"
+ },
+ {
+  "id": "genius1",
+  "path": "samples/arm-leg/takes/genius1-t1.wav"
+ },
+ {
+  "id": "insurance",
+  "path": "samples/arm-leg/takes/insurance-t3.wav"
+ },
+ {
+  "id": "genius2",
+  "path": "samples/arm-leg/takes/genius2-t2.wav"
+ },
+ {
+  "id": "face",
+  "path": "samples/arm-leg/takes/face-t0.wav"
+ },
+ {
+  "id": "deal",
+  "path": "samples/arm-leg/takes/deal-t1.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/arm-leg/takes/loop-t4.wav"
+ }
+]

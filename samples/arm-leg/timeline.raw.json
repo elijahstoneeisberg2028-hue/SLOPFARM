@@ -1,0 +1,1254 @@
+{
+ "fps": 30,
+ "end": 622,
+ "scenes": {
+  "hook": 0,
+  "case": 73,
+  "genius1": 166,
+  "insurance": 247,
+  "genius2": 332,
+  "face": 428,
+  "deal": 497,
+  "loop": 583
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "Your",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "new",
+   "start": 4,
+   "end": 8,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "phone",
+   "start": 8,
+   "end": 15,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "cost",
+   "start": 15,
+   "end": 23,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "an",
+   "start": 23,
+   "end": 28,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "arm",
+   "start": 28,
+   "end": 36,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "and",
+   "start": 36,
+   "end": 40,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 40,
+   "end": 41,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "leg.",
+   "start": 41,
+   "end": 50,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Worth",
+   "start": 54,
+   "end": 56,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "it.",
+   "start": 56,
+   "end": 62,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "case",
+   "text": "The",
+   "start": 73,
+   "end": 78,
+   "emphasis": null
+  },
+  {
+   "scene": "case",
+   "text": "cashier",
+   "start": 78,
+   "end": 92,
+   "emphasis": null
+  },
+  {
+   "scene": "case",
+   "text": "is",
+   "start": 92,
+   "end": 97,
+   "emphasis": null
+  },
+  {
+   "scene": "case",
+   "text": "Chewbert.",
+   "start": 97,
+   "end": 109,
+   "emphasis": null
+  },
+  {
+   "scene": "case",
+   "text": "He",
+   "start": 112,
+   "end": 114,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "case",
+   "text": "wants",
+   "start": 114,
+   "end": 120,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "case",
+   "text": "your",
+   "start": 120,
+   "end": 124,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "case",
+   "text": "other",
+   "start": 124,
+   "end": 129,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "case",
+   "text": "arm.",
+   "start": 129,
+   "end": 138,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "case",
+   "text": "For",
+   "start": 138,
+   "end": 143,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "case",
+   "text": "the",
+   "start": 143,
+   "end": 147,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "case",
+   "text": "case.",
+   "start": 147,
+   "end": 153,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "genius1",
+   "text": "You",
+   "start": 166,
+   "end": 169,
+   "emphasis": null
+  },
+  {
+   "scene": "genius1",
+   "text": "pay.",
+   "start": 169,
+   "end": 178,
+   "emphasis": null
+  },
+  {
+   "scene": "genius1",
+   "text": "Now",
+   "start": 184,
+   "end": 187,
+   "emphasis": null
+  },
+  {
+   "scene": "genius1",
+   "text": "you",
+   "start": 187,
+   "end": 190,
+   "emphasis": null
+  },
+  {
+   "scene": "genius1",
+   "text": "can't",
+   "start": 190,
+   "end": 198,
+   "emphasis": null
+  },
+  {
+   "scene": "genius1",
+   "text": "hold",
+   "start": 198,
+   "end": 203,
+   "emphasis": null
+  },
+  {
+   "scene": "genius1",
+   "text": "the",
+   "start": 203,
+   "end": 207,
+   "emphasis": null
+  },
+  {
+   "scene": "genius1",
+   "text": "phone.",
+   "start": 207,
+   "end": 215,
+   "emphasis": null
+  },
+  {
+   "scene": "genius1",
+   "text": "Genius.",
+   "start": 218,
+   "end": 222,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "insurance",
+   "text": "He",
+   "start": 247,
+   "end": 250,
+   "emphasis": null
+  },
+  {
+   "scene": "insurance",
+   "text": "says",
+   "start": 250,
+   "end": 256,
+   "emphasis": null
+  },
+  {
+   "scene": "insurance",
+   "text": "the",
+   "start": 256,
+   "end": 262,
+   "emphasis": null
+  },
+  {
+   "scene": "insurance",
+   "text": "screen",
+   "start": 262,
+   "end": 270,
+   "emphasis": null
+  },
+  {
+   "scene": "insurance",
+   "text": "will",
+   "start": 270,
+   "end": 275,
+   "emphasis": null
+  },
+  {
+   "scene": "insurance",
+   "text": "break.",
+   "start": 275,
+   "end": 285,
+   "emphasis": null
+  },
+  {
+   "scene": "insurance",
+   "text": "Insurance",
+   "start": 291,
+   "end": 301,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "insurance",
+   "text": "is",
+   "start": 301,
+   "end": 308,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "insurance",
+   "text": "one",
+   "start": 308,
+   "end": 314,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "insurance",
+   "text": "leg.",
+   "start": 314,
+   "end": 322,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "genius2",
+   "text": "You",
+   "start": 332,
+   "end": 335,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "can't",
+   "start": 335,
+   "end": 343,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "walk.",
+   "start": 343,
+   "end": 349,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "You",
+   "start": 355,
+   "end": 355,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "can't",
+   "start": 355,
+   "end": 362,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "fall.",
+   "start": 362,
+   "end": 370,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "You",
+   "start": 374,
+   "end": 376,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "can't",
+   "start": 376,
+   "end": 383,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "break",
+   "start": 383,
+   "end": 389,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "it.",
+   "start": 389,
+   "end": 394,
+   "emphasis": null
+  },
+  {
+   "scene": "genius2",
+   "text": "Genius.",
+   "start": 397,
+   "end": 402,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "face",
+   "text": "Then",
+   "start": 428,
+   "end": 434,
+   "emphasis": null
+  },
+  {
+   "scene": "face",
+   "text": "the",
+   "start": 434,
+   "end": 439,
+   "emphasis": null
+  },
+  {
+   "scene": "face",
+   "text": "phone",
+   "start": 439,
+   "end": 445,
+   "emphasis": null
+  },
+  {
+   "scene": "face",
+   "text": "locks.",
+   "start": 445,
+   "end": 456,
+   "emphasis": null
+  },
+  {
+   "scene": "face",
+   "text": "It",
+   "start": 463,
+   "end": 464,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "face",
+   "text": "needs",
+   "start": 464,
+   "end": 471,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "face",
+   "text": "your",
+   "start": 471,
+   "end": 475,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "face",
+   "text": "face.",
+   "start": 475,
+   "end": 483,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "He",
+   "start": 497,
+   "end": 501,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "offers",
+   "start": 501,
+   "end": 509,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "a",
+   "start": 509,
+   "end": 516,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "deal.",
+   "start": 516,
+   "end": 522,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "Trade",
+   "start": 528,
+   "end": 532,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "in",
+   "start": 532,
+   "end": 537,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "your",
+   "start": 537,
+   "end": 540,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "face",
+   "start": 540,
+   "end": 548,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "for",
+   "start": 548,
+   "end": 555,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "the",
+   "start": 555,
+   "end": 558,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "new",
+   "start": 558,
+   "end": 561,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "model.",
+   "start": 561,
+   "end": 572,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "You",
+   "start": 583,
+   "end": 587,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "say",
+   "start": 587,
+   "end": 594,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "yes.",
+   "start": 594,
+   "end": 605,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "Worth",
+   "start": 613,
+   "end": 616,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "it.",
+   "start": 616,
+   "end": 621,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 15,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "text": "new",
+     "start": 4,
+     "end": 8,
+     "emphasis": null
+    },
+    {
+     "text": "phone",
+     "start": 8,
+     "end": 15,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 15,
+   "end": 36,
+   "words": [
+    {
+     "text": "cost",
+     "start": 15,
+     "end": 23,
+     "emphasis": null
+    },
+    {
+     "text": "an",
+     "start": 23,
+     "end": 28,
+     "emphasis": null
+    },
+    {
+     "text": "arm",
+     "start": 28,
+     "end": 36,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 36,
+   "end": 54,
+   "words": [
+    {
+     "text": "and",
+     "start": 36,
+     "end": 40,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 40,
+     "end": 41,
+     "emphasis": null
+    },
+    {
+     "text": "leg.",
+     "start": 41,
+     "end": 50,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 54,
+   "end": 72,
+   "words": [
+    {
+     "text": "Worth",
+     "start": 54,
+     "end": 56,
+     "emphasis": "gold"
+    },
+    {
+     "text": "it.",
+     "start": 56,
+     "end": 62,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 73,
+   "end": 97,
+   "words": [
+    {
+     "text": "The",
+     "start": 73,
+     "end": 78,
+     "emphasis": null
+    },
+    {
+     "text": "cashier",
+     "start": 78,
+     "end": 92,
+     "emphasis": null
+    },
+    {
+     "text": "is",
+     "start": 92,
+     "end": 97,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 97,
+   "end": 112,
+   "words": [
+    {
+     "text": "Chewbert.",
+     "start": 97,
+     "end": 109,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 112,
+   "end": 124,
+   "words": [
+    {
+     "text": "He",
+     "start": 112,
+     "end": 114,
+     "emphasis": "gold"
+    },
+    {
+     "text": "wants",
+     "start": 114,
+     "end": 120,
+     "emphasis": "gold"
+    },
+    {
+     "text": "your",
+     "start": 120,
+     "end": 124,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 124,
+   "end": 138,
+   "words": [
+    {
+     "text": "other",
+     "start": 124,
+     "end": 129,
+     "emphasis": "gold"
+    },
+    {
+     "text": "arm.",
+     "start": 129,
+     "end": 138,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 138,
+   "end": 163,
+   "words": [
+    {
+     "text": "For",
+     "start": 138,
+     "end": 143,
+     "emphasis": "gold"
+    },
+    {
+     "text": "the",
+     "start": 143,
+     "end": 147,
+     "emphasis": "gold"
+    },
+    {
+     "text": "case.",
+     "start": 147,
+     "end": 153,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 166,
+   "end": 184,
+   "words": [
+    {
+     "text": "You",
+     "start": 166,
+     "end": 169,
+     "emphasis": null
+    },
+    {
+     "text": "pay.",
+     "start": 169,
+     "end": 178,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 184,
+   "end": 198,
+   "words": [
+    {
+     "text": "Now",
+     "start": 184,
+     "end": 187,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 187,
+     "end": 190,
+     "emphasis": null
+    },
+    {
+     "text": "can't",
+     "start": 190,
+     "end": 198,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 198,
+   "end": 207,
+   "words": [
+    {
+     "text": "hold",
+     "start": 198,
+     "end": 203,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 203,
+     "end": 207,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 207,
+   "end": 218,
+   "words": [
+    {
+     "text": "phone.",
+     "start": 207,
+     "end": 215,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 218,
+   "end": 232,
+   "words": [
+    {
+     "text": "Genius.",
+     "start": 218,
+     "end": 222,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 247,
+   "end": 262,
+   "words": [
+    {
+     "text": "He",
+     "start": 247,
+     "end": 250,
+     "emphasis": null
+    },
+    {
+     "text": "says",
+     "start": 250,
+     "end": 256,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 256,
+     "end": 262,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 262,
+   "end": 275,
+   "words": [
+    {
+     "text": "screen",
+     "start": 262,
+     "end": 270,
+     "emphasis": null
+    },
+    {
+     "text": "will",
+     "start": 270,
+     "end": 275,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 275,
+   "end": 291,
+   "words": [
+    {
+     "text": "break.",
+     "start": 275,
+     "end": 285,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 291,
+   "end": 308,
+   "words": [
+    {
+     "text": "Insurance",
+     "start": 291,
+     "end": 301,
+     "emphasis": "gold"
+    },
+    {
+     "text": "is",
+     "start": 301,
+     "end": 308,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 308,
+   "end": 332,
+   "words": [
+    {
+     "text": "one",
+     "start": 308,
+     "end": 314,
+     "emphasis": "gold"
+    },
+    {
+     "text": "leg.",
+     "start": 314,
+     "end": 322,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 332,
+   "end": 343,
+   "words": [
+    {
+     "text": "You",
+     "start": 332,
+     "end": 335,
+     "emphasis": null
+    },
+    {
+     "text": "can't",
+     "start": 335,
+     "end": 343,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 343,
+   "end": 355,
+   "words": [
+    {
+     "text": "walk.",
+     "start": 343,
+     "end": 349,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 355,
+   "end": 362,
+   "words": [
+    {
+     "text": "You",
+     "start": 355,
+     "end": 355,
+     "emphasis": null
+    },
+    {
+     "text": "can't",
+     "start": 355,
+     "end": 362,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 362,
+   "end": 374,
+   "words": [
+    {
+     "text": "fall.",
+     "start": 362,
+     "end": 370,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 374,
+   "end": 383,
+   "words": [
+    {
+     "text": "You",
+     "start": 374,
+     "end": 376,
+     "emphasis": null
+    },
+    {
+     "text": "can't",
+     "start": 376,
+     "end": 383,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 383,
+   "end": 397,
+   "words": [
+    {
+     "text": "break",
+     "start": 383,
+     "end": 389,
+     "emphasis": null
+    },
+    {
+     "text": "it.",
+     "start": 389,
+     "end": 394,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 397,
+   "end": 412,
+   "words": [
+    {
+     "text": "Genius.",
+     "start": 397,
+     "end": 402,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 428,
+   "end": 445,
+   "words": [
+    {
+     "text": "Then",
+     "start": 428,
+     "end": 434,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 434,
+     "end": 439,
+     "emphasis": null
+    },
+    {
+     "text": "phone",
+     "start": 439,
+     "end": 445,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 445,
+   "end": 463,
+   "words": [
+    {
+     "text": "locks.",
+     "start": 445,
+     "end": 456,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 463,
+   "end": 475,
+   "words": [
+    {
+     "text": "It",
+     "start": 463,
+     "end": 464,
+     "emphasis": "gold"
+    },
+    {
+     "text": "needs",
+     "start": 464,
+     "end": 471,
+     "emphasis": "gold"
+    },
+    {
+     "text": "your",
+     "start": 471,
+     "end": 475,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 475,
+   "end": 493,
+   "words": [
+    {
+     "text": "face.",
+     "start": 475,
+     "end": 483,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 497,
+   "end": 516,
+   "words": [
+    {
+     "text": "He",
+     "start": 497,
+     "end": 501,
+     "emphasis": null
+    },
+    {
+     "text": "offers",
+     "start": 501,
+     "end": 509,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 509,
+     "end": 516,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 516,
+   "end": 528,
+   "words": [
+    {
+     "text": "deal.",
+     "start": 516,
+     "end": 522,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 528,
+   "end": 540,
+   "words": [
+    {
+     "text": "Trade",
+     "start": 528,
+     "end": 532,
+     "emphasis": "gold"
+    },
+    {
+     "text": "in",
+     "start": 532,
+     "end": 537,
+     "emphasis": "gold"
+    },
+    {
+     "text": "your",
+     "start": 537,
+     "end": 540,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 540,
+   "end": 558,
+   "words": [
+    {
+     "text": "face",
+     "start": 540,
+     "end": 548,
+     "emphasis": "gold"
+    },
+    {
+     "text": "for",
+     "start": 548,
+     "end": 555,
+     "emphasis": "gold"
+    },
+    {
+     "text": "the",
+     "start": 555,
+     "end": 558,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 558,
+   "end": 582,
+   "words": [
+    {
+     "text": "new",
+     "start": 558,
+     "end": 561,
+     "emphasis": "gold"
+    },
+    {
+     "text": "model.",
+     "start": 561,
+     "end": 572,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 583,
+   "end": 613,
+   "words": [
+    {
+     "text": "You",
+     "start": 583,
+     "end": 587,
+     "emphasis": null
+    },
+    {
+     "text": "say",
+     "start": 587,
+     "end": 594,
+     "emphasis": null
+    },
+    {
+     "text": "yes.",
+     "start": 594,
+     "end": 605,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 613,
+   "end": 622,
+   "words": [
+    {
+     "text": "Worth",
+     "start": 613,
+     "end": 616,
+     "emphasis": "gold"
+    },
+    {
+     "text": "it.",
+     "start": 616,
+     "end": 621,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

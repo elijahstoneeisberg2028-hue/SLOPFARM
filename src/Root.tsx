@@ -31,6 +31,23 @@ import {CreditCard, CREDIT_CARD_FRAMES} from './compositions/CreditCard';
 import {TattooGoat, TATTOO_GOAT_FRAMES} from './compositions/TattooGoat';
 import {Dollar2010, DOLLAR_2010_FRAMES} from './compositions/Dollar2010';
 import {CashBack, CASH_BACK_FRAMES} from './compositions/CashBack';
+import {PiggyBirth, PIGGY_FRAMES} from './compositions/PiggyBirth';
+import {GoatBitcoin, GOAT_BTC_FRAMES} from './compositions/GoatBitcoin';
+import {AtmTip, ATM_TIP_FRAMES} from './compositions/AtmTip';
+import {ArmLeg, ARM_LEG_FRAMES} from './compositions/ArmLeg';
+import {Tap2010, TAP_2010_FRAMES} from './compositions/Tap2010';
+import {Pocket, POCKET_FRAMES} from './compositions/Pocket';
+import {Spend, SPEND_FRAMES} from './compositions/Spend';
+import {Liquid, LIQUID_FRAMES} from './compositions/Liquid';
+import {Runaway, RUNAWAY_FRAMES} from './compositions/Runaway';
+import {Haircut, HAIRCUT_FRAMES} from './compositions/Haircut';
+import {Bitcoin12, BITCOIN12_FRAMES} from './compositions/Bitcoin12';
+import {AtmDouble, ATMDOUBLE_FRAMES} from './compositions/AtmDouble';
+import {CityTest} from './compositions/CityTest';
+import {FxTest} from './compositions/FxTest';
+import {SpeedBump, SPEEDBUMP_FRAMES} from './compositions/SpeedBump';
+import {Gravity, GRAVITY_FRAMES} from './compositions/Gravity';
+import {Heartbeat, HEARTBEAT_FRAMES} from './compositions/Heartbeat';
 import {RoomsShowcase, ROOMS_SHOWCASE_FRAMES} from './compositions/RoomsShowcase';
 import {CastShowcase, CAST_FRAMES} from './compositions/CastShowcase';
 import {PONZI3D_FRAMES} from './components/three/scenes/Ponzi3D';
@@ -86,6 +103,23 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="TattooGoat" component={TattooGoat} width={1080} height={1920} fps={30} durationInFrames={TATTOO_GOAT_FRAMES} />
 		<Composition id="Dollar2010" component={Dollar2010} width={1080} height={1920} fps={30} durationInFrames={DOLLAR_2010_FRAMES} />
 			<Composition id="CashBack" component={CashBack} width={1080} height={1920} fps={30} durationInFrames={CASH_BACK_FRAMES} />
+			<Composition id="PiggyBirth" component={PiggyBirth} width={1080} height={1920} fps={30} durationInFrames={PIGGY_FRAMES} />
+			<Composition id="GoatBitcoin" component={GoatBitcoin} width={1080} height={1920} fps={30} durationInFrames={GOAT_BTC_FRAMES} />
+			<Composition id="AtmTip" component={AtmTip} width={1080} height={1920} fps={30} durationInFrames={ATM_TIP_FRAMES} />
+			<Composition id="ArmLeg" component={ArmLeg} width={1080} height={1920} fps={30} durationInFrames={ARM_LEG_FRAMES} />
+			<Composition id="Tap2010" component={Tap2010} width={1080} height={1920} fps={30} durationInFrames={TAP_2010_FRAMES} />
+			<Composition id="Pocket" component={Pocket} width={1080} height={1920} fps={30} durationInFrames={POCKET_FRAMES} />
+			<Composition id="Spend" component={Spend} width={1080} height={1920} fps={30} durationInFrames={SPEND_FRAMES} />
+			<Composition id="Liquid" component={Liquid} width={1080} height={1920} fps={30} durationInFrames={LIQUID_FRAMES} />
+			<Composition id="Runaway" component={Runaway} width={1080} height={1920} fps={30} durationInFrames={RUNAWAY_FRAMES} />
+			<Composition id="Haircut" component={Haircut} width={1080} height={1920} fps={30} durationInFrames={HAIRCUT_FRAMES} />
+			<Composition id="Bitcoin12" component={Bitcoin12} width={1080} height={1920} fps={30} durationInFrames={BITCOIN12_FRAMES} />
+			<Composition id="AtmDouble" component={AtmDouble} width={1080} height={1920} fps={30} durationInFrames={ATMDOUBLE_FRAMES} />
+			<Composition id="CityTest" component={CityTest} width={1080} height={1920} fps={30} durationInFrames={60} />
+			<Composition id="FxTest" component={FxTest} width={1080} height={1920} fps={30} durationInFrames={70} />
+			<Composition id="SpeedBump" component={SpeedBump} width={1080} height={1920} fps={30} durationInFrames={SPEEDBUMP_FRAMES} />
+t		<Composition id="Gravity" component={Gravity} width={1080} height={1920} fps={30} durationInFrames={GRAVITY_FRAMES} />
+			<Composition id="Heartbeat" component={Heartbeat} width={1080} height={1920} fps={30} durationInFrames={HEARTBEAT_FRAMES} />
 		<Composition id="RoomsShowcase" component={RoomsShowcase} width={1080} height={1920} fps={30} durationInFrames={ROOMS_SHOWCASE_FRAMES} />
 		<Composition id="CastShowcase" component={CastShowcase} width={1080} height={1920} fps={30} durationInFrames={CAST_FRAMES} />
 		<Composition id="Kit3D-Characters" component={KitCharacters} width={1080} height={1920} fps={30} durationInFrames={240} />

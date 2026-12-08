@@ -1,0 +1,26 @@
+[
+ {
+  "id": "hook",
+  "text": "Your advisor says your portfolio needs a haircut. So you go to a barber.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.6,
+  "wpm": 233,
+  "heard": "Your advisor says your portfolio needs a haircut, so you go to a barber.",
+  "take": 0,
+  "path": "samples/voiceref/ex2/hook-t0.wav"
+ },
+ {
+  "id": "goat",
+  "text": "You ask for ninety percent off. The barber is a goat.",
+  "file": "goat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 243,
+  "heard": "You ask for 90% off, the barber is a goat.",
+  "take": 0,
+  "path": "samples/voiceref/ex2/goat-t0.wav"
+ }
+]

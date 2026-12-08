@@ -1,0 +1,1516 @@
+{
+ "fps": 30,
+ "end": 688,
+ "scenes": {
+  "hook": 0,
+  "stare": 96,
+  "card": 159,
+  "cash": 221,
+  "fake": 284,
+  "jail": 342,
+  "genius": 420,
+  "eats": 486,
+  "today": 540,
+  "loop": 627
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "went",
+   "start": 4,
+   "end": 8,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "back",
+   "start": 8,
+   "end": 14,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "to",
+   "start": 14,
+   "end": 18,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "2010",
+   "start": 18,
+   "end": 35,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "to",
+   "start": 35,
+   "end": 41,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "buy",
+   "start": 41,
+   "end": 46,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Bitcoin.",
+   "start": 46,
+   "end": 55,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 58,
+   "end": 60,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "tap",
+   "start": 60,
+   "end": 66,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 66,
+   "end": 70,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "phone",
+   "start": 70,
+   "end": 76,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "to",
+   "start": 76,
+   "end": 80,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "pay.",
+   "start": 80,
+   "end": 85,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "stare",
+   "text": "Nothing",
+   "start": 96,
+   "end": 105,
+   "emphasis": null
+  },
+  {
+   "scene": "stare",
+   "text": "happens.",
+   "start": 105,
+   "end": 116,
+   "emphasis": null
+  },
+  {
+   "scene": "stare",
+   "text": "It's",
+   "start": 121,
+   "end": 126,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "stare",
+   "text": "2010.",
+   "start": 126,
+   "end": 137,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "card",
+   "text": "You",
+   "start": 159,
+   "end": 162,
+   "emphasis": null
+  },
+  {
+   "scene": "card",
+   "text": "try",
+   "start": 162,
+   "end": 167,
+   "emphasis": null
+  },
+  {
+   "scene": "card",
+   "text": "your",
+   "start": 167,
+   "end": 171,
+   "emphasis": null
+  },
+  {
+   "scene": "card",
+   "text": "card.",
+   "start": 171,
+   "end": 180,
+   "emphasis": null
+  },
+  {
+   "scene": "card",
+   "text": "Your",
+   "start": 184,
+   "end": 185,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "card",
+   "text": "bank",
+   "start": 185,
+   "end": 191,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "card",
+   "text": "doesn't",
+   "start": 191,
+   "end": 200,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "card",
+   "text": "exist",
+   "start": 200,
+   "end": 206,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "card",
+   "text": "yet.",
+   "start": 206,
+   "end": 212,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cash",
+   "text": "You",
+   "start": 221,
+   "end": 224,
+   "emphasis": null
+  },
+  {
+   "scene": "cash",
+   "text": "try",
+   "start": 224,
+   "end": 230,
+   "emphasis": null
+  },
+  {
+   "scene": "cash",
+   "text": "cash.",
+   "start": 230,
+   "end": 241,
+   "emphasis": null
+  },
+  {
+   "scene": "cash",
+   "text": "Your",
+   "start": 246,
+   "end": 248,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cash",
+   "text": "bills",
+   "start": 248,
+   "end": 255,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cash",
+   "text": "are",
+   "start": 255,
+   "end": 259,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cash",
+   "text": "from",
+   "start": 259,
+   "end": 263,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cash",
+   "text": "the",
+   "start": 263,
+   "end": 267,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "cash",
+   "text": "future.",
+   "start": 267,
+   "end": 274,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fake",
+   "text": "He",
+   "start": 284,
+   "end": 287,
+   "emphasis": null
+  },
+  {
+   "scene": "fake",
+   "text": "calls",
+   "start": 287,
+   "end": 295,
+   "emphasis": null
+  },
+  {
+   "scene": "fake",
+   "text": "it",
+   "start": 295,
+   "end": 298,
+   "emphasis": null
+  },
+  {
+   "scene": "fake",
+   "text": "fake",
+   "start": 298,
+   "end": 302,
+   "emphasis": null
+  },
+  {
+   "scene": "fake",
+   "text": "money.",
+   "start": 302,
+   "end": 311,
+   "emphasis": null
+  },
+  {
+   "scene": "fake",
+   "text": "You",
+   "start": 317,
+   "end": 318,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "fake",
+   "text": "get",
+   "start": 318,
+   "end": 322,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "fake",
+   "text": "arrested.",
+   "start": 322,
+   "end": 328,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "jail",
+   "text": "Your",
+   "start": 342,
+   "end": 346,
+   "emphasis": null
+  },
+  {
+   "scene": "jail",
+   "text": "cellmate",
+   "start": 346,
+   "end": 360,
+   "emphasis": null
+  },
+  {
+   "scene": "jail",
+   "text": "is",
+   "start": 360,
+   "end": 366,
+   "emphasis": null
+  },
+  {
+   "scene": "jail",
+   "text": "Chewbert.",
+   "start": 366,
+   "end": 376,
+   "emphasis": null
+  },
+  {
+   "scene": "jail",
+   "text": "He",
+   "start": 379,
+   "end": 380,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "jail",
+   "text": "has",
+   "start": 380,
+   "end": 384,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "jail",
+   "text": "one",
+   "start": 384,
+   "end": 391,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "jail",
+   "text": "real",
+   "start": 391,
+   "end": 399,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "jail",
+   "text": "dollar.",
+   "start": 399,
+   "end": 408,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "genius",
+   "text": "You",
+   "start": 420,
+   "end": 423,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "trade",
+   "start": 423,
+   "end": 431,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "him",
+   "start": 431,
+   "end": 435,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "your",
+   "start": 435,
+   "end": 439,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "phone",
+   "start": 439,
+   "end": 445,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "for",
+   "start": 445,
+   "end": 452,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "it.",
+   "start": 452,
+   "end": 454,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "Genius.",
+   "start": 457,
+   "end": 461,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "eats",
+   "text": "He",
+   "start": 486,
+   "end": 489,
+   "emphasis": null
+  },
+  {
+   "scene": "eats",
+   "text": "eats",
+   "start": 489,
+   "end": 495,
+   "emphasis": null
+  },
+  {
+   "scene": "eats",
+   "text": "the",
+   "start": 495,
+   "end": 500,
+   "emphasis": null
+  },
+  {
+   "scene": "eats",
+   "text": "phone.",
+   "start": 500,
+   "end": 508,
+   "emphasis": null
+  },
+  {
+   "scene": "eats",
+   "text": "Then",
+   "start": 513,
+   "end": 517,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eats",
+   "text": "the",
+   "start": 517,
+   "end": 520,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eats",
+   "text": "dollar.",
+   "start": 520,
+   "end": 527,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "today",
+   "text": "Today,",
+   "start": 540,
+   "end": 547,
+   "emphasis": null
+  },
+  {
+   "scene": "today",
+   "text": "that",
+   "start": 552,
+   "end": 555,
+   "emphasis": null
+  },
+  {
+   "scene": "today",
+   "text": "dollar",
+   "start": 555,
+   "end": 563,
+   "emphasis": null
+  },
+  {
+   "scene": "today",
+   "text": "would",
+   "start": 563,
+   "end": 568,
+   "emphasis": null
+  },
+  {
+   "scene": "today",
+   "text": "be",
+   "start": 568,
+   "end": 573,
+   "emphasis": null
+  },
+  {
+   "scene": "today",
+   "text": "twelve",
+   "start": 573,
+   "end": 580,
+   "emphasis": null
+  },
+  {
+   "scene": "today",
+   "text": "million.",
+   "start": 580,
+   "end": 590,
+   "emphasis": null
+  },
+  {
+   "scene": "today",
+   "text": "He's",
+   "start": 595,
+   "end": 601,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "today",
+   "text": "still",
+   "start": 601,
+   "end": 605,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "today",
+   "text": "chewing.",
+   "start": 605,
+   "end": 614,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 627,
+   "end": 632,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 632,
+   "end": 634,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "go",
+   "start": 634,
+   "end": 638,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "back",
+   "start": 638,
+   "end": 644,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "again.",
+   "start": 644,
+   "end": 654,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "This",
+   "start": 657,
+   "end": 664,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "time",
+   "start": 664,
+   "end": 670,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "with",
+   "start": 670,
+   "end": 674,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "your",
+   "start": 674,
+   "end": 678,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "watch.",
+   "start": 678,
+   "end": 685,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 14,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "went",
+     "start": 4,
+     "end": 8,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "back",
+     "start": 8,
+     "end": 14,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 14,
+   "end": 35,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "to",
+     "start": 14,
+     "end": 18,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "2010",
+     "start": 18,
+     "end": 35,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 35,
+   "end": 58,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "to",
+     "start": 35,
+     "end": 41,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "buy",
+     "start": 41,
+     "end": 46,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "Bitcoin.",
+     "start": 46,
+     "end": 55,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 58,
+   "end": 66,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 58,
+     "end": 60,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "tap",
+     "start": 60,
+     "end": 66,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 66,
+   "end": 76,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "your",
+     "start": 66,
+     "end": 70,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "phone",
+     "start": 70,
+     "end": 76,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 76,
+   "end": 96,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "to",
+     "start": 76,
+     "end": 80,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "pay.",
+     "start": 80,
+     "end": 85,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 96,
+   "end": 105,
+   "words": [
+    {
+     "scene": "stare",
+     "text": "Nothing",
+     "start": 96,
+     "end": 105,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 105,
+   "end": 121,
+   "words": [
+    {
+     "scene": "stare",
+     "text": "happens.",
+     "start": 105,
+     "end": 116,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 121,
+   "end": 159,
+   "words": [
+    {
+     "scene": "stare",
+     "text": "It's",
+     "start": 121,
+     "end": 126,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "stare",
+     "text": "2010.",
+     "start": 126,
+     "end": 137,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 159,
+   "end": 167,
+   "words": [
+    {
+     "scene": "card",
+     "text": "You",
+     "start": 159,
+     "end": 162,
+     "emphasis": null
+    },
+    {
+     "scene": "card",
+     "text": "try",
+     "start": 162,
+     "end": 167,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 167,
+   "end": 184,
+   "words": [
+    {
+     "scene": "card",
+     "text": "your",
+     "start": 167,
+     "end": 171,
+     "emphasis": null
+    },
+    {
+     "scene": "card",
+     "text": "card.",
+     "start": 171,
+     "end": 180,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 184,
+   "end": 191,
+   "words": [
+    {
+     "scene": "card",
+     "text": "Your",
+     "start": 184,
+     "end": 185,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "card",
+     "text": "bank",
+     "start": 185,
+     "end": 191,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 191,
+   "end": 206,
+   "words": [
+    {
+     "scene": "card",
+     "text": "doesn't",
+     "start": 191,
+     "end": 200,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "card",
+     "text": "exist",
+     "start": 200,
+     "end": 206,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 206,
+   "end": 221,
+   "words": [
+    {
+     "scene": "card",
+     "text": "yet.",
+     "start": 206,
+     "end": 212,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 221,
+   "end": 246,
+   "words": [
+    {
+     "scene": "cash",
+     "text": "You",
+     "start": 221,
+     "end": 224,
+     "emphasis": null
+    },
+    {
+     "scene": "cash",
+     "text": "try",
+     "start": 224,
+     "end": 230,
+     "emphasis": null
+    },
+    {
+     "scene": "cash",
+     "text": "cash.",
+     "start": 230,
+     "end": 241,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 246,
+   "end": 255,
+   "words": [
+    {
+     "scene": "cash",
+     "text": "Your",
+     "start": 246,
+     "end": 248,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "cash",
+     "text": "bills",
+     "start": 248,
+     "end": 255,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 255,
+   "end": 263,
+   "words": [
+    {
+     "scene": "cash",
+     "text": "are",
+     "start": 255,
+     "end": 259,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "cash",
+     "text": "from",
+     "start": 259,
+     "end": 263,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 263,
+   "end": 284,
+   "words": [
+    {
+     "scene": "cash",
+     "text": "the",
+     "start": 263,
+     "end": 267,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "cash",
+     "text": "future.",
+     "start": 267,
+     "end": 274,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 284,
+   "end": 298,
+   "words": [
+    {
+     "scene": "fake",
+     "text": "He",
+     "start": 284,
+     "end": 287,
+     "emphasis": null
+    },
+    {
+     "scene": "fake",
+     "text": "calls",
+     "start": 287,
+     "end": 295,
+     "emphasis": null
+    },
+    {
+     "scene": "fake",
+     "text": "it",
+     "start": 295,
+     "end": 298,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 298,
+   "end": 317,
+   "words": [
+    {
+     "scene": "fake",
+     "text": "fake",
+     "start": 298,
+     "end": 302,
+     "emphasis": null
+    },
+    {
+     "scene": "fake",
+     "text": "money.",
+     "start": 302,
+     "end": 311,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 317,
+   "end": 322,
+   "words": [
+    {
+     "scene": "fake",
+     "text": "You",
+     "start": 317,
+     "end": 318,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "fake",
+     "text": "get",
+     "start": 318,
+     "end": 322,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 322,
+   "end": 342,
+   "words": [
+    {
+     "scene": "fake",
+     "text": "arrested.",
+     "start": 322,
+     "end": 328,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 342,
+   "end": 360,
+   "words": [
+    {
+     "scene": "jail",
+     "text": "Your",
+     "start": 342,
+     "end": 346,
+     "emphasis": null
+    },
+    {
+     "scene": "jail",
+     "text": "cellmate",
+     "start": 346,
+     "end": 360,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 360,
+   "end": 379,
+   "words": [
+    {
+     "scene": "jail",
+     "text": "is",
+     "start": 360,
+     "end": 366,
+     "emphasis": null
+    },
+    {
+     "scene": "jail",
+     "text": "Chewbert.",
+     "start": 366,
+     "end": 376,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 379,
+   "end": 391,
+   "words": [
+    {
+     "scene": "jail",
+     "text": "He",
+     "start": 379,
+     "end": 380,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "jail",
+     "text": "has",
+     "start": 380,
+     "end": 384,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "jail",
+     "text": "one",
+     "start": 384,
+     "end": 391,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 391,
+   "end": 420,
+   "words": [
+    {
+     "scene": "jail",
+     "text": "real",
+     "start": 391,
+     "end": 399,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "jail",
+     "text": "dollar.",
+     "start": 399,
+     "end": 408,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 420,
+   "end": 435,
+   "words": [
+    {
+     "scene": "genius",
+     "text": "You",
+     "start": 420,
+     "end": 423,
+     "emphasis": null
+    },
+    {
+     "scene": "genius",
+     "text": "trade",
+     "start": 423,
+     "end": 431,
+     "emphasis": null
+    },
+    {
+     "scene": "genius",
+     "text": "him",
+     "start": 431,
+     "end": 435,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 435,
+   "end": 445,
+   "words": [
+    {
+     "scene": "genius",
+     "text": "your",
+     "start": 435,
+     "end": 439,
+     "emphasis": null
+    },
+    {
+     "scene": "genius",
+     "text": "phone",
+     "start": 439,
+     "end": 445,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 445,
+   "end": 457,
+   "words": [
+    {
+     "scene": "genius",
+     "text": "for",
+     "start": 445,
+     "end": 452,
+     "emphasis": null
+    },
+    {
+     "scene": "genius",
+     "text": "it.",
+     "start": 452,
+     "end": 454,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 457,
+   "end": 486,
+   "words": [
+    {
+     "scene": "genius",
+     "text": "Genius.",
+     "start": 457,
+     "end": 461,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 486,
+   "end": 495,
+   "words": [
+    {
+     "scene": "eats",
+     "text": "He",
+     "start": 486,
+     "end": 489,
+     "emphasis": null
+    },
+    {
+     "scene": "eats",
+     "text": "eats",
+     "start": 489,
+     "end": 495,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 495,
+   "end": 513,
+   "words": [
+    {
+     "scene": "eats",
+     "text": "the",
+     "start": 495,
+     "end": 500,
+     "emphasis": null
+    },
+    {
+     "scene": "eats",
+     "text": "phone.",
+     "start": 500,
+     "end": 508,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 513,
+   "end": 517,
+   "words": [
+    {
+     "scene": "eats",
+     "text": "Then",
+     "start": 513,
+     "end": 517,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 517,
+   "end": 540,
+   "words": [
+    {
+     "scene": "eats",
+     "text": "the",
+     "start": 517,
+     "end": 520,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "eats",
+     "text": "dollar.",
+     "start": 520,
+     "end": 527,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 540,
+   "end": 552,
+   "words": [
+    {
+     "scene": "today",
+     "text": "Today,",
+     "start": 540,
+     "end": 547,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 552,
+   "end": 563,
+   "words": [
+    {
+     "scene": "today",
+     "text": "that",
+     "start": 552,
+     "end": 555,
+     "emphasis": null
+    },
+    {
+     "scene": "today",
+     "text": "dollar",
+     "start": 555,
+     "end": 563,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 563,
+   "end": 573,
+   "words": [
+    {
+     "scene": "today",
+     "text": "would",
+     "start": 563,
+     "end": 568,
+     "emphasis": null
+    },
+    {
+     "scene": "today",
+     "text": "be",
+     "start": 568,
+     "end": 573,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 573,
+   "end": 595,
+   "words": [
+    {
+     "scene": "today",
+     "text": "twelve",
+     "start": 573,
+     "end": 580,
+     "emphasis": null
+    },
+    {
+     "scene": "today",
+     "text": "million.",
+     "start": 580,
+     "end": 590,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 595,
+   "end": 605,
+   "words": [
+    {
+     "scene": "today",
+     "text": "He's",
+     "start": 595,
+     "end": 601,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "today",
+     "text": "still",
+     "start": 601,
+     "end": 605,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 605,
+   "end": 627,
+   "words": [
+    {
+     "scene": "today",
+     "text": "chewing.",
+     "start": 605,
+     "end": 614,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 627,
+   "end": 634,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "So",
+     "start": 627,
+     "end": 632,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "you",
+     "start": 632,
+     "end": 634,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 634,
+   "end": 657,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "go",
+     "start": 634,
+     "end": 638,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "back",
+     "start": 638,
+     "end": 644,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "again.",
+     "start": 644,
+     "end": 654,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 657,
+   "end": 670,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "This",
+     "start": 657,
+     "end": 664,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "time",
+     "start": 664,
+     "end": 670,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 670,
+   "end": 688,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "with",
+     "start": 670,
+     "end": 674,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "your",
+     "start": 674,
+     "end": 678,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "watch.",
+     "start": 678,
+     "end": 685,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

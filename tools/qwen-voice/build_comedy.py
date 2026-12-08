@@ -73,7 +73,13 @@ def spoken(heard):
     """The recogniser writes '$4', '$9 billion', '20%'; scripts spell them out. Rewrite each heard word the way the
     script says it (timings unchanged) so the character alignment can match it."""
     out, pend = [], False
+    merged = []  # the recogniser sometimes splits "9,000" into "9" + ",000"
     for w, s0, e0 in heard:
+        if merged and re.fullmatch(r",\d{3}[.,!?;:]*", w) and re.fullmatch(r"\$?\d[\d,]*", merged[-1][0]):
+            merged[-1] = (merged[-1][0] + w, merged[-1][1], e0)
+        else:
+            merged.append((w, s0, e0))
+    for w, s0, e0 in merged:
         m = re.fullmatch(r"(\$?)(\d[\d,]*)(?:\.(\d+))?(%?)([.,!?;:]*)", w)
         core, punct = re.fullmatch(r"(.*?)([.,!?;:]*)", w).groups()
         if m:

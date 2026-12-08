@@ -1,0 +1,86 @@
+[
+ {
+  "id": "hook",
+  "text": "You sold your gravity for fifty thousand dollars. Genius.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.222,
+  "seconds": 3.2,
+  "wpm": 169,
+  "heard": "You sold your gravity for $50,000. Genius!",
+  "take": 0,
+  "path": "samples/gravity/raw/hook-t0.wav"
+ },
+ {
+  "id": "tape",
+  "text": "You tape bowling balls to your feet. Just to stay down.",
+  "file": "tape-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 236,
+  "heard": "You tape bowling balls to your feet, just to stay down.",
+  "take": 0,
+  "path": "samples/gravity/raw/tape-t0.wav"
+ },
+ {
+  "id": "hustle",
+  "text": "The space agency pays you ten grand a minute. To test space food.",
+  "file": "hustle-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.6,
+  "wpm": 217,
+  "heard": "The space agency pays you ten grand a minute to test space food.",
+  "take": 0,
+  "path": "samples/gravity/raw/hustle-t0.wav"
+ },
+ {
+  "id": "repo",
+  "text": "Then you miss one payment. The repo agent is Chewbert.",
+  "file": "repo-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.96,
+  "wpm": 203,
+  "heard": "Then you miss one payment. The repo agent is Chewbert.",
+  "take": 0,
+  "path": "samples/gravity/raw/repo-t0.wav"
+ },
+ {
+  "id": "snip",
+  "text": "He cuts the tape. You shoot through the roof.",
+  "file": "snip-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.24,
+  "wpm": 241,
+  "heard": "He cuts the tape. You shoot through the roof.",
+  "take": 0,
+  "path": "samples/gravity/raw/snip-t0.wav"
+ },
+ {
+  "id": "orbit",
+  "text": "Your briefcase floats off into space. You're broke.",
+  "file": "orbit-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 171,
+  "heard": "Your briefcase floats off into space. You're broke.",
+  "take": 0,
+  "path": "samples/gravity/raw/orbit-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "You drift back home through the hole, which is why",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.56,
+  "wpm": 234,
+  "heard": "you drift back home through the hole, which is why",
+  "take": 0,
+  "path": "samples/gravity/raw/loop-t0.wav"
+ }
+]

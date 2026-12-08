@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "You put a million dollars in your pocket. It burns a hole right through it.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.36,
+  "wpm": 268,
+  "heard": "You put a million dollars in your pocket. It burns a hole right through it.",
+  "take": 0,
+  "path": "samples/pocket/takes/hook-t0.wav"
+ },
+ {
+  "id": "fall",
+  "text": "The money falls out. The hole keeps growing.",
+  "file": "fall-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.24,
+  "wpm": 214,
+  "heard": "The money falls out, the hole keeps growing.",
+  "take": 0,
+  "path": "samples/pocket/takes/fall-t0.wav"
+ },
+ {
+  "id": "legs",
+  "text": "It burns through your pants. Then your shoes.",
+  "file": "legs-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 200,
+  "heard": "It burns through your pants, then your shoes.",
+  "take": 0,
+  "path": "samples/pocket/takes/legs-t0.wav"
+ },
+ {
+  "id": "tailor",
+  "text": "You call a tailor. He's Chewbert. He charges a million.",
+  "file": "tailor-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.64,
+  "wpm": 227,
+  "heard": "You call a tailor. He's Chewbert. He charges a million.",
+  "take": 0,
+  "path": "samples/pocket/takes/tailor-t0.wav"
+ },
+ {
+  "id": "genius",
+  "text": "You pay him in cash. Genius.",
+  "file": "genius-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.76,
+  "wpm": 205,
+  "heard": "You pay him in cash. Genius.",
+  "take": 0,
+  "path": "samples/pocket/takes/genius-t0.wav"
+ },
+ {
+  "id": "eat",
+  "text": "He eats the cash. It burns a hole through him.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 250,
+  "heard": "He eats the cash, it burns a hole through him.",
+  "take": 0,
+  "path": "samples/pocket/takes/eat-t0.wav"
+ },
+ {
+  "id": "see",
+  "text": "Now you can see right through him. He's still chewing.",
+  "file": "see-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 242,
+  "heard": "Now you can see right through him, he's still chewing.",
+  "take": 0,
+  "path": "samples/pocket/takes/see-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So you get another million. You put it in your pocket.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 266,
+  "heard": "So you get another million. You put it in your pocket.",
+  "take": 0,
+  "path": "samples/pocket/takes/loop-t0.wav"
+ }
+]

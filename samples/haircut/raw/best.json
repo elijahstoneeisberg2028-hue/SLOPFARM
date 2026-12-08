@@ -1,0 +1,86 @@
+[
+ {
+  "id": "hook",
+  "text": "Your advisor says your portfolio needs a haircut. So you go to a barber.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.64,
+  "wpm": 318,
+  "heard": "Your advisor says your portfolio needs a haircut. So you go to a barber.",
+  "take": 0,
+  "path": "samples/haircut/raw/hook-t0.wav"
+ },
+ {
+  "id": "goat",
+  "text": "You ask for ninety percent off. The barber is a goat.",
+  "file": "goat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.92,
+  "wpm": 344,
+  "heard": "You ask for 90% off, the barber is a goat.",
+  "take": 0,
+  "path": "samples/haircut/raw/goat-t0.wav"
+ },
+ {
+  "id": "snip",
+  "text": "He cuts ninety percent. Of your hair.",
+  "file": "snip-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.2,
+  "wpm": 350,
+  "heard": "He cuts 90% of your hair.",
+  "take": 0,
+  "path": "samples/haircut/raw/snip-t0.wav"
+ },
+ {
+  "id": "genius",
+  "text": "You bring him your stocks too. Genius.",
+  "file": "genius-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.68,
+  "wpm": 250,
+  "heard": "You bring him your stocks too. Genius.",
+  "take": 0,
+  "path": "samples/haircut/raw/genius-t0.wav"
+ },
+ {
+  "id": "shred",
+  "text": "He cuts them in half. Then in half again.",
+  "file": "shred-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.6,
+  "wpm": 338,
+  "heard": "He cuts them in half, then in half again.",
+  "take": 0,
+  "path": "samples/haircut/raw/shred-t0.wav"
+ },
+ {
+  "id": "confetti",
+  "text": "Now your portfolio is confetti. And you are bald.",
+  "file": "confetti-t0.wav",
+  "utmos": NaN,
+  "wer": 0.222,
+  "seconds": 1.68,
+  "wpm": 321,
+  "heard": "Now your portfolio is confetti and you're bald.",
+  "take": 0,
+  "path": "samples/haircut/raw/confetti-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So you buy new stocks. Your hair grows back.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.6,
+  "wpm": 338,
+  "heard": "So you buy new stocks, your hair grows back.",
+  "take": 0,
+  "path": "samples/haircut/raw/loop-t0.wav"
+ }
+]

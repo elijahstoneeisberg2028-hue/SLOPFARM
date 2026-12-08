@@ -1,0 +1,1067 @@
+{
+ "fps": 30,
+ "end": 542,
+ "scenes": {
+  "hook": 0,
+  "goat": 102,
+  "snip": 194,
+  "genius": 259,
+  "shred": 337,
+  "confetti": 411,
+  "loop": 497
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "Your",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "advisor",
+   "start": 4,
+   "end": 11,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "says",
+   "start": 11,
+   "end": 17,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 17,
+   "end": 21,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "portfolio",
+   "start": 21,
+   "end": 31,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "needs",
+   "start": 31,
+   "end": 37,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 37,
+   "end": 40,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "haircut.",
+   "start": 40,
+   "end": 46,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "So",
+   "start": 49,
+   "end": 50,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 50,
+   "end": 53,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "go",
+   "start": 53,
+   "end": 56,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "to",
+   "start": 56,
+   "end": 59,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 59,
+   "end": 61,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "barber.",
+   "start": 61,
+   "end": 69,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "You",
+   "start": 102,
+   "end": 105,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "ask",
+   "start": 105,
+   "end": 112,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "for",
+   "start": 112,
+   "end": 117,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "ninety",
+   "start": 117,
+   "end": 124,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "percent",
+   "start": 124,
+   "end": 130,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "off.",
+   "start": 130,
+   "end": 136,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "The",
+   "start": 140,
+   "end": 142,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "barber",
+   "start": 142,
+   "end": 149,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "is",
+   "start": 149,
+   "end": 152,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "a",
+   "start": 152,
+   "end": 156,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "goat.",
+   "start": 156,
+   "end": 159,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "snip",
+   "text": "He",
+   "start": 194,
+   "end": 197,
+   "emphasis": null
+  },
+  {
+   "scene": "snip",
+   "text": "cuts",
+   "start": 197,
+   "end": 201,
+   "emphasis": null
+  },
+  {
+   "scene": "snip",
+   "text": "ninety",
+   "start": 201,
+   "end": 209,
+   "emphasis": null
+  },
+  {
+   "scene": "snip",
+   "text": "percent.",
+   "start": 209,
+   "end": 215,
+   "emphasis": null
+  },
+  {
+   "scene": "snip",
+   "text": "Of",
+   "start": 215,
+   "end": 218,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "snip",
+   "text": "your",
+   "start": 218,
+   "end": 221,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "snip",
+   "text": "hair.",
+   "start": 221,
+   "end": 225,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "genius",
+   "text": "You",
+   "start": 259,
+   "end": 263,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "bring",
+   "start": 263,
+   "end": 269,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "him",
+   "start": 269,
+   "end": 272,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "your",
+   "start": 272,
+   "end": 275,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "stocks",
+   "start": 275,
+   "end": 284,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "too.",
+   "start": 284,
+   "end": 289,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "Genius.",
+   "start": 293,
+   "end": 296,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "shred",
+   "text": "He",
+   "start": 337,
+   "end": 340,
+   "emphasis": null
+  },
+  {
+   "scene": "shred",
+   "text": "cuts",
+   "start": 340,
+   "end": 345,
+   "emphasis": null
+  },
+  {
+   "scene": "shred",
+   "text": "them",
+   "start": 345,
+   "end": 348,
+   "emphasis": null
+  },
+  {
+   "scene": "shred",
+   "text": "in",
+   "start": 348,
+   "end": 351,
+   "emphasis": null
+  },
+  {
+   "scene": "shred",
+   "text": "half.",
+   "start": 351,
+   "end": 356,
+   "emphasis": null
+  },
+  {
+   "scene": "shred",
+   "text": "Then",
+   "start": 359,
+   "end": 361,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "shred",
+   "text": "in",
+   "start": 361,
+   "end": 365,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "shred",
+   "text": "half",
+   "start": 365,
+   "end": 369,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "shred",
+   "text": "again.",
+   "start": 369,
+   "end": 376,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "confetti",
+   "text": "Now",
+   "start": 411,
+   "end": 417,
+   "emphasis": null
+  },
+  {
+   "scene": "confetti",
+   "text": "your",
+   "start": 417,
+   "end": 421,
+   "emphasis": null
+  },
+  {
+   "scene": "confetti",
+   "text": "portfolio",
+   "start": 421,
+   "end": 430,
+   "emphasis": null
+  },
+  {
+   "scene": "confetti",
+   "text": "is",
+   "start": 430,
+   "end": 435,
+   "emphasis": null
+  },
+  {
+   "scene": "confetti",
+   "text": "confetti.",
+   "start": 435,
+   "end": 445,
+   "emphasis": null
+  },
+  {
+   "scene": "confetti",
+   "text": "And",
+   "start": 445,
+   "end": 451,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "confetti",
+   "text": "you",
+   "start": 451,
+   "end": 457,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "confetti",
+   "text": "are",
+   "start": 454,
+   "end": 457,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "confetti",
+   "text": "bald.",
+   "start": 457,
+   "end": 462,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 497,
+   "end": 501,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 501,
+   "end": 504,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "buy",
+   "start": 504,
+   "end": 508,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "new",
+   "start": 508,
+   "end": 511,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "stocks.",
+   "start": 511,
+   "end": 519,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "Your",
+   "start": 524,
+   "end": 525,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "hair",
+   "start": 525,
+   "end": 530,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "grows",
+   "start": 530,
+   "end": 536,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "back.",
+   "start": 536,
+   "end": 541,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 11,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "text": "advisor",
+     "start": 4,
+     "end": 11,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 11,
+   "end": 21,
+   "words": [
+    {
+     "text": "says",
+     "start": 11,
+     "end": 17,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 17,
+     "end": 21,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 21,
+   "end": 31,
+   "words": [
+    {
+     "text": "portfolio",
+     "start": 21,
+     "end": 31,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 31,
+   "end": 40,
+   "words": [
+    {
+     "text": "needs",
+     "start": 31,
+     "end": 37,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 37,
+     "end": 40,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 40,
+   "end": 49,
+   "words": [
+    {
+     "text": "haircut.",
+     "start": 40,
+     "end": 46,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 49,
+   "end": 56,
+   "words": [
+    {
+     "text": "So",
+     "start": 49,
+     "end": 50,
+     "emphasis": "gold"
+    },
+    {
+     "text": "you",
+     "start": 50,
+     "end": 53,
+     "emphasis": "gold"
+    },
+    {
+     "text": "go",
+     "start": 53,
+     "end": 56,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 56,
+   "end": 79,
+   "words": [
+    {
+     "text": "to",
+     "start": 56,
+     "end": 59,
+     "emphasis": "gold"
+    },
+    {
+     "text": "a",
+     "start": 59,
+     "end": 61,
+     "emphasis": "gold"
+    },
+    {
+     "text": "barber.",
+     "start": 61,
+     "end": 69,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 102,
+   "end": 117,
+   "words": [
+    {
+     "text": "You",
+     "start": 102,
+     "end": 105,
+     "emphasis": null
+    },
+    {
+     "text": "ask",
+     "start": 105,
+     "end": 112,
+     "emphasis": null
+    },
+    {
+     "text": "for",
+     "start": 112,
+     "end": 117,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 117,
+   "end": 130,
+   "words": [
+    {
+     "text": "ninety",
+     "start": 117,
+     "end": 124,
+     "emphasis": null
+    },
+    {
+     "text": "percent",
+     "start": 124,
+     "end": 130,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 130,
+   "end": 140,
+   "words": [
+    {
+     "text": "off.",
+     "start": 130,
+     "end": 136,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 140,
+   "end": 152,
+   "words": [
+    {
+     "text": "The",
+     "start": 140,
+     "end": 142,
+     "emphasis": "gold"
+    },
+    {
+     "text": "barber",
+     "start": 142,
+     "end": 149,
+     "emphasis": "gold"
+    },
+    {
+     "text": "is",
+     "start": 149,
+     "end": 152,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 152,
+   "end": 169,
+   "words": [
+    {
+     "text": "a",
+     "start": 152,
+     "end": 156,
+     "emphasis": "gold"
+    },
+    {
+     "text": "goat.",
+     "start": 156,
+     "end": 159,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 194,
+   "end": 209,
+   "words": [
+    {
+     "text": "He",
+     "start": 194,
+     "end": 197,
+     "emphasis": null
+    },
+    {
+     "text": "cuts",
+     "start": 197,
+     "end": 201,
+     "emphasis": null
+    },
+    {
+     "text": "ninety",
+     "start": 201,
+     "end": 209,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 209,
+   "end": 215,
+   "words": [
+    {
+     "text": "percent.",
+     "start": 209,
+     "end": 215,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 215,
+   "end": 235,
+   "words": [
+    {
+     "text": "Of",
+     "start": 215,
+     "end": 218,
+     "emphasis": "gold"
+    },
+    {
+     "text": "your",
+     "start": 218,
+     "end": 221,
+     "emphasis": "gold"
+    },
+    {
+     "text": "hair.",
+     "start": 221,
+     "end": 225,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 259,
+   "end": 272,
+   "words": [
+    {
+     "text": "You",
+     "start": 259,
+     "end": 263,
+     "emphasis": null
+    },
+    {
+     "text": "bring",
+     "start": 263,
+     "end": 269,
+     "emphasis": null
+    },
+    {
+     "text": "him",
+     "start": 269,
+     "end": 272,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 272,
+   "end": 284,
+   "words": [
+    {
+     "text": "your",
+     "start": 272,
+     "end": 275,
+     "emphasis": null
+    },
+    {
+     "text": "stocks",
+     "start": 275,
+     "end": 284,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 284,
+   "end": 293,
+   "words": [
+    {
+     "text": "too.",
+     "start": 284,
+     "end": 289,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 293,
+   "end": 306,
+   "words": [
+    {
+     "text": "Genius.",
+     "start": 293,
+     "end": 296,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 337,
+   "end": 348,
+   "words": [
+    {
+     "text": "He",
+     "start": 337,
+     "end": 340,
+     "emphasis": null
+    },
+    {
+     "text": "cuts",
+     "start": 340,
+     "end": 345,
+     "emphasis": null
+    },
+    {
+     "text": "them",
+     "start": 345,
+     "end": 348,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 348,
+   "end": 359,
+   "words": [
+    {
+     "text": "in",
+     "start": 348,
+     "end": 351,
+     "emphasis": null
+    },
+    {
+     "text": "half.",
+     "start": 351,
+     "end": 356,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 359,
+   "end": 369,
+   "words": [
+    {
+     "text": "Then",
+     "start": 359,
+     "end": 361,
+     "emphasis": "gold"
+    },
+    {
+     "text": "in",
+     "start": 361,
+     "end": 365,
+     "emphasis": "gold"
+    },
+    {
+     "text": "half",
+     "start": 365,
+     "end": 369,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 369,
+   "end": 386,
+   "words": [
+    {
+     "text": "again.",
+     "start": 369,
+     "end": 376,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 411,
+   "end": 421,
+   "words": [
+    {
+     "text": "Now",
+     "start": 411,
+     "end": 417,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 417,
+     "end": 421,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 421,
+   "end": 435,
+   "words": [
+    {
+     "text": "portfolio",
+     "start": 421,
+     "end": 430,
+     "emphasis": null
+    },
+    {
+     "text": "is",
+     "start": 430,
+     "end": 435,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 435,
+   "end": 445,
+   "words": [
+    {
+     "text": "confetti.",
+     "start": 435,
+     "end": 445,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 445,
+   "end": 457,
+   "words": [
+    {
+     "text": "And",
+     "start": 445,
+     "end": 451,
+     "emphasis": "gold"
+    },
+    {
+     "text": "you",
+     "start": 451,
+     "end": 457,
+     "emphasis": "gold"
+    },
+    {
+     "text": "are",
+     "start": 454,
+     "end": 457,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 457,
+   "end": 472,
+   "words": [
+    {
+     "text": "bald.",
+     "start": 457,
+     "end": 462,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 497,
+   "end": 508,
+   "words": [
+    {
+     "text": "So",
+     "start": 497,
+     "end": 501,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 501,
+     "end": 504,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 504,
+     "end": 508,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 508,
+   "end": 524,
+   "words": [
+    {
+     "text": "new",
+     "start": 508,
+     "end": 511,
+     "emphasis": null
+    },
+    {
+     "text": "stocks.",
+     "start": 511,
+     "end": 519,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 524,
+   "end": 530,
+   "words": [
+    {
+     "text": "Your",
+     "start": 524,
+     "end": 525,
+     "emphasis": "gold"
+    },
+    {
+     "text": "hair",
+     "start": 525,
+     "end": 530,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 530,
+   "end": 542,
+   "words": [
+    {
+     "text": "grows",
+     "start": 530,
+     "end": 536,
+     "emphasis": "gold"
+    },
+    {
+     "text": "back.",
+     "start": 536,
+     "end": 541,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "hook",
+  "text": "Your assets are liquid. Your house is a puddle.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 225,
+  "heard": "Your assets are liquid. Your house is a puddle.",
+  "take": 0,
+  "path": "samples/liquid/takes/hook-t0.wav"
+ },
+ {
+  "id": "car",
+  "text": "Your car is a puddle. So is your watch.",
+  "file": "car-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.16,
+  "wpm": 250,
+  "heard": "Your car is a puddle, so is your watch.",
+  "take": 0,
+  "path": "samples/liquid/takes/car-t0.wav"
+ },
+ {
+  "id": "bucket",
+  "text": "You scoop it into a bucket. A goat walks over.",
+  "file": "bucket-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 221,
+  "heard": "You scoop it into a bucket. A goat walks over.",
+  "take": 0,
+  "path": "samples/liquid/takes/bucket-t0.wav"
+ },
+ {
+  "id": "genius",
+  "text": "You hide it in the freezer. Genius.",
+  "file": "genius-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.0,
+  "wpm": 210,
+  "heard": "You hide it in the freezer. Genius.",
+  "take": 0,
+  "path": "samples/liquid/takes/genius-t0.wav"
+ },
+ {
+  "id": "eat",
+  "text": "The goat opens the freezer. He drinks everything.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 167,
+  "heard": "The goat opens the freezer. He drinks everything.",
+  "take": 0,
+  "path": "samples/liquid/takes/eat-t0.wav"
+ },
+ {
+  "id": "see",
+  "text": "Now your house is inside a goat. He's burping gold.",
+  "file": "see-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 214,
+  "heard": "Now your house is inside a goat. He's burping gold.",
+  "take": 0,
+  "path": "samples/liquid/takes/see-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So you buy a new house. It starts to melt.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.24,
+  "wpm": 268,
+  "heard": "So you buy a new house, it starts to melt.",
+  "take": 0,
+  "path": "samples/liquid/takes/loop-t0.wav"
+ }
+]

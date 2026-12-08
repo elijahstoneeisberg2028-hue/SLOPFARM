@@ -1,0 +1,46 @@
+[
+ {
+  "id": "hook",
+  "path": "samples/piggy/takes/hook-t0.wav"
+ },
+ {
+  "id": "twins",
+  "path": "samples/piggy/takes/twins-t0.wav"
+ },
+ {
+  "id": "faint",
+  "path": "samples/piggy/takes/faint-t2.wav"
+ },
+ {
+  "id": "doctor",
+  "path": "samples/piggy/takes/doctor-t4.wav"
+ },
+ {
+  "id": "sign",
+  "path": "samples/piggy/takes/sign-t4.wav"
+ },
+ {
+  "id": "compound",
+  "path": "samples/piggy/takes/compound-t2.wav"
+ },
+ {
+  "id": "fact",
+  "path": "samples/piggy/takes2/fact-t0.wav"
+ },
+ {
+  "id": "flood",
+  "path": "samples/piggy/takes2/flood-t0.wav"
+ },
+ {
+  "id": "boom",
+  "path": "samples/piggy/takes/boom-t5.wav"
+ },
+ {
+  "id": "bill",
+  "path": "samples/piggy/takes/bill-t0.wav"
+ },
+ {
+  "id": "loop",
+  "path": "samples/piggy/takes/loop-t2.wav"
+ }
+]

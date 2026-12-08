@@ -1,0 +1,1010 @@
+{
+ "fps": 30,
+ "end": 590,
+ "scenes": {
+  "hook": 0,
+  "car": 86,
+  "bucket": 164,
+  "genius": 258,
+  "eat": 339,
+  "see": 425,
+  "loop": 524
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "Your",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "assets",
+   "start": 4,
+   "end": 16,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "are",
+   "start": 16,
+   "end": 22,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "liquid.",
+   "start": 22,
+   "end": 31,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Your",
+   "start": 35,
+   "end": 37,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "house",
+   "start": 37,
+   "end": 45,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "is",
+   "start": 45,
+   "end": 49,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 49,
+   "end": 52,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "puddle.",
+   "start": 52,
+   "end": 61,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "car",
+   "text": "Your",
+   "start": 86,
+   "end": 90,
+   "emphasis": null
+  },
+  {
+   "scene": "car",
+   "text": "car",
+   "start": 90,
+   "end": 99,
+   "emphasis": null
+  },
+  {
+   "scene": "car",
+   "text": "is",
+   "start": 99,
+   "end": 103,
+   "emphasis": null
+  },
+  {
+   "scene": "car",
+   "text": "a",
+   "start": 103,
+   "end": 109,
+   "emphasis": null
+  },
+  {
+   "scene": "car",
+   "text": "puddle.",
+   "start": 109,
+   "end": 116,
+   "emphasis": null
+  },
+  {
+   "scene": "car",
+   "text": "So",
+   "start": 120,
+   "end": 123,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "car",
+   "text": "is",
+   "start": 123,
+   "end": 127,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "car",
+   "text": "your",
+   "start": 127,
+   "end": 132,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "car",
+   "text": "watch.",
+   "start": 132,
+   "end": 140,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bucket",
+   "text": "You",
+   "start": 164,
+   "end": 168,
+   "emphasis": null
+  },
+  {
+   "scene": "bucket",
+   "text": "scoop",
+   "start": 168,
+   "end": 179,
+   "emphasis": null
+  },
+  {
+   "scene": "bucket",
+   "text": "it",
+   "start": 179,
+   "end": 184,
+   "emphasis": null
+  },
+  {
+   "scene": "bucket",
+   "text": "into",
+   "start": 184,
+   "end": 189,
+   "emphasis": null
+  },
+  {
+   "scene": "bucket",
+   "text": "a",
+   "start": 189,
+   "end": 194,
+   "emphasis": null
+  },
+  {
+   "scene": "bucket",
+   "text": "bucket.",
+   "start": 194,
+   "end": 202,
+   "emphasis": null
+  },
+  {
+   "scene": "bucket",
+   "text": "A",
+   "start": 206,
+   "end": 208,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bucket",
+   "text": "goat",
+   "start": 208,
+   "end": 217,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bucket",
+   "text": "walks",
+   "start": 217,
+   "end": 227,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bucket",
+   "text": "over.",
+   "start": 227,
+   "end": 235,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "genius",
+   "text": "You",
+   "start": 258,
+   "end": 262,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "hide",
+   "start": 262,
+   "end": 270,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "it",
+   "start": 270,
+   "end": 274,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "in",
+   "start": 274,
+   "end": 278,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "the",
+   "start": 278,
+   "end": 281,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "freezer.",
+   "start": 281,
+   "end": 291,
+   "emphasis": null
+  },
+  {
+   "scene": "genius",
+   "text": "Genius.",
+   "start": 297,
+   "end": 300,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "eat",
+   "text": "The",
+   "start": 339,
+   "end": 342,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "goat",
+   "start": 342,
+   "end": 348,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "opens",
+   "start": 348,
+   "end": 359,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "the",
+   "start": 359,
+   "end": 364,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "freezer.",
+   "start": 364,
+   "end": 374,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "He",
+   "start": 380,
+   "end": 380,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "drinks",
+   "start": 380,
+   "end": 387,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "everything.",
+   "start": 387,
+   "end": 396,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "see",
+   "text": "Now",
+   "start": 425,
+   "end": 429,
+   "emphasis": null
+  },
+  {
+   "scene": "see",
+   "text": "your",
+   "start": 429,
+   "end": 434,
+   "emphasis": null
+  },
+  {
+   "scene": "see",
+   "text": "house",
+   "start": 434,
+   "end": 442,
+   "emphasis": null
+  },
+  {
+   "scene": "see",
+   "text": "is",
+   "start": 442,
+   "end": 448,
+   "emphasis": null
+  },
+  {
+   "scene": "see",
+   "text": "inside",
+   "start": 448,
+   "end": 457,
+   "emphasis": null
+  },
+  {
+   "scene": "see",
+   "text": "a",
+   "start": 457,
+   "end": 462,
+   "emphasis": null
+  },
+  {
+   "scene": "see",
+   "text": "goat.",
+   "start": 462,
+   "end": 470,
+   "emphasis": null
+  },
+  {
+   "scene": "see",
+   "text": "He's",
+   "start": 474,
+   "end": 480,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "see",
+   "text": "burping",
+   "start": 480,
+   "end": 490,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "see",
+   "text": "gold.",
+   "start": 490,
+   "end": 497,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 524,
+   "end": 529,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 529,
+   "end": 533,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "buy",
+   "start": 533,
+   "end": 539,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "a",
+   "start": 539,
+   "end": 543,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "new",
+   "start": 543,
+   "end": 546,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "house.",
+   "start": 546,
+   "end": 557,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "It",
+   "start": 562,
+   "end": 565,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "starts",
+   "start": 565,
+   "end": 574,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "to",
+   "start": 574,
+   "end": 580,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "melt.",
+   "start": 580,
+   "end": 586,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 16,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "text": "assets",
+     "start": 4,
+     "end": 16,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 16,
+   "end": 35,
+   "words": [
+    {
+     "text": "are",
+     "start": 16,
+     "end": 22,
+     "emphasis": null
+    },
+    {
+     "text": "liquid.",
+     "start": 22,
+     "end": 31,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 35,
+   "end": 49,
+   "words": [
+    {
+     "text": "Your",
+     "start": 35,
+     "end": 37,
+     "emphasis": "gold"
+    },
+    {
+     "text": "house",
+     "start": 37,
+     "end": 45,
+     "emphasis": "gold"
+    },
+    {
+     "text": "is",
+     "start": 45,
+     "end": 49,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 49,
+   "end": 71,
+   "words": [
+    {
+     "text": "a",
+     "start": 49,
+     "end": 52,
+     "emphasis": "gold"
+    },
+    {
+     "text": "puddle.",
+     "start": 52,
+     "end": 61,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 86,
+   "end": 103,
+   "words": [
+    {
+     "text": "Your",
+     "start": 86,
+     "end": 90,
+     "emphasis": null
+    },
+    {
+     "text": "car",
+     "start": 90,
+     "end": 99,
+     "emphasis": null
+    },
+    {
+     "text": "is",
+     "start": 99,
+     "end": 103,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 103,
+   "end": 120,
+   "words": [
+    {
+     "text": "a",
+     "start": 103,
+     "end": 109,
+     "emphasis": null
+    },
+    {
+     "text": "puddle.",
+     "start": 109,
+     "end": 116,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 120,
+   "end": 132,
+   "words": [
+    {
+     "text": "So",
+     "start": 120,
+     "end": 123,
+     "emphasis": "gold"
+    },
+    {
+     "text": "is",
+     "start": 123,
+     "end": 127,
+     "emphasis": "gold"
+    },
+    {
+     "text": "your",
+     "start": 127,
+     "end": 132,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 132,
+   "end": 150,
+   "words": [
+    {
+     "text": "watch.",
+     "start": 132,
+     "end": 140,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 164,
+   "end": 184,
+   "words": [
+    {
+     "text": "You",
+     "start": 164,
+     "end": 168,
+     "emphasis": null
+    },
+    {
+     "text": "scoop",
+     "start": 168,
+     "end": 179,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 179,
+     "end": 184,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 184,
+   "end": 206,
+   "words": [
+    {
+     "text": "into",
+     "start": 184,
+     "end": 189,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 189,
+     "end": 194,
+     "emphasis": null
+    },
+    {
+     "text": "bucket.",
+     "start": 194,
+     "end": 202,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 206,
+   "end": 227,
+   "words": [
+    {
+     "text": "A",
+     "start": 206,
+     "end": 208,
+     "emphasis": "gold"
+    },
+    {
+     "text": "goat",
+     "start": 208,
+     "end": 217,
+     "emphasis": "gold"
+    },
+    {
+     "text": "walks",
+     "start": 217,
+     "end": 227,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 227,
+   "end": 245,
+   "words": [
+    {
+     "text": "over.",
+     "start": 227,
+     "end": 235,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 258,
+   "end": 274,
+   "words": [
+    {
+     "text": "You",
+     "start": 258,
+     "end": 262,
+     "emphasis": null
+    },
+    {
+     "text": "hide",
+     "start": 262,
+     "end": 270,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 270,
+     "end": 274,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 274,
+   "end": 281,
+   "words": [
+    {
+     "text": "in",
+     "start": 274,
+     "end": 278,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 278,
+     "end": 281,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 281,
+   "end": 297,
+   "words": [
+    {
+     "text": "freezer.",
+     "start": 281,
+     "end": 291,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 297,
+   "end": 310,
+   "words": [
+    {
+     "text": "Genius.",
+     "start": 297,
+     "end": 300,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 339,
+   "end": 359,
+   "words": [
+    {
+     "text": "The",
+     "start": 339,
+     "end": 342,
+     "emphasis": null
+    },
+    {
+     "text": "goat",
+     "start": 342,
+     "end": 348,
+     "emphasis": null
+    },
+    {
+     "text": "opens",
+     "start": 348,
+     "end": 359,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 359,
+   "end": 380,
+   "words": [
+    {
+     "text": "the",
+     "start": 359,
+     "end": 364,
+     "emphasis": null
+    },
+    {
+     "text": "freezer.",
+     "start": 364,
+     "end": 374,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 380,
+   "end": 387,
+   "words": [
+    {
+     "text": "He",
+     "start": 380,
+     "end": 380,
+     "emphasis": "gold"
+    },
+    {
+     "text": "drinks",
+     "start": 380,
+     "end": 387,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 387,
+   "end": 406,
+   "words": [
+    {
+     "text": "everything.",
+     "start": 387,
+     "end": 396,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 425,
+   "end": 442,
+   "words": [
+    {
+     "text": "Now",
+     "start": 425,
+     "end": 429,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 429,
+     "end": 434,
+     "emphasis": null
+    },
+    {
+     "text": "house",
+     "start": 434,
+     "end": 442,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 442,
+   "end": 462,
+   "words": [
+    {
+     "text": "is",
+     "start": 442,
+     "end": 448,
+     "emphasis": null
+    },
+    {
+     "text": "inside",
+     "start": 448,
+     "end": 457,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 457,
+     "end": 462,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 462,
+   "end": 474,
+   "words": [
+    {
+     "text": "goat.",
+     "start": 462,
+     "end": 470,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 474,
+   "end": 490,
+   "words": [
+    {
+     "text": "He's",
+     "start": 474,
+     "end": 480,
+     "emphasis": "gold"
+    },
+    {
+     "text": "burping",
+     "start": 480,
+     "end": 490,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 490,
+   "end": 507,
+   "words": [
+    {
+     "text": "gold.",
+     "start": 490,
+     "end": 497,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 524,
+   "end": 539,
+   "words": [
+    {
+     "text": "So",
+     "start": 524,
+     "end": 529,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 529,
+     "end": 533,
+     "emphasis": null
+    },
+    {
+     "text": "buy",
+     "start": 533,
+     "end": 539,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 539,
+   "end": 562,
+   "words": [
+    {
+     "text": "a",
+     "start": 539,
+     "end": 543,
+     "emphasis": null
+    },
+    {
+     "text": "new",
+     "start": 543,
+     "end": 546,
+     "emphasis": null
+    },
+    {
+     "text": "house.",
+     "start": 546,
+     "end": 557,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 562,
+   "end": 580,
+   "words": [
+    {
+     "text": "It",
+     "start": 562,
+     "end": 565,
+     "emphasis": "gold"
+    },
+    {
+     "text": "starts",
+     "start": 565,
+     "end": 574,
+     "emphasis": "gold"
+    },
+    {
+     "text": "to",
+     "start": 574,
+     "end": 580,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 580,
+   "end": 590,
+   "words": [
+    {
+     "text": "melt.",
+     "start": 580,
+     "end": 586,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

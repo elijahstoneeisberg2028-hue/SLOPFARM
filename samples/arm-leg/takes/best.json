@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "Your new phone cost an arm and a leg. Worth it.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 275,
+  "heard": "Your new phone cost an arm and a leg. Worth it.",
+  "take": 0,
+  "path": "samples/arm-leg/takes/hook-t0.wav"
+ },
+ {
+  "id": "case",
+  "text": "The cashier is Chewbert. He wants your other arm. For the case.",
+  "file": "case-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.96,
+  "wpm": 243,
+  "heard": "The cashier is Chewbert. He wants your other arm for the case.",
+  "take": 0,
+  "path": "samples/arm-leg/takes/case-t0.wav"
+ },
+ {
+  "id": "genius1",
+  "text": "You pay. Now you can't hold the phone. Genius.",
+  "file": "genius1-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 188,
+  "heard": "You pay, now you can't hold the phone. Genius.",
+  "take": 0,
+  "path": "samples/arm-leg/takes/genius1-t0.wav"
+ },
+ {
+  "id": "insurance",
+  "text": "He says the screen will break. Insurance is one leg.",
+  "file": "insurance-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.04,
+  "wpm": 197,
+  "heard": "He says the screen will break. Insurance is one leg.",
+  "take": 0,
+  "path": "samples/arm-leg/takes/insurance-t0.wav"
+ },
+ {
+  "id": "genius2",
+  "text": "You can't walk. You can't fall. You can't break it. Genius.",
+  "file": "genius2-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.04,
+  "wpm": 217,
+  "heard": "You can't walk, you can't fall, you can't break it. Genius.",
+  "take": 0,
+  "path": "samples/arm-leg/takes/genius2-t0.wav"
+ },
+ {
+  "id": "face",
+  "text": "Then the phone locks. It needs your face.",
+  "file": "face-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.16,
+  "wpm": 222,
+  "heard": "Then the phone locks. It needs your face.",
+  "take": 0,
+  "path": "samples/arm-leg/takes/face-t0.wav"
+ },
+ {
+  "id": "deal",
+  "text": "He offers a deal. Trade in your face for the new model.",
+  "file": "deal-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 257,
+  "heard": "He offers a deal, trade in your face for the new model.",
+  "take": 0,
+  "path": "samples/arm-leg/takes/deal-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "You say yes. Worth it.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.36,
+  "wpm": 221,
+  "heard": "You say yes, worth it.",
+  "take": 0,
+  "path": "samples/arm-leg/takes/loop-t0.wav"
+ }
+]

@@ -1,0 +1,1125 @@
+{
+ "fps": 30,
+ "end": 490,
+ "scenes": {
+  "hook": 0,
+  "tape": 85,
+  "hustle": 157,
+  "repo": 250,
+  "snip": 320,
+  "orbit": 372,
+  "loop": 438
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "sold",
+   "start": 4,
+   "end": 11,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 11,
+   "end": 15,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "gravity",
+   "start": 15,
+   "end": 23,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "for",
+   "start": 23,
+   "end": 31,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "fifty",
+   "start": 31,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "thousand",
+   "start": 38,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "dollars.",
+   "start": 49,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Genius.",
+   "start": 63,
+   "end": 68,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "tape",
+   "text": "You",
+   "start": 85,
+   "end": 88,
+   "emphasis": null
+  },
+  {
+   "scene": "tape",
+   "text": "tape",
+   "start": 88,
+   "end": 94,
+   "emphasis": null
+  },
+  {
+   "scene": "tape",
+   "text": "bowling",
+   "start": 94,
+   "end": 103,
+   "emphasis": null
+  },
+  {
+   "scene": "tape",
+   "text": "balls",
+   "start": 103,
+   "end": 111,
+   "emphasis": null
+  },
+  {
+   "scene": "tape",
+   "text": "to",
+   "start": 111,
+   "end": 115,
+   "emphasis": null
+  },
+  {
+   "scene": "tape",
+   "text": "your",
+   "start": 115,
+   "end": 118,
+   "emphasis": null
+  },
+  {
+   "scene": "tape",
+   "text": "feet.",
+   "start": 118,
+   "end": 123,
+   "emphasis": null
+  },
+  {
+   "scene": "tape",
+   "text": "Just",
+   "start": 123,
+   "end": 130,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tape",
+   "text": "to",
+   "start": 130,
+   "end": 133,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tape",
+   "text": "stay",
+   "start": 133,
+   "end": 138,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tape",
+   "text": "down.",
+   "start": 138,
+   "end": 145,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hustle",
+   "text": "The",
+   "start": 157,
+   "end": 160,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "space",
+   "start": 160,
+   "end": 167,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "agency",
+   "start": 167,
+   "end": 178,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "pays",
+   "start": 178,
+   "end": 185,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "you",
+   "start": 185,
+   "end": 189,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "ten",
+   "start": 189,
+   "end": 194,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "grand",
+   "start": 194,
+   "end": 200,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "a",
+   "start": 200,
+   "end": 205,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "minute.",
+   "start": 205,
+   "end": 211,
+   "emphasis": null
+  },
+  {
+   "scene": "hustle",
+   "text": "To",
+   "start": 211,
+   "end": 218,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hustle",
+   "text": "test",
+   "start": 218,
+   "end": 223,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hustle",
+   "text": "space",
+   "start": 223,
+   "end": 232,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hustle",
+   "text": "food.",
+   "start": 232,
+   "end": 240,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "repo",
+   "text": "Then",
+   "start": 250,
+   "end": 254,
+   "emphasis": null
+  },
+  {
+   "scene": "repo",
+   "text": "you",
+   "start": 254,
+   "end": 257,
+   "emphasis": null
+  },
+  {
+   "scene": "repo",
+   "text": "miss",
+   "start": 257,
+   "end": 261,
+   "emphasis": null
+  },
+  {
+   "scene": "repo",
+   "text": "one",
+   "start": 261,
+   "end": 267,
+   "emphasis": null
+  },
+  {
+   "scene": "repo",
+   "text": "payment.",
+   "start": 267,
+   "end": 276,
+   "emphasis": null
+  },
+  {
+   "scene": "repo",
+   "text": "The",
+   "start": 281,
+   "end": 282,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "repo",
+   "text": "repo",
+   "start": 282,
+   "end": 288,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "repo",
+   "text": "agent",
+   "start": 288,
+   "end": 296,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "repo",
+   "text": "is",
+   "start": 296,
+   "end": 302,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "repo",
+   "text": "Chewbert.",
+   "start": 302,
+   "end": 310,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "snip",
+   "text": "He",
+   "start": 320,
+   "end": 322,
+   "emphasis": null
+  },
+  {
+   "scene": "snip",
+   "text": "cuts",
+   "start": 322,
+   "end": 329,
+   "emphasis": null
+  },
+  {
+   "scene": "snip",
+   "text": "the",
+   "start": 329,
+   "end": 333,
+   "emphasis": null
+  },
+  {
+   "scene": "snip",
+   "text": "tape.",
+   "start": 333,
+   "end": 340,
+   "emphasis": null
+  },
+  {
+   "scene": "snip",
+   "text": "You",
+   "start": 343,
+   "end": 345,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "snip",
+   "text": "shoot",
+   "start": 345,
+   "end": 350,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "snip",
+   "text": "through",
+   "start": 350,
+   "end": 354,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "snip",
+   "text": "the",
+   "start": 354,
+   "end": 358,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "snip",
+   "text": "roof.",
+   "start": 358,
+   "end": 362,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "orbit",
+   "text": "Your",
+   "start": 372,
+   "end": 376,
+   "emphasis": null
+  },
+  {
+   "scene": "orbit",
+   "text": "briefcase",
+   "start": 376,
+   "end": 388,
+   "emphasis": null
+  },
+  {
+   "scene": "orbit",
+   "text": "floats",
+   "start": 388,
+   "end": 395,
+   "emphasis": null
+  },
+  {
+   "scene": "orbit",
+   "text": "off",
+   "start": 395,
+   "end": 402,
+   "emphasis": null
+  },
+  {
+   "scene": "orbit",
+   "text": "into",
+   "start": 402,
+   "end": 407,
+   "emphasis": null
+  },
+  {
+   "scene": "orbit",
+   "text": "space.",
+   "start": 407,
+   "end": 414,
+   "emphasis": null
+  },
+  {
+   "scene": "orbit",
+   "text": "You're",
+   "start": 419,
+   "end": 422,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "orbit",
+   "text": "broke.",
+   "start": 422,
+   "end": 427,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "You",
+   "start": 438,
+   "end": 441,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "drift",
+   "start": 441,
+   "end": 447,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "back",
+   "start": 447,
+   "end": 454,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "home",
+   "start": 454,
+   "end": 459,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "through",
+   "start": 459,
+   "end": 464,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 464,
+   "end": 468,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "hole,",
+   "start": 468,
+   "end": 474,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "which",
+   "start": 475,
+   "end": 478,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "is",
+   "start": 478,
+   "end": 483,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "why",
+   "start": 483,
+   "end": 488,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 15,
+   "words": [
+    {
+     "text": "You",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "text": "sold",
+     "start": 4,
+     "end": 11,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 11,
+     "end": 15,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 15,
+   "end": 31,
+   "words": [
+    {
+     "text": "gravity",
+     "start": 15,
+     "end": 23,
+     "emphasis": null
+    },
+    {
+     "text": "for",
+     "start": 23,
+     "end": 31,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 31,
+   "end": 49,
+   "words": [
+    {
+     "text": "fifty",
+     "start": 31,
+     "end": 58,
+     "emphasis": null
+    },
+    {
+     "text": "thousand",
+     "start": 38,
+     "end": 58,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 49,
+   "end": 63,
+   "words": [
+    {
+     "text": "dollars.",
+     "start": 49,
+     "end": 58,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 63,
+   "end": 78,
+   "words": [
+    {
+     "text": "Genius.",
+     "start": 63,
+     "end": 68,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 85,
+   "end": 94,
+   "words": [
+    {
+     "text": "You",
+     "start": 85,
+     "end": 88,
+     "emphasis": null
+    },
+    {
+     "text": "tape",
+     "start": 88,
+     "end": 94,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 94,
+   "end": 111,
+   "words": [
+    {
+     "text": "bowling",
+     "start": 94,
+     "end": 103,
+     "emphasis": null
+    },
+    {
+     "text": "balls",
+     "start": 103,
+     "end": 111,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 111,
+   "end": 123,
+   "words": [
+    {
+     "text": "to",
+     "start": 111,
+     "end": 115,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 115,
+     "end": 118,
+     "emphasis": null
+    },
+    {
+     "text": "feet.",
+     "start": 118,
+     "end": 123,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 123,
+   "end": 138,
+   "words": [
+    {
+     "text": "Just",
+     "start": 123,
+     "end": 130,
+     "emphasis": "gold"
+    },
+    {
+     "text": "to",
+     "start": 130,
+     "end": 133,
+     "emphasis": "gold"
+    },
+    {
+     "text": "stay",
+     "start": 133,
+     "end": 138,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 138,
+   "end": 155,
+   "words": [
+    {
+     "text": "down.",
+     "start": 138,
+     "end": 145,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 157,
+   "end": 167,
+   "words": [
+    {
+     "text": "The",
+     "start": 157,
+     "end": 160,
+     "emphasis": null
+    },
+    {
+     "text": "space",
+     "start": 160,
+     "end": 167,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 167,
+   "end": 185,
+   "words": [
+    {
+     "text": "agency",
+     "start": 167,
+     "end": 178,
+     "emphasis": null
+    },
+    {
+     "text": "pays",
+     "start": 178,
+     "end": 185,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 185,
+   "end": 200,
+   "words": [
+    {
+     "text": "you",
+     "start": 185,
+     "end": 189,
+     "emphasis": null
+    },
+    {
+     "text": "ten",
+     "start": 189,
+     "end": 194,
+     "emphasis": null
+    },
+    {
+     "text": "grand",
+     "start": 194,
+     "end": 200,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 200,
+   "end": 211,
+   "words": [
+    {
+     "text": "a",
+     "start": 200,
+     "end": 205,
+     "emphasis": null
+    },
+    {
+     "text": "minute.",
+     "start": 205,
+     "end": 211,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 211,
+   "end": 232,
+   "words": [
+    {
+     "text": "To",
+     "start": 211,
+     "end": 218,
+     "emphasis": "gold"
+    },
+    {
+     "text": "test",
+     "start": 218,
+     "end": 223,
+     "emphasis": "gold"
+    },
+    {
+     "text": "space",
+     "start": 223,
+     "end": 232,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 232,
+   "end": 250,
+   "words": [
+    {
+     "text": "food.",
+     "start": 232,
+     "end": 240,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 250,
+   "end": 261,
+   "words": [
+    {
+     "text": "Then",
+     "start": 250,
+     "end": 254,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 254,
+     "end": 257,
+     "emphasis": null
+    },
+    {
+     "text": "miss",
+     "start": 257,
+     "end": 261,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 261,
+   "end": 281,
+   "words": [
+    {
+     "text": "one",
+     "start": 261,
+     "end": 267,
+     "emphasis": null
+    },
+    {
+     "text": "payment.",
+     "start": 267,
+     "end": 276,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 281,
+   "end": 296,
+   "words": [
+    {
+     "text": "The",
+     "start": 281,
+     "end": 282,
+     "emphasis": "gold"
+    },
+    {
+     "text": "repo",
+     "start": 282,
+     "end": 288,
+     "emphasis": "gold"
+    },
+    {
+     "text": "agent",
+     "start": 288,
+     "end": 296,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 296,
+   "end": 320,
+   "words": [
+    {
+     "text": "is",
+     "start": 296,
+     "end": 302,
+     "emphasis": "gold"
+    },
+    {
+     "text": "Chewbert.",
+     "start": 302,
+     "end": 310,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 320,
+   "end": 333,
+   "words": [
+    {
+     "text": "He",
+     "start": 320,
+     "end": 322,
+     "emphasis": null
+    },
+    {
+     "text": "cuts",
+     "start": 322,
+     "end": 329,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 329,
+     "end": 333,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 333,
+   "end": 343,
+   "words": [
+    {
+     "text": "tape.",
+     "start": 333,
+     "end": 340,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 343,
+   "end": 350,
+   "words": [
+    {
+     "text": "You",
+     "start": 343,
+     "end": 345,
+     "emphasis": "gold"
+    },
+    {
+     "text": "shoot",
+     "start": 345,
+     "end": 350,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 350,
+   "end": 358,
+   "words": [
+    {
+     "text": "through",
+     "start": 350,
+     "end": 354,
+     "emphasis": "gold"
+    },
+    {
+     "text": "the",
+     "start": 354,
+     "end": 358,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 358,
+   "end": 372,
+   "words": [
+    {
+     "text": "roof.",
+     "start": 358,
+     "end": 362,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 372,
+   "end": 388,
+   "words": [
+    {
+     "text": "Your",
+     "start": 372,
+     "end": 376,
+     "emphasis": null
+    },
+    {
+     "text": "briefcase",
+     "start": 376,
+     "end": 388,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 388,
+   "end": 402,
+   "words": [
+    {
+     "text": "floats",
+     "start": 388,
+     "end": 395,
+     "emphasis": null
+    },
+    {
+     "text": "off",
+     "start": 395,
+     "end": 402,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 402,
+   "end": 419,
+   "words": [
+    {
+     "text": "into",
+     "start": 402,
+     "end": 407,
+     "emphasis": null
+    },
+    {
+     "text": "space.",
+     "start": 407,
+     "end": 414,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 419,
+   "end": 437,
+   "words": [
+    {
+     "text": "You're",
+     "start": 419,
+     "end": 422,
+     "emphasis": "gold"
+    },
+    {
+     "text": "broke.",
+     "start": 422,
+     "end": 427,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 438,
+   "end": 454,
+   "words": [
+    {
+     "text": "You",
+     "start": 438,
+     "end": 441,
+     "emphasis": null
+    },
+    {
+     "text": "drift",
+     "start": 441,
+     "end": 447,
+     "emphasis": null
+    },
+    {
+     "text": "back",
+     "start": 447,
+     "end": 454,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 454,
+   "end": 464,
+   "words": [
+    {
+     "text": "home",
+     "start": 454,
+     "end": 459,
+     "emphasis": null
+    },
+    {
+     "text": "through",
+     "start": 459,
+     "end": 464,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 464,
+   "end": 475,
+   "words": [
+    {
+     "text": "the",
+     "start": 464,
+     "end": 468,
+     "emphasis": null
+    },
+    {
+     "text": "hole,",
+     "start": 468,
+     "end": 474,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 475,
+   "end": 490,
+   "words": [
+    {
+     "text": "which",
+     "start": 475,
+     "end": 478,
+     "emphasis": "gold"
+    },
+    {
+     "text": "is",
+     "start": 478,
+     "end": 483,
+     "emphasis": "gold"
+    },
+    {
+     "text": "why",
+     "start": 483,
+     "end": 488,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}
