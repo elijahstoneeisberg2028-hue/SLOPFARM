@@ -1,0 +1,80 @@
+{
+  "title": "Money Mistakes - The Blink Tax",
+  "note": "FICTIONAL comedy. Made-up characters and rules; no brands.",
+  "comp": "Blink",
+  "out": "money-mistakes-44-blink-tax",
+  "seed": 44,
+  "tempo": 1.2,
+  "musicStop": [
+    "crash",
+    "blink"
+  ],
+  "musicResume": [
+    "loop",
+    "again"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You get **a hundred grand** every minute you don't blink. *Easy money.*",
+      "pause": 0.25
+    },
+    {
+      "id": "stack",
+      "text": "You tape your eyes open and **Chewbert** watches the clock. *Six million before lunch.*",
+      "pause": 0.25
+    },
+    {
+      "id": "contract",
+      "text": "Then **Chewbert** slams down the fine print. *One blink loses everything and doubles the debt.*",
+      "pause": 0.25
+    },
+    {
+      "id": "onions",
+      "text": "Now your eyes are bone dry, **Chewbert** is chopping onions, and your *eyelid starts twitching.*",
+      "pause": 0.25
+    },
+    {
+      "id": "crash",
+      "text": "One drop of sweat hits your eye, you *blink*, and now you owe **twenty-eight million dollars.**",
+      "pause": 0.25
+    },
+    {
+      "id": "loop",
+      "text": "So **Chewbert** hands you fresh tape and starts the timer *again.*",
+      "pause": 0
+    }
+  ],
+  "sfx": [
+    ["chaching", "hook", "grand", 0, 0.35],
+    ["ding", "hook", "Easy", 0, 0.25],
+    ["chaching", "stack", "Six", 0, 0.35],
+    ["boom", "contract", "slams", 0, 0.4],
+    ["siren", "contract", "doubles", 0, 0.22],
+    ["scratch", "onions", "dry", 0, 0.3],
+    ["tick", "onions", "twitching", 0, 0.35],
+    ["splash", "crash", "sweat", 0, 0.35],
+    ["crash", "crash", "blink", 0, 0.45],
+    ["sadtrombone", "crash", "twenty-eight", 0, 0.3],
+    ["whoosh", "loop", "again", 0, 0.3]
+  ],
+  "hear": {
+    "chewbird": "chewbert",
+    "schubert": "chewbert",
+    "28": "twenty eight"
+  },
+  "post": {
+    "title": "You Get $100,000 Every Minute You Don't Blink",
+    "description": "You get $100,000 every minute you don't blink — until Chewbert brings out the fine print. 🐐💰\n\nWatch the eyelid stability bar at the top. 👇\n\nFictional 3D comedy sketch. All characters and rules are made up.\n\n#shorts #comedy #chewbert",
+    "tags": [
+      "don't blink challenge",
+      "100000 dollars",
+      "money glitch",
+      "chewbert",
+      "goat",
+      "3d animation",
+      "comedy",
+      "shorts"
+    ]
+  }
+}

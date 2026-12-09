@@ -1,0 +1,1376 @@
+{
+ "fps": 30,
+ "end": 577,
+ "scenes": {
+  "hook": 0,
+  "runners": 82,
+  "power": 146,
+  "agent": 248,
+  "broom": 313,
+  "launch": 375,
+  "lawn": 449,
+  "loop": 515
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "put",
+   "start": 3,
+   "end": 6,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 6,
+   "end": 9,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "toll",
+   "start": 9,
+   "end": 13,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "revolving",
+   "start": 13,
+   "end": 24,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "door",
+   "start": 24,
+   "end": 30,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "at",
+   "start": 30,
+   "end": 33,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "the",
+   "start": 33,
+   "end": 35,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "start",
+   "start": 35,
+   "end": 41,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "of",
+   "start": 41,
+   "end": 44,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 44,
+   "end": 46,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "marathon.",
+   "start": 46,
+   "end": 56,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Genius.",
+   "start": 61,
+   "end": 64,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "runners",
+   "text": "Ten",
+   "start": 82,
+   "end": 98,
+   "emphasis": null
+  },
+  {
+   "scene": "runners",
+   "text": "thousand",
+   "start": 86,
+   "end": 98,
+   "emphasis": null
+  },
+  {
+   "scene": "runners",
+   "text": "runners.",
+   "start": 98,
+   "end": 104,
+   "emphasis": null
+  },
+  {
+   "scene": "runners",
+   "text": "Twenty",
+   "start": 110,
+   "end": 118,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "runners",
+   "text": "five",
+   "start": 115,
+   "end": 118,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "runners",
+   "text": "cents",
+   "start": 118,
+   "end": 127,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "runners",
+   "text": "each.",
+   "start": 127,
+   "end": 133,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "power",
+   "text": "They",
+   "start": 146,
+   "end": 150,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "spin",
+   "start": 150,
+   "end": 158,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "it",
+   "start": 158,
+   "end": 163,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "so",
+   "start": 163,
+   "end": 168,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "fast",
+   "start": 168,
+   "end": 177,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "it",
+   "start": 177,
+   "end": 182,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "powers",
+   "start": 182,
+   "end": 188,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "the",
+   "start": 188,
+   "end": 192,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "whole",
+   "start": 192,
+   "end": 196,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "city.",
+   "start": 196,
+   "end": 204,
+   "emphasis": null
+  },
+  {
+   "scene": "power",
+   "text": "The",
+   "start": 209,
+   "end": 210,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "power",
+   "text": "city",
+   "start": 210,
+   "end": 215,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "power",
+   "text": "pays",
+   "start": 215,
+   "end": 222,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "power",
+   "text": "you",
+   "start": 222,
+   "end": 226,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "power",
+   "text": "millions.",
+   "start": 226,
+   "end": 233,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "agent",
+   "text": "Then",
+   "start": 248,
+   "end": 252,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "the",
+   "start": 252,
+   "end": 257,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "grid",
+   "start": 257,
+   "end": 261,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "inspector",
+   "start": 261,
+   "end": 272,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "shows",
+   "start": 272,
+   "end": 281,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "up.",
+   "start": 281,
+   "end": 287,
+   "emphasis": null
+  },
+  {
+   "scene": "agent",
+   "text": "It's",
+   "start": 291,
+   "end": 296,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "agent",
+   "text": "Chewbert.",
+   "start": 296,
+   "end": 303,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "broom",
+   "text": "He",
+   "start": 313,
+   "end": 315,
+   "emphasis": null
+  },
+  {
+   "scene": "broom",
+   "text": "jams",
+   "start": 315,
+   "end": 322,
+   "emphasis": null
+  },
+  {
+   "scene": "broom",
+   "text": "a",
+   "start": 322,
+   "end": 326,
+   "emphasis": null
+  },
+  {
+   "scene": "broom",
+   "text": "broom",
+   "start": 326,
+   "end": 334,
+   "emphasis": null
+  },
+  {
+   "scene": "broom",
+   "text": "in",
+   "start": 334,
+   "end": 337,
+   "emphasis": null
+  },
+  {
+   "scene": "broom",
+   "text": "the",
+   "start": 337,
+   "end": 340,
+   "emphasis": null
+  },
+  {
+   "scene": "broom",
+   "text": "door.",
+   "start": 340,
+   "end": 346,
+   "emphasis": null
+  },
+  {
+   "scene": "broom",
+   "text": "Bad",
+   "start": 350,
+   "end": 353,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "broom",
+   "text": "idea.",
+   "start": 353,
+   "end": 362,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "launch",
+   "text": "It",
+   "start": 375,
+   "end": 378,
+   "emphasis": null
+  },
+  {
+   "scene": "launch",
+   "text": "takes",
+   "start": 378,
+   "end": 384,
+   "emphasis": null
+  },
+  {
+   "scene": "launch",
+   "text": "off",
+   "start": 384,
+   "end": 390,
+   "emphasis": null
+  },
+  {
+   "scene": "launch",
+   "text": "like",
+   "start": 390,
+   "end": 393,
+   "emphasis": null
+  },
+  {
+   "scene": "launch",
+   "text": "a",
+   "start": 393,
+   "end": 396,
+   "emphasis": null
+  },
+  {
+   "scene": "launch",
+   "text": "helicopter.",
+   "start": 396,
+   "end": 410,
+   "emphasis": null
+  },
+  {
+   "scene": "launch",
+   "text": "With",
+   "start": 410,
+   "end": 418,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "launch",
+   "text": "your",
+   "start": 418,
+   "end": 422,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "launch",
+   "text": "money",
+   "start": 422,
+   "end": 428,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "launch",
+   "text": "inside.",
+   "start": 428,
+   "end": 437,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lawn",
+   "text": "Your",
+   "start": 449,
+   "end": 453,
+   "emphasis": null
+  },
+  {
+   "scene": "lawn",
+   "text": "cash",
+   "start": 453,
+   "end": 462,
+   "emphasis": null
+  },
+  {
+   "scene": "lawn",
+   "text": "rains",
+   "start": 462,
+   "end": 471,
+   "emphasis": null
+  },
+  {
+   "scene": "lawn",
+   "text": "onto",
+   "start": 471,
+   "end": 478,
+   "emphasis": null
+  },
+  {
+   "scene": "lawn",
+   "text": "the",
+   "start": 478,
+   "end": 481,
+   "emphasis": null
+  },
+  {
+   "scene": "lawn",
+   "text": "goat's",
+   "start": 481,
+   "end": 489,
+   "emphasis": null
+  },
+  {
+   "scene": "lawn",
+   "text": "lawn.",
+   "start": 489,
+   "end": 492,
+   "emphasis": null
+  },
+  {
+   "scene": "lawn",
+   "text": "You're",
+   "start": 495,
+   "end": 500,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lawn",
+   "text": "broke.",
+   "start": 500,
+   "end": 505,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "The",
+   "start": 515,
+   "end": 518,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "door",
+   "start": 518,
+   "end": 524,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "lands",
+   "start": 524,
+   "end": 532,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "back",
+   "start": 532,
+   "end": 539,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "at",
+   "start": 539,
+   "end": 544,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 544,
+   "end": 547,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "starting",
+   "start": 547,
+   "end": 554,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "line,",
+   "start": 554,
+   "end": 562,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "which",
+   "start": 564,
+   "end": 566,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "is",
+   "start": 566,
+   "end": 571,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "why",
+   "start": 571,
+   "end": 577,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 9,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "put",
+     "start": 3,
+     "end": 6,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "a",
+     "start": 6,
+     "end": 9,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "end": 24,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "toll",
+     "start": 9,
+     "end": 13,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "revolving",
+     "start": 13,
+     "end": 24,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 24,
+   "end": 35,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "door",
+     "start": 24,
+     "end": 30,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "at",
+     "start": 30,
+     "end": 33,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "the",
+     "start": 33,
+     "end": 35,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 35,
+   "end": 46,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "start",
+     "start": 35,
+     "end": 41,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "of",
+     "start": 41,
+     "end": 44,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "a",
+     "start": 44,
+     "end": 46,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 46,
+   "end": 61,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "marathon.",
+     "start": 46,
+     "end": 56,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "end": 82,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Genius.",
+     "start": 61,
+     "end": 64,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 82,
+   "end": 110,
+   "words": [
+    {
+     "scene": "runners",
+     "text": "Ten",
+     "start": 82,
+     "end": 98,
+     "emphasis": null
+    },
+    {
+     "scene": "runners",
+     "text": "thousand",
+     "start": 86,
+     "end": 98,
+     "emphasis": null
+    },
+    {
+     "scene": "runners",
+     "text": "runners.",
+     "start": 98,
+     "end": 104,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 110,
+   "end": 127,
+   "words": [
+    {
+     "scene": "runners",
+     "text": "Twenty",
+     "start": 110,
+     "end": 118,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "runners",
+     "text": "five",
+     "start": 115,
+     "end": 118,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "runners",
+     "text": "cents",
+     "start": 118,
+     "end": 127,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 127,
+   "end": 146,
+   "words": [
+    {
+     "scene": "runners",
+     "text": "each.",
+     "start": 127,
+     "end": 133,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 146,
+   "end": 163,
+   "words": [
+    {
+     "scene": "power",
+     "text": "They",
+     "start": 146,
+     "end": 150,
+     "emphasis": null
+    },
+    {
+     "scene": "power",
+     "text": "spin",
+     "start": 150,
+     "end": 158,
+     "emphasis": null
+    },
+    {
+     "scene": "power",
+     "text": "it",
+     "start": 158,
+     "end": 163,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 163,
+   "end": 182,
+   "words": [
+    {
+     "scene": "power",
+     "text": "so",
+     "start": 163,
+     "end": 168,
+     "emphasis": null
+    },
+    {
+     "scene": "power",
+     "text": "fast",
+     "start": 168,
+     "end": 177,
+     "emphasis": null
+    },
+    {
+     "scene": "power",
+     "text": "it",
+     "start": 177,
+     "end": 182,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 182,
+   "end": 196,
+   "words": [
+    {
+     "scene": "power",
+     "text": "powers",
+     "start": 182,
+     "end": 188,
+     "emphasis": null
+    },
+    {
+     "scene": "power",
+     "text": "the",
+     "start": 188,
+     "end": 192,
+     "emphasis": null
+    },
+    {
+     "scene": "power",
+     "text": "whole",
+     "start": 192,
+     "end": 196,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 196,
+   "end": 209,
+   "words": [
+    {
+     "scene": "power",
+     "text": "city.",
+     "start": 196,
+     "end": 204,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 209,
+   "end": 222,
+   "words": [
+    {
+     "scene": "power",
+     "text": "The",
+     "start": 209,
+     "end": 210,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "power",
+     "text": "city",
+     "start": 210,
+     "end": 215,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "power",
+     "text": "pays",
+     "start": 215,
+     "end": 222,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 222,
+   "end": 248,
+   "words": [
+    {
+     "scene": "power",
+     "text": "you",
+     "start": 222,
+     "end": 226,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "power",
+     "text": "millions.",
+     "start": 226,
+     "end": 233,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 248,
+   "end": 261,
+   "words": [
+    {
+     "scene": "agent",
+     "text": "Then",
+     "start": 248,
+     "end": 252,
+     "emphasis": null
+    },
+    {
+     "scene": "agent",
+     "text": "the",
+     "start": 252,
+     "end": 257,
+     "emphasis": null
+    },
+    {
+     "scene": "agent",
+     "text": "grid",
+     "start": 257,
+     "end": 261,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 261,
+   "end": 281,
+   "words": [
+    {
+     "scene": "agent",
+     "text": "inspector",
+     "start": 261,
+     "end": 272,
+     "emphasis": null
+    },
+    {
+     "scene": "agent",
+     "text": "shows",
+     "start": 272,
+     "end": 281,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 281,
+   "end": 291,
+   "words": [
+    {
+     "scene": "agent",
+     "text": "up.",
+     "start": 281,
+     "end": 287,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 291,
+   "end": 313,
+   "words": [
+    {
+     "scene": "agent",
+     "text": "It's",
+     "start": 291,
+     "end": 296,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "agent",
+     "text": "Chewbert.",
+     "start": 296,
+     "end": 303,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 313,
+   "end": 326,
+   "words": [
+    {
+     "scene": "broom",
+     "text": "He",
+     "start": 313,
+     "end": 315,
+     "emphasis": null
+    },
+    {
+     "scene": "broom",
+     "text": "jams",
+     "start": 315,
+     "end": 322,
+     "emphasis": null
+    },
+    {
+     "scene": "broom",
+     "text": "a",
+     "start": 322,
+     "end": 326,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 326,
+   "end": 340,
+   "words": [
+    {
+     "scene": "broom",
+     "text": "broom",
+     "start": 326,
+     "end": 334,
+     "emphasis": null
+    },
+    {
+     "scene": "broom",
+     "text": "in",
+     "start": 334,
+     "end": 337,
+     "emphasis": null
+    },
+    {
+     "scene": "broom",
+     "text": "the",
+     "start": 337,
+     "end": 340,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 340,
+   "end": 350,
+   "words": [
+    {
+     "scene": "broom",
+     "text": "door.",
+     "start": 340,
+     "end": 346,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 350,
+   "end": 375,
+   "words": [
+    {
+     "scene": "broom",
+     "text": "Bad",
+     "start": 350,
+     "end": 353,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "broom",
+     "text": "idea.",
+     "start": 353,
+     "end": 362,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 375,
+   "end": 390,
+   "words": [
+    {
+     "scene": "launch",
+     "text": "It",
+     "start": 375,
+     "end": 378,
+     "emphasis": null
+    },
+    {
+     "scene": "launch",
+     "text": "takes",
+     "start": 378,
+     "end": 384,
+     "emphasis": null
+    },
+    {
+     "scene": "launch",
+     "text": "off",
+     "start": 384,
+     "end": 390,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 390,
+   "end": 410,
+   "words": [
+    {
+     "scene": "launch",
+     "text": "like",
+     "start": 390,
+     "end": 393,
+     "emphasis": null
+    },
+    {
+     "scene": "launch",
+     "text": "a",
+     "start": 393,
+     "end": 396,
+     "emphasis": null
+    },
+    {
+     "scene": "launch",
+     "text": "helicopter.",
+     "start": 396,
+     "end": 410,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 410,
+   "end": 428,
+   "words": [
+    {
+     "scene": "launch",
+     "text": "With",
+     "start": 410,
+     "end": 418,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "launch",
+     "text": "your",
+     "start": 418,
+     "end": 422,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "launch",
+     "text": "money",
+     "start": 422,
+     "end": 428,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 428,
+   "end": 449,
+   "words": [
+    {
+     "scene": "launch",
+     "text": "inside.",
+     "start": 428,
+     "end": 437,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 449,
+   "end": 471,
+   "words": [
+    {
+     "scene": "lawn",
+     "text": "Your",
+     "start": 449,
+     "end": 453,
+     "emphasis": null
+    },
+    {
+     "scene": "lawn",
+     "text": "cash",
+     "start": 453,
+     "end": 462,
+     "emphasis": null
+    },
+    {
+     "scene": "lawn",
+     "text": "rains",
+     "start": 462,
+     "end": 471,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 471,
+   "end": 489,
+   "words": [
+    {
+     "scene": "lawn",
+     "text": "onto",
+     "start": 471,
+     "end": 478,
+     "emphasis": null
+    },
+    {
+     "scene": "lawn",
+     "text": "the",
+     "start": 478,
+     "end": 481,
+     "emphasis": null
+    },
+    {
+     "scene": "lawn",
+     "text": "goat's",
+     "start": 481,
+     "end": 489,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 489,
+   "end": 495,
+   "words": [
+    {
+     "scene": "lawn",
+     "text": "lawn.",
+     "start": 489,
+     "end": 492,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 495,
+   "end": 515,
+   "words": [
+    {
+     "scene": "lawn",
+     "text": "You're",
+     "start": 495,
+     "end": 500,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "lawn",
+     "text": "broke.",
+     "start": 500,
+     "end": 505,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 515,
+   "end": 532,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "The",
+     "start": 515,
+     "end": 518,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "door",
+     "start": 518,
+     "end": 524,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "lands",
+     "start": 524,
+     "end": 532,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 532,
+   "end": 547,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "back",
+     "start": 532,
+     "end": 539,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "at",
+     "start": 539,
+     "end": 544,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "the",
+     "start": 544,
+     "end": 547,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 547,
+   "end": 564,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "starting",
+     "start": 547,
+     "end": 554,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "line,",
+     "start": 554,
+     "end": 562,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 564,
+   "end": 577,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "which",
+     "start": 564,
+     "end": 566,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "is",
+     "start": 566,
+     "end": 571,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "loop",
+     "text": "why",
+     "start": 571,
+     "end": 577,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

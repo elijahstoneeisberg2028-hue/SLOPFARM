@@ -1,0 +1,21 @@
+{
+ "title": "Money Mistakes - Brick Coin 2016",
+ "note": "FICTIONAL comedy. Made-up characters and coin; no brands.",
+ "comp": "Brick2016", "out": "money-mistakes-41-brick-2016", "seed": 41,
+ "tempo": 1.2,
+ "musicStop": ["chewbert", "Chewbert"], "musicResume": ["buy", "eats"],
+ "scenes": [
+  {"id": "hook", "text": "**2016.** Ten thousand dollars. You're buying Bitcoin. **Genius.**", "pause": 0.3},
+  {"id": "type", "text": "You start typing Bitcoin. *Then you celebrate early.*", "pause": 0.3},
+  {"id": "click", "text": "You click the wrong coin. *Brick Coin.*", "pause": 0.3},
+  {"id": "gift", "text": "Brick Coin sends you a thank-you gift. *A ton of bricks.*", "pause": 0.3},
+  {"id": "years", "text": "Every year it sends more. *By 2020, your house is brick.*", "pause": 0.3},
+  {"id": "now", "text": "**2026.** Bitcoin is a fortune. *Brick Coin is worth one brick.*", "pause": 0.3},
+  {"id": "chewbert", "text": "Then the founder of Brick Coin knocks. *It's Chewbert.*", "pause": 0.3, "take": "chewbert-t2.wav"},
+  {"id": "buy", "text": "He buys back every brick for ten grand. *And eats the house.*", "pause": 0.3},
+  {"id": "loop", "text": "You grab the cash and dive back to", "pause": 0}
+ ],
+ "sfx": [["chaching","hook","Ten",0,0.3],["ding","hook","Genius",0.05,0.3],["click","type","typing",0,0.3],["horn","type","celebrate",0,0.25],["click","click","click",0,0.35],["boom","click","Brick",0,0.3],["knock","gift","gift",0,0.3],["crash","gift","ton",0,0.4],["crash","years","house",0,0.3],["boing","now","brick",0.1,0.3],["crash","chewbert","knocks",0,0.4],["impact","chewbert","Chewbert",0.2,0.3],["chaching","buy","grand",0,0.35],["crash","buy","eats",0,0.3],["whoosh","loop","dive",0,0.4]],
+ "hear": {"chewbird": "chewbert", "10": "ten"},
+ "post": {"title": "You Went Back to 2016 With $10,000. You Bought the Wrong Coin.", "description": "2016. Ten thousand dollars. You're buying Bitcoin. Genius. 🧱\n\nThen the founder of Brick Coin knocks. It's Chewbert. 🐐\n\nWatch to the end. It loops. (Did you see the wallpaper?) 👇\n\nMoney Mistakes — a fictional comedy sketch. All characters, coins and events are made up. Not financial advice.\n\n#shorts #comedy #moneymistakes", "tags": ["money mistakes","2016","bitcoin","brick coin","time travel","ragdoll","chewbert","goat","comedy","shorts"]}
+}

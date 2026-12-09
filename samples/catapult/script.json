@@ -1,0 +1,21 @@
+{
+ "title": "Money Mistakes - The Commuter Catapult",
+ "note": "FICTIONAL comedy. Made-up characters and city; no brands.",
+ "comp": "Catapult", "out": "money-mistakes-39-catapult", "seed": 39,
+ "tempo": 1.2,
+ "musicStop": ["chewbert", "aims"], "musicResume": ["lever", "launches"],
+ "scenes": [
+  {"id": "hook", "text": "**Ten bucks.** You catapult commuters over traffic. **Genius.**", "pause": 0.3},
+  {"id": "work", "text": "One launch, *and they're at work.*", "pause": 0.3},
+  {"id": "boss", "text": "Your boss wants a ride. *He lands on the roof.*", "pause": 0.3},
+  {"id": "bus", "text": "Then a whole bus. *Exact change only.*", "pause": 0.3},
+  {"id": "million", "text": "A million dollars a day. *Zero traffic.*", "pause": 0.3},
+  {"id": "chewbert", "text": "Then air traffic control shows up. *It's Chewbert.*", "pause": 0.3},
+  {"id": "license", "text": "You don't have a pilot's license. *So he aims it at you.*", "pause": 0.3},
+  {"id": "lever", "text": "He launches you across the city. *You land back in the seat.*", "pause": 0.3},
+  {"id": "loop", "text": "And he charges you", "pause": 0}
+ ],
+ "sfx": [["chaching","hook","Ten",0,0.3],["whoosh","hook","catapult",0,0.35],["ding","hook","Genius",0.05,0.3],["boing","work","launch",0,0.3],["crash","boss","roof",0,0.35],["horn","bus","bus",0,0.3],["whoosh","bus","Exact",0,0.3],["chaching","million","million",0,0.35],["knock","chewbert","Chewbert",0,0.3],["creak","license","aims",0,0.35],["whoosh","lever","launches",0,0.4],["impact","lever","land",0,0.35],["chaching","loop","charges",0.3,0.3]],
+ "hear": {"chewbird": "chewbert", "10": "ten"},
+ "post": {"title": "You Charge $10 to Catapult Commuters Over Traffic", "description": "Ten bucks. You catapult commuters over traffic. Genius. 🏙️\n\nThen air traffic control shows up. It's Chewbert. 🐐\n\nWatch to the end. It loops. 👇\n\nMoney Mistakes — a fictional comedy sketch. All characters and events are made up. Not financial advice.\n\n#shorts #comedy #moneymistakes", "tags": ["money mistakes","catapult","traffic","commute","ragdoll","chewbert","goat","comedy","shorts"]}
+}

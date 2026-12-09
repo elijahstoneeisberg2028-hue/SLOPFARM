@@ -4,6 +4,8 @@ import {EpisodeComposition, calculateEpisodeMetadata} from './compositions/Episo
 import {ThumbnailComposition, type ThumbnailProps} from './compositions/Thumbnail';
 import {ChannelAvatar, ChannelBanner} from './compositions/ChannelArt';
 import {MMBanner, MMLogo} from './compositions/MoneyMistakesArt';
+import {ChewbertPfp} from './compositions/ChewbertPfp';
+import {ChewbertBanner} from './compositions/ChewbertBanner';
 import {SHOWCASE} from './library/showcase';
 import {SketchSample} from './compositions/SketchSample';
 import {KitCharacters, KitMoney, KitBuildings, KitMarkets} from './compositions/Kit3D';
@@ -48,6 +50,16 @@ import {FxTest} from './compositions/FxTest';
 import {SpeedBump, SPEEDBUMP_FRAMES} from './compositions/SpeedBump';
 import {Gravity, GRAVITY_FRAMES} from './compositions/Gravity';
 import {Heartbeat, HEARTBEAT_FRAMES} from './compositions/Heartbeat';
+import {UpgradeTest} from './compositions/UpgradeTest';
+import {PhysicsTest} from './compositions/PhysicsTest';
+import {MotionTest} from './compositions/MotionTest';
+import {Catapult, CATAPULT_FRAMES} from './compositions/Catapult';
+import {RedLight, REDLIGHT_FRAMES} from './compositions/RedLight';
+import {Brick2016, BRICK2016_FRAMES} from './compositions/Brick2016';
+import {Backyard, BACKYARD_FRAMES} from './compositions/Backyard';
+import {Price99, PRICE99_FRAMES} from './compositions/Price99';
+import {Blink, BLINK_FRAMES} from './compositions/Blink';
+import {Revolving, REVOLVING_FRAMES} from './compositions/Revolving';
 import {RoomsShowcase, ROOMS_SHOWCASE_FRAMES} from './compositions/RoomsShowcase';
 import {CastShowcase, CAST_FRAMES} from './compositions/CastShowcase';
 import {PONZI3D_FRAMES} from './components/three/scenes/Ponzi3D';
@@ -116,10 +128,20 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="Bitcoin12" component={Bitcoin12} width={1080} height={1920} fps={30} durationInFrames={BITCOIN12_FRAMES} />
 			<Composition id="AtmDouble" component={AtmDouble} width={1080} height={1920} fps={30} durationInFrames={ATMDOUBLE_FRAMES} />
 			<Composition id="CityTest" component={CityTest} width={1080} height={1920} fps={30} durationInFrames={60} />
+			<Composition id="Revolving" component={Revolving} width={1080} height={1920} fps={30} durationInFrames={REVOLVING_FRAMES} />
 			<Composition id="FxTest" component={FxTest} width={1080} height={1920} fps={30} durationInFrames={70} />
 			<Composition id="SpeedBump" component={SpeedBump} width={1080} height={1920} fps={30} durationInFrames={SPEEDBUMP_FRAMES} />
-t		<Composition id="Gravity" component={Gravity} width={1080} height={1920} fps={30} durationInFrames={GRAVITY_FRAMES} />
+			<Composition id="Gravity" component={Gravity} width={1080} height={1920} fps={30} durationInFrames={GRAVITY_FRAMES} />
 			<Composition id="Heartbeat" component={Heartbeat} width={1080} height={1920} fps={30} durationInFrames={HEARTBEAT_FRAMES} />
+			<Composition id="Catapult" component={Catapult} width={1080} height={1920} fps={30} durationInFrames={CATAPULT_FRAMES} />
+			<Composition id="RedLight" component={RedLight} width={1080} height={1920} fps={30} durationInFrames={REDLIGHT_FRAMES} />
+			<Composition id="Brick2016" component={Brick2016} width={1080} height={1920} fps={30} durationInFrames={BRICK2016_FRAMES} />
+			<Composition id="Backyard" component={Backyard} width={1080} height={1920} fps={30} durationInFrames={BACKYARD_FRAMES} />
+			<Composition id="Price99" component={Price99} width={1080} height={1920} fps={30} durationInFrames={PRICE99_FRAMES} />
+			<Composition id="Blink" component={Blink} width={1080} height={1920} fps={30} durationInFrames={BLINK_FRAMES} />
+			<Composition id="MotionTest" component={MotionTest} width={1080} height={1920} fps={30} durationInFrames={90} />
+			<Composition id="PhysicsTest" component={PhysicsTest} width={1080} height={1920} fps={30} durationInFrames={90} />
+			<Composition id="UpgradeTest" component={UpgradeTest} width={1080} height={1920} fps={30} durationInFrames={60} />
 		<Composition id="RoomsShowcase" component={RoomsShowcase} width={1080} height={1920} fps={30} durationInFrames={ROOMS_SHOWCASE_FRAMES} />
 		<Composition id="CastShowcase" component={CastShowcase} width={1080} height={1920} fps={30} durationInFrames={CAST_FRAMES} />
 		<Composition id="Kit3D-Characters" component={KitCharacters} width={1080} height={1920} fps={30} durationInFrames={240} />
@@ -131,6 +153,8 @@ t		<Composition id="Gravity" component={Gravity} width={1080} height={1920} fps=
 		<Still id="ChannelAvatar" component={ChannelAvatar} width={800} height={800} />
 		<Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} />
 		<Still id="MoneyMistakes-Logo" component={MMLogo} width={800} height={800} />
+		<Still id="ChewbertPfp" component={ChewbertPfp} width={1080} height={1080} />
+		<Still id="ChewbertBanner" component={ChewbertBanner} width={2560} height={1440} />
 		<Still id="MoneyMistakes-Banner" component={MMBanner} width={2560} height={1440} />
 	</>
 );

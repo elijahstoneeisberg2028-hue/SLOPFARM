@@ -13,8 +13,10 @@ import {Sign} from './Buildings3D';
 import {POLISH} from './Style3D';
 import type {Vec3} from './materials';
 
-export const CITY_STAGE = {look: 'day' as const, sky: '#CFE6F5', floor: 0, lowPoly: true, fogNear: 160, fogFar: 1250, far: 6000, dim: 1, envIntensity: 0.6, polish: POLISH};
+export const CITY_STAGE = {look: 'day' as const, sky: '#CFE6F5', floor: 0, lowPoly: true, fogNear: 160, fogFar: 1250, far: 6000, dim: 1, envIntensity: 0.6, polish: POLISH, avoid: true};
 /** Night: dark sky + fog, dimmer key light. Pass night to <City> so windows / lamps glow. */
+/** Golden hour: low warm sun, peach horizon haze, long warm light. Pass golden to <City>. One switch for a film look. */
+export const CITY_GOLDEN = {...CITY_STAGE, sky: '#F2C9A0', fogNear: 120, fogFar: 1000, avoid: true, sun: {color: '#FFB46B', position: [-9, 4.5, 6] as Vec3, intensity: 2.7}, hemi: ['#FFE0C2', '#6E7A58', 0.85] as [string, string, number]};
 export const CITY_NIGHT = {...CITY_STAGE, sky: '#141B33', fogNear: 120, fogFar: 900, dim: 0.35, envIntensity: 0.25};
 
 const PITCH = 52; // block 40 + road 12
@@ -50,12 +52,27 @@ const winTex = (kind: 'day' | 'night') => {
 				g.fillRect(x + 2, y + 2, 9, 32);
 				g.fillStyle = 'rgba(0,0,0,0.25)';
 				g.fillRect(x - 2, y + 36, 44, 4);
+				/* rain streaks under the sill */
+				const sg = g.createLinearGradient(0, y + 40, 0, y + 40 + 10 + random(`st${i}${j}`) * 14);
+				sg.addColorStop(0, 'rgba(70,60,50,0.22)');
+				sg.addColorStop(1, 'rgba(70,60,50,0)');
+				g.fillStyle = sg;
+				g.fillRect(x + 4 + random(`sx${i}${j}`) * 20, y + 40, 6 + random(`sw${i}${j}`) * 10, 24);
 			} else {
 				const on = random(`win${i}-${j}`) < 0.55;
 				g.fillStyle = on ? (random(`wc${i}${j}`) < 0.7 ? '#FFD58A' : '#BFE3FF') : '#0A0C10';
 				g.fillRect(x, y, 40, 36);
 			}
 		}
+	if (kind === 'day') {
+		/* weathering blotches */
+		for (let k = 0; k < 40; k++) {
+			g.fillStyle = `rgba(80,68,55,${0.04 + random(`bl${k}`) * 0.06})`;
+			g.beginPath();
+			g.ellipse(random(`bx${k}`) * 256, random(`by${k}`) * 256, 6 + random(`br${k}`) * 26, 4 + random(`bq${k}`) * 16, 0, 0, Math.PI * 2);
+			g.fill();
+		}
+	}
 	const t = new THREE.CanvasTexture(c);
 	t.wrapS = t.wrapT = THREE.RepeatWrapping;
 	t.colorSpace = THREE.SRGBColorSpace;
@@ -77,6 +94,31 @@ const noiseTex = (key: string, base: number, amt: number, rep: number) => {
 	g.putImageData(img, 0, 0);
 	g.fillStyle = 'rgba(0,0,0,0.18)';
 	for (let k = 0; k < 6; k++) g.fillRect(random(`${key}c${k}`) * 256, 0, 3 + random(`${key}w${k}`) * 5, 256);
+	/* patched asphalt + cracks + oil stains */
+	for (let k = 0; k < 5; k++) {
+		g.fillStyle = `rgba(0,0,0,${0.08 + random(`${key}pa${k}`) * 0.1})`;
+		g.fillRect(random(`${key}px${k}`) * 230, random(`${key}py${k}`) * 230, 20 + random(`${key}pw${k}`) * 50, 14 + random(`${key}ph${k}`) * 40);
+	}
+	g.strokeStyle = 'rgba(15,15,18,0.45)';
+	g.lineWidth = 1.2;
+	for (let k = 0; k < 9; k++) {
+		let x = random(`${key}kx${k}`) * 256;
+		let y = random(`${key}ky${k}`) * 256;
+		g.beginPath();
+		g.moveTo(x, y);
+		for (let q = 0; q < 6; q++) {
+			x += (random(`${key}k${k}${q}a`) - 0.5) * 30;
+			y += 6 + random(`${key}k${k}${q}b`) * 12;
+			g.lineTo(x, y);
+		}
+		g.stroke();
+	}
+	for (let k = 0; k < 8; k++) {
+		g.fillStyle = 'rgba(10,10,14,0.12)';
+		g.beginPath();
+		g.ellipse(random(`${key}ox${k}`) * 256, random(`${key}oy${k}`) * 256, 5 + random(`${key}or${k}`) * 9, 3 + random(`${key}oq${k}`) * 6, 0, 0, Math.PI * 2);
+		g.fill();
+	}
 	const t = new THREE.CanvasTexture(c);
 	t.wrapS = t.wrapT = THREE.RepeatWrapping;
 	t.repeat.set(rep, rep);
@@ -401,7 +443,7 @@ const Pedestrians: React.FC<{blocks: [number, number][]; frame: number}> = ({blo
 };
 
 /* ───────── sky dome + drifting clouds ───────── */
-const SkyDome: React.FC<{night: boolean; frame: number}> = ({night, frame}) => {
+const SkyDome: React.FC<{night: boolean; frame: number; golden?: boolean}> = ({night, frame, golden}) => {
 	const mat = useMemo(
 		() =>
 			new THREE.ShaderMaterial({
@@ -414,10 +456,12 @@ const SkyDome: React.FC<{night: boolean; frame: number}> = ({night, frame}) => {
 			}),
 		[],
 	);
-	mat.uniforms.top!.value.set(night ? '#05081A' : '#3F8FD8');
-	mat.uniforms.hor!.value.set(night ? '#1E2A4A' : '#D6ECF8');
+	mat.uniforms.top!.value.set(night ? '#05081A' : golden ? '#5C78B8' : '#3F8FD8');
+	mat.uniforms.hor!.value.set(night ? '#1E2A4A' : golden ? '#FFC07E' : '#D6ECF8');
 	const clouds = useRef<THREE.InstancedMesh>(null);
 	const cmat = useMemo(() => new THREE.MeshStandardMaterial({color: '#FFFFFF', roughness: 1, flatShading: true, fog: false, emissive: '#B8C8DA', emissiveIntensity: 0.35}), []);
+	cmat.emissive.set(golden ? '#FF9F7A' : '#B8C8DA');
+	cmat.color.set(golden ? '#FFE3CC' : '#FFFFFF');
 	useLayoutEffect(() => {
 		if (!clouds.current) return;
 		const m = new THREE.Matrix4();
@@ -460,11 +504,11 @@ const Billboard: React.FC<{p: Vec3; text: string; bg: string; fg?: string; rot?:
 );
 
 /** The whole city + highway + sky. Add <Traffic> separately (it changes per frame). */
-export const City: React.FC<{billboards?: boolean; frame?: number; night?: boolean; people?: boolean}> = ({billboards = true, frame = 0, night = false, people = true}) => {
+export const City: React.FC<{billboards?: boolean; frame?: number; night?: boolean; people?: boolean; golden?: boolean}> = ({billboards = true, frame = 0, night = false, people = true, golden = false}) => {
 	const c = build();
 	const bm = useMemo(() => new THREE.MeshStandardMaterial({map: winTex('day'), vertexColors: true, roughness: 0.7, emissiveMap: winTex('night'), emissive: new THREE.Color('#FFFFFF'), emissiveIntensity: 0}), []);
 	bm.emissiveIntensity = night ? 2.4 : 0;
-	bm.color.set(night ? '#3A4052' : '#FFFFFF');
+	bm.color.set(night ? '#3A4052' : golden ? '#FFE9D2' : '#FFFFFF');
 	MATS.verts.color.set(night ? '#5A6070' : '#FFFFFF');
 	MATS.grass.color.set(night ? '#2E4A2A' : '#7DAF6A');
 	MATS.leaf.color.set(night ? '#1F3A1C' : '#4E8F45');
@@ -476,9 +520,9 @@ export const City: React.FC<{billboards?: boolean; frame?: number; night?: boole
 	MATS.hwy.map = noiseTex('hwy', 80, 22, 60);
 	return (
 		<group>
-			<SkyDome night={night} frame={frame} />
-			<directionalLight position={[-400, 260, 300]} intensity={night ? 0.1 : 0.55} color="#FFE2B8" />
-			<hemisphereLight args={[night ? '#22305A' : '#CFE6FF', night ? '#0A0C12' : '#8A7A62', night ? 0.25 : 0.35]} />
+			<SkyDome night={night} frame={frame} golden={golden} />
+			<directionalLight position={golden ? [-400, 110, 280] : [-400, 260, 300]} intensity={night ? 0.1 : golden ? 1.1 : 0.55} color={golden ? '#FFA860' : '#FFE2B8'} />
+			<hemisphereLight args={[night ? '#22305A' : golden ? '#FFD2B0' : '#CFE6FF', night ? '#0A0C12' : '#8A7A62', night ? 0.25 : 0.35]} />
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.02, 0]} material={MATS.asphalt} receiveShadow>
 				<planeGeometry args={[6000, 6000]} />
 			</mesh>

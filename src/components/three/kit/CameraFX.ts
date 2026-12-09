@@ -93,3 +93,40 @@ export const cameraBlur = (camAt: (f: number) => Cam, frame: number, strength = 
 	zoom = Math.max(-0.05, Math.min(0.05, zoom));
 	return {dx, dy, zoom};
 };
+
+/* ───────── opening moves (frame 0 is already moving: the first second is where viewers swipe) ───────── */
+export type OpenerKind = 'push' | 'whip' | 'crash' | 'swoop' | 'orbit';
+export type OpenerOpts = {yaw?: number; dist?: number; height?: number; look?: number; fov?: number; dur?: number};
+/**
+ * A ready-made opening camera move onto `subject` (feet position). Settles at the rest shot
+ * (yaw/dist/height around the subject, looking at subject + look) after `dur` frames, then holds it.
+ *  push  — fast push-in from 2.4x distance;  crash — starts tight on the face, crash-zooms out to reveal;
+ *  whip  — starts looking 70° away, whips onto the subject;  swoop — drone dive from high above;
+ *  orbit — sweeps 80° around the subject while settling.
+ */
+export const opener = (kind: OpenerKind, subject: Vec3, frame: number, o: OpenerOpts = {}): Cam => {
+	const {yaw = 0, dist = 2.4, height = 0.4, look = 1.1, fov = 45, dur = 18} = o;
+	const k = outExpo(clamp(frame / dur));
+	const t: Vec3 = [subject[0], subject[1] + look, subject[2]];
+	const at = (d: number, h: number, y = yaw, f = fov): Cam => ({p: [subject[0] + Math.sin(y) * d, subject[1] + look + h, subject[2] + Math.cos(y) * d], t, fov: f});
+	switch (kind) {
+		case 'push':
+			return at(L(dist * 2.4, dist, k), L(height * 2 + 0.3, height, k), yaw, L(fov * 1.15, fov, k));
+		case 'crash':
+			return at(L(dist * 0.45, dist, k), L(height * 0.3, height, k), yaw, L(fov * 0.6, fov, k));
+		case 'swoop': {
+			const s = inOut(clamp(frame / dur));
+			return at(L(dist * 9, dist, s), L(height + 14, height, s), L(yaw + 0.7, yaw, s), L(fov * 1.2, fov, s));
+		}
+		case 'orbit':
+			return at(dist, height, yaw + (1 - k) * 1.4);
+		case 'whip': {
+			const c = at(dist, height);
+			const w = inOut(clamp(frame / 7));
+			const a = (1 - w) * 1.2;
+			const dx = c.t[0] - c.p[0];
+			const dz = c.t[2] - c.p[2];
+			return {...c, t: [c.p[0] + dx * Math.cos(a) - dz * Math.sin(a), c.t[1], c.p[2] + dx * Math.sin(a) + dz * Math.cos(a)]};
+		}
+	}
+};

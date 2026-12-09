@@ -1,0 +1,208 @@
+{
+ "title": "Money Mistakes - Backyard Bitcoin 2010",
+ "note": "FICTIONAL comedy. Made-up characters and places; no brands.",
+ "comp": "Backyard",
+ "out": "money-mistakes-42b-backyard-bitcoin",
+ "seed": 42,
+ "tempo": 1.2,
+ "musicStop": [
+  "eat",
+  "eats"
+ ],
+ "musicResume": [
+  "loop",
+  "remembers"
+ ],
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You went back to 2010 and buried Bitcoin in your backyard. **Genius.**",
+   "pause": 0.3
+  },
+  {
+   "id": "stick",
+   "text": "Ten thousand coins on a USB stick. *Worth eight hundred bucks.*",
+   "pause": 0.3
+  },
+  {
+   "id": "mall",
+   "text": "You come back to 2026. *Your backyard is a mall.*",
+   "pause": 0.3
+  },
+  {
+   "id": "map",
+   "text": "The stick is under the food court. *Right under the pretzel stand.*",
+   "pause": 0.3
+  },
+  {
+   "id": "dig",
+   "text": "You dig through the floor. *Mall security shows up. It's Chewbert.*",
+   "pause": 0.3
+  },
+  {
+   "id": "detector",
+   "text": "He has a metal detector. *He finds it first.*",
+   "pause": 0.3
+  },
+  {
+   "id": "eat",
+   "text": "He eats it. *Nine hundred million dollars.*",
+   "pause": 0.3
+  },
+  {
+   "id": "beg",
+   "text": "You beg for it back. *Chewbert just smiles.*",
+   "pause": 0.3
+  },
+  {
+   "id": "loop",
+   "text": "He remembers the day",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "impact",
+   "hook",
+   "buried",
+   0,
+   0.35
+  ],
+  [
+   "ding",
+   "hook",
+   "Genius",
+   0.05,
+   0.3
+  ],
+  [
+   "chaching",
+   "stick",
+   "thousand",
+   0,
+   0.3
+  ],
+  [
+   "boing",
+   "stick",
+   "bucks",
+   0,
+   0.25
+  ],
+  [
+   "impact",
+   "mall",
+   "2026",
+   0,
+   0.4
+  ],
+  [
+   "chaching",
+   "mall",
+   "mall",
+   0,
+   0.35
+  ],
+  [
+   "ding",
+   "map",
+   "pretzel",
+   0,
+   0.3
+  ],
+  [
+   "crash",
+   "dig",
+   "dig",
+   0,
+   0.4
+  ],
+  [
+   "boing",
+   "dig",
+   "Chewbert",
+   0.1,
+   0.3
+  ],
+  [
+   "whoosh",
+   "detector",
+   "finds",
+   0,
+   0.3
+  ],
+  [
+   "crash",
+   "eat",
+   "eats",
+   0.1,
+   0.35
+  ],
+  [
+   "boom",
+   "eat",
+   "million",
+   0.1,
+   0.3
+  ],
+  [
+   "whoosh",
+   "beg",
+   "beg",
+   0,
+   0.25
+  ],
+  [
+   "whoosh",
+   "loop",
+   "day",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "detector",
+   "detector",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "detector",
+   "detector",
+   0.35,
+   0.3
+  ],
+  [
+   "ding",
+   "detector",
+   "detector",
+   0.7,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert",
+  "2010": "twenty ten",
+  "2026": "twenty twenty six",
+  "10": "ten",
+  "800": "eight hundred",
+  "900": "nine hundred"
+ },
+ "post": {
+  "title": "You Buried Bitcoin in Your Backyard in 2010. It's a Mall Now.",
+  "description": "Watch the first second again. 👀\n\nYou went back to 2010 and buried Bitcoin in your backyard. Genius. 🪙\n\nThen the mall security guard shows up. It's Chewbert. 🐐\n\nWatch to the end. It loops. 👇\n\nMoney Mistakes — a fictional comedy sketch. All characters and events are made up. Not financial advice.\n\n#shorts #comedy #moneymistakes",
+  "tags": [
+   "money mistakes",
+   "2010",
+   "bitcoin",
+   "backyard",
+   "time travel",
+   "mall",
+   "chewbert",
+   "goat",
+   "comedy",
+   "shorts"
+  ]
+ }
+}

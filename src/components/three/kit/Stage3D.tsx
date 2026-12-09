@@ -8,7 +8,7 @@
  * Rendering: use --gl=angle and --concurrency=1. With several parallel tabs, software WebGL
  * intermittently returns a blank/garbled canvas (seen on ~20% of frames); one tab is clean.
  */
-import React, { useMemo } from "react";
+import React, { useLayoutEffect, useMemo } from "react";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
@@ -30,16 +30,65 @@ const Environment: React.FC<{ intensity: number }> = ({ intensity }) => {
   return null;
 };
 
-const CameraRig: React.FC<{ position: Vec3; target: Vec3; fov: number }> = ({
+const ray = new THREE.Raycaster();
+const _p = new THREE.Vector3();
+const _t = new THREE.Vector3();
+const _d = new THREE.Vector3();
+const _s = new THREE.Vector3();
+const _s2 = new THREE.Vector3();
+const _v = new THREE.Vector3();
+const _q = new THREE.Quaternion();
+const _m = new THREE.Matrix4();
+/** Is this ray hit something that should block the shot? Big (bounding radius ≥ 1.4 m incl. instance scale), opaque, front-facing meshes only: walls, buildings, trees — not props, characters, sky, particles or glass. */
+const isBlocker = (h: THREE.Intersection): boolean => {
+  const o = h.object as THREE.Mesh;
+  if (!(o as any).isMesh || !o.visible || o.userData?.noOcclude) return false;
+  const m = (Array.isArray(o.material) ? o.material[0] : o.material) as THREE.Material | undefined;
+  if (!m || m.side === THREE.BackSide || (m.transparent && m.opacity < 0.6) || !m.depthWrite) return false;
+  const g = o.geometry;
+  if (!g.boundingSphere) g.computeBoundingSphere();
+  o.getWorldScale(_s);
+  let sc = Math.max(_s.x, _s.y, _s.z);
+  if ((o as any).isInstancedMesh && h.instanceId !== undefined) {
+    (o as unknown as THREE.InstancedMesh).getMatrixAt(h.instanceId, _m);
+    _m.decompose(_v, _q, _s2);
+    sc *= Math.max(_s2.x, _s2.y, _s2.z);
+  }
+  return (g.boundingSphere?.radius ?? 0) * sc >= 1.4;
+};
+/**
+ * Sets the camera. With `avoid`, casts a ray camera → target and, if a wall / tree / building is in the way, moves
+ * the camera along that line to just past the farthest blocker (game-camera style), so shots can never be blocked.
+ */
+const CameraRig: React.FC<{ position: Vec3; target: Vec3; fov: number; avoid?: boolean }> = ({
   position,
   target,
   fov,
+  avoid,
 }) => {
-  const { camera } = useThree();
-  camera.position.set(...position);
-  (camera as THREE.PerspectiveCamera).fov = fov;
-  camera.lookAt(new THREE.Vector3(...target));
-  (camera as THREE.PerspectiveCamera).updateProjectionMatrix();
+  const { camera, scene } = useThree();
+  const apply = (check: boolean) => {
+    _p.set(...position);
+    _t.set(...target);
+    if (check) {
+      scene.updateMatrixWorld();
+      _d.copy(_t).sub(_p);
+      const dist = _d.length();
+      _d.normalize();
+      ray.set(_p, _d);
+      ray.near = 0;
+      ray.far = Math.max(0, dist - 0.8);
+      let block: THREE.Intersection | null = null;
+      for (const h of ray.intersectObjects(scene.children, true)) if (isBlocker(h)) block = h;
+      if (block) _p.copy(block.point).addScaledVector(_d, 0.35);
+    }
+    camera.position.copy(_p);
+    (camera as THREE.PerspectiveCamera).fov = fov;
+    camera.lookAt(_t);
+    (camera as THREE.PerspectiveCamera).updateProjectionMatrix();
+  };
+  apply(false);
+  useLayoutEffect(() => apply(!!avoid));
   return null;
 };
 
@@ -75,6 +124,12 @@ export type Stage3DProps = {
   polish?: PolishOpts;
   /** Override the sharp distance (default: camera position → target). */
   focus?: number;
+  /** Auto-unblock: if something solid sits between camera and target, move the camera in front of it. */
+  avoid?: boolean;
+  /** Key (sun) light override: colour, position (direction), intensity. Used by golden hour. */
+  sun?: { color?: string; position?: Vec3; intensity?: number };
+  /** Hemisphere (sky, ground, intensity) override for the 'day' look. */
+  hemi?: [string, string, number];
 };
 
 const dayFloor = new Map<string, THREE.Material>();
@@ -111,6 +166,9 @@ export const Stage3D: React.FC<Stage3DProps> = ({
   blur = 0,
   focus,
   polish,
+  avoid = false,
+  sun,
+  hemi,
 }) => {
   const focusDist =
     focus ??
@@ -144,25 +202,20 @@ export const Stage3D: React.FC<Stage3DProps> = ({
         gl.toneMappingExposure = 0.95;
       }}
     >
-      <CameraRig
-        position={camera.position}
-        target={camera.target}
-        fov={camera.fov ?? 35}
-      />
       <Environment intensity={envIntensity} />
       {day ? <color attach="background" args={[sky]} /> : null}
       <fog attach="fog" args={[day ? sky : color.charcoal, fogNear, fogFar]} />
       <hemisphereLight
         args={
           day
-            ? ["#E8F6FF", "#7FA36A", 1.1 * dim]
+            ? hemi ? [hemi[0], hemi[1], hemi[2] * dim] : ["#E8F6FF", "#7FA36A", 1.1 * dim]
             : ["#EFE6D2", "#0A0A0B", 0.35 * dim]
         }
       />
       <directionalLight
-        position={[4, 9, 6]}
-        intensity={(day ? 2.3 : 1.7) * dim}
-        color={day ? "#FFF1D6" : "#FFF4DE"}
+        position={sun?.position ?? [4, 9, 6]}
+        intensity={(sun?.intensity ?? (day ? 2.3 : 1.7)) * dim}
+        color={sun?.color ?? (day ? "#FFF1D6" : "#FFF4DE")}
         castShadow
         shadow-mapSize-width={2048}
         shadow-mapSize-height={2048}
@@ -200,6 +253,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
         </mesh>
       ) : null}
       <ChunkyCtx.Provider value={lowPoly}>{children}</ChunkyCtx.Provider>
+      <CameraRig position={camera.position} target={camera.target} fov={camera.fov ?? 35} avoid={avoid} />
       {lowPoly ? <LowPolyPass /> : null}
       {polish ? <Polish opts={{ blur, ...polish }} focus={focusDist} /> : blur > 0 ? <DepthBlur focus={focusDist} amount={blur} /> : null}
     </ThreeCanvas>

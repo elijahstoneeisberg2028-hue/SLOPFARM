@@ -132,3 +132,35 @@ Preset us-deadpan-comedy voice (no pitch shift, tempo 1.2), 34.4 s, 11 beats: Ch
 - You Sold Your Gravity for $50,000: uploaded 2026-12-07 (now) https://youtu.be/OBZURCvzSsM — samples/money-mistakes-36-gravity.mp4
 
 - You Get $50,000 Every Time Your Heart Skips a Beat: uploaded 2026-12-07 (now) https://youtu.be/MOKSTc_pZlo — samples/money-mistakes-37-heartbeat.mp4
+
+### Upgrades 1-3 (8 Dec): auto-unblock camera, opening moves, golden hour + grime
+- **Auto-unblock:** `<Stage3D avoid>` (on in CITY_STAGE / CITY_GOLDEN / CITY_NIGHT). Raycasts camera→target after the scene mounts; if a big opaque mesh (bounding radius ≥ 1.4 m, instance scale included — props and characters never trigger it) is in the way, the camera moves to just past the farthest blocker. Skip a mesh with `userData={{noOcclude: true}}`. Test: UpgradeTest frames 22 (off, wall blocks) vs 27 (on, clear).
+- **Openers:** `opener(kind, subjectFeet, frame, {yaw, dist, height, look, fov, dur})` in kit/CameraFX — 'push' | 'crash' | 'whip' | 'swoop' | 'orbit'. Frame 0 already moving; settles on the rest shot after `dur` and holds. Use for every hook shot.
+- **Golden hour:** `{...CITY_GOLDEN}` on Stage3D + `<City golden />` (warm low sun, peach horizon haze, warm clouds/buildings). Stage3D gained `sun` and `hemi` overrides.
+- **Grime:** window-sill rain streaks + weathering blotches on all buildings, patched asphalt, cracks and oil stains on roads/highway (automatic in every city shot).
+
+- ~~You Put a Toll Revolving Door at a Marathon (Sm_7yF67Dm0)~~ DELETED 7 Dec (2 views; accidental duplicate upload). Re-released as 38b below with a push-in opener + new title.
+
+- (duplicate vgn-ISBe4f8 DELETED 7 Dec. Lesson: never re-run `post` without checking CLAUDE.md for the upload line first.)
+
+- You Charged Marathon Runners 25¢ to Start: uploaded 2026-12-07 (now) https://youtu.be/UBFoCu4vZwk — samples/money-mistakes-38b-marathon-toll.mp4
+
+### Upgrade 4 (8 Dec): physics — kit/Physics3D.tsx
+Deterministic (pure function of frame) gravity in metres, bounces, friction, air drag, tumble spin, landing squash. `fly(p0, v0, frame, at, opts)` → {p, r, landed, sinceHit}; `launch(p0, frame, at, {up, forward, heading})` (ramp/bump launch with tumble); `squash(sinceHit)` → scale; `burst(center, n, frame, at)`; `<MoneyBurst center frame at power scale/>` (bills flutter down, coins bounce); `<Debris center n frame at piece={(i) => …}/>` (bricks, glass, popcorn). Test comp: PhysicsTest (samples/physics-test/sheet.png). Use for every launch / crash / explosion instead of hand-animated arcs.
+
+### Upgrade 5 (8 Dec): walking, falling, tumbling — kit/Motion3D.tsx
+`<Actor {...HERO} m={motion} expression=… />` renders a Character driven by a Motion. `walkPath(points, frame, start, {speed, run})` (feet don't skate: leg cycle advances with distance, eases in/out, smooth corners); `fallDown(pos, facing, frame, at, {back, getUp})` (stumble → face-plant/back-flop with bounce → optional get-up); `tumble(feet, velocity, frame, at, {getUp})` (ragdoll launch via Physics3D: spins with flailing limbs, lands flat, bounces). `headingOf(dx, dz)` gives a facing. Test comp: MotionTest (samples/motion-test/sheet.png). Use instead of sliding characters with static poses.
+
+- You Charge $10 to Catapult Commuters Over Traffic: uploaded 2026-12-08 (now) https://youtu.be/NsqFV4VYMdE — samples/money-mistakes-39-catapult.mp4
+
+- You Bought a Red Light and Never Turned It Green: uploaded 2026-12-08 (now) https://youtu.be/nPgh6n9GTQQ — samples/money-mistakes-40-red-light.mp4
+
+- You Went Back to 2016 With $10,000. You Bought the Wrong Coin.: uploaded 2026-12-08 (now) https://youtu.be/OKMDGrkAwQQ — samples/money-mistakes-41-brick-2016.mp4
+
+- You Went Back to 2010 and Buried Bitcoin in Your Backyard: uploaded 2026-12-08 (now) https://youtu.be/TYbjj_ydGB4 — samples/money-mistakes-42-backyard-bitcoin.mp4
+
+- Why Do Prices Always End in 99?: uploaded 2026-12-08 (now) https://youtu.be/7t3_HIBn40Q — samples/money-mistakes-43-price-99.mp4
+
+- You Buried Bitcoin in Your Backyard in 2010. It's a Mall Now.: uploaded 2026-12-08 (now) https://youtu.be/jNqYiCrAHFY — samples/money-mistakes-42b-backyard-bitcoin.mp4
+
+- Money Mistakes #44 "The Blink Tax" RENDERED, NOT POSTED (8 Dec 2026): samples/money-mistakes-44-blink-tax.mp4 (20.4 s) from samples/blink/ + scenes/Blink3D.tsx + compositions/Blink.tsx (brief from owner's docx). Framing needs a fix first (hero cut off at left on frame 0, too close on frame 350); stack/onions/crash lines failed exact hearing check, listen before posting. Read ENGINE_SPEC.md before building new episodes (cheap fresh-session start).

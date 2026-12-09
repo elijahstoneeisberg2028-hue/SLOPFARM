@@ -34,7 +34,7 @@ def voice(d, S):
     run(f'"{PY}" tools/qwen-voice/narrate.py {d}/script.json "{VOICE}" "{REF}" {d}/raw 3 > {d}/narrate.log 2>&1', env=env)
     for f in glob.glob(f'{ROOT}/{d}/raw/*.wav'):
         subprocess.run(['cp', f, f'{ROOT}/{d}/takes/'])
-    import glob; run(f'"{PY}" tools/qwen-voice/hear_fast.py {S.get("tempo", 1.2)} {d}/hs ' + ' '.join(sorted(glob.glob(f'{ROOT}/{d}/takes/*.wav'))).replace(ROOT + '/', '').replace(ROOT + chr(92), '') + f' > {d}/hear.jsonl 2>NUL')
+    run(f'"{PY}" tools/qwen-voice/hear_fast.py {S.get("tempo", 1.2)} {d}/hs ' + ' '.join(sorted(glob.glob(f'{ROOT}/{d}/takes/*.wav'))).replace(ROOT + '/', '').replace(ROOT + chr(92), '') + f' > {d}/hear.jsonl 2>NUL')
 
 
 def chunks(text):
@@ -55,7 +55,7 @@ def build(d, S):
     for sc in S['scenes']:
         rows = [l.split(None, 3) for l in hc if l.split()[1].startswith(sc['id'] + '-t')]
         rows.sort(key=lambda r: (r[0] != 'OK', float(r[2])))
-        pick = rows[0][1]
+        pick = sc.get('take') or rows[0][1]  # script can pin a take
         print(f'  {sc["id"]:12s} {rows[0][0]} {pick} {rows[0][2]}s')
         best.append({'id': sc['id'], 'path': f'takes/{pick}'})
     json.dump(best, open(f'{ROOT}/{d}/takes/best-all.json', 'w'))

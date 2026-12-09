@@ -1,0 +1,22 @@
+{
+ "title": "Money Mistakes - Red Light Forever",
+ "note": "FICTIONAL comedy. Made-up characters and city; no brands.",
+ "comp": "RedLight", "out": "money-mistakes-40-red-light", "seed": 40,
+ "tempo": 1.2,
+ "musicStop": ["eat", "eats"], "musicResume": ["green", "floor"],
+ "scenes": [
+  {"id": "hook", "text": "**One dollar.** You bought a red light. *It never turns green.*", "pause": 0.3},
+  {"id": "stop", "text": "The cars stop. The cars behind them stop. *Forty miles of cars.*", "pause": 0.3},
+  {"id": "hotdog", "text": "You sell hot dogs to the jam. *A hundred bucks each.*", "pause": 0.3},
+  {"id": "ring", "text": "A guy proposes in lane two. *You charge for the ring.*", "pause": 0.3},
+  {"id": "houses", "text": "Day three, people build houses on their cars. *You charge rent.*", "pause": 0.3},
+  {"id": "mayor", "text": "**Ten million dollars.** The jam elects a mayor. *It's Chewbert.*", "pause": 0.3, "take": "mayor-t0.wav"},
+  {"id": "eat", "text": "His first law: lights are snacks. *He eats the red one.*", "pause": 0.3},
+  {"id": "green", "text": "Green. Forty miles of cars floor it at once. *You don't.*", "pause": 0.3},
+  {"id": "fly", "text": "You fly across the city. *You land on a light.*", "pause": 0.3},
+  {"id": "loop", "text": "The light company sells it to you for", "pause": 0}
+ ],
+ "sfx": [["chaching","hook","One",0,0.3],["horn","hook","never",0,0.3],["horn","stop","behind",0,0.25],["whoosh","stop","Forty",0,0.3],["chaching","hotdog","hundred",0,0.3],["ding","ring","ring",0,0.3],["knock","houses","rent",0,0.3],["chaching","mayor","million",0,0.35],["boing","mayor","Chewbert",0,0.3],["crash","eat","eats",0.1,0.3],["boom","green","floor",0,0.35],["whoosh","fly","fly",0,0.4],["impact","fly","land",0,0.35],["chaching","loop","for",0.2,0.3]],
+ "hear": {"chewbird": "chewbert", "40": "forty", "10": "ten", "100": "hundred"},
+ "post": {"title": "You Bought a Red Light and Never Turned It Green", "description": "One dollar. You bought a red light. It never turns green. 🚦\n\nThen the jam elects a mayor. It's Chewbert. 🐐\n\nWatch to the end. It loops. 👇\n\nMoney Mistakes — a fictional comedy sketch. All characters and events are made up. Not financial advice.\n\n#shorts #comedy #moneymistakes", "tags": ["money mistakes","red light","traffic jam","traffic","ragdoll","chewbert","goat","comedy","shorts"]}
+}
