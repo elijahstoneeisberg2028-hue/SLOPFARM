@@ -1,16 +1,16 @@
 {
  "fps": 30,
- "end": 600,
+ "end": 590,
  "scenes": {
   "hook": 0,
-  "price": 75,
-  "pizza": 135,
-  "rent": 180,
-  "jog": 270,
-  "supply": 330,
-  "today": 400,
-  "twist": 505,
-  "loop": 550
+  "cheap": 90,
+  "pizza": 175,
+  "run": 220,
+  "summer": 280,
+  "today": 350,
+  "wallet": 430,
+  "saved": 510,
+  "twist": 550
  },
  "words": [],
  "pages": []

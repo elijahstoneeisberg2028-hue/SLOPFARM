@@ -1,8 +1,10 @@
 /**
- * FICTIONAL 3D comedy: Money Mistakes "1 Bitcoin Every Heartbeat (2010)." Made-up characters, no brands.
- * A glowing heart on your chest pops a gold coin out on every beat. Living room (hook, price, rent, twist, loop),
- * 2010 kitchen (pizza, today), sunny street (jog, supply). Chewbert is the landlord, the pizza seller and, at the
- * end, the goat sitting on every coin. Last PRE frames map back to frame 0 so the Short loops.
+ * FICTIONAL 3D comedy: Money Mistakes "1 Bitcoin Every Heartbeat. Only in 2010." Made-up characters, no brands.
+ * Built on the Blink/Breath formula: a body rule that pays, a running total that climbs, one flip, "It's Chewbert."
+ * A glowing heart on your chest pops a gold coin out on every beat. Living room (hook), corner shop (cheap),
+ * 2010 kitchen (pizza, today, wallet), sunny street (run, summer), dark living room (saved, twist).
+ * Chewbert lurks in the background of every scene, a little closer each time; in the pizza scene only his hooves
+ * show under the delivery boxes. Last PRE frames map back to frame 0 so the Short loops.
  * Keyed to samples/beatcoin/timeline.json (the build step writes it; the committed copy is a placeholder).
  */
 import React from 'react';
@@ -24,7 +26,7 @@ import {ease, lerp, type Vec3} from '../kit/materials';
 import {cueOf, type LotteryTimeline as Timeline} from './LotteryWinner3D';
 
 export type {Timeline};
-export const SHOTS = ['hook', 'price', 'pizza', 'rent', 'jog', 'supply', 'today', 'twist', 'loop'] as const;
+export const SHOTS = ['hook', 'cheap', 'pizza', 'run', 'summer', 'today', 'wallet', 'saved', 'twist'] as const;
 export type Shot = (typeof SHOTS)[number];
 export const shotCues = (tl: Timeline): Record<Shot, number> => {
 	const c = {} as Record<Shot, number>;
@@ -34,10 +36,10 @@ export const shotCues = (tl: Timeline): Record<Shot, number> => {
 export const shotAt = (cues: Record<Shot, number>, frame: number): Shot => SHOTS.reduce<Shot>((acc, s) => (frame >= cues[s] ? s : acc), 'hook');
 export const PRE = 6;
 
-/** Heartbeat period in frames: resting, then jogging. Beat 0 lands on frame 0 so the hook opens on a coin. */
+/** Heartbeat period in frames: resting, then racing (running, or panic at the wallet). Beat 0 lands on frame 0. */
 export const BEAT_REST = 24;
-export const BEAT_JOG = 11;
-export const beatPeriod = (shot: Shot) => (shot === 'jog' || shot === 'supply' ? BEAT_JOG : BEAT_REST);
+export const BEAT_FAST = 11;
+export const beatPeriod = (shot: Shot) => (shot === 'run' || shot === 'summer' || shot === 'wallet' ? BEAT_FAST : BEAT_REST);
 /** Frames since the last beat (0 on the beat). */
 export const sinceBeat = (frame: number, period: number) => ((frame % period) + period) % period;
 
@@ -128,13 +130,14 @@ export const Beatcoin3D: React.FC<{width: number; height: number; tl: Timeline}>
 	const blink = fr % 80 < 3;
 	const talk = Math.max(0, Math.sin(fr * 0.9)) * 0.6;
 	const period = beatPeriod(shot);
-	const sb = sinceBeat(fr, period);
-	const pump = Math.exp(-sb / 3);
+	const pump = Math.exp(-sinceBeat(fr, period) / 3);
 
-	const kind: RoomKind = shot === 'pizza' || shot === 'today' ? 'kitchen' : shot === 'jog' || shot === 'supply' ? 'street' : 'living';
-	const mood = kind === 'street' ? 'day' : 'evening';
+	const kind: RoomKind =
+		shot === 'cheap' ? 'shop' : shot === 'pizza' || shot === 'today' || shot === 'wallet' ? 'kitchen' : shot === 'run' || shot === 'summer' ? 'street' : 'living';
+	const mood = kind === 'street' || kind === 'shop' ? 'day' : shot === 'saved' || shot === 'twist' ? 'night' : 'evening';
 	const room = ROOMS[kind];
 	const ground = kind === 'street' ? room.spot[1] : 0;
+	const counter: Vec3 = [room.spot[0] + 0.75, 0.92, room.spot[2] - 0.15];
 
 	let camera: Cam = roomCam(kind, 'close', k);
 	let heroPos: Vec3 = room.spot;
@@ -142,111 +145,112 @@ export const Beatcoin3D: React.FC<{width: number; height: number; tl: Timeline}>
 	let pose: Pose = POSES.stand;
 	let expr: Expression = 'happy';
 	let showHero = true;
-	let beating = true;
+	/* coins only pop out during 2010; in 2026 the heart still beats but pays nothing */
+	let paying = true;
+	let lurking = true;
 	let extra: React.ReactNode = null;
-
-	/* where the goat stands in the living room: beside the hero, a step towards camera */
-	const goatSpot: Vec3 = [room.spot[0] - 1.1, 0, room.spot[2] + 0.6];
 
 	if (shot === 'hook') {
 		expr = 'shocked';
 		pose = POSES.cheer;
 		camera = snapZoom(roomCam('living', 'close', 0), fr, 0, 0.8, 6);
-	} else if (shot === 'price') {
-		expr = fr >= at('price', 'Nobody') ? 'neutral' : 'happy';
-		pose = fr >= at('price', 'Nobody') ? POSES.worried : POSES.holdMoney;
-		camera = roomCam('living', 'wide', k);
-		extra = <Label p={[room.spot[0] + 0.9, 2.25, room.spot[2] - 0.4]} w={1.5} h={0.42} text="1 BTC = $0.08" pop={pop(at('price', 'eight'))} />;
+		extra = <Label p={[room.spot[0] + 0.9, 2.2, room.spot[2] - 0.6]} w={0.8} h={0.4} text="2010" fg="#B3122E" bg="#FFFFFF" pop={pop(at('hook', '2010'))} />;
+	} else if (shot === 'cheap') {
+		pose = fr >= at('cheap', 'everything') ? POSES.give : POSES.holdMoney;
+		expr = fr >= at('cheap', 'everything') ? 'smug' : 'happy';
+		camera = roomCam('shop', 'wide', k);
+		extra = (
+			<>
+				<Label p={[room.spot[0] + 1.0, 2.25, room.spot[2] - 0.6]} w={1.6} h={0.42} text="1 BTC = $0.00" pop={pop(at('cheap', 'penny'))} />
+				<Label p={[room.spot[0] - 0.9, 1.9, room.spot[2] - 0.9]} w={1.2} h={0.36} text="GUM: 300 BTC" fg="#FFFFFF" bg="#2F80ED" pop={pop(at('cheap', 'everything'))} />
+			</>
+		);
 	} else if (shot === 'pizza') {
-		pose = fr >= at('pizza', 'hundred') ? POSES.give : POSES.point;
+		/* the delivery guy is a stack of pizza boxes on legs: Chewbert's hooves show under it (rewatch easter egg) */
+		lurking = false;
+		pose = fr >= at('pizza', 'thousand') ? POSES.give : POSES.point;
 		camera = roomCam('kitchen', 'close', k);
+		const guy: Vec3 = [room.spot[0] + 1.0, 0, room.spot[2] + 0.5];
 		extra = (
 			<>
-				<group position={[room.spot[0] + 0.75, 0.92, room.spot[2] - 0.15]}><PizzaBoxStack count={1} /></group>
-				<Label p={[room.spot[0] + 0.85, 1.85, room.spot[2] - 0.6]} w={1.3} h={0.4} text="PIZZA: 100 BTC" pop={pop(at('pizza', 'hundred'))} />
-			</>
-		);
-	} else if (shot === 'rent') {
-		const goatIn = sm((fr - at('rent', 'landlord') + 8) / 10);
-		const thrilled = fr >= at('rent', 'thrilled');
-		pose = thrilled ? POSES.give : POSES.stand;
-		expr = thrilled ? 'worried' : 'happy';
-		camera = mixCam(roomCam('living', 'wide', 0), roomCam('living', 'wide', 1), k);
-		extra = (
-			<>
-				<group position={[lerp(goatSpot[0] - 3, goatSpot[0], goatIn), 0, goatSpot[2]]} rotation={[0, Math.PI / 2 - 0.3, 0]} scale={1.3}>
-					<Chewbert frame={fr} chewing face={thrilled ? 'smug' : 'neutral'} walk={goatIn < 1 ? fr * 0.3 : 0} />
+				<group position={guy} rotation={[0, -Math.PI / 2, 0]}>
+					<Chewbert frame={fr} chewing face="neutral" />
+					<group position={[0, 0.55, 0.05]}><PizzaBoxStack count={8} /></group>
 				</group>
-				<Label p={[goatSpot[0], 2.3, goatSpot[2] - 0.3]} w={1.6} h={0.42} text="RENT: 10,000 BTC" pop={pop(at('rent', 'Ten'))} />
-				{thrilled ? <Label p={[goatSpot[0] + 0.2, 1.75, goatSpot[2] + 0.2]} w={0.9} h={0.3} text="PAID" fg="#FFFFFF" bg="#2E7D32" pop={pop(at('rent', 'thrilled'))} /> : null}
+				<Label p={[room.spot[0] + 0.85, 1.95, room.spot[2] - 0.6]} w={1.8} h={0.42} text="2 PIZZAS: 10,000 BTC" pop={pop(at('pizza', 'thousand'))} />
 			</>
 		);
-	} else if (shot === 'jog') {
+	} else if (shot === 'run') {
 		const z = room.spot[2];
-		const m = walkPath([[-9, ground, z], [9, ground, z]], fr, cues.jog, {run: true, speed: 4.2});
+		const m = walkPath([[-9, ground, z], [9, ground, z]], fr, cues.run, {run: true, speed: 4.2});
 		heroPos = m.position;
 		heroFacing = m.facing;
 		pose = m.pose;
-		expr = 'happy';
 		camera = cam([heroPos[0] + 1.5, 1.9, z + 5.2], [heroPos[0] + 0.6, 1.2, z], lerp(50, 44, k));
-	} else if (shot === 'supply') {
-		const grow = sm((fr - cues.supply) / Math.max(6, at('supply', 'ever') - cues.supply));
+	} else if (shot === 'summer') {
+		const grow = sm((fr - cues.summer) / Math.max(6, at('summer', 'ever') - cues.summer));
 		const pileH = 0.2 + 1.8 * grow;
 		heroPos = [room.spot[0], ground + pileH * 0.92, room.spot[2]];
 		pose = POSES.cheer;
-		expr = 'happy';
 		camera = cam([room.spot[0] + 1.2, 2.2 + pileH * 0.8, room.spot[2] + 6.5 + 2 * grow], [room.spot[0], 1.4 + pileH * 0.7, room.spot[2]], 50);
-		camera = impact(camera, fr, at('supply', 'ever'), 0.7, 10);
+		camera = impact(camera, fr, at('summer', 'ever'), 0.7, 10);
 		extra = (
 			<>
 				<group position={[room.spot[0], ground, room.spot[2]]}><CoinPile level={1} radius={0.6 + 2.2 * grow} height={pileH} count={360} coinRadius={0.06} seed={51} /></group>
-				<Label p={[room.spot[0] - 1.6, 3.6 + pileH, room.spot[2] - 1.5]} w={2.6} h={0.5} text="ALL BITCOIN EVER: 21,000,000" fg="#FFFFFF" bg="#1C2238" pop={pop(cues.supply + 4)} />
-				<Label p={[room.spot[0] + 1.4, 2.9 + pileH, room.spot[2] - 1.0]} w={1.8} h={0.5} text="YOURS: 21,000,001" pop={pop(at('supply', 'ever'))} />
+				<Label p={[room.spot[0] - 1.6, 3.6 + pileH, room.spot[2] - 1.5]} w={2.6} h={0.5} text="ALL BITCOIN EVER: 21,000,000" fg="#FFFFFF" bg="#1C2238" pop={pop(cues.summer + 4)} />
+				<Label p={[room.spot[0] + 1.4, 2.9 + pileH, room.spot[2] - 1.0]} w={1.8} h={0.5} text="YOURS: 21,000,001" pop={pop(at('summer', 'ever'))} />
 			</>
 		);
 	} else if (shot === 'today') {
-		const spent = fr >= at('today', 'spent');
-		const all = fr >= at('today', 'All');
-		beating = !spent;
-		pose = all ? POSES.panic : spent ? POSES.shocked : POSES.stand;
-		expr = spent ? 'shocked' : 'neutral';
-		camera = roomCam('kitchen', spent ? 'close' : 'wide', k);
-		camera = impact(camera, fr, at('today', 'All'), 0.9, 12);
+		paying = false;
+		pose = POSES.stand;
+		expr = fr >= at('today', 'fortune') ? 'worried' : 'neutral';
+		camera = roomCam('kitchen', 'wide', k);
 		extra = (
 			<>
-				<Label p={[room.spot[0] + 0.9, 2.2, room.spot[2] - 0.95]} w={0.8} h={0.4} text="2026" fg="#B3122E" bg="#FFFFFF" pop={pop(cues.today)} />
+				<Label p={[room.spot[0] + 0.9, 2.2, room.spot[2] - 0.95]} w={0.8} h={0.4} text="2026" fg="#B3122E" bg="#FFFFFF" pop={pop(at('today', '2026'))} />
 				<Label p={[room.spot[0] + 0.9, 1.7, room.spot[2] - 0.7]} w={1.8} h={0.42} text="1 BTC = A FORTUNE" pop={pop(at('today', 'fortune'))} />
-				<group position={[room.spot[0] + 0.75, 0.92, room.spot[2] - 0.15]}><PizzaBoxStack count={spent ? 9 : 2} /></group>
-				{spent ? <Label p={[room.spot[0] - 0.2, 2.25, room.spot[2] + 0.2]} w={1.3} h={0.42} text="YOURS: 0" fg="#FFFFFF" bg="#B3122E" pop={pop(at('today', 'spent'))} /> : null}
+				<group position={counter}><PizzaBoxStack count={3} /></group>
+			</>
+		);
+	} else if (shot === 'wallet') {
+		paying = false;
+		const zero = at('wallet', 'Zero');
+		const onPizza = at('wallet', 'pizza');
+		pose = fr >= onPizza ? POSES.panic : fr >= zero ? POSES.shocked : POSES.holdMoney;
+		expr = fr >= zero ? 'shocked' : 'worried';
+		camera = fr >= onPizza ? roomCam('kitchen', 'wide', 1) : roomCam('kitchen', 'close', k);
+		camera = impact(camera, fr, zero, 0.9, 12);
+		camera = impact(camera, fr, onPizza, 0.7, 10);
+		/* on "On pizza" the counter fills with every pizza box you ever bought */
+		const boxes = fr >= onPizza ? 3 + Math.min(17, Math.floor((fr - onPizza) / 1.5)) : 3;
+		extra = (
+			<>
+				<group position={counter}><PizzaBoxStack count={boxes} /></group>
+				{fr >= zero ? <Label p={[room.spot[0] - 0.2, 2.25, room.spot[2] + 0.2]} w={1.4} h={0.42} text="WALLET: 0 BTC" fg="#FFFFFF" bg="#B3122E" pop={pop(zero)} /> : null}
 			</>
 		);
 	} else {
-		/* twist + loop: Chewbert on a mountain of coins, a pizza box in his teeth */
-		showHero = shot === 'twist';
-		beating = false;
-		pose = POSES.shocked;
-		expr = 'shocked';
-		heroPos = [room.spot[0] + 1.2, 0, room.spot[2] + 1.2];
-		heroFacing = -2.4;
-		const pile: Vec3 = [room.spot[0] - 0.6, 0, room.spot[2] - 0.6];
-		const chew = shot === 'twist' && fr >= at('twist', 'Chewbert');
-		const goat = (
-			<group position={[pile[0], 0.95, pile[2]]} rotation={[0, 0.5, 0]} scale={1.3}>
-				<Chewbert frame={fr} chewing face="smug" mouth={<group scale={0.35} rotation={[0.3, 0, 0]}><PizzaBoxStack count={1} /></group>} />
-			</group>
-		);
+		/* saved + twist: a figure on a mountain of coins, back to you, pizza box in hand; on "Chewbert" he turns round */
+		showHero = false;
+		lurking = false;
+		const pile: Vec3 = [room.spot[0] - 0.4, 0, room.spot[2] - 0.6];
+		const reveal = shot === 'twist' ? at('twist', 'Chewbert') : Infinity;
+		const turn = sm((fr - reveal + 3) / 4);
+		const goatHead: Vec3 = [pile[0], 1.9, pile[2]];
 		extra = (
 			<>
 				<group position={pile}><CoinPile level={1} radius={1.4} height={1.0} count={300} coinRadius={0.06} seed={7} /></group>
-				{goat}
-				{shot === 'loop' ? <Label p={[pile[0], 2.75, pile[2] - 0.2]} w={1.7} h={0.42} text="SAVED: EVERY COIN" pop={pop(at('loop', 'saved'))} /> : null}
+				<group position={[pile[0], 0.95, pile[2]]} rotation={[0, lerp(Math.PI + 0.4, 0.3, turn), 0]} scale={1.3}>
+					<Chewbert frame={fr} chewing face={turn > 0.5 ? 'smug' : 'neutral'} mouth={turn > 0.5 ? <group scale={0.35} rotation={[0.3, 0, 0]}><PizzaBoxStack count={1} /></group> : undefined} />
+				</group>
+				{shot === 'saved' ? <Label p={[pile[0] + 0.2, 2.8, pile[2] - 0.3]} w={1.8} h={0.42} text="SAVED: EVERY COIN" pop={pop(at('saved', 'every'))} /> : null}
 			</>
 		);
-		const goatHead: Vec3 = [pile[0], 1.9, pile[2]];
-		camera = shot === 'twist'
-			? snapZoom(cam([pile[0] + 2.6, 1.9, pile[2] + 3.4], goatHead, 50), fr, at('twist', 'Chewbert'), 0.7, 4)
-			: cam([lerp(pile[0] + 2.0, room.close[0].position[0], sm(k)), lerp(1.8, room.close[0].position[1], sm(k)), lerp(pile[2] + 2.6, room.close[0].position[2], sm(k))], [lerp(goatHead[0], room.spot[0], sm(k)), lerp(goatHead[1], 1.4, sm(k)), lerp(goatHead[2], room.spot[2], sm(k))], lerp(48, room.close[0].fov ?? 46, sm(k)));
-		if (chew) camera = impact(camera, fr, at('twist', 'Chewbert'), 0.5, 8);
+		camera = shot === 'saved'
+			? cam([lerp(pile[0] + 3.2, pile[0] + 2.4, sm(k)), 2.0, lerp(pile[2] + 4.2, pile[2] + 3.2, sm(k))], goatHead, 50)
+			: snapZoom(cam([pile[0] + 2.4, 1.95, pile[2] + 3.2], goatHead, 50), fr, reveal, 0.6, 4);
+		if (shot === 'twist') camera = impact(camera, fr, reveal, 0.5, 8);
 	}
 	camera = handheld(camera, fr, kind === 'street' ? 0.8 : 0.5, idx);
 
@@ -254,19 +258,40 @@ export const Beatcoin3D: React.FC<{width: number; height: number; tl: Timeline}>
 	const fz = Math.cos(heroFacing);
 	const heart: Vec3 = [heroPos[0] + fx * 0.28, heroPos[1] + 1.22, heroPos[2] + fz * 0.28];
 	/* coins pop from the shot's start (frame 0 for the hook, so frame 0 already shows a coin leaving the heart) */
-	const coinsFrom = shot === 'hook' ? 0 : cues[shot] + (period - sinceBeat(cues[shot], period)) % period;
+	const coinsFrom = shot === 'hook' ? 0 : cues[shot] + ((period - sinceBeat(cues[shot], period)) % period);
+
+	/* Chewbert in the background of every scene, a little closer each time (the Breath trick that held 70%+).
+	 * He stands behind and beside what the camera looks at; indoors he stays inside the room. */
+	let lurker: React.ReactNode = null;
+	if (lurking && showHero) {
+		const dx = camera.t[0] - camera.p[0];
+		const dz = camera.t[2] - camera.p[2];
+		const n = Math.hypot(dx, dz) || 1;
+		const ux = dx / n;
+		const uz = dz / n;
+		const near = idx / (SHOTS.length - 1);
+		const back = kind === 'street' ? lerp(9, 3, near) : lerp(1.6, 0.9, near);
+		const side = (idx % 2 === 0 ? 1 : -1) * (kind === 'street' ? 2.2 : 1.3);
+		const gp: Vec3 = [camera.t[0] + ux * back - uz * side, ground, camera.t[2] + uz * back + ux * side];
+		lurker = (
+			<group position={gp} rotation={[0, Math.atan2(camera.p[0] - gp[0], camera.p[2] - gp[2]), 0]} scale={1.1}>
+				<Chewbert frame={fr} chewing face="smug" />
+			</group>
+		);
+	}
 
 	const stage = roomStage(kind, mood);
 	return (
 		<Stage3D width={width} height={height} camera={toStage(camera)} {...stage} polish={{...POLISH, bloom: 0.24, vignette: 0.4, grade: 0.45}}>
 			<RoomSet kind={kind} mood={mood} frame={fr} />
 			{showHero ? <Character {...HERO} position={heroPos} facing={heroFacing} pose={pose} expression={expr} blink={blink} talk={talk} /> : null}
-			{showHero && beating ? (
+			{showHero ? (
 				<>
 					<group position={heart} rotation={[0, heroFacing, 0]}><Heart pump={pump} scale={1.4} /></group>
-					{shot !== 'supply' ? <PoppedCoins frame={fr} from={coinsFrom} period={period} heart={heart} facing={heroFacing} ground={ground} keep={shot === 'jog' ? 14 : 8} /> : null}
+					{paying && shot !== 'summer' ? <PoppedCoins frame={fr} from={coinsFrom} period={period} heart={heart} facing={heroFacing} ground={ground} keep={shot === 'run' ? 14 : 8} /> : null}
 				</>
 			) : null}
+			{lurker}
 			{extra}
 		</Stage3D>
 	);
