@@ -1,0 +1,47 @@
+{
+ "title": "Money Mistakes - 1 Bitcoin Every Heartbeat (2010)",
+ "note": "FICTIONAL comedy. Made-up characters; no brands, no real exchange. Heart only beats faster from jogging; no health scare. Check the 2010 eight-cent price before posting.",
+ "comp": "Beatcoin",
+ "out": "money-mistakes-51-beatcoin",
+ "seed": 51,
+ "tempo": 1.2,
+ "scenes": [
+  {"id": "hook", "text": "It's 2010. You get one Bitcoin every time your heart *beats.*", "pause": 0.3},
+  {"id": "price", "text": "One Bitcoin is worth *eight cents.* Nobody cares.", "pause": 0.3},
+  {"id": "pizza", "text": "A pizza? *A hundred heartbeats.*", "pause": 0.3},
+  {"id": "rent", "text": "Rent? *Ten thousand.* Your landlord is a goat. He's thrilled.", "pause": 0.3},
+  {"id": "jog", "text": "So you start jogging. *Faster heart, more coins.*", "pause": 0.3},
+  {"id": "supply", "text": "By summer, you own more Bitcoin than will *ever exist.*", "pause": 0.3},
+  {"id": "today", "text": "Today, every one of those heartbeats is worth a fortune. And you spent them. **All.**", "pause": 0.3},
+  {"id": "twist", "text": "On pizza. From **Chewbert.**", "pause": 0.3},
+  {"id": "loop", "text": "He saved every coin. *Anyway,*", "pause": 0.1}
+ ],
+ "musicStop": ["today", "spent"],
+ "musicResume": ["loop", "saved"],
+ "sfx": [
+  ["beep", "hook", "It's", 0, 0.35],
+  ["chaching", "hook", "beats", 0, 0.3],
+  ["ding", "price", "eight", 0, 0.3],
+  ["cricket", "price", "Nobody", 0.1, 0.3],
+  ["chaching", "pizza", "hundred", 0, 0.3],
+  ["knock", "rent", "landlord", 0, 0.3],
+  ["chaching", "rent", "thrilled", 0, 0.3],
+  ["beep", "jog", "Faster", 0, 0.35],
+  ["boom", "supply", "ever", 0, 0.35],
+  ["scratch", "today", "spent", 0, 0.3],
+  ["boom", "today", "All", 0, 0.35],
+  ["paper", "twist", "pizza", 0, 0.3],
+  ["ding", "twist", "Chewbert", 0.05, 0.3],
+  ["beep", "loop", "Anyway", 0.2, 0.4]
+ ],
+ "hear": {
+  "chewbird": "chewbert",
+  "bit coin": "bitcoin",
+  "twenty ten": "2010"
+ },
+ "post": {
+  "title": "It's 2010. You Get 1 Bitcoin Every Time Your Heart Beats.",
+  "description": "How fast would your heart be beating?\n\nMoney Mistakes is a fictional 3D comedy sketch. All characters and events are made up. Not financial advice.\n\n#shorts #comedy #bitcoin #chewbert",
+  "tags": ["money mistakes", "bitcoin", "2010", "heartbeat", "pizza", "chewbert", "goat", "comedy", "shorts"]
+ }
+}

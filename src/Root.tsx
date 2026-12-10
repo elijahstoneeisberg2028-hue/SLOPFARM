@@ -64,6 +64,7 @@ import {PizzaBtc, PIZZABTC_FRAMES} from './compositions/PizzaBtc';
 import {Rent, RENT_FRAMES} from './compositions/Rent';
 import {Blink2, BLINK2_FRAMES} from './compositions/Blink2';
 import {Breath, BREATH_FRAMES} from './compositions/Breath';
+import {Beatcoin, BEATCOIN_FRAMES} from './compositions/Beatcoin';
 import {Face, FACE_FRAMES} from './compositions/Face';
 import {Revolving, REVOLVING_FRAMES} from './compositions/Revolving';
 import {RoomsShowcase, ROOMS_SHOWCASE_FRAMES} from './compositions/RoomsShowcase';
@@ -150,6 +151,7 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="Rent" component={Rent} width={1080} height={1920} fps={30} durationInFrames={RENT_FRAMES} />
 			<Composition id="Blink2" component={Blink2} width={1080} height={1920} fps={30} durationInFrames={BLINK2_FRAMES} />
 			<Composition id="Breath" component={Breath} width={1080} height={1920} fps={30} durationInFrames={BREATH_FRAMES} />
+			<Composition id="Beatcoin" component={Beatcoin} width={1080} height={1920} fps={30} durationInFrames={BEATCOIN_FRAMES} />
 			<Composition id="Face" component={Face} width={1080} height={1920} fps={30} durationInFrames={FACE_FRAMES} />
 			<Composition id="MotionTest" component={MotionTest} width={1080} height={1920} fps={30} durationInFrames={90} />
 			<Composition id="PhysicsTest" component={PhysicsTest} width={1080} height={1920} fps={30} durationInFrames={90} />
