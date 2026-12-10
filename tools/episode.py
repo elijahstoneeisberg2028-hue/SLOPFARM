@@ -54,9 +54,11 @@ def build(d, S):
     best = []
     for sc in S['scenes']:
         rows = [l.split(None, 3) for l in hc if l.split()[1].startswith(sc['id'] + '-t')]
+        if not rows and not sc.get('take'):
+            sys.exit(f'No hearing-check result for scene "{sc["id"]}": run the voice step again for {d}')
         rows.sort(key=lambda r: (r[0] != 'OK', float(r[2])))
         pick = sc.get('take') or rows[0][1]  # script can pin a take
-        print(f'  {sc["id"]:12s} {rows[0][0]} {pick} {rows[0][2]}s')
+        print(f'  {sc["id"]:12s} {rows[0][0] if rows else "pinned"} {pick} {rows[0][2] if rows else ""}s')
         best.append({'id': sc['id'], 'path': f'takes/{pick}'})
     json.dump(best, open(f'{ROOT}/{d}/takes/best-all.json', 'w'))
     run(f'"{PY}" ../../tools/qwen-voice/build_comedy.py takes/best-all.json script.json {S.get("tempo", 1.2)} timeline.raw.json mix > build.log 2>&1', cwd=f'{ROOT}/{d}')
