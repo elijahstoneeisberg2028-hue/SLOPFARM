@@ -1,0 +1,110 @@
+[
+ {
+  "id": "hook",
+  "text": "2016. Ten thousand dollars. You're buying Bitcoin. Genius.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.125,
+  "seconds": 3.84,
+  "wpm": 125,
+  "heard": "2016 $10,000, you're buying Bitcoin. Genius!",
+  "take": 0,
+  "path": "samples/brick2016/raw/hook-t0.wav"
+ },
+ {
+  "id": "type",
+  "text": "You start typing Bitcoin. Then you celebrate early.",
+  "file": "type-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 176,
+  "heard": "You start typing Bitcoin, then you celebrate early.",
+  "take": 0,
+  "path": "samples/brick2016/raw/type-t0.wav"
+ },
+ {
+  "id": "click",
+  "text": "You click the wrong coin. Brick Coin.",
+  "file": "click-t0.wav",
+  "utmos": NaN,
+  "wer": 0.143,
+  "seconds": 2.08,
+  "wpm": 202,
+  "heard": "You clicked the wrong coin. Brick coin.",
+  "take": 0,
+  "path": "samples/brick2016/raw/click-t0.wav"
+ },
+ {
+  "id": "gift",
+  "text": "Brick Coin sends you a thank-you gift. A ton of bricks.",
+  "file": "gift-t0.wav",
+  "utmos": NaN,
+  "wer": 0.167,
+  "seconds": 3.2,
+  "wpm": 225,
+  "heard": "Brickcoin sends you a thank you gift. A ton of bricks.",
+  "take": 0,
+  "path": "samples/brick2016/raw/gift-t0.wav"
+ },
+ {
+  "id": "years",
+  "text": "Every year it sends more. By 2020, your house is brick.",
+  "file": "years-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.28,
+  "wpm": 183,
+  "heard": "Every year it sends more. By 2020, your house is brick.",
+  "take": 0,
+  "path": "samples/brick2016/raw/years-t0.wav"
+ },
+ {
+  "id": "now",
+  "text": "2026. Bitcoin is a fortune. Brick Coin is worth one brick.",
+  "file": "now-t0.wav",
+  "utmos": NaN,
+  "wer": 0.2,
+  "seconds": 4.32,
+  "wpm": 139,
+  "heard": "2026. Bitcoin is a fortune. Brickcoin is worth one brick.",
+  "take": 0,
+  "path": "samples/brick2016/raw/now-t0.wav"
+ },
+ {
+  "id": "chewbert",
+  "text": "Then the founder of Brick Coin knocks. It's Chewbert.",
+  "file": "chewbert-t0.wav",
+  "utmos": NaN,
+  "wer": 0.333,
+  "seconds": 2.64,
+  "wpm": 205,
+  "heard": "Then the founder of Brickcoin, Knox. It's Chewbert.",
+  "take": 0,
+  "path": "samples/brick2016/raw/chewbert-t0.wav"
+ },
+ {
+  "id": "buy",
+  "text": "He buys back every brick for ten grand. And eats the house.",
+  "file": "buy-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.04,
+  "wpm": 237,
+  "heard": "He buys back every brick for ten grand and eats the house.",
+  "take": 1,
+  "path": "samples/brick2016/raw/buy-t1.wav"
+ },
+ {
+  "id": "loop",
+  "text": "You grab the cash and dive back to",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.76,
+  "wpm": 273,
+  "heard": "You grab the cash and dive back to",
+  "take": 0,
+  "path": "samples/brick2016/raw/loop-t0.wav"
+ }
+]

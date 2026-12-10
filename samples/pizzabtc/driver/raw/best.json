@@ -1,0 +1,14 @@
+[
+ {
+  "id": "driver",
+  "text": "I hate greasy tips.",
+  "file": "driver-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.24,
+  "wpm": 107,
+  "heard": "I hate greasy tips.",
+  "take": 0,
+  "path": "samples/pizzabtc/driver/raw/driver-t0.wav"
+ }
+]

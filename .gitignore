@@ -30,3 +30,6 @@ workspace/config/google-client*.json
 workspace/config/youtube-token*.json
 client_secret*.json
 tools/qwen-voice/.venv/
+
+# browser profile with cookies/session (never commit)
+samples/channel-report/prof/

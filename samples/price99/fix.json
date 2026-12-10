@@ -1,0 +1,139 @@
+{
+ "title": "Money Mistakes - Why Prices End in 99",
+ "note": "FICTIONAL comedy. Made-up characters and stores; no brands.",
+ "comp": "Price99",
+ "out": "money-mistakes-43-price-99",
+ "seed": 43,
+ "tempo": 1.2,
+ "musicStop": [
+  "receipt",
+  "that"
+ ],
+ "scenes": [
+  {
+   "id": "fact",
+   "text": "Real reason: 99 looks cheaper than five. *Meanwhile, Chewbert looks richer.*",
+   "pause": 0.3
+  }
+ ],
+ "sfx": [
+  [
+   "crash",
+   "hook",
+   "Every",
+   0,
+   0.3
+  ],
+  [
+   "impact",
+   "hook",
+   "knows",
+   0,
+   0.2
+  ],
+  [
+   "crash",
+   "round",
+   "showed",
+   0,
+   0.3
+  ],
+  [
+   "crash",
+   "eat",
+   "shelf",
+   0,
+   0.4
+  ],
+  [
+   "boom",
+   "eat",
+   "store",
+   0,
+   0.4
+  ],
+  [
+   "impact",
+   "deal",
+   "deal",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "deal",
+   "cent",
+   0,
+   0.3
+  ],
+  [
+   "chaching",
+   "change",
+   "change",
+   0,
+   0.3
+  ],
+  [
+   "chaching",
+   "change",
+   "single",
+   0,
+   0.3
+  ],
+  [
+   "chaching",
+   "rich",
+   "billion",
+   0,
+   0.35
+  ],
+  [
+   "boing",
+   "rich",
+   "rich",
+   0,
+   0.3
+  ],
+  [
+   "ding",
+   "fact",
+   "cheaper",
+   0,
+   0.25
+  ],
+  [
+   "crash",
+   "receipt",
+   "eats",
+   0,
+   0.35
+  ],
+  [
+   "whoosh",
+   "receipt",
+   "walk",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert",
+  "99": "ninety nine"
+ },
+ "post": {
+  "title": "Why Do Prices Always End in 99?",
+  "description": "Why do prices always end in 99? Chewbert knows. 🐐\n\nWatch to the end. It loops, and he eats your receipt. 👇\n\nMoney Mistakes — a fictional comedy sketch. All characters, stores and events are made up. Not financial advice.\n\n#shorts #comedy #moneymistakes",
+  "tags": [
+   "why do prices end in 99",
+   "99 cent pricing",
+   "psychological pricing",
+   "money mistakes",
+   "prices",
+   "shopping",
+   "chewbert",
+   "goat",
+   "comedy",
+   "shorts"
+  ]
+ }
+}

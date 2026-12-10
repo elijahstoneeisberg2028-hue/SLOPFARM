@@ -1,0 +1,122 @@
+[
+ {
+  "id": "hook",
+  "text": "One dollar. You bought a red light. It never turns green.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.28,
+  "wpm": 201,
+  "heard": "One dollar. You bought a red light. It never turns green.",
+  "take": 0,
+  "path": "samples/redlight/raw/hook-t0.wav"
+ },
+ {
+  "id": "stop",
+  "text": "The cars stop. The cars behind them stop. Forty miles of cars.",
+  "file": "stop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.76,
+  "wpm": 191,
+  "heard": "The cars stop. The cars behind them stop 40 miles of cars.",
+  "take": 0,
+  "path": "samples/redlight/raw/stop-t0.wav"
+ },
+ {
+  "id": "hotdog",
+  "text": "You sell hot dogs to the jam. A hundred bucks each.",
+  "file": "hotdog-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 229,
+  "heard": "You sell hot dogs to the jam, a hundred bucks each.",
+  "take": 0,
+  "path": "samples/redlight/raw/hotdog-t0.wav"
+ },
+ {
+  "id": "ring",
+  "text": "A guy proposes in lane two. You charge for the ring.",
+  "file": "ring-t0.wav",
+  "utmos": NaN,
+  "wer": 0.091,
+  "seconds": 2.72,
+  "wpm": 243,
+  "heard": "A guy proposes in lane 2, you charge for the ring.",
+  "take": 0,
+  "path": "samples/redlight/raw/ring-t0.wav"
+ },
+ {
+  "id": "houses",
+  "text": "Day three, people build houses on their cars. You charge rent.",
+  "file": "houses-t0.wav",
+  "utmos": NaN,
+  "wer": 0.091,
+  "seconds": 3.52,
+  "wpm": 188,
+  "heard": "Day 3. People build houses on their cars. You charge rent.",
+  "take": 0,
+  "path": "samples/redlight/raw/houses-t0.wav"
+ },
+ {
+  "id": "mayor",
+  "text": "Ten million dollars. The jam elects a mayor. It's Chewbert.",
+  "file": "mayor-t0.wav",
+  "utmos": NaN,
+  "wer": 0.2,
+  "seconds": 3.36,
+  "wpm": 179,
+  "heard": "Ten million dollars. The JAM Alexa mayor. It's Chewbert.",
+  "take": 0,
+  "path": "samples/redlight/raw/mayor-t0.wav"
+ },
+ {
+  "id": "eat",
+  "text": "His first law: lights are snacks. He eats the red one.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.091,
+  "seconds": 3.12,
+  "wpm": 212,
+  "heard": "His first law, lights or snacks. He eats the red one.",
+  "take": 0,
+  "path": "samples/redlight/raw/eat-t0.wav"
+ },
+ {
+  "id": "green",
+  "text": "Green. Forty miles of cars floor it at once. You don't.",
+  "file": "green-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.36,
+  "wpm": 196,
+  "heard": "Green 40 miles of cars, floor it at once. You don't.",
+  "take": 0,
+  "path": "samples/redlight/raw/green-t0.wav"
+ },
+ {
+  "id": "fly",
+  "text": "You fly across the city. You land on a light.",
+  "file": "fly-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.24,
+  "wpm": 268,
+  "heard": "You fly across the city, you land on a light.",
+  "take": 0,
+  "path": "samples/redlight/raw/fly-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "The light company sells it to you for",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.84,
+  "wpm": 261,
+  "heard": "The light company sells it to you for...",
+  "take": 0,
+  "path": "samples/redlight/raw/loop-t0.wav"
+ }
+]

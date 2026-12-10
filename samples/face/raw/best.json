@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "You sold your face for a million dollars. Chewbert is wearing it.",
+  "file": "hook-t2.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 250,
+  "heard": "You sold your face for a million dollars, Chewbert is wearing it.",
+  "take": 2,
+  "path": "samples/face/raw/hook-t2.wav"
+ },
+ {
+  "id": "job",
+  "text": "He takes your job. Then your bank. Then your birthday.",
+  "file": "job-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 221,
+  "heard": "He takes your job, then your bank, then your birthday.",
+  "take": 0,
+  "path": "samples/face/raw/job-t0.wav"
+ },
+ {
+  "id": "posters",
+  "text": "He becomes a movie star. Your face is on four million posters.",
+  "file": "posters-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.44,
+  "wpm": 209,
+  "heard": "He becomes a movie star. Your face is on four million posters.",
+  "take": 0,
+  "path": "samples/face/raw/posters-t0.wav"
+ },
+ {
+  "id": "town",
+  "text": "Every wall. Every bus. Every window.",
+  "file": "town-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 145,
+  "heard": "Every wall. Every bus. Every window.",
+  "take": 0,
+  "path": "samples/face/raw/town-t0.wav"
+ },
+ {
+  "id": "refund",
+  "text": "You ask for a refund. He says, faces are non-refundable.",
+  "file": "refund-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.12,
+  "wpm": 212,
+  "heard": "You ask for a refund. He says faces are non-refundable.",
+  "take": 0,
+  "path": "samples/face/raw/refund-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So you sell him the other one. And you...",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.84,
+  "wpm": 293,
+  "heard": "So you sell him the other one, and you...",
+  "take": 0,
+  "path": "samples/face/raw/loop-t0.wav"
+ }
+]

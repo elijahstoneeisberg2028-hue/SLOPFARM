@@ -1,0 +1,14 @@
+[
+ {
+  "id": "lawn",
+  "text": "Your cash rains onto the goat's lawn. You're broke.",
+  "file": "lawn-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.56,
+  "wpm": 211,
+  "heard": "Your cash rains onto the goat's lawn. You're broke.",
+  "take": 0,
+  "path": "samples/revolving/raw2/lawn-t0.wav"
+ }
+]

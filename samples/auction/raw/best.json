@@ -1,0 +1,86 @@
+[
+ {
+  "id": "hook",
+  "text": "One press gives you ten million dollars, if you beat Chewbert.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.273,
+  "seconds": 2.8,
+  "wpm": 236,
+  "heard": "One press gives you $10 million if you beat Schubert.",
+  "take": 0,
+  "path": "samples/auction/raw/hook-t0.wav"
+ },
+ {
+  "id": "tier1",
+  "text": "At ten grand, the catch is tiny: Chewbert eats your left shoe.",
+  "file": "tier1-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.44,
+  "wpm": 209,
+  "heard": "At ten grand, the catch is tiny. Chewbert eats your left shoe.",
+  "take": 0,
+  "path": "samples/auction/raw/tier1-t0.wav"
+ },
+ {
+  "id": "tier2",
+  "text": "At one million, Chewbert drops a live anvil two inches above your phone.",
+  "file": "tier2-t1.wav",
+  "utmos": NaN,
+  "wer": 0.077,
+  "seconds": 3.92,
+  "wpm": 199,
+  "heard": "At 1 million, Chewbert drops a live anvil 2 inches above your phone.",
+  "take": 1,
+  "path": "samples/auction/raw/tier2-t1.wav"
+ },
+ {
+  "id": "tier3",
+  "text": "At a hundred million, every time you blink, Chewbert steals ten percent.",
+  "file": "tier3-t2.wav",
+  "utmos": NaN,
+  "wer": 0.083,
+  "seconds": 3.6,
+  "wpm": 200,
+  "heard": "At a hundred million, every time you blink, Schubert steals ten percent.",
+  "take": 2,
+  "path": "samples/auction/raw/tier3-t2.wav"
+ },
+ {
+  "id": "slam",
+  "text": "You wait for one billion. Your hand drops. You slam the button.",
+  "file": "slam-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.28,
+  "wpm": 220,
+  "heard": "You wait for one billion. Your hand drops. You slam the button.",
+  "take": 0,
+  "path": "samples/auction/raw/slam-t0.wav"
+ },
+ {
+  "id": "reveal",
+  "text": "And realize Chewbert swapped the labels three seconds ago.",
+  "file": "reveal-t0.wav",
+  "utmos": NaN,
+  "wer": 0.222,
+  "seconds": 2.88,
+  "wpm": 188,
+  "heard": "and realized Schubert swapped the labels three seconds ago.",
+  "take": 0,
+  "path": "samples/auction/raw/reveal-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So now you owe him a billion. Unless...",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.08,
+  "wpm": 231,
+  "heard": "So now you owe him a billion, unless...",
+  "take": 0,
+  "path": "samples/auction/raw/loop-t0.wav"
+ }
+]

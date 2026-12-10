@@ -1,0 +1,133 @@
+{
+  "title": "Money Mistakes - The 2010 Pizza Tip",
+  "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+  "comp": "PizzaBtc",
+  "out": "money-mistakes-46-pizza-tip",
+  "seed": 46,
+  "tempo": 1.1,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You just watched **Chewbert** eat *eight hundred million.*",
+      "pause": 0.28
+    },
+    {
+      "id": "rewind",
+      "text": "You went back to 2010, ordered two pizzas, and forgot *tip money.*",
+      "pause": 0.28
+    },
+    {
+      "id": "tip",
+      "text": "So you tipped the driver your **Bitcoin drive.**",
+      "pause": 0.28
+    },
+    {
+      "id": "driver",
+      "text": "I hate *greasy tips.*",
+      "pause": 0.28,
+      "voice": "gb-secret-story"
+    },
+    {
+      "id": "goat",
+      "text": "You dive in and grab it. Then **Chewbert** throws it *in a garbage truck.*",
+      "pause": 0.28
+    },
+    {
+      "id": "loop",
+      "text": "Which means right now...",
+      "pause": 0
+    }
+  ],
+  "sfx": [
+    [
+      "crash",
+      "hook",
+      "you",
+      0,
+      0.45
+    ],
+    [
+      "siren",
+      "hook",
+      "eight",
+      0,
+      0.25
+    ],
+    [
+      "scratch",
+      "rewind",
+      "went",
+      0,
+      0.4
+    ],
+    [
+      "ding",
+      "rewind",
+      "pizzas",
+      0,
+      0.3
+    ],
+    [
+      "swish",
+      "goat",
+      "throws",
+      0,
+      0.35
+    ],
+    [
+      "horn",
+      "goat",
+      "truck",
+      0,
+      0.3
+    ],
+    [
+      "sadtrombone",
+      "loop",
+      "right",
+      0,
+      0.3
+    ],
+    [
+      "boing",
+      "tip",
+      "tipped",
+      0,
+      0.35
+    ],
+    [
+      "boom",
+      "driver",
+      "tips",
+      0.15,
+      0.45
+    ]
+  ],
+  "hear": {
+    "chewbird": "chewbert",
+    "schubert": "chewbert"
+  },
+  "post": {
+    "title": "You Tipped the Pizza Guy Your Bitcoin",
+    "description": "You went back to 2010 and forgot tip money. Chewbert did the rest. 🐐🍕\n\nSpot the thing that doesn't belong in 2010. 👀👇\n\nFictional 3D comedy sketch. All characters are made up. Not financial advice.\n\n#shorts #comedy #chewbert",
+    "tags": [
+      "bitcoin",
+      "2010",
+      "pizza",
+      "time travel",
+      "chewbert",
+      "goat",
+      "3d animation",
+      "comedy",
+      "shorts"
+    ]
+  },
+  "musicStop": [
+    "hook",
+    "eat"
+  ],
+  "musicResume": [
+    "rewind",
+    "went"
+  ]
+}

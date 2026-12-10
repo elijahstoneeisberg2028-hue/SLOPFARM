@@ -1,0 +1,836 @@
+{
+ "fps": 30,
+ "end": 400,
+ "scenes": {
+  "hook": 0,
+  "rewind": 65,
+  "tip": 173,
+  "driver": 236,
+  "goat": 282,
+  "loop": 372
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "just",
+   "start": 3,
+   "end": 8,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "watched",
+   "start": 8,
+   "end": 16,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Chewbert",
+   "start": 16,
+   "end": 27,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "eat",
+   "start": 27,
+   "end": 32,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "eight",
+   "start": 32,
+   "end": 43,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "hundred",
+   "start": 37,
+   "end": 43,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "million.",
+   "start": 43,
+   "end": 52,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "rewind",
+   "text": "You",
+   "start": 65,
+   "end": 69,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "went",
+   "start": 69,
+   "end": 73,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "back",
+   "start": 73,
+   "end": 78,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "to",
+   "start": 78,
+   "end": 82,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "2010,",
+   "start": 82,
+   "end": 104,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "ordered",
+   "start": 110,
+   "end": 115,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "two",
+   "start": 115,
+   "end": 122,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "pizzas,",
+   "start": 122,
+   "end": 136,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "and",
+   "start": 138,
+   "end": 141,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "forgot",
+   "start": 141,
+   "end": 150,
+   "emphasis": null
+  },
+  {
+   "scene": "rewind",
+   "text": "tip",
+   "start": 150,
+   "end": 157,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "rewind",
+   "text": "money.",
+   "start": 157,
+   "end": 164,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tip",
+   "text": "So",
+   "start": 173,
+   "end": 177,
+   "emphasis": null
+  },
+  {
+   "scene": "tip",
+   "text": "you",
+   "start": 177,
+   "end": 182,
+   "emphasis": null
+  },
+  {
+   "scene": "tip",
+   "text": "tipped",
+   "start": 182,
+   "end": 188,
+   "emphasis": null
+  },
+  {
+   "scene": "tip",
+   "text": "the",
+   "start": 188,
+   "end": 192,
+   "emphasis": null
+  },
+  {
+   "scene": "tip",
+   "text": "driver",
+   "start": 192,
+   "end": 200,
+   "emphasis": null
+  },
+  {
+   "scene": "tip",
+   "text": "your",
+   "start": 200,
+   "end": 206,
+   "emphasis": null
+  },
+  {
+   "scene": "tip",
+   "text": "Bitcoin",
+   "start": 206,
+   "end": 217,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "tip",
+   "text": "drive.",
+   "start": 217,
+   "end": 227,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "driver",
+   "text": "I",
+   "start": 236,
+   "end": 243,
+   "emphasis": null
+  },
+  {
+   "scene": "driver",
+   "text": "hate",
+   "start": 243,
+   "end": 251,
+   "emphasis": null
+  },
+  {
+   "scene": "driver",
+   "text": "greasy",
+   "start": 251,
+   "end": 264,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "driver",
+   "text": "tips.",
+   "start": 264,
+   "end": 270,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "You",
+   "start": 282,
+   "end": 285,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "dive",
+   "start": 285,
+   "end": 292,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "in",
+   "start": 292,
+   "end": 297,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "and",
+   "start": 297,
+   "end": 301,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "grab",
+   "start": 301,
+   "end": 308,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "it.",
+   "start": 308,
+   "end": 312,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "Then",
+   "start": 315,
+   "end": 317,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "Chewbert",
+   "start": 317,
+   "end": 328,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "goat",
+   "text": "throws",
+   "start": 328,
+   "end": 336,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "it",
+   "start": 336,
+   "end": 340,
+   "emphasis": null
+  },
+  {
+   "scene": "goat",
+   "text": "in",
+   "start": 340,
+   "end": 343,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "a",
+   "start": 343,
+   "end": 347,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "garbage",
+   "start": 347,
+   "end": 355,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "goat",
+   "text": "truck.",
+   "start": 355,
+   "end": 363,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "Which",
+   "start": 372,
+   "end": 377,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "means",
+   "start": 377,
+   "end": 383,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "right",
+   "start": 383,
+   "end": 389,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "now...",
+   "start": 389,
+   "end": 397,
+   "emphasis": null
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 16,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "just",
+     "start": 3,
+     "end": 8,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "watched",
+     "start": 8,
+     "end": 16,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 16,
+   "end": 37,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Chewbert",
+     "start": 16,
+     "end": 27,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "hook",
+     "text": "eat",
+     "start": 27,
+     "end": 32,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "eight",
+     "start": 32,
+     "end": 43,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 37,
+   "end": 65,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "hundred",
+     "start": 37,
+     "end": 43,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "million.",
+     "start": 43,
+     "end": 52,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 65,
+   "end": 78,
+   "words": [
+    {
+     "scene": "rewind",
+     "text": "You",
+     "start": 65,
+     "end": 69,
+     "emphasis": null
+    },
+    {
+     "scene": "rewind",
+     "text": "went",
+     "start": 69,
+     "end": 73,
+     "emphasis": null
+    },
+    {
+     "scene": "rewind",
+     "text": "back",
+     "start": 73,
+     "end": 78,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 78,
+   "end": 110,
+   "words": [
+    {
+     "scene": "rewind",
+     "text": "to",
+     "start": 78,
+     "end": 82,
+     "emphasis": null
+    },
+    {
+     "scene": "rewind",
+     "text": "2010,",
+     "start": 82,
+     "end": 104,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 110,
+   "end": 138,
+   "words": [
+    {
+     "scene": "rewind",
+     "text": "ordered",
+     "start": 110,
+     "end": 115,
+     "emphasis": null
+    },
+    {
+     "scene": "rewind",
+     "text": "two",
+     "start": 115,
+     "end": 122,
+     "emphasis": null
+    },
+    {
+     "scene": "rewind",
+     "text": "pizzas,",
+     "start": 122,
+     "end": 136,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 138,
+   "end": 157,
+   "words": [
+    {
+     "scene": "rewind",
+     "text": "and",
+     "start": 138,
+     "end": 141,
+     "emphasis": null
+    },
+    {
+     "scene": "rewind",
+     "text": "forgot",
+     "start": 141,
+     "end": 150,
+     "emphasis": null
+    },
+    {
+     "scene": "rewind",
+     "text": "tip",
+     "start": 150,
+     "end": 157,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 157,
+   "end": 173,
+   "words": [
+    {
+     "scene": "rewind",
+     "text": "money.",
+     "start": 157,
+     "end": 164,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 173,
+   "end": 188,
+   "words": [
+    {
+     "scene": "tip",
+     "text": "So",
+     "start": 173,
+     "end": 177,
+     "emphasis": null
+    },
+    {
+     "scene": "tip",
+     "text": "you",
+     "start": 177,
+     "end": 182,
+     "emphasis": null
+    },
+    {
+     "scene": "tip",
+     "text": "tipped",
+     "start": 182,
+     "end": 188,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 188,
+   "end": 206,
+   "words": [
+    {
+     "scene": "tip",
+     "text": "the",
+     "start": 188,
+     "end": 192,
+     "emphasis": null
+    },
+    {
+     "scene": "tip",
+     "text": "driver",
+     "start": 192,
+     "end": 200,
+     "emphasis": null
+    },
+    {
+     "scene": "tip",
+     "text": "your",
+     "start": 200,
+     "end": 206,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 206,
+   "end": 236,
+   "words": [
+    {
+     "scene": "tip",
+     "text": "Bitcoin",
+     "start": 206,
+     "end": 217,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "tip",
+     "text": "drive.",
+     "start": 217,
+     "end": 227,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 236,
+   "end": 264,
+   "words": [
+    {
+     "scene": "driver",
+     "text": "I",
+     "start": 236,
+     "end": 243,
+     "emphasis": null
+    },
+    {
+     "scene": "driver",
+     "text": "hate",
+     "start": 243,
+     "end": 251,
+     "emphasis": null
+    },
+    {
+     "scene": "driver",
+     "text": "greasy",
+     "start": 251,
+     "end": 264,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 264,
+   "end": 282,
+   "words": [
+    {
+     "scene": "driver",
+     "text": "tips.",
+     "start": 264,
+     "end": 270,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 282,
+   "end": 297,
+   "words": [
+    {
+     "scene": "goat",
+     "text": "You",
+     "start": 282,
+     "end": 285,
+     "emphasis": null
+    },
+    {
+     "scene": "goat",
+     "text": "dive",
+     "start": 285,
+     "end": 292,
+     "emphasis": null
+    },
+    {
+     "scene": "goat",
+     "text": "in",
+     "start": 292,
+     "end": 297,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 297,
+   "end": 315,
+   "words": [
+    {
+     "scene": "goat",
+     "text": "and",
+     "start": 297,
+     "end": 301,
+     "emphasis": null
+    },
+    {
+     "scene": "goat",
+     "text": "grab",
+     "start": 301,
+     "end": 308,
+     "emphasis": null
+    },
+    {
+     "scene": "goat",
+     "text": "it.",
+     "start": 308,
+     "end": 312,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 315,
+   "end": 336,
+   "words": [
+    {
+     "scene": "goat",
+     "text": "Then",
+     "start": 315,
+     "end": 317,
+     "emphasis": null
+    },
+    {
+     "scene": "goat",
+     "text": "Chewbert",
+     "start": 317,
+     "end": 328,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "goat",
+     "text": "throws",
+     "start": 328,
+     "end": 336,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 336,
+   "end": 347,
+   "words": [
+    {
+     "scene": "goat",
+     "text": "it",
+     "start": 336,
+     "end": 340,
+     "emphasis": null
+    },
+    {
+     "scene": "goat",
+     "text": "in",
+     "start": 340,
+     "end": 343,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "goat",
+     "text": "a",
+     "start": 343,
+     "end": 347,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 347,
+   "end": 372,
+   "words": [
+    {
+     "scene": "goat",
+     "text": "garbage",
+     "start": 347,
+     "end": 355,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "goat",
+     "text": "truck.",
+     "start": 355,
+     "end": 363,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 372,
+   "end": 389,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "Which",
+     "start": 372,
+     "end": 377,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "means",
+     "start": 377,
+     "end": 383,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "right",
+     "start": 383,
+     "end": 389,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 389,
+   "end": 400,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "now...",
+     "start": 389,
+     "end": 397,
+     "emphasis": null
+    }
+   ]
+  }
+ ]
+}

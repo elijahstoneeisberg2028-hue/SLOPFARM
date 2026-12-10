@@ -59,6 +59,12 @@ import {Brick2016, BRICK2016_FRAMES} from './compositions/Brick2016';
 import {Backyard, BACKYARD_FRAMES} from './compositions/Backyard';
 import {Price99, PRICE99_FRAMES} from './compositions/Price99';
 import {Blink, BLINK_FRAMES} from './compositions/Blink';
+import {Auction, AUCTION_FRAMES} from './compositions/Auction';
+import {PizzaBtc, PIZZABTC_FRAMES} from './compositions/PizzaBtc';
+import {Rent, RENT_FRAMES} from './compositions/Rent';
+import {Blink2, BLINK2_FRAMES} from './compositions/Blink2';
+import {Breath, BREATH_FRAMES} from './compositions/Breath';
+import {Face, FACE_FRAMES} from './compositions/Face';
 import {Revolving, REVOLVING_FRAMES} from './compositions/Revolving';
 import {RoomsShowcase, ROOMS_SHOWCASE_FRAMES} from './compositions/RoomsShowcase';
 import {CastShowcase, CAST_FRAMES} from './compositions/CastShowcase';
@@ -139,6 +145,12 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="Backyard" component={Backyard} width={1080} height={1920} fps={30} durationInFrames={BACKYARD_FRAMES} />
 			<Composition id="Price99" component={Price99} width={1080} height={1920} fps={30} durationInFrames={PRICE99_FRAMES} />
 			<Composition id="Blink" component={Blink} width={1080} height={1920} fps={30} durationInFrames={BLINK_FRAMES} />
+			<Composition id="Auction" component={Auction} width={1080} height={1920} fps={30} durationInFrames={AUCTION_FRAMES} />
+			<Composition id="PizzaBtc" component={PizzaBtc} width={1080} height={1920} fps={30} durationInFrames={PIZZABTC_FRAMES} />
+			<Composition id="Rent" component={Rent} width={1080} height={1920} fps={30} durationInFrames={RENT_FRAMES} />
+			<Composition id="Blink2" component={Blink2} width={1080} height={1920} fps={30} durationInFrames={BLINK2_FRAMES} />
+			<Composition id="Breath" component={Breath} width={1080} height={1920} fps={30} durationInFrames={BREATH_FRAMES} />
+			<Composition id="Face" component={Face} width={1080} height={1920} fps={30} durationInFrames={FACE_FRAMES} />
 			<Composition id="MotionTest" component={MotionTest} width={1080} height={1920} fps={30} durationInFrames={90} />
 			<Composition id="PhysicsTest" component={PhysicsTest} width={1080} height={1920} fps={30} durationInFrames={90} />
 			<Composition id="UpgradeTest" component={UpgradeTest} width={1080} height={1920} fps={30} durationInFrames={60} />

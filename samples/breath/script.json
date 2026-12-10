@@ -1,0 +1,112 @@
+{
+  "title": "Money Mistakes - You Get Paid Every Second You Hold Your Breath",
+  "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+  "comp": "Breath",
+  "out": "money-mistakes-50-breath",
+  "seed": 50,
+  "tempo": 1.2,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You get one hundred thousand dollars every second you hold your breath. Breathe, and you lose *it all.*",
+      "pause": 0.6
+    },
+    {
+      "id": "meeting",
+      "text": "Ten seconds in a meeting. *One million.* Your boss asks if you're okay.",
+      "pause": 0.4
+    },
+    {
+      "id": "lift",
+      "text": "One minute in the lift. *Six million.* Your face is now a very interesting colour.",
+      "pause": 0.4
+    },
+    {
+      "id": "street",
+      "text": "Two minutes. *Twelve million.* Your vision goes dark. You keep walking.",
+      "pause": 0.5
+    },
+    {
+      "id": "home",
+      "text": "You get home. *Twenty million.* One more second. Just one more.",
+      "pause": 0.9
+    },
+    {
+      "id": "hear",
+      "text": "Then you hear it. Someone else is *breathing.*",
+      "pause": 1.2
+    },
+    {
+      "id": "twist",
+      "text": "It's **Chewbert.**",
+      "pause": 0
+    }
+  ],
+  "sfx": [
+    [
+      "tension",
+      "hook",
+      "you",
+      0,
+      0.5
+    ],
+    [
+      "chaching",
+      "meeting",
+      "million",
+      0,
+      0.3
+    ],
+    [
+      "chaching",
+      "lift",
+      "six",
+      0,
+      0.3
+    ],
+    [
+      "chaching",
+      "street",
+      "twelve",
+      0,
+      0.3
+    ],
+    [
+      "chaching",
+      "home",
+      "twenty",
+      0,
+      0.3
+    ],
+    [
+      "boom",
+      "twist",
+      "chewbert",
+      0,
+      0.4
+    ]
+  ],
+  "hear": {
+    "chewbird": "chewbert",
+    "schubert": "chewbert"
+  },
+  "post": {
+    "title": "You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.",
+    "description": "How long could you hold it? Fictional 3D comedy sketch with made-up characters. #shorts #comedy #chewbert",
+    "tags": [
+      "shorts",
+      "comedy",
+      "funny",
+      "animation",
+      "3d",
+      "chewbert",
+      "money",
+      "goat",
+      "skit"
+    ]
+  },
+  "musicStop": [
+    "hook",
+    "you"
+  ]
+}

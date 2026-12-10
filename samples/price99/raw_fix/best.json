@@ -1,0 +1,14 @@
+[
+ {
+  "id": "fact",
+  "text": "Real reason: 99 looks cheaper than five. Meanwhile, Chewbert looks richer.",
+  "file": "fact-t0.wav",
+  "utmos": NaN,
+  "wer": 0.2,
+  "seconds": 4.24,
+  "wpm": 142,
+  "heard": "Real reason 99 looks cheaper than 5. Meanwhile, Schubert looks richer.",
+  "take": 0,
+  "path": "samples/price99/raw_fix/fact-t0.wav"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "Every price ends in 99. Chewbert knows why.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.143,
+  "seconds": 2.88,
+  "wpm": 146,
+  "heard": "Every price ends in 99, Chubrt knows why.",
+  "take": 0,
+  "path": "samples/price99/raw/hook-t0.wav"
+ },
+ {
+  "id": "round",
+  "text": "Stores used to charge round prices. Then Chewbert showed up.",
+  "file": "round-t0.wav",
+  "utmos": NaN,
+  "wer": 0.1,
+  "seconds": 3.2,
+  "wpm": 188,
+  "heard": "Stores used to charge round prices, then Schubert showed up.",
+  "take": 0,
+  "path": "samples/price99/raw/round-t0.wav"
+ },
+ {
+  "id": "eat",
+  "text": "He ate the tag. Then the shelf. Then the store.",
+  "file": "eat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 214,
+  "heard": "He ate the tag, then the shelf, then the store.",
+  "take": 0,
+  "path": "samples/price99/raw/eat-t0.wav"
+ },
+ {
+  "id": "deal",
+  "text": "So the stores made a deal. One cent per price.",
+  "file": "deal-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 250,
+  "heard": "So the stores made a deal, one cent per price.",
+  "take": 0,
+  "path": "samples/price99/raw/deal-t0.wav"
+ },
+ {
+  "id": "change",
+  "text": "Every cashier hands him the change. Every single day.",
+  "file": "change-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 193,
+  "heard": "Every cashier hands him the change, every single day.",
+  "take": 0,
+  "path": "samples/price99/raw/change-t0.wav"
+ },
+ {
+  "id": "rich",
+  "text": "Four billion cents a day. He's rich.",
+  "file": "rich-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.56,
+  "wpm": 164,
+  "heard": "four billion cents a day. He's rich.",
+  "take": 0,
+  "path": "samples/price99/raw/rich-t0.wav"
+ },
+ {
+  "id": "fact",
+  "text": "Real reason: 99 looks cheaper than five. Chewbert looks richer.",
+  "file": "fact-t0.wav",
+  "utmos": NaN,
+  "wer": 0.222,
+  "seconds": 3.68,
+  "wpm": 147,
+  "heard": "Real reason 99 looks cheaper than 5. Schubert looks richer.",
+  "take": 0,
+  "path": "samples/price99/raw/fact-t0.wav"
+ },
+ {
+  "id": "receipt",
+  "text": "He eats your receipt. Tomorrow, you walk in and notice that",
+  "file": "receipt-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 229,
+  "heard": "He eats your receipt tomorrow. You walk in and notice that.",
+  "take": 0,
+  "path": "samples/price99/raw/receipt-t0.wav"
+ }
+]

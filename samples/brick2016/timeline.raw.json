@@ -1,0 +1,1394 @@
+{
+ "fps": 30,
+ "end": 656,
+ "scenes": {
+  "hook": 0,
+  "type": 92,
+  "click": 154,
+  "gift": 206,
+  "years": 280,
+  "now": 363,
+  "chewbert": 458,
+  "buy": 533,
+  "loop": 615
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "2016.",
+   "start": 0,
+   "end": 12,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "Ten",
+   "start": 12,
+   "end": 42,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "thousand",
+   "start": 17,
+   "end": 42,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "dollars.",
+   "start": 30,
+   "end": 42,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "You're",
+   "start": 42,
+   "end": 50,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "buying",
+   "start": 50,
+   "end": 56,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Bitcoin.",
+   "start": 56,
+   "end": 68,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Genius.",
+   "start": 71,
+   "end": 74,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "type",
+   "text": "You",
+   "start": 92,
+   "end": 95,
+   "emphasis": null
+  },
+  {
+   "scene": "type",
+   "text": "start",
+   "start": 95,
+   "end": 100,
+   "emphasis": null
+  },
+  {
+   "scene": "type",
+   "text": "typing",
+   "start": 100,
+   "end": 108,
+   "emphasis": null
+  },
+  {
+   "scene": "type",
+   "text": "Bitcoin.",
+   "start": 108,
+   "end": 118,
+   "emphasis": null
+  },
+  {
+   "scene": "type",
+   "text": "Then",
+   "start": 122,
+   "end": 124,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "type",
+   "text": "you",
+   "start": 124,
+   "end": 127,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "type",
+   "text": "celebrate",
+   "start": 127,
+   "end": 137,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "type",
+   "text": "early.",
+   "start": 137,
+   "end": 144,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "click",
+   "text": "You",
+   "start": 154,
+   "end": 157,
+   "emphasis": null
+  },
+  {
+   "scene": "click",
+   "text": "click",
+   "start": 157,
+   "end": 162,
+   "emphasis": null
+  },
+  {
+   "scene": "click",
+   "text": "the",
+   "start": 162,
+   "end": 167,
+   "emphasis": null
+  },
+  {
+   "scene": "click",
+   "text": "wrong",
+   "start": 167,
+   "end": 172,
+   "emphasis": null
+  },
+  {
+   "scene": "click",
+   "text": "coin.",
+   "start": 172,
+   "end": 182,
+   "emphasis": null
+  },
+  {
+   "scene": "click",
+   "text": "Brick",
+   "start": 187,
+   "end": 189,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "click",
+   "text": "Coin.",
+   "start": 189,
+   "end": 195,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "gift",
+   "text": "Brick",
+   "start": 206,
+   "end": 217,
+   "emphasis": null
+  },
+  {
+   "scene": "gift",
+   "text": "Coin",
+   "start": 212,
+   "end": 217,
+   "emphasis": null
+  },
+  {
+   "scene": "gift",
+   "text": "sends",
+   "start": 217,
+   "end": 224,
+   "emphasis": null
+  },
+  {
+   "scene": "gift",
+   "text": "you",
+   "start": 224,
+   "end": 227,
+   "emphasis": null
+  },
+  {
+   "scene": "gift",
+   "text": "a",
+   "start": 227,
+   "end": 232,
+   "emphasis": null
+  },
+  {
+   "scene": "gift",
+   "text": "thank-you",
+   "start": 232,
+   "end": 241,
+   "emphasis": null
+  },
+  {
+   "scene": "gift",
+   "text": "gift.",
+   "start": 241,
+   "end": 245,
+   "emphasis": null
+  },
+  {
+   "scene": "gift",
+   "text": "A",
+   "start": 249,
+   "end": 252,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "gift",
+   "text": "ton",
+   "start": 252,
+   "end": 256,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "gift",
+   "text": "of",
+   "start": 256,
+   "end": 261,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "gift",
+   "text": "bricks.",
+   "start": 261,
+   "end": 268,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "years",
+   "text": "Every",
+   "start": 280,
+   "end": 287,
+   "emphasis": null
+  },
+  {
+   "scene": "years",
+   "text": "year",
+   "start": 287,
+   "end": 293,
+   "emphasis": null
+  },
+  {
+   "scene": "years",
+   "text": "it",
+   "start": 293,
+   "end": 297,
+   "emphasis": null
+  },
+  {
+   "scene": "years",
+   "text": "sends",
+   "start": 297,
+   "end": 303,
+   "emphasis": null
+  },
+  {
+   "scene": "years",
+   "text": "more.",
+   "start": 303,
+   "end": 312,
+   "emphasis": null
+  },
+  {
+   "scene": "years",
+   "text": "By",
+   "start": 316,
+   "end": 318,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "years",
+   "text": "2020,",
+   "start": 318,
+   "end": 331,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "years",
+   "text": "your",
+   "start": 335,
+   "end": 338,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "years",
+   "text": "house",
+   "start": 338,
+   "end": 344,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "years",
+   "text": "is",
+   "start": 344,
+   "end": 349,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "years",
+   "text": "brick.",
+   "start": 349,
+   "end": 353,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "now",
+   "text": "2026.",
+   "start": 375,
+   "end": 384,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "now",
+   "text": "Bitcoin",
+   "start": 388,
+   "end": 395,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "is",
+   "start": 395,
+   "end": 400,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "a",
+   "start": 400,
+   "end": 403,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "fortune.",
+   "start": 403,
+   "end": 411,
+   "emphasis": null
+  },
+  {
+   "scene": "now",
+   "text": "Brick",
+   "start": 415,
+   "end": 417,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "now",
+   "text": "Coin",
+   "start": 417,
+   "end": 424,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "now",
+   "text": "is",
+   "start": 424,
+   "end": 429,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "now",
+   "text": "worth",
+   "start": 429,
+   "end": 433,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "now",
+   "text": "one",
+   "start": 433,
+   "end": 441,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "now",
+   "text": "brick.",
+   "start": 441,
+   "end": 447,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "chewbert",
+   "text": "Then",
+   "start": 458,
+   "end": 463,
+   "emphasis": null
+  },
+  {
+   "scene": "chewbert",
+   "text": "the",
+   "start": 463,
+   "end": 467,
+   "emphasis": null
+  },
+  {
+   "scene": "chewbert",
+   "text": "founder",
+   "start": 467,
+   "end": 475,
+   "emphasis": null
+  },
+  {
+   "scene": "chewbert",
+   "text": "of",
+   "start": 475,
+   "end": 482,
+   "emphasis": null
+  },
+  {
+   "scene": "chewbert",
+   "text": "Brick",
+   "start": 482,
+   "end": 493,
+   "emphasis": null
+  },
+  {
+   "scene": "chewbert",
+   "text": "Coin",
+   "start": 488,
+   "end": 493,
+   "emphasis": null
+  },
+  {
+   "scene": "chewbert",
+   "text": "knocks.",
+   "start": 499,
+   "end": 505,
+   "emphasis": null
+  },
+  {
+   "scene": "chewbert",
+   "text": "It's",
+   "start": 510,
+   "end": 516,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "chewbert",
+   "text": "Chewbert.",
+   "start": 516,
+   "end": 523,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "buy",
+   "text": "He",
+   "start": 533,
+   "end": 536,
+   "emphasis": null
+  },
+  {
+   "scene": "buy",
+   "text": "buys",
+   "start": 536,
+   "end": 543,
+   "emphasis": null
+  },
+  {
+   "scene": "buy",
+   "text": "back",
+   "start": 543,
+   "end": 548,
+   "emphasis": null
+  },
+  {
+   "scene": "buy",
+   "text": "every",
+   "start": 548,
+   "end": 556,
+   "emphasis": null
+  },
+  {
+   "scene": "buy",
+   "text": "brick",
+   "start": 556,
+   "end": 563,
+   "emphasis": null
+  },
+  {
+   "scene": "buy",
+   "text": "for",
+   "start": 563,
+   "end": 568,
+   "emphasis": null
+  },
+  {
+   "scene": "buy",
+   "text": "ten",
+   "start": 568,
+   "end": 572,
+   "emphasis": null
+  },
+  {
+   "scene": "buy",
+   "text": "grand.",
+   "start": 572,
+   "end": 580,
+   "emphasis": null
+  },
+  {
+   "scene": "buy",
+   "text": "And",
+   "start": 580,
+   "end": 586,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "buy",
+   "text": "eats",
+   "start": 586,
+   "end": 592,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "buy",
+   "text": "the",
+   "start": 592,
+   "end": 597,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "buy",
+   "text": "house.",
+   "start": 597,
+   "end": 602,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "You",
+   "start": 615,
+   "end": 618,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "grab",
+   "start": 618,
+   "end": 624,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 624,
+   "end": 628,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "cash",
+   "start": 628,
+   "end": 635,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "and",
+   "start": 635,
+   "end": 640,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "dive",
+   "start": 640,
+   "end": 645,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "back",
+   "start": 645,
+   "end": 652,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "to",
+   "start": 652,
+   "end": 655,
+   "emphasis": null
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 12,
+   "words": [
+    {
+     "text": "2016.",
+     "start": 0,
+     "end": 12,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "end": 30,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 12,
+     "end": 42,
+     "emphasis": null
+    },
+    {
+     "text": "thousand",
+     "start": 17,
+     "end": 42,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 30,
+   "end": 42,
+   "words": [
+    {
+     "text": "dollars.",
+     "start": 30,
+     "end": 42,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 42,
+   "end": 56,
+   "words": [
+    {
+     "text": "You're",
+     "start": 42,
+     "end": 50,
+     "emphasis": null
+    },
+    {
+     "text": "buying",
+     "start": 50,
+     "end": 56,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 56,
+   "end": 71,
+   "words": [
+    {
+     "text": "Bitcoin.",
+     "start": 56,
+     "end": 68,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 71,
+   "end": 84,
+   "words": [
+    {
+     "text": "Genius.",
+     "start": 71,
+     "end": 74,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 92,
+   "end": 100,
+   "words": [
+    {
+     "text": "You",
+     "start": 92,
+     "end": 95,
+     "emphasis": null
+    },
+    {
+     "text": "start",
+     "start": 95,
+     "end": 100,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 100,
+   "end": 108,
+   "words": [
+    {
+     "text": "typing",
+     "start": 100,
+     "end": 108,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 108,
+   "end": 122,
+   "words": [
+    {
+     "text": "Bitcoin.",
+     "start": 108,
+     "end": 118,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 122,
+   "end": 127,
+   "words": [
+    {
+     "text": "Then",
+     "start": 122,
+     "end": 124,
+     "emphasis": "gold"
+    },
+    {
+     "text": "you",
+     "start": 124,
+     "end": 127,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 127,
+   "end": 137,
+   "words": [
+    {
+     "text": "celebrate",
+     "start": 127,
+     "end": 137,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 137,
+   "end": 154,
+   "words": [
+    {
+     "text": "early.",
+     "start": 137,
+     "end": 144,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 154,
+   "end": 167,
+   "words": [
+    {
+     "text": "You",
+     "start": 154,
+     "end": 157,
+     "emphasis": null
+    },
+    {
+     "text": "click",
+     "start": 157,
+     "end": 162,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 162,
+     "end": 167,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 167,
+   "end": 187,
+   "words": [
+    {
+     "text": "wrong",
+     "start": 167,
+     "end": 172,
+     "emphasis": null
+    },
+    {
+     "text": "coin.",
+     "start": 172,
+     "end": 182,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 187,
+   "end": 205,
+   "words": [
+    {
+     "text": "Brick",
+     "start": 187,
+     "end": 189,
+     "emphasis": "gold"
+    },
+    {
+     "text": "Coin.",
+     "start": 189,
+     "end": 195,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 206,
+   "end": 217,
+   "words": [
+    {
+     "text": "Brick",
+     "start": 206,
+     "end": 217,
+     "emphasis": null
+    },
+    {
+     "text": "Coin",
+     "start": 212,
+     "end": 217,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 217,
+   "end": 232,
+   "words": [
+    {
+     "text": "sends",
+     "start": 217,
+     "end": 224,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 224,
+     "end": 227,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 227,
+     "end": 232,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 232,
+   "end": 241,
+   "words": [
+    {
+     "text": "thank-you",
+     "start": 232,
+     "end": 241,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 241,
+   "end": 249,
+   "words": [
+    {
+     "text": "gift.",
+     "start": 241,
+     "end": 245,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 249,
+   "end": 261,
+   "words": [
+    {
+     "text": "A",
+     "start": 249,
+     "end": 252,
+     "emphasis": "gold"
+    },
+    {
+     "text": "ton",
+     "start": 252,
+     "end": 256,
+     "emphasis": "gold"
+    },
+    {
+     "text": "of",
+     "start": 256,
+     "end": 261,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 261,
+   "end": 278,
+   "words": [
+    {
+     "text": "bricks.",
+     "start": 261,
+     "end": 268,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 280,
+   "end": 297,
+   "words": [
+    {
+     "text": "Every",
+     "start": 280,
+     "end": 287,
+     "emphasis": null
+    },
+    {
+     "text": "year",
+     "start": 287,
+     "end": 293,
+     "emphasis": null
+    },
+    {
+     "text": "it",
+     "start": 293,
+     "end": 297,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 297,
+   "end": 316,
+   "words": [
+    {
+     "text": "sends",
+     "start": 297,
+     "end": 303,
+     "emphasis": null
+    },
+    {
+     "text": "more.",
+     "start": 303,
+     "end": 312,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 316,
+   "end": 335,
+   "words": [
+    {
+     "text": "By",
+     "start": 316,
+     "end": 318,
+     "emphasis": "gold"
+    },
+    {
+     "text": "2020,",
+     "start": 318,
+     "end": 331,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 335,
+   "end": 349,
+   "words": [
+    {
+     "text": "your",
+     "start": 335,
+     "end": 338,
+     "emphasis": "gold"
+    },
+    {
+     "text": "house",
+     "start": 338,
+     "end": 344,
+     "emphasis": "gold"
+    },
+    {
+     "text": "is",
+     "start": 344,
+     "end": 349,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 349,
+   "end": 363,
+   "words": [
+    {
+     "text": "brick.",
+     "start": 349,
+     "end": 353,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 375,
+   "end": 388,
+   "words": [
+    {
+     "text": "2026.",
+     "start": 375,
+     "end": 384,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 388,
+   "end": 403,
+   "words": [
+    {
+     "text": "Bitcoin",
+     "start": 388,
+     "end": 395,
+     "emphasis": null
+    },
+    {
+     "text": "is",
+     "start": 395,
+     "end": 400,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 400,
+     "end": 403,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 403,
+   "end": 415,
+   "words": [
+    {
+     "text": "fortune.",
+     "start": 403,
+     "end": 411,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 415,
+   "end": 429,
+   "words": [
+    {
+     "text": "Brick",
+     "start": 415,
+     "end": 417,
+     "emphasis": "gold"
+    },
+    {
+     "text": "Coin",
+     "start": 417,
+     "end": 424,
+     "emphasis": "gold"
+    },
+    {
+     "text": "is",
+     "start": 424,
+     "end": 429,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 429,
+   "end": 441,
+   "words": [
+    {
+     "text": "worth",
+     "start": 429,
+     "end": 433,
+     "emphasis": "gold"
+    },
+    {
+     "text": "one",
+     "start": 433,
+     "end": 441,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 441,
+   "end": 457,
+   "words": [
+    {
+     "text": "brick.",
+     "start": 441,
+     "end": 447,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 458,
+   "end": 467,
+   "words": [
+    {
+     "text": "Then",
+     "start": 458,
+     "end": 463,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 463,
+     "end": 467,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 467,
+   "end": 482,
+   "words": [
+    {
+     "text": "founder",
+     "start": 467,
+     "end": 475,
+     "emphasis": null
+    },
+    {
+     "text": "of",
+     "start": 475,
+     "end": 482,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 482,
+   "end": 499,
+   "words": [
+    {
+     "text": "Brick",
+     "start": 482,
+     "end": 493,
+     "emphasis": null
+    },
+    {
+     "text": "Coin",
+     "start": 488,
+     "end": 493,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 499,
+   "end": 510,
+   "words": [
+    {
+     "text": "knocks.",
+     "start": 499,
+     "end": 505,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 510,
+   "end": 533,
+   "words": [
+    {
+     "text": "It's",
+     "start": 510,
+     "end": 516,
+     "emphasis": "gold"
+    },
+    {
+     "text": "Chewbert.",
+     "start": 516,
+     "end": 523,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 533,
+   "end": 548,
+   "words": [
+    {
+     "text": "He",
+     "start": 533,
+     "end": 536,
+     "emphasis": null
+    },
+    {
+     "text": "buys",
+     "start": 536,
+     "end": 543,
+     "emphasis": null
+    },
+    {
+     "text": "back",
+     "start": 543,
+     "end": 548,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 548,
+   "end": 563,
+   "words": [
+    {
+     "text": "every",
+     "start": 548,
+     "end": 556,
+     "emphasis": null
+    },
+    {
+     "text": "brick",
+     "start": 556,
+     "end": 563,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 563,
+   "end": 580,
+   "words": [
+    {
+     "text": "for",
+     "start": 563,
+     "end": 568,
+     "emphasis": null
+    },
+    {
+     "text": "ten",
+     "start": 568,
+     "end": 572,
+     "emphasis": null
+    },
+    {
+     "text": "grand.",
+     "start": 572,
+     "end": 580,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 580,
+   "end": 597,
+   "words": [
+    {
+     "text": "And",
+     "start": 580,
+     "end": 586,
+     "emphasis": "gold"
+    },
+    {
+     "text": "eats",
+     "start": 586,
+     "end": 592,
+     "emphasis": "gold"
+    },
+    {
+     "text": "the",
+     "start": 592,
+     "end": 597,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 597,
+   "end": 612,
+   "words": [
+    {
+     "text": "house.",
+     "start": 597,
+     "end": 602,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 615,
+   "end": 628,
+   "words": [
+    {
+     "text": "You",
+     "start": 615,
+     "end": 618,
+     "emphasis": null
+    },
+    {
+     "text": "grab",
+     "start": 618,
+     "end": 624,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 624,
+     "end": 628,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 628,
+   "end": 645,
+   "words": [
+    {
+     "text": "cash",
+     "start": 628,
+     "end": 635,
+     "emphasis": null
+    },
+    {
+     "text": "and",
+     "start": 635,
+     "end": 640,
+     "emphasis": null
+    },
+    {
+     "text": "dive",
+     "start": 640,
+     "end": 645,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 645,
+   "end": 656,
+   "words": [
+    {
+     "text": "back",
+     "start": 645,
+     "end": 652,
+     "emphasis": null
+    },
+    {
+     "text": "to",
+     "start": 652,
+     "end": 655,
+     "emphasis": null
+    }
+   ]
+  }
+ ]
+}

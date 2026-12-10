@@ -1,0 +1,110 @@
+[
+ {
+  "id": "hook",
+  "text": "Ten bucks. You catapult commuters over traffic. Genius.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.44,
+  "wpm": 140,
+  "heard": "Ten bucks. You catapult commuters over traffic. Genius.",
+  "take": 0,
+  "path": "samples/catapult/raw/hook-t0.wav"
+ },
+ {
+  "id": "work",
+  "text": "One launch, and they're at work.",
+  "file": "work-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.6,
+  "wpm": 225,
+  "heard": "One launch, and they're at work.",
+  "take": 0,
+  "path": "samples/catapult/raw/work-t0.wav"
+ },
+ {
+  "id": "boss",
+  "text": "Your boss wants a ride. He lands on the roof.",
+  "file": "boss-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.56,
+  "wpm": 234,
+  "heard": "Your boss wants a ride. He lands on the roof.",
+  "take": 0,
+  "path": "samples/catapult/raw/boss-t0.wav"
+ },
+ {
+  "id": "bus",
+  "text": "Then a whole bus. Exact change only.",
+  "file": "bus-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.32,
+  "wpm": 181,
+  "heard": "Then a whole bus, exact change only.",
+  "take": 0,
+  "path": "samples/catapult/raw/bus-t0.wav"
+ },
+ {
+  "id": "million",
+  "text": "A million dollars a day. Zero traffic.",
+  "file": "million-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.32,
+  "wpm": 181,
+  "heard": "A million dollars a day, zero traffic.",
+  "take": 0,
+  "path": "samples/catapult/raw/million-t0.wav"
+ },
+ {
+  "id": "chewbert",
+  "text": "Then air traffic control shows up. It's Chewbert.",
+  "file": "chewbert-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.8,
+  "wpm": 171,
+  "heard": "then air traffic control shows up. It's Chewbert.",
+  "take": 0,
+  "path": "samples/catapult/raw/chewbert-t0.wav"
+ },
+ {
+  "id": "license",
+  "text": "You don't have a pilot's license. So he aims it at you.",
+  "file": "license-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.64,
+  "wpm": 273,
+  "heard": "You don't have a pilot's license, so he aims it at you.",
+  "take": 0,
+  "path": "samples/catapult/raw/license-t0.wav"
+ },
+ {
+  "id": "lever",
+  "text": "He launches you across the city. You land back in the seat.",
+  "file": "lever-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 250,
+  "heard": "He launches you across the city. You land back in the seat.",
+  "take": 0,
+  "path": "samples/catapult/raw/lever-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "And he charges you",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.04,
+  "wpm": 231,
+  "heard": "and he charges you.",
+  "take": 0,
+  "path": "samples/catapult/raw/loop-t0.wav"
+ }
+]

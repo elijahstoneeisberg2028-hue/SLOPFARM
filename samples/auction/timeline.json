@@ -1,0 +1,1293 @@
+{
+ "fps": 30,
+ "end": 533,
+ "scenes": {
+  "hook": 0,
+  "tier1": 73,
+  "tier2": 151,
+  "tier3": 251,
+  "slam": 336,
+  "reveal": 416,
+  "loop": 489
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "One",
+   "start": 0,
+   "end": 5,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "press",
+   "start": 5,
+   "end": 13,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "gives",
+   "start": 13,
+   "end": 19,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 19,
+   "end": 23,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "ten",
+   "start": 23,
+   "end": 27,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "million",
+   "start": 27,
+   "end": 36,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "dollars,",
+   "start": 32,
+   "end": 36,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "if",
+   "start": 36,
+   "end": 50,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 50,
+   "end": 54,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "beat",
+   "start": 54,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Chewbert.",
+   "start": 58,
+   "end": 67,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "tier1",
+   "text": "At",
+   "start": 73,
+   "end": 78,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "ten",
+   "start": 78,
+   "end": 82,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "grand,",
+   "start": 82,
+   "end": 89,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "the",
+   "start": 92,
+   "end": 94,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "catch",
+   "start": 94,
+   "end": 99,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "is",
+   "start": 99,
+   "end": 103,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "tiny:",
+   "start": 103,
+   "end": 112,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "Chewbert",
+   "start": 116,
+   "end": 123,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "tier1",
+   "text": "eats",
+   "start": 123,
+   "end": 129,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "your",
+   "start": 129,
+   "end": 133,
+   "emphasis": null
+  },
+  {
+   "scene": "tier1",
+   "text": "left",
+   "start": 133,
+   "end": 137,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tier1",
+   "text": "shoe.",
+   "start": 137,
+   "end": 145,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tier2",
+   "text": "At",
+   "start": 151,
+   "end": 156,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "one",
+   "start": 156,
+   "end": 162,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "million,",
+   "start": 162,
+   "end": 171,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "Chewbert",
+   "start": 177,
+   "end": 182,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "tier2",
+   "text": "drops",
+   "start": 182,
+   "end": 189,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "a",
+   "start": 189,
+   "end": 196,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "live",
+   "start": 196,
+   "end": 201,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "anvil",
+   "start": 201,
+   "end": 211,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "two",
+   "start": 211,
+   "end": 218,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "inches",
+   "start": 218,
+   "end": 225,
+   "emphasis": null
+  },
+  {
+   "scene": "tier2",
+   "text": "above",
+   "start": 225,
+   "end": 231,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tier2",
+   "text": "your",
+   "start": 231,
+   "end": 237,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tier2",
+   "text": "phone.",
+   "start": 237,
+   "end": 243,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tier3",
+   "text": "At",
+   "start": 251,
+   "end": 255,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "a",
+   "start": 255,
+   "end": 257,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "hundred",
+   "start": 257,
+   "end": 262,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "million,",
+   "start": 262,
+   "end": 269,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "every",
+   "start": 275,
+   "end": 278,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "time",
+   "start": 278,
+   "end": 284,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "you",
+   "start": 284,
+   "end": 288,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "blink,",
+   "start": 288,
+   "end": 297,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "Chewbert",
+   "start": 301,
+   "end": 307,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "tier3",
+   "text": "steals",
+   "start": 307,
+   "end": 316,
+   "emphasis": null
+  },
+  {
+   "scene": "tier3",
+   "text": "ten",
+   "start": 316,
+   "end": 331,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tier3",
+   "text": "percent.",
+   "start": 320,
+   "end": 331,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "slam",
+   "text": "You",
+   "start": 336,
+   "end": 340,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "wait",
+   "start": 340,
+   "end": 344,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "for",
+   "start": 344,
+   "end": 350,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "one",
+   "start": 350,
+   "end": 354,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "billion.",
+   "start": 354,
+   "end": 364,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "Your",
+   "start": 368,
+   "end": 370,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "hand",
+   "start": 370,
+   "end": 376,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "drops.",
+   "start": 376,
+   "end": 385,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "You",
+   "start": 390,
+   "end": 391,
+   "emphasis": null
+  },
+  {
+   "scene": "slam",
+   "text": "slam",
+   "start": 391,
+   "end": 398,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "slam",
+   "text": "the",
+   "start": 398,
+   "end": 403,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "slam",
+   "text": "button.",
+   "start": 403,
+   "end": 409,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reveal",
+   "text": "And",
+   "start": 416,
+   "end": 420,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "realize",
+   "start": 420,
+   "end": 430,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "Chewbert",
+   "start": 430,
+   "end": 440,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "reveal",
+   "text": "swapped",
+   "start": 440,
+   "end": 449,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "the",
+   "start": 449,
+   "end": 454,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "labels",
+   "start": 454,
+   "end": 460,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "three",
+   "start": 460,
+   "end": 467,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reveal",
+   "text": "seconds",
+   "start": 467,
+   "end": 477,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reveal",
+   "text": "ago.",
+   "start": 477,
+   "end": 484,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 489,
+   "end": 493,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "now",
+   "start": 493,
+   "end": 498,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 498,
+   "end": 503,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "owe",
+   "start": 503,
+   "end": 506,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "him",
+   "start": 506,
+   "end": 510,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "a",
+   "start": 510,
+   "end": 514,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "billion.",
+   "start": 514,
+   "end": 522,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "Unless...",
+   "start": 528,
+   "end": 528,
+   "emphasis": null
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 19,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "One",
+     "start": 0,
+     "end": 5,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "press",
+     "start": 5,
+     "end": 13,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "gives",
+     "start": 13,
+     "end": 19,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 19,
+   "end": 32,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "you",
+     "start": 19,
+     "end": 23,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "ten",
+     "start": 23,
+     "end": 27,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "hook",
+     "text": "million",
+     "start": 27,
+     "end": 36,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 32,
+   "end": 36,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "dollars,",
+     "start": 32,
+     "end": 36,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 36,
+   "end": 58,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "if",
+     "start": 36,
+     "end": 50,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "you",
+     "start": 50,
+     "end": 54,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "beat",
+     "start": 54,
+     "end": 58,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 58,
+   "end": 73,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Chewbert.",
+     "start": 58,
+     "end": 67,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 73,
+   "end": 92,
+   "words": [
+    {
+     "scene": "tier1",
+     "text": "At",
+     "start": 73,
+     "end": 78,
+     "emphasis": null
+    },
+    {
+     "scene": "tier1",
+     "text": "ten",
+     "start": 78,
+     "end": 82,
+     "emphasis": null
+    },
+    {
+     "scene": "tier1",
+     "text": "grand,",
+     "start": 82,
+     "end": 89,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 92,
+   "end": 103,
+   "words": [
+    {
+     "scene": "tier1",
+     "text": "the",
+     "start": 92,
+     "end": 94,
+     "emphasis": null
+    },
+    {
+     "scene": "tier1",
+     "text": "catch",
+     "start": 94,
+     "end": 99,
+     "emphasis": null
+    },
+    {
+     "scene": "tier1",
+     "text": "is",
+     "start": 99,
+     "end": 103,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 103,
+   "end": 116,
+   "words": [
+    {
+     "scene": "tier1",
+     "text": "tiny:",
+     "start": 103,
+     "end": 112,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 116,
+   "end": 133,
+   "words": [
+    {
+     "scene": "tier1",
+     "text": "Chewbert",
+     "start": 116,
+     "end": 123,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "tier1",
+     "text": "eats",
+     "start": 123,
+     "end": 129,
+     "emphasis": null
+    },
+    {
+     "scene": "tier1",
+     "text": "your",
+     "start": 129,
+     "end": 133,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 133,
+   "end": 151,
+   "words": [
+    {
+     "scene": "tier1",
+     "text": "left",
+     "start": 133,
+     "end": 137,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "tier1",
+     "text": "shoe.",
+     "start": 137,
+     "end": 145,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 151,
+   "end": 177,
+   "words": [
+    {
+     "scene": "tier2",
+     "text": "At",
+     "start": 151,
+     "end": 156,
+     "emphasis": null
+    },
+    {
+     "scene": "tier2",
+     "text": "one",
+     "start": 156,
+     "end": 162,
+     "emphasis": null
+    },
+    {
+     "scene": "tier2",
+     "text": "million,",
+     "start": 162,
+     "end": 171,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 177,
+   "end": 189,
+   "words": [
+    {
+     "scene": "tier2",
+     "text": "Chewbert",
+     "start": 177,
+     "end": 182,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "tier2",
+     "text": "drops",
+     "start": 182,
+     "end": 189,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 189,
+   "end": 211,
+   "words": [
+    {
+     "scene": "tier2",
+     "text": "a",
+     "start": 189,
+     "end": 196,
+     "emphasis": null
+    },
+    {
+     "scene": "tier2",
+     "text": "live",
+     "start": 196,
+     "end": 201,
+     "emphasis": null
+    },
+    {
+     "scene": "tier2",
+     "text": "anvil",
+     "start": 201,
+     "end": 211,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 211,
+   "end": 231,
+   "words": [
+    {
+     "scene": "tier2",
+     "text": "two",
+     "start": 211,
+     "end": 218,
+     "emphasis": null
+    },
+    {
+     "scene": "tier2",
+     "text": "inches",
+     "start": 218,
+     "end": 225,
+     "emphasis": null
+    },
+    {
+     "scene": "tier2",
+     "text": "above",
+     "start": 225,
+     "end": 231,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 231,
+   "end": 251,
+   "words": [
+    {
+     "scene": "tier2",
+     "text": "your",
+     "start": 231,
+     "end": 237,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "tier2",
+     "text": "phone.",
+     "start": 237,
+     "end": 243,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 251,
+   "end": 262,
+   "words": [
+    {
+     "scene": "tier3",
+     "text": "At",
+     "start": 251,
+     "end": 255,
+     "emphasis": null
+    },
+    {
+     "scene": "tier3",
+     "text": "a",
+     "start": 255,
+     "end": 257,
+     "emphasis": null
+    },
+    {
+     "scene": "tier3",
+     "text": "hundred",
+     "start": 257,
+     "end": 262,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 262,
+   "end": 275,
+   "words": [
+    {
+     "scene": "tier3",
+     "text": "million,",
+     "start": 262,
+     "end": 269,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 275,
+   "end": 288,
+   "words": [
+    {
+     "scene": "tier3",
+     "text": "every",
+     "start": 275,
+     "end": 278,
+     "emphasis": null
+    },
+    {
+     "scene": "tier3",
+     "text": "time",
+     "start": 278,
+     "end": 284,
+     "emphasis": null
+    },
+    {
+     "scene": "tier3",
+     "text": "you",
+     "start": 284,
+     "end": 288,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 288,
+   "end": 301,
+   "words": [
+    {
+     "scene": "tier3",
+     "text": "blink,",
+     "start": 288,
+     "end": 297,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 301,
+   "end": 316,
+   "words": [
+    {
+     "scene": "tier3",
+     "text": "Chewbert",
+     "start": 301,
+     "end": 307,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "tier3",
+     "text": "steals",
+     "start": 307,
+     "end": 316,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 316,
+   "end": 336,
+   "words": [
+    {
+     "scene": "tier3",
+     "text": "ten",
+     "start": 316,
+     "end": 331,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "tier3",
+     "text": "percent.",
+     "start": 320,
+     "end": 331,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 336,
+   "end": 350,
+   "words": [
+    {
+     "scene": "slam",
+     "text": "You",
+     "start": 336,
+     "end": 340,
+     "emphasis": null
+    },
+    {
+     "scene": "slam",
+     "text": "wait",
+     "start": 340,
+     "end": 344,
+     "emphasis": null
+    },
+    {
+     "scene": "slam",
+     "text": "for",
+     "start": 344,
+     "end": 350,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 350,
+   "end": 368,
+   "words": [
+    {
+     "scene": "slam",
+     "text": "one",
+     "start": 350,
+     "end": 354,
+     "emphasis": null
+    },
+    {
+     "scene": "slam",
+     "text": "billion.",
+     "start": 354,
+     "end": 364,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 368,
+   "end": 390,
+   "words": [
+    {
+     "scene": "slam",
+     "text": "Your",
+     "start": 368,
+     "end": 370,
+     "emphasis": null
+    },
+    {
+     "scene": "slam",
+     "text": "hand",
+     "start": 370,
+     "end": 376,
+     "emphasis": null
+    },
+    {
+     "scene": "slam",
+     "text": "drops.",
+     "start": 376,
+     "end": 385,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 390,
+   "end": 403,
+   "words": [
+    {
+     "scene": "slam",
+     "text": "You",
+     "start": 390,
+     "end": 391,
+     "emphasis": null
+    },
+    {
+     "scene": "slam",
+     "text": "slam",
+     "start": 391,
+     "end": 398,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "slam",
+     "text": "the",
+     "start": 398,
+     "end": 403,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 403,
+   "end": 416,
+   "words": [
+    {
+     "scene": "slam",
+     "text": "button.",
+     "start": 403,
+     "end": 409,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 416,
+   "end": 440,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "And",
+     "start": 416,
+     "end": 420,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "realize",
+     "start": 420,
+     "end": 430,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "Chewbert",
+     "start": 430,
+     "end": 440,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 440,
+   "end": 460,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "swapped",
+     "start": 440,
+     "end": 449,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "the",
+     "start": 449,
+     "end": 454,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "labels",
+     "start": 454,
+     "end": 460,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 460,
+   "end": 489,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "three",
+     "start": 460,
+     "end": 467,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "reveal",
+     "text": "seconds",
+     "start": 467,
+     "end": 477,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "reveal",
+     "text": "ago.",
+     "start": 477,
+     "end": 484,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 489,
+   "end": 503,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "So",
+     "start": 489,
+     "end": 493,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "now",
+     "start": 493,
+     "end": 498,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "you",
+     "start": 498,
+     "end": 503,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 503,
+   "end": 514,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "owe",
+     "start": 503,
+     "end": 506,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "him",
+     "start": 506,
+     "end": 510,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "a",
+     "start": 510,
+     "end": 514,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 514,
+   "end": 528,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "billion.",
+     "start": 514,
+     "end": 522,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 528,
+   "end": 533,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "Unless...",
+     "start": 528,
+     "end": 528,
+     "emphasis": null
+    }
+   ]
+  }
+ ]
+}

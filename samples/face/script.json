@@ -1,0 +1,135 @@
+{
+  "title": "Money Mistakes - You Sold Your Face",
+  "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+  "comp": "Face",
+  "out": "money-mistakes-48-sold-face",
+  "seed": 48,
+  "tempo": 1.2,
+  "musicStop": [
+    "posters",
+    "he"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You sold your face for a million dollars. **Chewbert** is wearing it.",
+      "pause": 0.55
+    },
+    {
+      "id": "job",
+      "text": "He takes your job. Then your bank. Then your *birthday.*",
+      "pause": 0.55
+    },
+    {
+      "id": "posters",
+      "text": "He becomes a movie star. Your face is on *four million* posters.",
+      "pause": 0.55
+    },
+    {
+      "id": "town",
+      "text": "Every wall. Every bus. Every *window.*",
+      "pause": 0.55
+    },
+    {
+      "id": "refund",
+      "text": "You ask for a refund. He says, faces are *non-refundable.*",
+      "pause": 0.55
+    },
+    {
+      "id": "loop",
+      "text": "So you sell him the other one. And you...",
+      "pause": 0.4
+    }
+  ],
+  "sfx": [
+    [
+      "chaching",
+      "hook",
+      "million",
+      0,
+      0.35
+    ],
+    [
+      "pop",
+      "hook",
+      "wearing",
+      0,
+      0.3
+    ],
+    [
+      "scratch",
+      "job",
+      "bank",
+      0,
+      0.3
+    ],
+    [
+      "boom",
+      "posters",
+      "million",
+      0,
+      0.4
+    ],
+    [
+      "swish",
+      "town",
+      "wall",
+      0,
+      0.3
+    ],
+    [
+      "crash",
+      "town",
+      "window",
+      0,
+      0.35
+    ],
+    [
+      "sadtrombone",
+      "refund",
+      "non-refundable",
+      0,
+      0.3
+    ],
+    [
+      "party",
+      "posters",
+      "he",
+      0,
+      0.5
+    ],
+    [
+      "scratch",
+      "refund",
+      "you",
+      0,
+      0.5
+    ],
+    [
+      "horror2",
+      "refund",
+      "you",
+      0.25,
+      0.55
+    ]
+  ],
+  "hear": {
+    "chewbird": "chewbert",
+    "schubert": "chewbert"
+  },
+  "post": {
+    "title": "You Sold Your Face for $1 Million. Chewbert Is Wearing It.",
+    "description": "Would you sell your face for a million dollars? Fictional 3D comedy sketch with made-up characters. #shorts #comedy #chewbert",
+    "tags": [
+      "shorts",
+      "comedy",
+      "funny",
+      "animation",
+      "3d",
+      "chewbert",
+      "money",
+      "goat",
+      "skit"
+    ]
+  }
+}

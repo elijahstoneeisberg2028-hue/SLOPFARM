@@ -1,0 +1,39 @@
+{
+  "title": "Money Mistakes - The 1-Second Auction",
+  "note": "FICTIONAL comedy. Made-up characters and rules; no brands.",
+  "comp": "Auction",
+  "out": "money-mistakes-45-one-second-auction",
+  "seed": 45,
+  "tempo": 1.2,
+  "musicStop": ["slam", "button"],
+  "musicResume": ["loop", "unless"],
+  "scenes": [
+    {"id": "hook", "text": "One press gives you **ten million dollars**, if you beat **Chewbert.**", "pause": 0.15},
+    {"id": "tier1", "text": "At ten grand, the catch is tiny: **Chewbert** eats your *left shoe.*", "pause": 0.15},
+    {"id": "tier2", "text": "At one million, **Chewbert** drops a live anvil two inches *above your phone.*", "pause": 0.15},
+    {"id": "tier3", "text": "At a hundred million, every time you blink, **Chewbert** steals *ten percent.*", "pause": 0.15},
+    {"id": "slam", "text": "You wait for one billion. Your hand drops. You *slam the button.*", "pause": 0.2},
+    {"id": "reveal", "text": "And realize **Chewbert** swapped the labels *three seconds ago.*", "pause": 0.15},
+    {"id": "loop", "text": "So now you owe him *a billion.* Unless...", "pause": 0}
+  ],
+  "sfx": [
+    ["tick", "hook", "press", 0, 0.35],
+    ["ding", "hook", "ten", 0, 0.3],
+    ["chaching", "tier1", "grand", 0, 0.35],
+    ["impact", "tier1", "eats", 0, 0.3],
+    ["boom", "tier2", "million", 0, 0.4],
+    ["whoosh", "tier2", "anvil", 0, 0.35],
+    ["siren", "tier3", "hundred", 0, 0.25],
+    ["tick", "tier3", "blink", 0, 0.35],
+    ["chaching", "slam", "billion", 0, 0.4],
+    ["crash", "slam", "slam", 0, 0.45],
+    ["sadtrombone", "reveal", "swapped", 0, 0.35],
+    ["click", "loop", "unless", 0, 0.3]
+  ],
+  "hear": {"chewbird": "chewbert", "schubert": "chewbert"},
+  "post": {
+    "title": "Would You Press It? $1,000,000,000 vs. The Goat",
+    "description": "One press gives you $1,000,000,000 — if you beat Chewbert. 🐐💰\n\nWatch the green and red button labels closely at 0:19. 👀👇\n\nFictional 3D comedy sketch. All characters and rules are made up.\n\n#shorts #comedy #chewbert",
+    "tags": ["would you press the button", "1 billion dollars", "money challenge", "chewbert", "goat", "3d animation", "comedy", "shorts"]
+  }
+}

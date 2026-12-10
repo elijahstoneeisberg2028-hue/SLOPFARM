@@ -1,0 +1,984 @@
+{
+ "fps": 30,
+ "end": 523,
+ "scenes": {
+  "hook": 0,
+  "glasses": 112,
+  "noon": 205,
+  "mirror": 290,
+  "balance": 393,
+  "twist": 505
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "get",
+   "start": 3,
+   "end": 7,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 7,
+   "end": 8,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "hundred",
+   "start": 9,
+   "end": 30,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "thousand",
+   "start": 16,
+   "end": 30,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "dollars",
+   "start": 23,
+   "end": 30,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "every",
+   "start": 30,
+   "end": 37,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "time",
+   "start": 37,
+   "end": 43,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 43,
+   "end": 46,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "blink.",
+   "start": 46,
+   "end": 54,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Unless",
+   "start": 57,
+   "end": 62,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "someone",
+   "start": 62,
+   "end": 70,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "sees",
+   "start": 70,
+   "end": 77,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "you.",
+   "start": 77,
+   "end": 82,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "glasses",
+   "text": "Easy.",
+   "start": 112,
+   "end": 121,
+   "emphasis": null
+  },
+  {
+   "scene": "glasses",
+   "text": "You",
+   "start": 125,
+   "end": 127,
+   "emphasis": null
+  },
+  {
+   "scene": "glasses",
+   "text": "wear",
+   "start": 127,
+   "end": 130,
+   "emphasis": null
+  },
+  {
+   "scene": "glasses",
+   "text": "sunglasses",
+   "start": 130,
+   "end": 144,
+   "emphasis": null
+  },
+  {
+   "scene": "glasses",
+   "text": "indoors,",
+   "start": 144,
+   "end": 156,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "glasses",
+   "text": "and",
+   "start": 156,
+   "end": 163,
+   "emphasis": null
+  },
+  {
+   "scene": "glasses",
+   "text": "print",
+   "start": 163,
+   "end": 168,
+   "emphasis": null
+  },
+  {
+   "scene": "glasses",
+   "text": "money.",
+   "start": 168,
+   "end": 174,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "By",
+   "start": 205,
+   "end": 209,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "noon,",
+   "start": 209,
+   "end": 214,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "you're",
+   "start": 218,
+   "end": 220,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "up",
+   "start": 220,
+   "end": 222,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "ten",
+   "start": 222,
+   "end": 227,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "noon",
+   "text": "million.",
+   "start": 227,
+   "end": 235,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "noon",
+   "text": "You",
+   "start": 239,
+   "end": 240,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "just",
+   "start": 240,
+   "end": 244,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "have",
+   "start": 244,
+   "end": 248,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "to",
+   "start": 248,
+   "end": 251,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "get",
+   "start": 251,
+   "end": 253,
+   "emphasis": null
+  },
+  {
+   "scene": "noon",
+   "text": "home.",
+   "start": 253,
+   "end": 259,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "Finally",
+   "start": 290,
+   "end": 299,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "alone.",
+   "start": 299,
+   "end": 310,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "You",
+   "start": 315,
+   "end": 316,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "take",
+   "start": 316,
+   "end": 321,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "off",
+   "start": 321,
+   "end": 326,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "the",
+   "start": 326,
+   "end": 329,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "glasses,",
+   "start": 329,
+   "end": 339,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "and",
+   "start": 339,
+   "end": 347,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "blink.",
+   "start": 347,
+   "end": 356,
+   "emphasis": null
+  },
+  {
+   "scene": "mirror",
+   "text": "Hard.",
+   "start": 357,
+   "end": 362,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "balance",
+   "text": "Your",
+   "start": 393,
+   "end": 397,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "balance",
+   "start": 397,
+   "end": 404,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "drops",
+   "start": 404,
+   "end": 412,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "to",
+   "start": 412,
+   "end": 417,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "zero.",
+   "start": 417,
+   "end": 426,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "balance",
+   "text": "Because",
+   "start": 429,
+   "end": 435,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "that's",
+   "start": 435,
+   "end": 442,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "not",
+   "start": 442,
+   "end": 446,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "you",
+   "start": 446,
+   "end": 451,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "in",
+   "start": 451,
+   "end": 454,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "the",
+   "start": 454,
+   "end": 456,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "mirror.",
+   "start": 456,
+   "end": 462,
+   "emphasis": null
+  },
+  {
+   "scene": "twist",
+   "text": "It's",
+   "start": 505,
+   "end": 514,
+   "emphasis": null
+  },
+  {
+   "scene": "twist",
+   "text": "Chewbert.",
+   "start": 514,
+   "end": 522,
+   "emphasis": "crimson"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 9,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "get",
+     "start": 3,
+     "end": 7,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "a",
+     "start": 7,
+     "end": 8,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "end": 23,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "hundred",
+     "start": 9,
+     "end": 30,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "thousand",
+     "start": 16,
+     "end": 30,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 23,
+   "end": 43,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "dollars",
+     "start": 23,
+     "end": 30,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "every",
+     "start": 30,
+     "end": 37,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "time",
+     "start": 37,
+     "end": 43,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 43,
+   "end": 57,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "you",
+     "start": 43,
+     "end": 46,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "blink.",
+     "start": 46,
+     "end": 54,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 57,
+   "end": 70,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Unless",
+     "start": 57,
+     "end": 62,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "someone",
+     "start": 62,
+     "end": 70,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 70,
+   "end": 112,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "sees",
+     "start": 70,
+     "end": 77,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "hook",
+     "text": "you.",
+     "start": 77,
+     "end": 82,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 112,
+   "end": 125,
+   "words": [
+    {
+     "scene": "glasses",
+     "text": "Easy.",
+     "start": 112,
+     "end": 121,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 125,
+   "end": 144,
+   "words": [
+    {
+     "scene": "glasses",
+     "text": "You",
+     "start": 125,
+     "end": 127,
+     "emphasis": null
+    },
+    {
+     "scene": "glasses",
+     "text": "wear",
+     "start": 127,
+     "end": 130,
+     "emphasis": null
+    },
+    {
+     "scene": "glasses",
+     "text": "sunglasses",
+     "start": 130,
+     "end": 144,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 144,
+   "end": 156,
+   "words": [
+    {
+     "scene": "glasses",
+     "text": "indoors,",
+     "start": 144,
+     "end": 156,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 156,
+   "end": 205,
+   "words": [
+    {
+     "scene": "glasses",
+     "text": "and",
+     "start": 156,
+     "end": 163,
+     "emphasis": null
+    },
+    {
+     "scene": "glasses",
+     "text": "print",
+     "start": 163,
+     "end": 168,
+     "emphasis": null
+    },
+    {
+     "scene": "glasses",
+     "text": "money.",
+     "start": 168,
+     "end": 174,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 205,
+   "end": 218,
+   "words": [
+    {
+     "scene": "noon",
+     "text": "By",
+     "start": 205,
+     "end": 209,
+     "emphasis": null
+    },
+    {
+     "scene": "noon",
+     "text": "noon,",
+     "start": 209,
+     "end": 214,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 218,
+   "end": 227,
+   "words": [
+    {
+     "scene": "noon",
+     "text": "you're",
+     "start": 218,
+     "end": 220,
+     "emphasis": null
+    },
+    {
+     "scene": "noon",
+     "text": "up",
+     "start": 220,
+     "end": 222,
+     "emphasis": null
+    },
+    {
+     "scene": "noon",
+     "text": "ten",
+     "start": 222,
+     "end": 227,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 227,
+   "end": 239,
+   "words": [
+    {
+     "scene": "noon",
+     "text": "million.",
+     "start": 227,
+     "end": 235,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 239,
+   "end": 248,
+   "words": [
+    {
+     "scene": "noon",
+     "text": "You",
+     "start": 239,
+     "end": 240,
+     "emphasis": null
+    },
+    {
+     "scene": "noon",
+     "text": "just",
+     "start": 240,
+     "end": 244,
+     "emphasis": null
+    },
+    {
+     "scene": "noon",
+     "text": "have",
+     "start": 244,
+     "end": 248,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 248,
+   "end": 290,
+   "words": [
+    {
+     "scene": "noon",
+     "text": "to",
+     "start": 248,
+     "end": 251,
+     "emphasis": null
+    },
+    {
+     "scene": "noon",
+     "text": "get",
+     "start": 251,
+     "end": 253,
+     "emphasis": null
+    },
+    {
+     "scene": "noon",
+     "text": "home.",
+     "start": 253,
+     "end": 259,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 290,
+   "end": 315,
+   "words": [
+    {
+     "scene": "mirror",
+     "text": "Finally",
+     "start": 290,
+     "end": 299,
+     "emphasis": null
+    },
+    {
+     "scene": "mirror",
+     "text": "alone.",
+     "start": 299,
+     "end": 310,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 315,
+   "end": 326,
+   "words": [
+    {
+     "scene": "mirror",
+     "text": "You",
+     "start": 315,
+     "end": 316,
+     "emphasis": null
+    },
+    {
+     "scene": "mirror",
+     "text": "take",
+     "start": 316,
+     "end": 321,
+     "emphasis": null
+    },
+    {
+     "scene": "mirror",
+     "text": "off",
+     "start": 321,
+     "end": 326,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 326,
+   "end": 339,
+   "words": [
+    {
+     "scene": "mirror",
+     "text": "the",
+     "start": 326,
+     "end": 329,
+     "emphasis": null
+    },
+    {
+     "scene": "mirror",
+     "text": "glasses,",
+     "start": 329,
+     "end": 339,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 339,
+   "end": 357,
+   "words": [
+    {
+     "scene": "mirror",
+     "text": "and",
+     "start": 339,
+     "end": 347,
+     "emphasis": null
+    },
+    {
+     "scene": "mirror",
+     "text": "blink.",
+     "start": 347,
+     "end": 356,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 357,
+   "end": 393,
+   "words": [
+    {
+     "scene": "mirror",
+     "text": "Hard.",
+     "start": 357,
+     "end": 362,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 393,
+   "end": 412,
+   "words": [
+    {
+     "scene": "balance",
+     "text": "Your",
+     "start": 393,
+     "end": 397,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "balance",
+     "start": 397,
+     "end": 404,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "drops",
+     "start": 404,
+     "end": 412,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 412,
+   "end": 429,
+   "words": [
+    {
+     "scene": "balance",
+     "text": "to",
+     "start": 412,
+     "end": 417,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "zero.",
+     "start": 417,
+     "end": 426,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 429,
+   "end": 442,
+   "words": [
+    {
+     "scene": "balance",
+     "text": "Because",
+     "start": 429,
+     "end": 435,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "that's",
+     "start": 435,
+     "end": 442,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 442,
+   "end": 454,
+   "words": [
+    {
+     "scene": "balance",
+     "text": "not",
+     "start": 442,
+     "end": 446,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "you",
+     "start": 446,
+     "end": 451,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "in",
+     "start": 451,
+     "end": 454,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 454,
+   "end": 505,
+   "words": [
+    {
+     "scene": "balance",
+     "text": "the",
+     "start": 454,
+     "end": 456,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "mirror.",
+     "start": 456,
+     "end": 462,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 505,
+   "end": 523,
+   "words": [
+    {
+     "scene": "twist",
+     "text": "It's",
+     "start": 505,
+     "end": 514,
+     "emphasis": null
+    },
+    {
+     "scene": "twist",
+     "text": "Chewbert.",
+     "start": 514,
+     "end": 522,
+     "emphasis": "crimson"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1353 @@
+{
+ "fps": 30,
+ "end": 611,
+ "scenes": {
+  "hook": 0,
+  "stack": 82,
+  "contract": 186,
+  "onions": 312,
+  "crash": 425,
+  "loop": 540
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "get",
+   "start": 3,
+   "end": 7,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "a",
+   "start": 7,
+   "end": 10,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "hundred",
+   "start": 10,
+   "end": 14,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "grand",
+   "start": 14,
+   "end": 23,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "every",
+   "start": 23,
+   "end": 31,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "minute",
+   "start": 31,
+   "end": 37,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 37,
+   "end": 41,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "don't",
+   "start": 41,
+   "end": 48,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "blink.",
+   "start": 48,
+   "end": 54,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Easy",
+   "start": 58,
+   "end": 64,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "money.",
+   "start": 64,
+   "end": 71,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "stack",
+   "text": "You",
+   "start": 82,
+   "end": 85,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "tape",
+   "start": 85,
+   "end": 90,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "your",
+   "start": 90,
+   "end": 94,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "eyes",
+   "start": 94,
+   "end": 101,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "open",
+   "start": 101,
+   "end": 108,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "and",
+   "start": 108,
+   "end": 113,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "Chewbert",
+   "start": 113,
+   "end": 120,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "stack",
+   "text": "watches",
+   "start": 120,
+   "end": 128,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "the",
+   "start": 128,
+   "end": 133,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "clock.",
+   "start": 133,
+   "end": 140,
+   "emphasis": null
+  },
+  {
+   "scene": "stack",
+   "text": "Six",
+   "start": 145,
+   "end": 148,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "stack",
+   "text": "million",
+   "start": 148,
+   "end": 156,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "stack",
+   "text": "before",
+   "start": 156,
+   "end": 165,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "stack",
+   "text": "lunch.",
+   "start": 165,
+   "end": 173,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "contract",
+   "text": "Then",
+   "start": 186,
+   "end": 192,
+   "emphasis": null
+  },
+  {
+   "scene": "contract",
+   "text": "Chewbert",
+   "start": 192,
+   "end": 202,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "contract",
+   "text": "slams",
+   "start": 202,
+   "end": 211,
+   "emphasis": null
+  },
+  {
+   "scene": "contract",
+   "text": "down",
+   "start": 211,
+   "end": 220,
+   "emphasis": null
+  },
+  {
+   "scene": "contract",
+   "text": "the",
+   "start": 220,
+   "end": 224,
+   "emphasis": null
+  },
+  {
+   "scene": "contract",
+   "text": "fine",
+   "start": 224,
+   "end": 229,
+   "emphasis": null
+  },
+  {
+   "scene": "contract",
+   "text": "print.",
+   "start": 229,
+   "end": 238,
+   "emphasis": null
+  },
+  {
+   "scene": "contract",
+   "text": "One",
+   "start": 244,
+   "end": 247,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "contract",
+   "text": "blink",
+   "start": 247,
+   "end": 255,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "contract",
+   "text": "loses",
+   "start": 255,
+   "end": 264,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "contract",
+   "text": "everything",
+   "start": 264,
+   "end": 277,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "contract",
+   "text": "and",
+   "start": 277,
+   "end": 285,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "contract",
+   "text": "doubles",
+   "start": 285,
+   "end": 293,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "contract",
+   "text": "the",
+   "start": 293,
+   "end": 298,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "contract",
+   "text": "debt.",
+   "start": 298,
+   "end": 304,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "onions",
+   "text": "Now",
+   "start": 312,
+   "end": 317,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "your",
+   "start": 317,
+   "end": 320,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "eyes",
+   "start": 320,
+   "end": 327,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "are",
+   "start": 327,
+   "end": 332,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "bone",
+   "start": 332,
+   "end": 336,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "dry,",
+   "start": 336,
+   "end": 347,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "Chewbert",
+   "start": 352,
+   "end": 359,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "onions",
+   "text": "is",
+   "start": 359,
+   "end": 363,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "chopping",
+   "start": 363,
+   "end": 372,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "onions,",
+   "start": 372,
+   "end": 382,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "and",
+   "start": 386,
+   "end": 389,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "your",
+   "start": 389,
+   "end": 392,
+   "emphasis": null
+  },
+  {
+   "scene": "onions",
+   "text": "eyelid",
+   "start": 392,
+   "end": 401,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "onions",
+   "text": "starts",
+   "start": 401,
+   "end": 407,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "onions",
+   "text": "twitching.",
+   "start": 407,
+   "end": 417,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "crash",
+   "text": "One",
+   "start": 425,
+   "end": 431,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "drop",
+   "start": 431,
+   "end": 438,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "of",
+   "start": 438,
+   "end": 443,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "sweat",
+   "start": 443,
+   "end": 450,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "hits",
+   "start": 450,
+   "end": 455,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "your",
+   "start": 455,
+   "end": 461,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "eye,",
+   "start": 461,
+   "end": 467,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "you",
+   "start": 470,
+   "end": 473,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "blink,",
+   "start": 473,
+   "end": 481,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "crash",
+   "text": "and",
+   "start": 485,
+   "end": 488,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "now",
+   "start": 488,
+   "end": 491,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "you",
+   "start": 491,
+   "end": 495,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "owe",
+   "start": 495,
+   "end": 499,
+   "emphasis": null
+  },
+  {
+   "scene": "crash",
+   "text": "twenty-eight",
+   "start": 499,
+   "end": 510,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "crash",
+   "text": "million",
+   "start": 510,
+   "end": 520,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "crash",
+   "text": "dollars.",
+   "start": 515,
+   "end": 520,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 540,
+   "end": 544,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "Chewbert",
+   "start": 544,
+   "end": 554,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "loop",
+   "text": "hands",
+   "start": 554,
+   "end": 561,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 561,
+   "end": 565,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "fresh",
+   "start": 565,
+   "end": 571,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "tape",
+   "start": 571,
+   "end": 580,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "and",
+   "start": 580,
+   "end": 585,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "starts",
+   "start": 585,
+   "end": 592,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 592,
+   "end": 596,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "timer",
+   "start": 596,
+   "end": 604,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "again.",
+   "start": 604,
+   "end": 611,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 10,
+   "words": [
+    {
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "text": "get",
+     "start": 3,
+     "end": 7,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 7,
+     "end": 10,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "end": 23,
+   "words": [
+    {
+     "text": "hundred",
+     "start": 10,
+     "end": 14,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "grand",
+     "start": 14,
+     "end": 23,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 23,
+   "end": 37,
+   "words": [
+    {
+     "text": "every",
+     "start": 23,
+     "end": 31,
+     "emphasis": null
+    },
+    {
+     "text": "minute",
+     "start": 31,
+     "end": 37,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 37,
+   "end": 48,
+   "words": [
+    {
+     "text": "you",
+     "start": 37,
+     "end": 41,
+     "emphasis": null
+    },
+    {
+     "text": "don't",
+     "start": 41,
+     "end": 48,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 48,
+   "end": 58,
+   "words": [
+    {
+     "text": "blink.",
+     "start": 48,
+     "end": 54,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 58,
+   "end": 81,
+   "words": [
+    {
+     "text": "Easy",
+     "start": 58,
+     "end": 64,
+     "emphasis": "gold"
+    },
+    {
+     "text": "money.",
+     "start": 64,
+     "end": 71,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 82,
+   "end": 94,
+   "words": [
+    {
+     "text": "You",
+     "start": 82,
+     "end": 85,
+     "emphasis": null
+    },
+    {
+     "text": "tape",
+     "start": 85,
+     "end": 90,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 90,
+     "end": 94,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 94,
+   "end": 113,
+   "words": [
+    {
+     "text": "eyes",
+     "start": 94,
+     "end": 101,
+     "emphasis": null
+    },
+    {
+     "text": "open",
+     "start": 101,
+     "end": 108,
+     "emphasis": null
+    },
+    {
+     "text": "and",
+     "start": 108,
+     "end": 113,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 113,
+   "end": 120,
+   "words": [
+    {
+     "text": "Chewbert",
+     "start": 113,
+     "end": 120,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 120,
+   "end": 133,
+   "words": [
+    {
+     "text": "watches",
+     "start": 120,
+     "end": 128,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 128,
+     "end": 133,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 133,
+   "end": 145,
+   "words": [
+    {
+     "text": "clock.",
+     "start": 133,
+     "end": 140,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 145,
+   "end": 156,
+   "words": [
+    {
+     "text": "Six",
+     "start": 145,
+     "end": 148,
+     "emphasis": "gold"
+    },
+    {
+     "text": "million",
+     "start": 148,
+     "end": 156,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 156,
+   "end": 183,
+   "words": [
+    {
+     "text": "before",
+     "start": 156,
+     "end": 165,
+     "emphasis": "gold"
+    },
+    {
+     "text": "lunch.",
+     "start": 165,
+     "end": 173,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 186,
+   "end": 202,
+   "words": [
+    {
+     "text": "Then",
+     "start": 186,
+     "end": 192,
+     "emphasis": null
+    },
+    {
+     "text": "Chewbert",
+     "start": 192,
+     "end": 202,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 202,
+   "end": 224,
+   "words": [
+    {
+     "text": "slams",
+     "start": 202,
+     "end": 211,
+     "emphasis": null
+    },
+    {
+     "text": "down",
+     "start": 211,
+     "end": 220,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 220,
+     "end": 224,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 224,
+   "end": 244,
+   "words": [
+    {
+     "text": "fine",
+     "start": 224,
+     "end": 229,
+     "emphasis": null
+    },
+    {
+     "text": "print.",
+     "start": 229,
+     "end": 238,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 244,
+   "end": 255,
+   "words": [
+    {
+     "text": "One",
+     "start": 244,
+     "end": 247,
+     "emphasis": "gold"
+    },
+    {
+     "text": "blink",
+     "start": 247,
+     "end": 255,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 255,
+   "end": 264,
+   "words": [
+    {
+     "text": "loses",
+     "start": 255,
+     "end": 264,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 264,
+   "end": 285,
+   "words": [
+    {
+     "text": "everything",
+     "start": 264,
+     "end": 277,
+     "emphasis": "gold"
+    },
+    {
+     "text": "and",
+     "start": 277,
+     "end": 285,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 285,
+   "end": 298,
+   "words": [
+    {
+     "text": "doubles",
+     "start": 285,
+     "end": 293,
+     "emphasis": "gold"
+    },
+    {
+     "text": "the",
+     "start": 293,
+     "end": 298,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 298,
+   "end": 312,
+   "words": [
+    {
+     "text": "debt.",
+     "start": 298,
+     "end": 304,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 312,
+   "end": 327,
+   "words": [
+    {
+     "text": "Now",
+     "start": 312,
+     "end": 317,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 317,
+     "end": 320,
+     "emphasis": null
+    },
+    {
+     "text": "eyes",
+     "start": 320,
+     "end": 327,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 327,
+   "end": 352,
+   "words": [
+    {
+     "text": "are",
+     "start": 327,
+     "end": 332,
+     "emphasis": null
+    },
+    {
+     "text": "bone",
+     "start": 332,
+     "end": 336,
+     "emphasis": null
+    },
+    {
+     "text": "dry,",
+     "start": 336,
+     "end": 347,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 352,
+   "end": 363,
+   "words": [
+    {
+     "text": "Chewbert",
+     "start": 352,
+     "end": 359,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "is",
+     "start": 359,
+     "end": 363,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 363,
+   "end": 372,
+   "words": [
+    {
+     "text": "chopping",
+     "start": 363,
+     "end": 372,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 372,
+   "end": 386,
+   "words": [
+    {
+     "text": "onions,",
+     "start": 372,
+     "end": 382,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 386,
+   "end": 392,
+   "words": [
+    {
+     "text": "and",
+     "start": 386,
+     "end": 389,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 389,
+     "end": 392,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 392,
+   "end": 407,
+   "words": [
+    {
+     "text": "eyelid",
+     "start": 392,
+     "end": 401,
+     "emphasis": "gold"
+    },
+    {
+     "text": "starts",
+     "start": 401,
+     "end": 407,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 407,
+   "end": 425,
+   "words": [
+    {
+     "text": "twitching.",
+     "start": 407,
+     "end": 417,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 425,
+   "end": 443,
+   "words": [
+    {
+     "text": "One",
+     "start": 425,
+     "end": 431,
+     "emphasis": null
+    },
+    {
+     "text": "drop",
+     "start": 431,
+     "end": 438,
+     "emphasis": null
+    },
+    {
+     "text": "of",
+     "start": 438,
+     "end": 443,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 443,
+   "end": 455,
+   "words": [
+    {
+     "text": "sweat",
+     "start": 443,
+     "end": 450,
+     "emphasis": null
+    },
+    {
+     "text": "hits",
+     "start": 450,
+     "end": 455,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 455,
+   "end": 470,
+   "words": [
+    {
+     "text": "your",
+     "start": 455,
+     "end": 461,
+     "emphasis": null
+    },
+    {
+     "text": "eye,",
+     "start": 461,
+     "end": 467,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 470,
+   "end": 485,
+   "words": [
+    {
+     "text": "you",
+     "start": 470,
+     "end": 473,
+     "emphasis": null
+    },
+    {
+     "text": "blink,",
+     "start": 473,
+     "end": 481,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 485,
+   "end": 495,
+   "words": [
+    {
+     "text": "and",
+     "start": 485,
+     "end": 488,
+     "emphasis": null
+    },
+    {
+     "text": "now",
+     "start": 488,
+     "end": 491,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 491,
+     "end": 495,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 495,
+   "end": 499,
+   "words": [
+    {
+     "text": "owe",
+     "start": 495,
+     "end": 499,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 499,
+   "end": 510,
+   "words": [
+    {
+     "text": "twenty-eight",
+     "start": 499,
+     "end": 510,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 510,
+   "end": 515,
+   "words": [
+    {
+     "text": "million",
+     "start": 510,
+     "end": 520,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 515,
+   "end": 530,
+   "words": [
+    {
+     "text": "dollars.",
+     "start": 515,
+     "end": 520,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 540,
+   "end": 554,
+   "words": [
+    {
+     "text": "So",
+     "start": 540,
+     "end": 544,
+     "emphasis": null
+    },
+    {
+     "text": "Chewbert",
+     "start": 544,
+     "end": 554,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 554,
+   "end": 565,
+   "words": [
+    {
+     "text": "hands",
+     "start": 554,
+     "end": 561,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 561,
+     "end": 565,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 565,
+   "end": 585,
+   "words": [
+    {
+     "text": "fresh",
+     "start": 565,
+     "end": 571,
+     "emphasis": null
+    },
+    {
+     "text": "tape",
+     "start": 571,
+     "end": 580,
+     "emphasis": null
+    },
+    {
+     "text": "and",
+     "start": 580,
+     "end": 585,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 585,
+   "end": 596,
+   "words": [
+    {
+     "text": "starts",
+     "start": 585,
+     "end": 592,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 592,
+     "end": 596,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 596,
+   "end": 611,
+   "words": [
+    {
+     "text": "timer",
+     "start": 596,
+     "end": 604,
+     "emphasis": null
+    },
+    {
+     "text": "again.",
+     "start": 604,
+     "end": 611,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

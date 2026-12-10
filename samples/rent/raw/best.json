@@ -1,0 +1,86 @@
+[
+ {
+  "id": "hook",
+  "text": "You go back to 2010 and pay your rent in Bitcoin. Your landlord is Chewbert.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.32,
+  "wpm": 208,
+  "heard": "You go back to 2010 and pay your rent in Bitcoin. Your landlord is Chewbert.",
+  "take": 0,
+  "path": "samples/rent/raw/hook-t0.wav"
+ },
+ {
+  "id": "take",
+  "text": "He takes it, shreds the receipt, and eats the welcome mat.",
+  "file": "take-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 243,
+  "heard": "He takes it, shreds the receipt, and eats the welcome mat.",
+  "take": 0,
+  "path": "samples/rent/raw/take-t0.wav"
+ },
+ {
+  "id": "vault",
+  "text": "He hides it in the mailbox. A year later, the mailbox is a vault.",
+  "file": "vault-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.68,
+  "wpm": 228,
+  "heard": "He hides it in the mailbox. A year later, the mailbox is a vault.",
+  "take": 0,
+  "path": "samples/rent/raw/vault-t0.wav"
+ },
+ {
+  "id": "tower",
+  "text": "Today, it's Chewbert Tower. Rent is due in Bitcoin. One a day.",
+  "file": "tower-t0.wav",
+  "utmos": NaN,
+  "wer": 0.083,
+  "seconds": 3.36,
+  "wpm": 214,
+  "heard": "Today it's Schubert Tower. Rent is due in Bitcoin. One a day.",
+  "take": 0,
+  "path": "samples/rent/raw/tower-t0.wav"
+ },
+ {
+  "id": "late",
+  "text": "He adds a late fee. For 2010.",
+  "file": "late-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.16,
+  "wpm": 194,
+  "heard": "He adds a late fee for 2010.",
+  "take": 0,
+  "path": "samples/rent/raw/late-t0.wav"
+ },
+ {
+  "id": "lease",
+  "text": "So you read the lease. It says, signed, you.",
+  "file": "lease-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 225,
+  "heard": "So you read the lease, it says, signed you.",
+  "take": 0,
+  "path": "samples/rent/raw/lease-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "Which is why, every month, you...",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.68,
+  "wpm": 214,
+  "heard": "Which is why, every month you",
+  "take": 0,
+  "path": "samples/rent/raw/loop-t0.wav"
+ }
+]

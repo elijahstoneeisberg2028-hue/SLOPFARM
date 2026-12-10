@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "You get a hundred grand every minute you don't blink. Easy money.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.2,
+  "wpm": 225,
+  "heard": "You get a hundred grand every minute you don't blink. Easy money.",
+  "take": 0,
+  "path": "samples/blink/raw/hook-t0.wav"
+ },
+ {
+  "id": "stack",
+  "text": "You tape your eyes open and Chewbert watches the clock. Six million before lunch.",
+  "file": "stack-t0.wav",
+  "utmos": NaN,
+  "wer": 0.071,
+  "seconds": 4.24,
+  "wpm": 198,
+  "heard": "You tape your eyes open and Schubert watches the clock, six million before lunch.",
+  "take": 0,
+  "path": "samples/blink/raw/stack-t0.wav"
+ },
+ {
+  "id": "contract",
+  "text": "Then Chewbert slams down the fine print. One blink loses everything and doubles the debt.",
+  "file": "contract-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.56,
+  "wpm": 197,
+  "heard": "Then Chewbert slams down the fine print. One blink loses everything and doubles the debt.",
+  "take": 0,
+  "path": "samples/blink/raw/contract-t0.wav"
+ },
+ {
+  "id": "onions",
+  "text": "Now your eyes are bone dry, Chewbert is chopping onions, and your eyelid starts twitching.",
+  "file": "onions-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.48,
+  "wpm": 201,
+  "heard": "Now your eyes are bone dry, Chewbert is chopping onions, and your eyelid starts twitching.",
+  "take": 1,
+  "path": "samples/blink/raw/onions-t1.wav"
+ },
+ {
+  "id": "crash",
+  "text": "One drop of sweat hits your eye, you blink, and now you owe twenty-eight million dollars.",
+  "file": "crash-t0.wav",
+  "utmos": NaN,
+  "wer": 0.118,
+  "seconds": 4.8,
+  "wpm": 213,
+  "heard": "One drop of sweat hits your eye, you blink, and now you owe 28 million dollars.",
+  "take": 0,
+  "path": "samples/blink/raw/crash-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "So Chewbert hands you fresh tape and starts the timer again.",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.96,
+  "wpm": 223,
+  "heard": "So Chewbert hands you fresh tape and starts the timer again.",
+  "take": 0,
+  "path": "samples/blink/raw/loop-t0.wav"
+ }
+]

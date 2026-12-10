@@ -1,0 +1,13 @@
+{
+  "title": "Money Mistakes - The 2010 Pizza Tip",
+  "tempo": 1.1,
+  "seed": 46,
+  "scenes": [
+    {
+      "id": "driver",
+      "text": "I hate *greasy tips.*",
+      "pause": 0.08,
+      "voice": "gb-secret-story"
+    }
+  ]
+}

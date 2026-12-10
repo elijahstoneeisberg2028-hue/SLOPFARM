@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "You get a hundred thousand dollars every time you blink. Unless someone sees you.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.214,
+  "seconds": 3.92,
+  "wpm": 214,
+  "heard": "You get $100,000 every time you blink, unless someone sees you.",
+  "take": 0,
+  "path": "samples/blink2/raw/hook-t0.wav"
+ },
+ {
+  "id": "glasses",
+  "text": "Easy. You wear sunglasses indoors, and print money.",
+  "file": "glasses-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.12,
+  "wpm": 154,
+  "heard": "Easy! You wear sunglasses indoors and print money.",
+  "take": 0,
+  "path": "samples/blink2/raw/glasses-t0.wav"
+ },
+ {
+  "id": "noon",
+  "text": "By noon, you're up ten million. You just have to get home.",
+  "file": "noon-t0.wav",
+  "utmos": NaN,
+  "wer": 0.083,
+  "seconds": 2.32,
+  "wpm": 310,
+  "heard": "By noon, you're up 10 million, you just have to get home.",
+  "take": 0,
+  "path": "samples/blink2/raw/noon-t0.wav"
+ },
+ {
+  "id": "mirror",
+  "text": "Finally alone. You take off the glasses, and blink. Hard.",
+  "file": "mirror-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.52,
+  "wpm": 170,
+  "heard": "Finally alone, you take off the glasses and blink hard.",
+  "take": 0,
+  "path": "samples/blink2/raw/mirror-t0.wav"
+ },
+ {
+  "id": "balance",
+  "text": "Your balance drops to zero. Because that's not you in the mirror.",
+  "file": "balance-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.12,
+  "wpm": 231,
+  "heard": "Your balance drops to zero, because that's not you in the mirror.",
+  "take": 0,
+  "path": "samples/blink2/raw/balance-t0.wav"
+ },
+ {
+  "id": "twist",
+  "text": "It's Chewbert.",
+  "file": "twist-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 0.96,
+  "wpm": 125,
+  "heard": "It's Chewbert!",
+  "take": 0,
+  "path": "samples/blink2/raw/twist-t0.wav"
+ }
+]

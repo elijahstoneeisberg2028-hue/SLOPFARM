@@ -1,0 +1,86 @@
+[
+ {
+  "id": "hook",
+  "text": "You get a hundred thousand dollars every second you hold your breath. Breathe, and you lose it all.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.167,
+  "seconds": 4.48,
+  "wpm": 241,
+  "heard": "You get $100,000 every second you hold your breath, breathe, and you lose it all.",
+  "take": 0,
+  "path": "samples/breath/raw/hook-t0.wav"
+ },
+ {
+  "id": "meeting",
+  "text": "Ten seconds in a meeting. One million. Your boss asks if you're okay.",
+  "file": "meeting-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.84,
+  "wpm": 203,
+  "heard": "Ten seconds in a meeting. One million. Your boss asks if you're okay.",
+  "take": 0,
+  "path": "samples/breath/raw/meeting-t0.wav"
+ },
+ {
+  "id": "lift",
+  "text": "One minute in the lift. Six million. Your face is now a very interesting colour.",
+  "file": "lift-t0.wav",
+  "utmos": NaN,
+  "wer": 0.067,
+  "seconds": 4.32,
+  "wpm": 208,
+  "heard": "One minute in the lift, six million, your face is now a very interesting color.",
+  "take": 0,
+  "path": "samples/breath/raw/lift-t0.wav"
+ },
+ {
+  "id": "street",
+  "text": "Two minutes. Twelve million. Your vision goes dark. You keep walking.",
+  "file": "street-t1.wav",
+  "utmos": NaN,
+  "wer": 0.091,
+  "seconds": 3.52,
+  "wpm": 188,
+  "heard": "Two minutes, 12 million. Your vision goes dark. You keep walking.",
+  "take": 1,
+  "path": "samples/breath/raw/street-t1.wav"
+ },
+ {
+  "id": "home",
+  "text": "You get home. Twenty million. One more second. Just one more.",
+  "file": "home-t0.wav",
+  "utmos": NaN,
+  "wer": 0.091,
+  "seconds": 3.28,
+  "wpm": 201,
+  "heard": "You get home. 20 million. One more second. Just one more.",
+  "take": 0,
+  "path": "samples/breath/raw/home-t0.wav"
+ },
+ {
+  "id": "hear",
+  "text": "Then you hear it. Someone else is breathing.",
+  "file": "hear-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.16,
+  "wpm": 222,
+  "heard": "Then you hear it. Someone else is breathing.",
+  "take": 0,
+  "path": "samples/breath/raw/hear-t0.wav"
+ },
+ {
+  "id": "twist",
+  "text": "It's Chewbert.",
+  "file": "twist-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 0.96,
+  "wpm": 125,
+  "heard": "It's Chewbert.",
+  "take": 0,
+  "path": "samples/breath/raw/twist-t0.wav"
+ }
+]

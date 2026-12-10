@@ -1,0 +1,110 @@
+[
+ {
+  "id": "hook",
+  "text": "You went back to 2010 and buried Bitcoin in your backyard. Genius.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.24,
+  "wpm": 170,
+  "heard": "You went back to 2010 and buried Bitcoin in your backyard. Genius.",
+  "take": 0,
+  "path": "samples/backyard/raw/hook-t0.wav"
+ },
+ {
+  "id": "stick",
+  "text": "Ten thousand coins on a USB stick. Worth eight hundred bucks.",
+  "file": "stick-t0.wav",
+  "utmos": NaN,
+  "wer": 0.182,
+  "seconds": 3.84,
+  "wpm": 172,
+  "heard": "10,000 coins on a USB stick, worth 800 bucks.",
+  "take": 0,
+  "path": "samples/backyard/raw/stick-t0.wav"
+ },
+ {
+  "id": "mall",
+  "text": "You come back to 2026. Your backyard is a mall.",
+  "file": "mall-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.04,
+  "wpm": 178,
+  "heard": "You come back to 2026, your backyard is a mall.",
+  "take": 0,
+  "path": "samples/backyard/raw/mall-t0.wav"
+ },
+ {
+  "id": "map",
+  "text": "The stick is under the food court. Right under the pretzel stand.",
+  "file": "map-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 250,
+  "heard": "The stick is under the food court, right under the pretzel stand.",
+  "take": 0,
+  "path": "samples/backyard/raw/map-t0.wav"
+ },
+ {
+  "id": "dig",
+  "text": "You dig through the floor. Mall security shows up. It's Chewbert.",
+  "file": "dig-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.52,
+  "wpm": 188,
+  "heard": "You dig through the floor. Mall security shows up. It's Chewbert.",
+  "take": 0,
+  "path": "samples/backyard/raw/dig-t0.wav"
+ },
+ {
+  "id": "detector",
+  "text": "He has a metal detector. He finds it first.",
+  "file": "detector-t1.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.4,
+  "wpm": 225,
+  "heard": "He has a metal detector. He finds it first.",
+  "take": 1,
+  "path": "samples/backyard/raw/detector-t1.wav"
+ },
+ {
+  "id": "eat",
+  "text": "He eats it. Nine hundred million dollars.",
+  "file": "eat-t2.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.24,
+  "wpm": 187,
+  "heard": "He eats it. Nine hundred million dollars.",
+  "take": 2,
+  "path": "samples/backyard/raw/eat-t2.wav"
+ },
+ {
+  "id": "beg",
+  "text": "You beg for it back. Chewbert just smiles.",
+  "file": "beg-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.56,
+  "wpm": 188,
+  "heard": "You beg for it back, Chewbert just smiles.",
+  "take": 0,
+  "path": "samples/backyard/raw/beg-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "He remembers the day",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.2,
+  "wpm": 200,
+  "heard": "He remembers the day.",
+  "take": 0,
+  "path": "samples/backyard/raw/loop-t0.wav"
+ }
+]

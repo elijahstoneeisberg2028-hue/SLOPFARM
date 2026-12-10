@@ -1,0 +1,1277 @@
+{
+ "fps": 30,
+ "end": 619,
+ "scenes": {
+  "hook": 0,
+  "meeting": 121,
+  "lift": 213,
+  "street": 324,
+  "home": 420,
+  "hear": 522,
+  "twist": 602
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "get",
+   "start": 3,
+   "end": 7,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "one",
+   "start": 7,
+   "end": 31,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "hundred",
+   "start": 9,
+   "end": 31,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "thousand",
+   "start": 16,
+   "end": 31,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "dollars",
+   "start": 24,
+   "end": 31,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "every",
+   "start": 31,
+   "end": 40,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "second",
+   "start": 40,
+   "end": 48,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 48,
+   "end": 52,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "hold",
+   "start": 52,
+   "end": 57,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 57,
+   "end": 61,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "breath.",
+   "start": 61,
+   "end": 69,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Breathe,",
+   "start": 73,
+   "end": 80,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "and",
+   "start": 80,
+   "end": 84,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 84,
+   "end": 88,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "lose",
+   "start": 88,
+   "end": 92,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "it",
+   "start": 92,
+   "end": 97,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "all.",
+   "start": 97,
+   "end": 102,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "meeting",
+   "text": "Ten",
+   "start": 121,
+   "end": 127,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "seconds",
+   "start": 127,
+   "end": 134,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "in",
+   "start": 134,
+   "end": 139,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "a",
+   "start": 139,
+   "end": 140,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "meeting.",
+   "start": 140,
+   "end": 146,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "One",
+   "start": 151,
+   "end": 154,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "meeting",
+   "text": "million.",
+   "start": 154,
+   "end": 161,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "meeting",
+   "text": "Your",
+   "start": 166,
+   "end": 168,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "boss",
+   "start": 168,
+   "end": 175,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "asks",
+   "start": 175,
+   "end": 184,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "if",
+   "start": 184,
+   "end": 188,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "you're",
+   "start": 188,
+   "end": 194,
+   "emphasis": null
+  },
+  {
+   "scene": "meeting",
+   "text": "okay.",
+   "start": 194,
+   "end": 198,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "One",
+   "start": 213,
+   "end": 219,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "minute",
+   "start": 219,
+   "end": 225,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "in",
+   "start": 225,
+   "end": 229,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "the",
+   "start": 229,
+   "end": 232,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "lift.",
+   "start": 232,
+   "end": 239,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "Six",
+   "start": 246,
+   "end": 249,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lift",
+   "text": "million.",
+   "start": 249,
+   "end": 257,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lift",
+   "text": "Your",
+   "start": 263,
+   "end": 266,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "face",
+   "start": 266,
+   "end": 273,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "is",
+   "start": 273,
+   "end": 278,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "now",
+   "start": 278,
+   "end": 282,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "a",
+   "start": 282,
+   "end": 286,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "very",
+   "start": 286,
+   "end": 292,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "interesting",
+   "start": 292,
+   "end": 303,
+   "emphasis": null
+  },
+  {
+   "scene": "lift",
+   "text": "colour.",
+   "start": 303,
+   "end": 311,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "Two",
+   "start": 324,
+   "end": 328,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "minutes.",
+   "start": 328,
+   "end": 334,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "Twelve",
+   "start": 340,
+   "end": 343,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "street",
+   "text": "million.",
+   "start": 343,
+   "end": 352,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "street",
+   "text": "Your",
+   "start": 357,
+   "end": 360,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "vision",
+   "start": 360,
+   "end": 367,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "goes",
+   "start": 367,
+   "end": 373,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "dark.",
+   "start": 373,
+   "end": 382,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "You",
+   "start": 387,
+   "end": 388,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "keep",
+   "start": 388,
+   "end": 393,
+   "emphasis": null
+  },
+  {
+   "scene": "street",
+   "text": "walking.",
+   "start": 393,
+   "end": 402,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "You",
+   "start": 420,
+   "end": 423,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "get",
+   "start": 423,
+   "end": 426,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "home.",
+   "start": 426,
+   "end": 433,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "Twenty",
+   "start": 438,
+   "end": 443,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "home",
+   "text": "million.",
+   "start": 443,
+   "end": 450,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "home",
+   "text": "One",
+   "start": 456,
+   "end": 460,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "more",
+   "start": 460,
+   "end": 465,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "second.",
+   "start": 465,
+   "end": 474,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "Just",
+   "start": 478,
+   "end": 481,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "one",
+   "start": 481,
+   "end": 488,
+   "emphasis": null
+  },
+  {
+   "scene": "home",
+   "text": "more.",
+   "start": 488,
+   "end": 495,
+   "emphasis": null
+  },
+  {
+   "scene": "hear",
+   "text": "Then",
+   "start": 522,
+   "end": 527,
+   "emphasis": null
+  },
+  {
+   "scene": "hear",
+   "text": "you",
+   "start": 527,
+   "end": 529,
+   "emphasis": null
+  },
+  {
+   "scene": "hear",
+   "text": "hear",
+   "start": 529,
+   "end": 533,
+   "emphasis": null
+  },
+  {
+   "scene": "hear",
+   "text": "it.",
+   "start": 533,
+   "end": 537,
+   "emphasis": null
+  },
+  {
+   "scene": "hear",
+   "text": "Someone",
+   "start": 541,
+   "end": 545,
+   "emphasis": null
+  },
+  {
+   "scene": "hear",
+   "text": "else",
+   "start": 545,
+   "end": 551,
+   "emphasis": null
+  },
+  {
+   "scene": "hear",
+   "text": "is",
+   "start": 551,
+   "end": 555,
+   "emphasis": null
+  },
+  {
+   "scene": "hear",
+   "text": "breathing.",
+   "start": 555,
+   "end": 562,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "twist",
+   "text": "It's",
+   "start": 602,
+   "end": 611,
+   "emphasis": null
+  },
+  {
+   "scene": "twist",
+   "text": "Chewbert.",
+   "start": 611,
+   "end": 618,
+   "emphasis": "crimson"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 9,
+   "words": [
+    {
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "text": "get",
+     "start": 3,
+     "end": 7,
+     "emphasis": null
+    },
+    {
+     "text": "one",
+     "start": 7,
+     "end": 31,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "end": 16,
+   "words": [
+    {
+     "text": "hundred",
+     "start": 9,
+     "end": 31,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 16,
+   "end": 24,
+   "words": [
+    {
+     "text": "thousand",
+     "start": 16,
+     "end": 31,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 24,
+   "end": 40,
+   "words": [
+    {
+     "text": "dollars",
+     "start": 24,
+     "end": 31,
+     "emphasis": null
+    },
+    {
+     "text": "every",
+     "start": 31,
+     "end": 40,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 40,
+   "end": 52,
+   "words": [
+    {
+     "text": "second",
+     "start": 40,
+     "end": 48,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 48,
+     "end": 52,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 52,
+   "end": 61,
+   "words": [
+    {
+     "text": "hold",
+     "start": 52,
+     "end": 57,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 57,
+     "end": 61,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "end": 73,
+   "words": [
+    {
+     "text": "breath.",
+     "start": 61,
+     "end": 69,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 73,
+   "end": 80,
+   "words": [
+    {
+     "text": "Breathe,",
+     "start": 73,
+     "end": 80,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 80,
+   "end": 92,
+   "words": [
+    {
+     "text": "and",
+     "start": 80,
+     "end": 84,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 84,
+     "end": 88,
+     "emphasis": null
+    },
+    {
+     "text": "lose",
+     "start": 88,
+     "end": 92,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 92,
+   "end": 112,
+   "words": [
+    {
+     "text": "it",
+     "start": 92,
+     "end": 97,
+     "emphasis": "gold"
+    },
+    {
+     "text": "all.",
+     "start": 97,
+     "end": 102,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 121,
+   "end": 139,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 121,
+     "end": 127,
+     "emphasis": null
+    },
+    {
+     "text": "seconds",
+     "start": 127,
+     "end": 134,
+     "emphasis": null
+    },
+    {
+     "text": "in",
+     "start": 134,
+     "end": 139,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 139,
+   "end": 151,
+   "words": [
+    {
+     "text": "a",
+     "start": 139,
+     "end": 140,
+     "emphasis": null
+    },
+    {
+     "text": "meeting.",
+     "start": 140,
+     "end": 146,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 151,
+   "end": 166,
+   "words": [
+    {
+     "text": "One",
+     "start": 151,
+     "end": 154,
+     "emphasis": "gold"
+    },
+    {
+     "text": "million.",
+     "start": 154,
+     "end": 161,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 166,
+   "end": 184,
+   "words": [
+    {
+     "text": "Your",
+     "start": 166,
+     "end": 168,
+     "emphasis": null
+    },
+    {
+     "text": "boss",
+     "start": 168,
+     "end": 175,
+     "emphasis": null
+    },
+    {
+     "text": "asks",
+     "start": 175,
+     "end": 184,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 184,
+   "end": 194,
+   "words": [
+    {
+     "text": "if",
+     "start": 184,
+     "end": 188,
+     "emphasis": null
+    },
+    {
+     "text": "you're",
+     "start": 188,
+     "end": 194,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 194,
+   "end": 208,
+   "words": [
+    {
+     "text": "okay.",
+     "start": 194,
+     "end": 198,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 213,
+   "end": 229,
+   "words": [
+    {
+     "text": "One",
+     "start": 213,
+     "end": 219,
+     "emphasis": null
+    },
+    {
+     "text": "minute",
+     "start": 219,
+     "end": 225,
+     "emphasis": null
+    },
+    {
+     "text": "in",
+     "start": 225,
+     "end": 229,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 229,
+   "end": 246,
+   "words": [
+    {
+     "text": "the",
+     "start": 229,
+     "end": 232,
+     "emphasis": null
+    },
+    {
+     "text": "lift.",
+     "start": 232,
+     "end": 239,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 246,
+   "end": 263,
+   "words": [
+    {
+     "text": "Six",
+     "start": 246,
+     "end": 249,
+     "emphasis": "gold"
+    },
+    {
+     "text": "million.",
+     "start": 249,
+     "end": 257,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 263,
+   "end": 278,
+   "words": [
+    {
+     "text": "Your",
+     "start": 263,
+     "end": 266,
+     "emphasis": null
+    },
+    {
+     "text": "face",
+     "start": 266,
+     "end": 273,
+     "emphasis": null
+    },
+    {
+     "text": "is",
+     "start": 273,
+     "end": 278,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 278,
+   "end": 292,
+   "words": [
+    {
+     "text": "now",
+     "start": 278,
+     "end": 282,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 282,
+     "end": 286,
+     "emphasis": null
+    },
+    {
+     "text": "very",
+     "start": 286,
+     "end": 292,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 292,
+   "end": 303,
+   "words": [
+    {
+     "text": "interesting",
+     "start": 292,
+     "end": 303,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 303,
+   "end": 321,
+   "words": [
+    {
+     "text": "colour.",
+     "start": 303,
+     "end": 311,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 324,
+   "end": 340,
+   "words": [
+    {
+     "text": "Two",
+     "start": 324,
+     "end": 328,
+     "emphasis": null
+    },
+    {
+     "text": "minutes.",
+     "start": 328,
+     "end": 334,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 340,
+   "end": 343,
+   "words": [
+    {
+     "text": "Twelve",
+     "start": 340,
+     "end": 343,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 343,
+   "end": 357,
+   "words": [
+    {
+     "text": "million.",
+     "start": 343,
+     "end": 352,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 357,
+   "end": 367,
+   "words": [
+    {
+     "text": "Your",
+     "start": 357,
+     "end": 360,
+     "emphasis": null
+    },
+    {
+     "text": "vision",
+     "start": 360,
+     "end": 367,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 367,
+   "end": 387,
+   "words": [
+    {
+     "text": "goes",
+     "start": 367,
+     "end": 373,
+     "emphasis": null
+    },
+    {
+     "text": "dark.",
+     "start": 373,
+     "end": 382,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 387,
+   "end": 393,
+   "words": [
+    {
+     "text": "You",
+     "start": 387,
+     "end": 388,
+     "emphasis": null
+    },
+    {
+     "text": "keep",
+     "start": 388,
+     "end": 393,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 393,
+   "end": 412,
+   "words": [
+    {
+     "text": "walking.",
+     "start": 393,
+     "end": 402,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 420,
+   "end": 438,
+   "words": [
+    {
+     "text": "You",
+     "start": 420,
+     "end": 423,
+     "emphasis": null
+    },
+    {
+     "text": "get",
+     "start": 423,
+     "end": 426,
+     "emphasis": null
+    },
+    {
+     "text": "home.",
+     "start": 426,
+     "end": 433,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 438,
+   "end": 443,
+   "words": [
+    {
+     "text": "Twenty",
+     "start": 438,
+     "end": 443,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 443,
+   "end": 456,
+   "words": [
+    {
+     "text": "million.",
+     "start": 443,
+     "end": 450,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 456,
+   "end": 465,
+   "words": [
+    {
+     "text": "One",
+     "start": 456,
+     "end": 460,
+     "emphasis": null
+    },
+    {
+     "text": "more",
+     "start": 460,
+     "end": 465,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 465,
+   "end": 478,
+   "words": [
+    {
+     "text": "second.",
+     "start": 465,
+     "end": 474,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 478,
+   "end": 505,
+   "words": [
+    {
+     "text": "Just",
+     "start": 478,
+     "end": 481,
+     "emphasis": null
+    },
+    {
+     "text": "one",
+     "start": 481,
+     "end": 488,
+     "emphasis": null
+    },
+    {
+     "text": "more.",
+     "start": 488,
+     "end": 495,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 522,
+   "end": 533,
+   "words": [
+    {
+     "text": "Then",
+     "start": 522,
+     "end": 527,
+     "emphasis": null
+    },
+    {
+     "text": "you",
+     "start": 527,
+     "end": 529,
+     "emphasis": null
+    },
+    {
+     "text": "hear",
+     "start": 529,
+     "end": 533,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 533,
+   "end": 541,
+   "words": [
+    {
+     "text": "it.",
+     "start": 533,
+     "end": 537,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 541,
+   "end": 551,
+   "words": [
+    {
+     "text": "Someone",
+     "start": 541,
+     "end": 545,
+     "emphasis": null
+    },
+    {
+     "text": "else",
+     "start": 545,
+     "end": 551,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 551,
+   "end": 572,
+   "words": [
+    {
+     "text": "is",
+     "start": 551,
+     "end": 555,
+     "emphasis": null
+    },
+    {
+     "text": "breathing.",
+     "start": 555,
+     "end": 562,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 602,
+   "end": 619,
+   "words": [
+    {
+     "text": "It's",
+     "start": 602,
+     "end": 611,
+     "emphasis": null
+    },
+    {
+     "text": "Chewbert.",
+     "start": 611,
+     "end": 618,
+     "emphasis": "crimson"
+    }
+   ]
+  }
+ ]
+}

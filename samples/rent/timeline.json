@@ -1,0 +1,1239 @@
+{
+ "fps": 30,
+ "end": 589,
+ "scenes": {
+  "hook": 0,
+  "take": 124,
+  "vault": 213,
+  "tower": 318,
+  "late": 419,
+  "lease": 483,
+  "loop": 559
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "go",
+   "start": 3,
+   "end": 7,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "back",
+   "start": 7,
+   "end": 11,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "to",
+   "start": 11,
+   "end": 15,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "2010",
+   "start": 15,
+   "end": 34,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "and",
+   "start": 34,
+   "end": 42,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "pay",
+   "start": 42,
+   "end": 47,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 47,
+   "end": 51,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "rent",
+   "start": 51,
+   "end": 55,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "in",
+   "start": 55,
+   "end": 59,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Bitcoin.",
+   "start": 59,
+   "end": 67,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Your",
+   "start": 71,
+   "end": 74,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "landlord",
+   "start": 74,
+   "end": 85,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "is",
+   "start": 85,
+   "end": 92,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Chewbert.",
+   "start": 92,
+   "end": 100,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "take",
+   "text": "He",
+   "start": 124,
+   "end": 127,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "takes",
+   "start": 127,
+   "end": 134,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "it,",
+   "start": 134,
+   "end": 138,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "shreds",
+   "start": 142,
+   "end": 150,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "the",
+   "start": 150,
+   "end": 152,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "receipt,",
+   "start": 152,
+   "end": 159,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "and",
+   "start": 164,
+   "end": 166,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "eats",
+   "start": 166,
+   "end": 171,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "the",
+   "start": 171,
+   "end": 177,
+   "emphasis": null
+  },
+  {
+   "scene": "take",
+   "text": "welcome",
+   "start": 177,
+   "end": 182,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "take",
+   "text": "mat.",
+   "start": 182,
+   "end": 188,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "vault",
+   "text": "He",
+   "start": 213,
+   "end": 216,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "hides",
+   "start": 216,
+   "end": 223,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "it",
+   "start": 223,
+   "end": 226,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "in",
+   "start": 226,
+   "end": 229,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "the",
+   "start": 229,
+   "end": 232,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "mailbox.",
+   "start": 232,
+   "end": 243,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "A",
+   "start": 248,
+   "end": 250,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "year",
+   "start": 250,
+   "end": 255,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "later,",
+   "start": 255,
+   "end": 264,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "the",
+   "start": 267,
+   "end": 268,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "mailbox",
+   "start": 268,
+   "end": 280,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "is",
+   "start": 280,
+   "end": 285,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "a",
+   "start": 285,
+   "end": 288,
+   "emphasis": null
+  },
+  {
+   "scene": "vault",
+   "text": "vault.",
+   "start": 288,
+   "end": 294,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tower",
+   "text": "Today,",
+   "start": 318,
+   "end": 324,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "it's",
+   "start": 324,
+   "end": 332,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "Chewbert",
+   "start": 332,
+   "end": 338,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "tower",
+   "text": "Tower.",
+   "start": 338,
+   "end": 348,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "Rent",
+   "start": 353,
+   "end": 355,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "is",
+   "start": 355,
+   "end": 360,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "due",
+   "start": 360,
+   "end": 365,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "in",
+   "start": 362,
+   "end": 365,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "Bitcoin.",
+   "start": 365,
+   "end": 377,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "tower",
+   "text": "One",
+   "start": 382,
+   "end": 384,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "a",
+   "start": 384,
+   "end": 388,
+   "emphasis": null
+  },
+  {
+   "scene": "tower",
+   "text": "day.",
+   "start": 388,
+   "end": 394,
+   "emphasis": null
+  },
+  {
+   "scene": "late",
+   "text": "He",
+   "start": 419,
+   "end": 422,
+   "emphasis": null
+  },
+  {
+   "scene": "late",
+   "text": "adds",
+   "start": 422,
+   "end": 428,
+   "emphasis": null
+  },
+  {
+   "scene": "late",
+   "text": "a",
+   "start": 428,
+   "end": 431,
+   "emphasis": null
+  },
+  {
+   "scene": "late",
+   "text": "late",
+   "start": 431,
+   "end": 434,
+   "emphasis": null
+  },
+  {
+   "scene": "late",
+   "text": "fee.",
+   "start": 434,
+   "end": 440,
+   "emphasis": null
+  },
+  {
+   "scene": "late",
+   "text": "For",
+   "start": 440,
+   "end": 445,
+   "emphasis": null
+  },
+  {
+   "scene": "late",
+   "text": "2010.",
+   "start": 445,
+   "end": 453,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lease",
+   "text": "So",
+   "start": 483,
+   "end": 487,
+   "emphasis": null
+  },
+  {
+   "scene": "lease",
+   "text": "you",
+   "start": 487,
+   "end": 490,
+   "emphasis": null
+  },
+  {
+   "scene": "lease",
+   "text": "read",
+   "start": 490,
+   "end": 494,
+   "emphasis": null
+  },
+  {
+   "scene": "lease",
+   "text": "the",
+   "start": 494,
+   "end": 499,
+   "emphasis": null
+  },
+  {
+   "scene": "lease",
+   "text": "lease.",
+   "start": 499,
+   "end": 505,
+   "emphasis": null
+  },
+  {
+   "scene": "lease",
+   "text": "It",
+   "start": 507,
+   "end": 509,
+   "emphasis": null
+  },
+  {
+   "scene": "lease",
+   "text": "says,",
+   "start": 509,
+   "end": 517,
+   "emphasis": null
+  },
+  {
+   "scene": "lease",
+   "text": "signed,",
+   "start": 522,
+   "end": 528,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "lease",
+   "text": "you.",
+   "start": 528,
+   "end": 534,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "loop",
+   "text": "Which",
+   "start": 559,
+   "end": 562,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "is",
+   "start": 562,
+   "end": 567,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "why,",
+   "start": 567,
+   "end": 572,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "every",
+   "start": 572,
+   "end": 579,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "month,",
+   "start": 579,
+   "end": 585,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you...",
+   "start": 585,
+   "end": 588,
+   "emphasis": null
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 11,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "go",
+     "start": 3,
+     "end": 7,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "back",
+     "start": 7,
+     "end": 11,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 11,
+   "end": 42,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "to",
+     "start": 11,
+     "end": 15,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "2010",
+     "start": 15,
+     "end": 34,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "and",
+     "start": 34,
+     "end": 42,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 42,
+   "end": 55,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "pay",
+     "start": 42,
+     "end": 47,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "your",
+     "start": 47,
+     "end": 51,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "rent",
+     "start": 51,
+     "end": 55,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 55,
+   "end": 71,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "in",
+     "start": 55,
+     "end": 59,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "Bitcoin.",
+     "start": 59,
+     "end": 67,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 71,
+   "end": 92,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Your",
+     "start": 71,
+     "end": 74,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "landlord",
+     "start": 74,
+     "end": 85,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "is",
+     "start": 85,
+     "end": 92,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 92,
+   "end": 124,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Chewbert.",
+     "start": 92,
+     "end": 100,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 124,
+   "end": 142,
+   "words": [
+    {
+     "scene": "take",
+     "text": "He",
+     "start": 124,
+     "end": 127,
+     "emphasis": null
+    },
+    {
+     "scene": "take",
+     "text": "takes",
+     "start": 127,
+     "end": 134,
+     "emphasis": null
+    },
+    {
+     "scene": "take",
+     "text": "it,",
+     "start": 134,
+     "end": 138,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 142,
+   "end": 164,
+   "words": [
+    {
+     "scene": "take",
+     "text": "shreds",
+     "start": 142,
+     "end": 150,
+     "emphasis": null
+    },
+    {
+     "scene": "take",
+     "text": "the",
+     "start": 150,
+     "end": 152,
+     "emphasis": null
+    },
+    {
+     "scene": "take",
+     "text": "receipt,",
+     "start": 152,
+     "end": 159,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 164,
+   "end": 177,
+   "words": [
+    {
+     "scene": "take",
+     "text": "and",
+     "start": 164,
+     "end": 166,
+     "emphasis": null
+    },
+    {
+     "scene": "take",
+     "text": "eats",
+     "start": 166,
+     "end": 171,
+     "emphasis": null
+    },
+    {
+     "scene": "take",
+     "text": "the",
+     "start": 171,
+     "end": 177,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 177,
+   "end": 213,
+   "words": [
+    {
+     "scene": "take",
+     "text": "welcome",
+     "start": 177,
+     "end": 182,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "take",
+     "text": "mat.",
+     "start": 182,
+     "end": 188,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 213,
+   "end": 226,
+   "words": [
+    {
+     "scene": "vault",
+     "text": "He",
+     "start": 213,
+     "end": 216,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "hides",
+     "start": 216,
+     "end": 223,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "it",
+     "start": 223,
+     "end": 226,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 226,
+   "end": 248,
+   "words": [
+    {
+     "scene": "vault",
+     "text": "in",
+     "start": 226,
+     "end": 229,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "the",
+     "start": 229,
+     "end": 232,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "mailbox.",
+     "start": 232,
+     "end": 243,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 248,
+   "end": 267,
+   "words": [
+    {
+     "scene": "vault",
+     "text": "A",
+     "start": 248,
+     "end": 250,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "year",
+     "start": 250,
+     "end": 255,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "later,",
+     "start": 255,
+     "end": 264,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 267,
+   "end": 285,
+   "words": [
+    {
+     "scene": "vault",
+     "text": "the",
+     "start": 267,
+     "end": 268,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "mailbox",
+     "start": 268,
+     "end": 280,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "is",
+     "start": 280,
+     "end": 285,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 285,
+   "end": 318,
+   "words": [
+    {
+     "scene": "vault",
+     "text": "a",
+     "start": 285,
+     "end": 288,
+     "emphasis": null
+    },
+    {
+     "scene": "vault",
+     "text": "vault.",
+     "start": 288,
+     "end": 294,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 318,
+   "end": 324,
+   "words": [
+    {
+     "scene": "tower",
+     "text": "Today,",
+     "start": 318,
+     "end": 324,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 324,
+   "end": 353,
+   "words": [
+    {
+     "scene": "tower",
+     "text": "it's",
+     "start": 324,
+     "end": 332,
+     "emphasis": null
+    },
+    {
+     "scene": "tower",
+     "text": "Chewbert",
+     "start": 332,
+     "end": 338,
+     "emphasis": "crimson"
+    },
+    {
+     "scene": "tower",
+     "text": "Tower.",
+     "start": 338,
+     "end": 348,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 353,
+   "end": 362,
+   "words": [
+    {
+     "scene": "tower",
+     "text": "Rent",
+     "start": 353,
+     "end": 355,
+     "emphasis": null
+    },
+    {
+     "scene": "tower",
+     "text": "is",
+     "start": 355,
+     "end": 360,
+     "emphasis": null
+    },
+    {
+     "scene": "tower",
+     "text": "due",
+     "start": 360,
+     "end": 365,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 362,
+   "end": 382,
+   "words": [
+    {
+     "scene": "tower",
+     "text": "in",
+     "start": 362,
+     "end": 365,
+     "emphasis": null
+    },
+    {
+     "scene": "tower",
+     "text": "Bitcoin.",
+     "start": 365,
+     "end": 377,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 382,
+   "end": 419,
+   "words": [
+    {
+     "scene": "tower",
+     "text": "One",
+     "start": 382,
+     "end": 384,
+     "emphasis": null
+    },
+    {
+     "scene": "tower",
+     "text": "a",
+     "start": 384,
+     "end": 388,
+     "emphasis": null
+    },
+    {
+     "scene": "tower",
+     "text": "day.",
+     "start": 388,
+     "end": 394,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 419,
+   "end": 431,
+   "words": [
+    {
+     "scene": "late",
+     "text": "He",
+     "start": 419,
+     "end": 422,
+     "emphasis": null
+    },
+    {
+     "scene": "late",
+     "text": "adds",
+     "start": 422,
+     "end": 428,
+     "emphasis": null
+    },
+    {
+     "scene": "late",
+     "text": "a",
+     "start": 428,
+     "end": 431,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 431,
+   "end": 440,
+   "words": [
+    {
+     "scene": "late",
+     "text": "late",
+     "start": 431,
+     "end": 434,
+     "emphasis": null
+    },
+    {
+     "scene": "late",
+     "text": "fee.",
+     "start": 434,
+     "end": 440,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 440,
+   "end": 483,
+   "words": [
+    {
+     "scene": "late",
+     "text": "For",
+     "start": 440,
+     "end": 445,
+     "emphasis": null
+    },
+    {
+     "scene": "late",
+     "text": "2010.",
+     "start": 445,
+     "end": 453,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 483,
+   "end": 494,
+   "words": [
+    {
+     "scene": "lease",
+     "text": "So",
+     "start": 483,
+     "end": 487,
+     "emphasis": null
+    },
+    {
+     "scene": "lease",
+     "text": "you",
+     "start": 487,
+     "end": 490,
+     "emphasis": null
+    },
+    {
+     "scene": "lease",
+     "text": "read",
+     "start": 490,
+     "end": 494,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 494,
+   "end": 507,
+   "words": [
+    {
+     "scene": "lease",
+     "text": "the",
+     "start": 494,
+     "end": 499,
+     "emphasis": null
+    },
+    {
+     "scene": "lease",
+     "text": "lease.",
+     "start": 499,
+     "end": 505,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 507,
+   "end": 522,
+   "words": [
+    {
+     "scene": "lease",
+     "text": "It",
+     "start": 507,
+     "end": 509,
+     "emphasis": null
+    },
+    {
+     "scene": "lease",
+     "text": "says,",
+     "start": 509,
+     "end": 517,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 522,
+   "end": 528,
+   "words": [
+    {
+     "scene": "lease",
+     "text": "signed,",
+     "start": 522,
+     "end": 528,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 528,
+   "end": 559,
+   "words": [
+    {
+     "scene": "lease",
+     "text": "you.",
+     "start": 528,
+     "end": 534,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 559,
+   "end": 572,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "Which",
+     "start": 559,
+     "end": 562,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "is",
+     "start": 562,
+     "end": 567,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "why,",
+     "start": 567,
+     "end": 572,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 572,
+   "end": 585,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "every",
+     "start": 572,
+     "end": 579,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "month,",
+     "start": 579,
+     "end": 585,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 585,
+   "end": 589,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "you...",
+     "start": 585,
+     "end": 588,
+     "emphasis": null
+    }
+   ]
+  }
+ ]
+}

@@ -164,3 +164,27 @@ Deterministic (pure function of frame) gravity in metres, bounces, friction, air
 - You Buried Bitcoin in Your Backyard in 2010. It's a Mall Now.: uploaded 2026-12-08 (now) https://youtu.be/jNqYiCrAHFY — samples/money-mistakes-42b-backyard-bitcoin.mp4
 
 - Money Mistakes #44 "The Blink Tax" RENDERED, NOT POSTED (8 Dec 2026): samples/money-mistakes-44-blink-tax.mp4 (20.4 s) from samples/blink/ + scenes/Blink3D.tsx + compositions/Blink.tsx (brief from owner's docx). Framing needs a fix first (hero cut off at left on frame 0, too close on frame 350); stack/onions/crash lines failed exact hearing check, listen before posting. Read ENGINE_SPEC.md before building new episodes (cheap fresh-session start).
+
+- ~~Would You Press It? (GJa0Knqn_zE)~~ DELETED 8 Dec at the owner's request; re-cut with every camera orbited ~9° and rescheduled for the morning peak (below) — samples/money-mistakes-45-one-second-auction.mp4
+
+- Would You Press It? $1,000,000,000 vs. The Goat: uploaded 2026-12-08 (2026-12-09T16:45:00Z) https://youtu.be/C1J-4hvhXqY — samples/money-mistakes-45-one-second-auction.mp4
+
+- You Tipped the Pizza Guy Your Bitcoin: uploaded 2026-12-09 (2026-12-09T11:00:00Z) https://youtu.be/goKoxNdzY9k — samples/money-mistakes-46-pizza-tip.mp4
+
+- Money Mistakes #45 (The 1-Second Auction, C1J-4hvhXqY) UNSCHEDULED 9 Dec 2026 at the owner's request and kept PRIVATE in reserve: see docs/RESERVE_VIDEOS.md. tools/unschedule_video.mts removes a scheduled publish time.
+
+- You Paid Your 2010 Rent in Bitcoin. Your Landlord Is a Goat.: uploaded 2026-12-09 (2026-12-09T19:30:00Z) https://youtu.be/t2Jk-Az8F-s — samples/money-mistakes-47-rent-bitcoin.mp4
+
+- You Paid Your 2010 Rent in Bitcoin. Your Landlord Is a Goat.: uploaded 2026-12-09 (2026-12-09T19:28:00Z) https://youtu.be/rA4s0RuPg1U — samples/money-mistakes-47-rent-bitcoin.mp4
+
+
+- Money Mistakes #48 "You Sold Your Face" (2EQImgAk1V4) DELETED from YouTube 9 Dec 2026 at the owner's request and moved to the reserve list (docs/RESERVE_VIDEOS.md); local render samples/money-mistakes-48-sold-face.mp4 kept. Re-uploading creates a NEW video id.
+
+- You Get $100,000 Every Time You Blink. Unless Someone Sees You.: uploaded 2026-12-09 (now) https://youtu.be/25NwNdPBBo4 — samples/money-mistakes-49-blink-pay.mp4
+
+- You Sold Your Face for $1 Million. Chewbert Is Wearing It.: uploaded 2026-12-09 (now) https://youtu.be/CmJ2HeO8Kls — samples/money-mistakes-48-sold-face.mp4
+- #48 CmJ2HeO8Kls UNLISTED by the owner 9 Dec 2026 (49% stayed, 77 apv). Local render kept.
+- #49 Blink result 9 Dec: 67% stayed, 110 apv (best apv among recent). Backyard/mall: 70% stayed, 95 apv, 7 comments, 224 likes.
+- Money Mistakes #50 "Hold Your Breath" RENDERED, NOT POSTED (9 Dec 2026, owner: 'do 5', Blink formula): samples/money-mistakes-50-breath.mp4 (20.6 s, 619 frames) from samples/breath/ + scenes/Breath3D.tsx + compositions/Breath.tsx (tension.wav = accelerating heartbeat + dropout + stab from make_music_horror.py; heartbeat-synced tunnel vignette; Chewbert in every background, closer each scene; hard-cut face jump scare; meme/channel poster easter eggs). Planned title 'You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.'
+
+- You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.: uploaded 2026-12-09 (now) https://youtu.be/DFnxaYIoxz4 — samples/money-mistakes-50-breath.mp4

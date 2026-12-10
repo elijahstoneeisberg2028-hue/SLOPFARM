@@ -1,0 +1,1246 @@
+{
+ "fps": 30,
+ "end": 608,
+ "scenes": {
+  "hook": 0,
+  "round": 79,
+  "eat": 163,
+  "deal": 229,
+  "change": 296,
+  "rich": 371,
+  "fact": 433,
+  "receipt": 541
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "Every",
+   "start": 0,
+   "end": 7,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "price",
+   "start": 7,
+   "end": 15,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "ends",
+   "start": 15,
+   "end": 23,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "in",
+   "start": 23,
+   "end": 28,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "99.",
+   "start": 28,
+   "end": 41,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Chewbert",
+   "start": 47,
+   "end": 54,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "knows",
+   "start": 54,
+   "end": 59,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "hook",
+   "text": "why.",
+   "start": 59,
+   "end": 69,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "round",
+   "text": "Stores",
+   "start": 79,
+   "end": 88,
+   "emphasis": null
+  },
+  {
+   "scene": "round",
+   "text": "used",
+   "start": 88,
+   "end": 95,
+   "emphasis": null
+  },
+  {
+   "scene": "round",
+   "text": "to",
+   "start": 95,
+   "end": 100,
+   "emphasis": null
+  },
+  {
+   "scene": "round",
+   "text": "charge",
+   "start": 100,
+   "end": 107,
+   "emphasis": null
+  },
+  {
+   "scene": "round",
+   "text": "round",
+   "start": 107,
+   "end": 114,
+   "emphasis": null
+  },
+  {
+   "scene": "round",
+   "text": "prices.",
+   "start": 114,
+   "end": 125,
+   "emphasis": null
+  },
+  {
+   "scene": "round",
+   "text": "Then",
+   "start": 131,
+   "end": 133,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "round",
+   "text": "Chewbert",
+   "start": 136,
+   "end": 144,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "round",
+   "text": "showed",
+   "start": 144,
+   "end": 149,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "round",
+   "text": "up.",
+   "start": 149,
+   "end": 153,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "He",
+   "start": 163,
+   "end": 166,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "ate",
+   "start": 166,
+   "end": 170,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "the",
+   "start": 170,
+   "end": 176,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "tag.",
+   "start": 176,
+   "end": 184,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "Then",
+   "start": 188,
+   "end": 190,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "the",
+   "start": 190,
+   "end": 194,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "shelf.",
+   "start": 194,
+   "end": 202,
+   "emphasis": null
+  },
+  {
+   "scene": "eat",
+   "text": "Then",
+   "start": 206,
+   "end": 209,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "the",
+   "start": 209,
+   "end": 212,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "eat",
+   "text": "store.",
+   "start": 212,
+   "end": 220,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "So",
+   "start": 229,
+   "end": 233,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "the",
+   "start": 233,
+   "end": 236,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "stores",
+   "start": 236,
+   "end": 242,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "made",
+   "start": 242,
+   "end": 248,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "a",
+   "start": 248,
+   "end": 252,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "deal.",
+   "start": 252,
+   "end": 258,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "One",
+   "start": 262,
+   "end": 265,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "cent",
+   "start": 265,
+   "end": 271,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "per",
+   "start": 271,
+   "end": 275,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "price.",
+   "start": 275,
+   "end": 283,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "change",
+   "text": "Every",
+   "start": 296,
+   "end": 302,
+   "emphasis": null
+  },
+  {
+   "scene": "change",
+   "text": "cashier",
+   "start": 302,
+   "end": 314,
+   "emphasis": null
+  },
+  {
+   "scene": "change",
+   "text": "hands",
+   "start": 314,
+   "end": 320,
+   "emphasis": null
+  },
+  {
+   "scene": "change",
+   "text": "him",
+   "start": 320,
+   "end": 324,
+   "emphasis": null
+  },
+  {
+   "scene": "change",
+   "text": "the",
+   "start": 324,
+   "end": 327,
+   "emphasis": null
+  },
+  {
+   "scene": "change",
+   "text": "change.",
+   "start": 327,
+   "end": 336,
+   "emphasis": null
+  },
+  {
+   "scene": "change",
+   "text": "Every",
+   "start": 340,
+   "end": 347,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "change",
+   "text": "single",
+   "start": 347,
+   "end": 354,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "change",
+   "text": "day.",
+   "start": 354,
+   "end": 361,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "rich",
+   "text": "Four",
+   "start": 371,
+   "end": 377,
+   "emphasis": null
+  },
+  {
+   "scene": "rich",
+   "text": "billion",
+   "start": 377,
+   "end": 387,
+   "emphasis": null
+  },
+  {
+   "scene": "rich",
+   "text": "cents",
+   "start": 387,
+   "end": 396,
+   "emphasis": null
+  },
+  {
+   "scene": "rich",
+   "text": "a",
+   "start": 396,
+   "end": 401,
+   "emphasis": null
+  },
+  {
+   "scene": "rich",
+   "text": "day.",
+   "start": 401,
+   "end": 406,
+   "emphasis": null
+  },
+  {
+   "scene": "rich",
+   "text": "He's",
+   "start": 409,
+   "end": 414,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "rich",
+   "text": "rich.",
+   "start": 414,
+   "end": 419,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fact",
+   "text": "Real",
+   "start": 433,
+   "end": 439,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "reason:",
+   "start": 439,
+   "end": 448,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "99",
+   "start": 448,
+   "end": 460,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "looks",
+   "start": 460,
+   "end": 468,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "cheaper",
+   "start": 468,
+   "end": 477,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "than",
+   "start": 477,
+   "end": 482,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "five.",
+   "start": 482,
+   "end": 492,
+   "emphasis": null
+  },
+  {
+   "scene": "fact",
+   "text": "Meanwhile,",
+   "start": 496,
+   "end": 504,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fact",
+   "text": "Chewbert",
+   "start": 511,
+   "end": 516,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fact",
+   "text": "looks",
+   "start": 516,
+   "end": 523,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "fact",
+   "text": "richer.",
+   "start": 523,
+   "end": 529,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "receipt",
+   "text": "He",
+   "start": 541,
+   "end": 545,
+   "emphasis": null
+  },
+  {
+   "scene": "receipt",
+   "text": "eats",
+   "start": 545,
+   "end": 551,
+   "emphasis": null
+  },
+  {
+   "scene": "receipt",
+   "text": "your",
+   "start": 551,
+   "end": 556,
+   "emphasis": null
+  },
+  {
+   "scene": "receipt",
+   "text": "receipt.",
+   "start": 556,
+   "end": 564,
+   "emphasis": null
+  },
+  {
+   "scene": "receipt",
+   "text": "Tomorrow,",
+   "start": 569,
+   "end": 575,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "receipt",
+   "text": "you",
+   "start": 575,
+   "end": 580,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "receipt",
+   "text": "walk",
+   "start": 580,
+   "end": 585,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "receipt",
+   "text": "in",
+   "start": 585,
+   "end": 591,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "receipt",
+   "text": "and",
+   "start": 591,
+   "end": 594,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "receipt",
+   "text": "notice",
+   "start": 594,
+   "end": 601,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "receipt",
+   "text": "that",
+   "start": 601,
+   "end": 607,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 15,
+   "words": [
+    {
+     "text": "Every",
+     "start": 0,
+     "end": 7,
+     "emphasis": null
+    },
+    {
+     "text": "price",
+     "start": 7,
+     "end": 15,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 15,
+   "end": 47,
+   "words": [
+    {
+     "text": "ends",
+     "start": 15,
+     "end": 23,
+     "emphasis": null
+    },
+    {
+     "text": "in",
+     "start": 23,
+     "end": 28,
+     "emphasis": null
+    },
+    {
+     "text": "99.",
+     "start": 28,
+     "end": 41,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 47,
+   "end": 59,
+   "words": [
+    {
+     "text": "Chewbert",
+     "start": 47,
+     "end": 54,
+     "emphasis": "crimson"
+    },
+    {
+     "text": "knows",
+     "start": 54,
+     "end": 59,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 59,
+   "end": 79,
+   "words": [
+    {
+     "text": "why.",
+     "start": 59,
+     "end": 69,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 79,
+   "end": 100,
+   "words": [
+    {
+     "text": "Stores",
+     "start": 79,
+     "end": 88,
+     "emphasis": null
+    },
+    {
+     "text": "used",
+     "start": 88,
+     "end": 95,
+     "emphasis": null
+    },
+    {
+     "text": "to",
+     "start": 95,
+     "end": 100,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 100,
+   "end": 114,
+   "words": [
+    {
+     "text": "charge",
+     "start": 100,
+     "end": 107,
+     "emphasis": null
+    },
+    {
+     "text": "round",
+     "start": 107,
+     "end": 114,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 114,
+   "end": 131,
+   "words": [
+    {
+     "text": "prices.",
+     "start": 114,
+     "end": 125,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 131,
+   "end": 144,
+   "words": [
+    {
+     "text": "Then",
+     "start": 131,
+     "end": 133,
+     "emphasis": "gold"
+    },
+    {
+     "text": "Chewbert",
+     "start": 136,
+     "end": 144,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 144,
+   "end": 163,
+   "words": [
+    {
+     "text": "showed",
+     "start": 144,
+     "end": 149,
+     "emphasis": "gold"
+    },
+    {
+     "text": "up.",
+     "start": 149,
+     "end": 153,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 163,
+   "end": 176,
+   "words": [
+    {
+     "text": "He",
+     "start": 163,
+     "end": 166,
+     "emphasis": null
+    },
+    {
+     "text": "ate",
+     "start": 166,
+     "end": 170,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 170,
+     "end": 176,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 176,
+   "end": 188,
+   "words": [
+    {
+     "text": "tag.",
+     "start": 176,
+     "end": 184,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 188,
+   "end": 194,
+   "words": [
+    {
+     "text": "Then",
+     "start": 188,
+     "end": 190,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 190,
+     "end": 194,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 194,
+   "end": 206,
+   "words": [
+    {
+     "text": "shelf.",
+     "start": 194,
+     "end": 202,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 206,
+   "end": 212,
+   "words": [
+    {
+     "text": "Then",
+     "start": 206,
+     "end": 209,
+     "emphasis": "gold"
+    },
+    {
+     "text": "the",
+     "start": 209,
+     "end": 212,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 212,
+   "end": 229,
+   "words": [
+    {
+     "text": "store.",
+     "start": 212,
+     "end": 220,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 229,
+   "end": 242,
+   "words": [
+    {
+     "text": "So",
+     "start": 229,
+     "end": 233,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 233,
+     "end": 236,
+     "emphasis": null
+    },
+    {
+     "text": "stores",
+     "start": 236,
+     "end": 242,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 242,
+   "end": 262,
+   "words": [
+    {
+     "text": "made",
+     "start": 242,
+     "end": 248,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 248,
+     "end": 252,
+     "emphasis": null
+    },
+    {
+     "text": "deal.",
+     "start": 252,
+     "end": 258,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 262,
+   "end": 275,
+   "words": [
+    {
+     "text": "One",
+     "start": 262,
+     "end": 265,
+     "emphasis": "gold"
+    },
+    {
+     "text": "cent",
+     "start": 265,
+     "end": 271,
+     "emphasis": "gold"
+    },
+    {
+     "text": "per",
+     "start": 271,
+     "end": 275,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 275,
+   "end": 293,
+   "words": [
+    {
+     "text": "price.",
+     "start": 275,
+     "end": 283,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 296,
+   "end": 314,
+   "words": [
+    {
+     "text": "Every",
+     "start": 296,
+     "end": 302,
+     "emphasis": null
+    },
+    {
+     "text": "cashier",
+     "start": 302,
+     "end": 314,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 314,
+   "end": 327,
+   "words": [
+    {
+     "text": "hands",
+     "start": 314,
+     "end": 320,
+     "emphasis": null
+    },
+    {
+     "text": "him",
+     "start": 320,
+     "end": 324,
+     "emphasis": null
+    },
+    {
+     "text": "the",
+     "start": 324,
+     "end": 327,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 327,
+   "end": 340,
+   "words": [
+    {
+     "text": "change.",
+     "start": 327,
+     "end": 336,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 340,
+   "end": 354,
+   "words": [
+    {
+     "text": "Every",
+     "start": 340,
+     "end": 347,
+     "emphasis": "gold"
+    },
+    {
+     "text": "single",
+     "start": 347,
+     "end": 354,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 354,
+   "end": 371,
+   "words": [
+    {
+     "text": "day.",
+     "start": 354,
+     "end": 361,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 371,
+   "end": 387,
+   "words": [
+    {
+     "text": "Four",
+     "start": 371,
+     "end": 377,
+     "emphasis": null
+    },
+    {
+     "text": "billion",
+     "start": 377,
+     "end": 387,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 387,
+   "end": 409,
+   "words": [
+    {
+     "text": "cents",
+     "start": 387,
+     "end": 396,
+     "emphasis": null
+    },
+    {
+     "text": "a",
+     "start": 396,
+     "end": 401,
+     "emphasis": null
+    },
+    {
+     "text": "day.",
+     "start": 401,
+     "end": 406,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 409,
+   "end": 429,
+   "words": [
+    {
+     "text": "He's",
+     "start": 409,
+     "end": 414,
+     "emphasis": "gold"
+    },
+    {
+     "text": "rich.",
+     "start": 414,
+     "end": 419,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 433,
+   "end": 448,
+   "words": [
+    {
+     "text": "Real",
+     "start": 433,
+     "end": 439,
+     "emphasis": null
+    },
+    {
+     "text": "reason:",
+     "start": 439,
+     "end": 448,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 448,
+   "end": 468,
+   "words": [
+    {
+     "text": "99",
+     "start": 448,
+     "end": 460,
+     "emphasis": null
+    },
+    {
+     "text": "looks",
+     "start": 460,
+     "end": 468,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 468,
+   "end": 482,
+   "words": [
+    {
+     "text": "cheaper",
+     "start": 468,
+     "end": 477,
+     "emphasis": null
+    },
+    {
+     "text": "than",
+     "start": 477,
+     "end": 482,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 482,
+   "end": 496,
+   "words": [
+    {
+     "text": "five.",
+     "start": 482,
+     "end": 492,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 496,
+   "end": 511,
+   "words": [
+    {
+     "text": "Meanwhile,",
+     "start": 496,
+     "end": 504,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 511,
+   "end": 523,
+   "words": [
+    {
+     "text": "Chewbert",
+     "start": 511,
+     "end": 516,
+     "emphasis": "gold"
+    },
+    {
+     "text": "looks",
+     "start": 516,
+     "end": 523,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 523,
+   "end": 539,
+   "words": [
+    {
+     "text": "richer.",
+     "start": 523,
+     "end": 529,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 541,
+   "end": 556,
+   "words": [
+    {
+     "text": "He",
+     "start": 541,
+     "end": 545,
+     "emphasis": null
+    },
+    {
+     "text": "eats",
+     "start": 545,
+     "end": 551,
+     "emphasis": null
+    },
+    {
+     "text": "your",
+     "start": 551,
+     "end": 556,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 556,
+   "end": 569,
+   "words": [
+    {
+     "text": "receipt.",
+     "start": 556,
+     "end": 564,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 569,
+   "end": 575,
+   "words": [
+    {
+     "text": "Tomorrow,",
+     "start": 569,
+     "end": 575,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 575,
+   "end": 591,
+   "words": [
+    {
+     "text": "you",
+     "start": 575,
+     "end": 580,
+     "emphasis": "gold"
+    },
+    {
+     "text": "walk",
+     "start": 580,
+     "end": 585,
+     "emphasis": "gold"
+    },
+    {
+     "text": "in",
+     "start": 585,
+     "end": 591,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 591,
+   "end": 601,
+   "words": [
+    {
+     "text": "and",
+     "start": 591,
+     "end": 594,
+     "emphasis": "gold"
+    },
+    {
+     "text": "notice",
+     "start": 594,
+     "end": 601,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 601,
+   "end": 608,
+   "words": [
+    {
+     "text": "that",
+     "start": 601,
+     "end": 607,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

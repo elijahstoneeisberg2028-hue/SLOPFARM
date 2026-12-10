@@ -1,0 +1,107 @@
+{
+  "title": "Money Mistakes - You Get Paid Every Time You Blink",
+  "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+  "comp": "Blink2",
+  "out": "money-mistakes-49-blink-pay",
+  "seed": 49,
+  "tempo": 1.2,
+  "musicStop": [
+    "mirror",
+    "finally"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You get a hundred thousand dollars every time you blink. Unless someone *sees you.*",
+      "pause": 1.0
+    },
+    {
+      "id": "glasses",
+      "text": "Easy. You wear sunglasses *indoors,* and print money.",
+      "pause": 1.0
+    },
+    {
+      "id": "noon",
+      "text": "By noon, you're up *ten million.* You just have to get home.",
+      "pause": 1.0
+    },
+    {
+      "id": "mirror",
+      "text": "Finally alone. You take off the glasses, and blink. *Hard.*",
+      "pause": 0.9
+    },
+    {
+      "id": "balance",
+      "text": "Your balance drops to *zero.* Because that's not you in the mirror.",
+      "pause": 1.4
+    },
+    {
+      "id": "twist",
+      "text": "It's **Chewbert.**",
+      "pause": 0.0
+    }
+  ],
+  "sfx": [
+    [
+      "chaching",
+      "hook",
+      "blink",
+      0,
+      0.4
+    ],
+    [
+      "chaching",
+      "glasses",
+      "print",
+      0,
+      0.35
+    ],
+    [
+      "chaching",
+      "glasses",
+      "sunglasses",
+      0,
+      0.3
+    ],
+    [
+      "chaching",
+      "noon",
+      "ten",
+      0,
+      0.35
+    ],
+    [
+      "click",
+      "mirror",
+      "blink",
+      0,
+      0.3
+    ],
+    [
+      "horror",
+      "mirror",
+      "finally",
+      0,
+      0.55
+    ]
+  ],
+  "hear": {
+    "chewbird": "chewbert",
+    "schubert": "chewbert"
+  },
+  "post": {
+    "title": "You Get $100,000 Every Time You Blink. Unless Someone Sees You.",
+    "description": "Would you take the deal? Fictional 3D comedy sketch with made-up characters. #shorts #comedy #chewbert",
+    "tags": [
+      "shorts",
+      "comedy",
+      "funny",
+      "animation",
+      "3d",
+      "chewbert",
+      "money",
+      "goat",
+      "skit"
+    ]
+  }
+}

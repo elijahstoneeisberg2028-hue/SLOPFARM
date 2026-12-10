@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "text": "You just watched Chewbert eat eight hundred million.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.375,
+  "seconds": 2.16,
+  "wpm": 222,
+  "heard": "You just watched Schubert eat 800 million.",
+  "take": 0,
+  "path": "samples/pizzabtc/raw/hook-t0.wav"
+ },
+ {
+  "id": "rewind",
+  "text": "You went back to 2010, ordered two pizzas, and forgot tip money.",
+  "file": "rewind-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.92,
+  "wpm": 184,
+  "heard": "You went back to 2010, ordered two pizzas, and forgot tip money.",
+  "take": 0,
+  "path": "samples/pizzabtc/raw/rewind-t0.wav"
+ },
+ {
+  "id": "tip",
+  "text": "So you tipped the driver your Bitcoin drive.",
+  "file": "tip-t0.wav",
+  "utmos": NaN,
+  "wer": 0.375,
+  "seconds": 2.24,
+  "wpm": 214,
+  "heard": "So you tip the drive or your Bitcoin drive.",
+  "take": 0,
+  "path": "samples/pizzabtc/raw/tip-t0.wav"
+ },
+ {
+  "id": "driver",
+  "text": "Greasy tip, mate? Dumpster.",
+  "file": "driver-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.92,
+  "wpm": 125,
+  "heard": "Greasy Tip Mate Dumpster",
+  "take": 0,
+  "path": "samples/pizzabtc/raw/driver-t0.wav"
+ },
+ {
+  "id": "goat",
+  "text": "You dive in and grab it. Then Chewbert throws it in a garbage truck.",
+  "file": "goat-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.68,
+  "wpm": 228,
+  "heard": "You dive in and grab it then, Chewbert throws it in a garbage truck.",
+  "take": 0,
+  "path": "samples/pizzabtc/raw/goat-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "Which means right now...",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 1.2,
+  "wpm": 200,
+  "heard": "Which means right now...",
+  "take": 0,
+  "path": "samples/pizzabtc/raw/loop-t0.wav"
+ }
+]

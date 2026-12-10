@@ -1,0 +1,152 @@
+{
+  "title": "Money Mistakes - You Paid Your 2010 Rent in Bitcoin",
+  "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+  "comp": "Rent",
+  "out": "money-mistakes-47-rent-bitcoin",
+  "seed": 47,
+  "tempo": 1.2,
+  "musicStop": [
+    "vault",
+    "vault"
+  ],
+  "musicResume": [
+    "loop",
+    "which"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You go back to 2010 and pay your rent in Bitcoin. Your landlord is **Chewbert.**",
+      "pause": 0.78
+    },
+    {
+      "id": "take",
+      "text": "He takes it, shreds the receipt, and eats the *welcome mat.*",
+      "pause": 0.78
+    },
+    {
+      "id": "vault",
+      "text": "He hides it in the mailbox. A year later, the mailbox is a *vault.*",
+      "pause": 0.78
+    },
+    {
+      "id": "tower",
+      "text": "Today, it's **Chewbert** Tower. Rent is due in *Bitcoin.* One a day.",
+      "pause": 0.78
+    },
+    {
+      "id": "late",
+      "text": "He adds a late fee. For *2010.*",
+      "pause": 0.78
+    },
+    {
+      "id": "lease",
+      "text": "So you read the lease. It says, *signed, you.*",
+      "pause": 0.78
+    },
+    {
+      "id": "loop",
+      "text": "Which is why, every month, you...",
+      "pause": 0
+    }
+  ],
+  "sfx": [
+    [
+      "ding",
+      "hook",
+      "bitcoin",
+      0,
+      0.3
+    ],
+    [
+      "scratch",
+      "take",
+      "shreds",
+      0,
+      0.35
+    ],
+    [
+      "pop",
+      "take",
+      "welcome",
+      0,
+      0.3
+    ],
+    [
+      "chaching",
+      "vault",
+      "mailbox",
+      1,
+      0.4
+    ],
+    [
+      "boom",
+      "vault",
+      "vault",
+      0,
+      0.4
+    ],
+    [
+      "horn",
+      "tower",
+      "tower",
+      0,
+      0.3
+    ],
+    [
+      "crash",
+      "late",
+      "fee",
+      0,
+      0.4
+    ],
+    [
+      "sadtrombone",
+      "lease",
+      "you",
+      0,
+      0.3
+    ],
+    [
+      "click",
+      "loop",
+      "month",
+      0,
+      0.3
+    ],
+    [
+      "drama",
+      "tower",
+      "today",
+      0,
+      0.6
+    ],
+    [
+      "violin",
+      "late",
+      "fee",
+      0.1,
+      0.45
+    ]
+  ],
+  "hear": {
+    "chewbird": "chewbert",
+    "schubert": "chewbert"
+  },
+  "post": {
+    "title": "You Paid Your 2010 Rent in Bitcoin. Your Landlord Is a Goat.",
+    "description": "You go back to 2010 and pay your rent in Bitcoin. Your landlord is Chewbert. 🐐🏢\n\nRead the lease at the end. 👀👇\n\nFictional 3D comedy sketch. All characters and rules are made up. Not financial advice.\n\n#shorts #comedy #chewbert",
+    "tags": [
+      "bitcoin",
+      "2010",
+      "time travel",
+      "rent",
+      "landlord",
+      "chewbert",
+      "goat",
+      "3d animation",
+      "comedy",
+      "shorts"
+    ]
+  }
+}

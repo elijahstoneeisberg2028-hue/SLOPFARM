@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hook",
+  "text": "You put a toll revolving door at the start of a marathon. Genius.",
+  "file": "hook-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 3.44,
+  "wpm": 227,
+  "heard": "You put a toll-revolving door at the start of a marathon. Genius.",
+  "take": 0,
+  "path": "samples/revolving/raw/hook-t0.wav"
+ },
+ {
+  "id": "runners",
+  "text": "Ten thousand runners. Twenty five cents each.",
+  "file": "runners-t0.wav",
+  "utmos": NaN,
+  "wer": 0.286,
+  "seconds": 2.32,
+  "wpm": 181,
+  "heard": "10,000 runners, 25 cents each.",
+  "take": 0,
+  "path": "samples/revolving/raw/runners-t0.wav"
+ },
+ {
+  "id": "power",
+  "text": "They spin it so fast it powers the whole city. The city pays you millions.",
+  "file": "power-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 4.32,
+  "wpm": 208,
+  "heard": "They spin it so fast it powers the whole city. The city pays you millions.",
+  "take": 0,
+  "path": "samples/revolving/raw/power-t0.wav"
+ },
+ {
+  "id": "agent",
+  "text": "Then the grid inspector shows up. It's Chewbert.",
+  "file": "agent-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.32,
+  "wpm": 207,
+  "heard": "Then the grid inspector shows up. It's Chewbert.",
+  "take": 0,
+  "path": "samples/revolving/raw/agent-t0.wav"
+ },
+ {
+  "id": "broom",
+  "text": "He jams a broom in the door. Bad idea.",
+  "file": "broom-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.48,
+  "wpm": 218,
+  "heard": "He jams a broom in the door. Bad idea.",
+  "take": 0,
+  "path": "samples/revolving/raw/broom-t0.wav"
+ },
+ {
+  "id": "launch",
+  "text": "It takes off like a helicopter. With your money inside.",
+  "file": "launch-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.72,
+  "wpm": 221,
+  "heard": "It takes off like a helicopter with your money inside.",
+  "take": 0,
+  "path": "samples/revolving/raw/launch-t0.wav"
+ },
+ {
+  "id": "lawn",
+  "text": "Your cash rains onto Chewbert's lawn. You're broke.",
+  "file": "lawn-t0.wav",
+  "utmos": NaN,
+  "wer": 0.125,
+  "seconds": 2.8,
+  "wpm": 171,
+  "heard": "Your cash rains onto Schubert's lawn. You're broke.",
+  "take": 0,
+  "path": "samples/revolving/raw/lawn-t0.wav"
+ },
+ {
+  "id": "loop",
+  "text": "The door lands back at the starting line, which is why",
+  "file": "loop-t0.wav",
+  "utmos": NaN,
+  "wer": 0.0,
+  "seconds": 2.88,
+  "wpm": 229,
+  "heard": "the door lands back at the starting line. Which is why-",
+  "take": 0,
+  "path": "samples/revolving/raw/loop-t0.wav"
+ }
+]
