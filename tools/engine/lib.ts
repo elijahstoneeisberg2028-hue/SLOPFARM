@@ -32,6 +32,10 @@ export type VideoRecord = {
 	views24?: number; // views 24 h after posting (YouTube Studio)
 	views48?: number; // views 48 h after posting (YouTube Studio)
 	studio?: {apv?: number; views?: number; date: string}; // numbers typed in from YouTube Studio win over the API
+	/** API stand-in for "stayed to watch": engagedViews / views (views counts every start incl. swipe-aways). */
+	engagedPct?: number;
+	/** stayed % estimated from engagedPct with the calibration in Playbook.stayedProxy (only when it passed). */
+	stayedEst?: number;
 	source: string;
 	updated: string;
 };
@@ -52,6 +56,33 @@ export type Playbook = {
 	goatCount?: number;
 	/** The opener A/B test: which opener each Goat number gets, and the default after the schedule ends. */
 	abTest?: {name: string; note: string; schedule: Record<string, 'deal' | 'you'>; after: 'deal' | 'you'};
+	/** How well engagedViews/views predicts the Studio "stayed to watch" % (npm run engine -- proxy). */
+	stayedProxy?: {n: number; r: number; slope: number; intercept: number; maeLoo: number; usable: boolean; date: string; rows: Array<{dir: string; stayed: number; engagedPct: number; views: number}>};
+};
+
+/** Linear fit stayed = intercept + slope * engagedPct, Pearson r, and leave-one-out mean absolute error. */
+export const fitProxy = (rows: Array<{stayed: number; engagedPct: number}>) => {
+	const fit = (xs: typeof rows) => {
+		const n = xs.length;
+		const mx = xs.reduce((a, r) => a + r.engagedPct, 0) / n;
+		const my = xs.reduce((a, r) => a + r.stayed, 0) / n;
+		let sxy = 0, sxx = 0, syy = 0;
+		for (const r of xs) {
+			sxy += (r.engagedPct - mx) * (r.stayed - my);
+			sxx += (r.engagedPct - mx) ** 2;
+			syy += (r.stayed - my) ** 2;
+		}
+		const slope = sxx ? sxy / sxx : 0;
+		return {slope, intercept: my - slope * mx, r: sxx && syy ? sxy / Math.sqrt(sxx * syy) : 0};
+	};
+	const all = fit(rows);
+	let err = 0;
+	for (let i = 0; i < rows.length; i++) {
+		const f = fit(rows.filter((_, j) => j !== i));
+		err += Math.abs(f.intercept + f.slope * rows[i]!.engagedPct - rows[i]!.stayed);
+	}
+	const round = (x: number, d = 2) => Math.round(x * 10 ** d) / 10 ** d;
+	return {n: rows.length, r: round(all.r), slope: round(all.slope, 3), intercept: round(all.intercept), maeLoo: round(rows.length ? err / rows.length : 99, 1)};
 };
 
 /** The opener for the Short with this Goat number, from the A/B schedule. */
@@ -490,7 +521,8 @@ export const uploadsFromClaudeMd = (): Record<string, string> => {
 	// Upload lines now go to docs/EPISODE_LOG.md; the older ones are still in CLAUDE.md.
 	const md = ['docs/EPISODE_LOG.md', 'CLAUDE.md'].map((f) => path.join(ROOT, f)).filter((f) => fs.existsSync(f)).map((f) => fs.readFileSync(f, 'utf8')).join('\n');
 	const outToDir: Record<string, string> = {};
-	for (const d of fs.readdirSync(path.join(ROOT, 'samples'))) {
+	const dirs = fs.readdirSync(path.join(ROOT, 'samples')).filter((d) => fs.existsSync(path.join(ROOT, 'samples', d, 'script.json')));
+	for (const d of dirs) {
 		const p = path.join(ROOT, 'samples', d, 'script.json');
 		if (!fs.existsSync(p)) continue;
 		try {
@@ -505,7 +537,17 @@ export const uploadsFromClaudeMd = (): Record<string, string> => {
 		const id = line.match(/youtu\.be\/([\w-]{11})|shorts\/([\w-]{11})/);
 		const mp4 = line.match(/samples\/([\w.-]+)\.mp4/);
 		const vid = id?.[1] ?? id?.[2];
-		if (vid && mp4 && outToDir[mp4[1]!]) map[vid] = outToDir[mp4[1]!]!;
+		if (!vid || !mp4) continue;
+		if (outToDir[mp4[1]!]) map[vid] = outToDir[mp4[1]!]!;
+		else {
+			// older episodes have no "out" in script.json: match the mp4 name's tail to a samples folder, ignoring
+			// dashes ("money-mistakes-34-atm-double" -> samples/atmdouble); the longest matching folder wins
+			// the part after "money-mistakes-<n>-", without dashes, must equal the folder name without dashes
+			// (so "23-piggy-bank" never matches samples/bank)
+			const tail = mp4[1]!.replace(/^money-mistakes-\d+[a-z]?-/, '').replace(/-(v\d+|clean\d*|bleep)$/, '').replace(/-/g, '').toLowerCase();
+			const hit = dirs.find((d) => d.replace(/-/g, '').toLowerCase() === tail);
+			if (hit) map[vid] = hit;
+		}
 	}
 	return map;
 };

@@ -26,7 +26,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import {ENGINE_DIR, ROOT, autoPlan, checkScript, featuresOf, fitWeights, lineLosses, loadPlaybook, openerFor, rankHooks, savePlaybook, scoreboardCsv, timelineFor, updateEngageStats, updateLineStats, uploadsFromClaudeMd, type Curve, type Playbook, type VideoRecord} from './lib';
+import {ENGINE_DIR, ROOT, autoPlan, checkScript, featuresOf, fitProxy, fitWeights, lineLosses, loadPlaybook, openerFor, rankHooks, savePlaybook, scoreboardCsv, timelineFor, updateEngageStats, updateLineStats, uploadsFromClaudeMd, type Curve, type Playbook, type VideoRecord} from './lib';
 import {beatsOf, estimateTimeline, hasOpener, offerOf, openerOf, withOpener, type EngineScript} from '../../src/engine/plan';
 
 const [cmd, ...args] = process.argv.slice(2);
@@ -192,8 +192,8 @@ async function learn() {
 	const totals: Record<string, any> = {};
 	const live = ids.filter((id) => meta[id]);
 	for (let i = 0; i < live.length; i += 40) {
-		const r = await ytOAuth(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${start}&endDate=${end}&dimensions=video&metrics=views,averageViewPercentage,likes,comments,shares,subscribersGained&filters=video==${live.slice(i, i + 40).join(',')}&maxResults=200`);
-		for (const row of r.rows ?? []) totals[row[0]] = {views: row[1], apv: row[2], likes: row[3], comments: row[4], shares: row[5], subs: row[6]};
+		const r = await ytOAuth(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${start}&endDate=${end}&dimensions=video&metrics=views,averageViewPercentage,likes,comments,shares,subscribersGained,engagedViews&filters=video==${live.slice(i, i + 40).join(',')}&maxResults=200`);
+		for (const row of r.rows ?? []) totals[row[0]] = {views: row[1], apv: row[2], likes: row[3], comments: row[4], shares: row[5], subs: row[6], engaged: row[7]};
 	}
 	const report: string[] = [`# What the engine learned (${end}, last ${days} days)`, ''];
 	for (const id of live) {
@@ -232,6 +232,8 @@ async function learn() {
 			subs: t.subs,
 			engage: s.engage?.kind ?? old?.engage ?? 'none',
 			durationS: isoSecs(meta[id].contentDetails.duration),
+			...(t.views && t.engaged !== undefined ? {engagedPct: Math.round((t.engaged / t.views) * 1000) / 10} : {}),
+			...(t.views && t.engaged !== undefined && pb.stayedProxy?.usable ? {stayedEst: Math.round((pb.stayedProxy.intercept + pb.stayedProxy.slope * (t.engaged / t.views) * 100) * 10) / 10} : {}),
 			...(lines ? {lines} : {}),
 			source: old?.stayed !== undefined ? `${old.source}; API ${end}` : `YouTube API ${end}`,
 			updated: end,
@@ -239,7 +241,7 @@ async function learn() {
 		pb.videos = [...pb.videos.filter((v) => v.dir !== dir), rec];
 		const worst = [...(lines ?? [])].sort((a, b) => b.lossPerSec - a.lossPerSec)[0];
 		const per1k = (x?: number) => (rec.views ? Math.round(((x ?? 0) / rec.views) * 1000 * 10) / 10 : 0);
-		report.push(`- **${rec.title}** (${dir}): ${(rec.studio?.views ?? rec.views)?.toLocaleString()} views${rec.studio?.views ? ' (Studio)' : ' (API, may lag)'}, ${rec.studio?.apv ?? rec.apv ?? '?'}% avg viewed${rec.stayed !== undefined ? `, ${rec.stayed}% stayed` : ''}; per 1,000 views ${per1k(rec.likes)} likes, ${per1k(rec.comments)} comments, ${per1k(rec.subs)} subs${worst ? `. Biggest drop: "${worst.text}" (${worst.id})` : ''}`);
+		report.push(`- **${rec.title}** (${dir}): ${(rec.studio?.views ?? rec.views)?.toLocaleString()} views${rec.studio?.views ? ' (Studio)' : ' (API, may lag)'}, ${rec.studio?.apv ?? rec.apv ?? '?'}% avg viewed${rec.stayed !== undefined ? `, ${rec.stayed}% stayed` : rec.stayedEst !== undefined ? `, ~${rec.stayedEst}% stayed (estimated from the API)` : ''}${rec.engagedPct !== undefined ? ` [engaged ${rec.engagedPct}%]` : ''}; per 1,000 views ${per1k(rec.likes)} likes, ${per1k(rec.comments)} comments, ${per1k(rec.subs)} subs${worst ? `. Biggest drop: "${worst.text}" (${worst.id})` : ''}`);
 	}
 	pb = updateEngageStats(updateLineStats(fitWeights(pb)));
 	savePlaybook(pb);
@@ -263,6 +265,42 @@ async function learn() {
 	write(path.join(ENGINE_DIR, 'learn', `${end}.md`), report.join('\n') + '\n');
 	write(path.join(ENGINE_DIR, 'learn', 'latest.md'), report.join('\n') + '\n');
 	console.log(report.join('\n'));
+}
+
+/**
+ * Calibrates the API stand-in for "stayed to watch": for every video with a Studio stayed %, pulls lifetime views and
+ * engagedViews, fits stayed = a + b * engaged%, and reports how close it gets (leave-one-out error). Saves the result
+ * in the playbook; learn uses it to estimate stayed % only if it passed (n >= 8, r >= 0.8, error <= 5 points).
+ */
+async function proxy() {
+	const pb = loadPlaybook();
+	const byDir: Record<string, string[]> = {};
+	for (const [id, d] of Object.entries(uploadsFromClaudeMd())) (byDir[d] ??= []).push(id);
+	const known = pb.videos.filter((v) => v.stayed !== undefined);
+	const ids = [...new Set(known.flatMap((v) => [...(byDir[v.dir] ?? []), ...(v.videoId ? [v.videoId] : [])]))];
+	const got: Record<string, {views: number; engaged: number}> = {};
+	for (let i = 0; i < ids.length; i += 40) {
+		const r = await ytOAuth(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=2026-11-01&endDate=${today()}&dimensions=video&metrics=views,engagedViews&filters=video==${ids.slice(i, i + 40).join(',')}&maxResults=200`);
+		for (const row of r.rows ?? []) got[row[0]] = {views: row[1], engaged: row[2]};
+	}
+	const rows: Array<{dir: string; stayed: number; engagedPct: number; views: number}> = [];
+	const missing: string[] = [];
+	for (const v of known) {
+		const cands = [...(byDir[v.dir] ?? []), ...(v.videoId ? [v.videoId] : [])].map((id) => got[id]).filter((x): x is {views: number; engaged: number} => !!x && x.views >= 50);
+		const best = cands.sort((a, b) => b.views - a.views)[0];
+		if (!best) missing.push(v.dir);
+		else rows.push({dir: v.dir, stayed: v.stayed!, engagedPct: Math.round((best.engaged / best.views) * 1000) / 10, views: best.views});
+	}
+	console.log('video'.padEnd(14), 'Studio stayed'.padStart(13), 'API engaged'.padStart(12), 'API views'.padStart(10));
+	for (const r of rows) console.log(r.dir.padEnd(14), `${r.stayed}%`.padStart(13), `${r.engagedPct}%`.padStart(12), String(r.views).padStart(10));
+	if (missing.length) console.log(`no API numbers (or under 50 views) for: ${missing.join(', ')}`);
+	if (rows.length < 3) return console.log('Too few videos to compare yet.');
+	const f = fitProxy(rows);
+	const usable = f.n >= 8 && f.r >= 0.8 && f.maeLoo <= 5;
+	pb.stayedProxy = {...f, usable, date: today(), rows};
+	savePlaybook(pb);
+	console.log(`\nmatch: r = ${f.r} over ${f.n} videos; estimate = ${f.intercept} + ${f.slope} x engaged%; typical miss ${f.maeLoo} points (leave-one-out)`);
+	console.log(usable ? 'PASSED: learn will now estimate stayed % for every video; typing Studio numbers in is optional (they still win).' : 'NOT GOOD ENOUGH (needs 8+ videos, r >= 0.8 and a typical miss of 5 points or less): keep typing Studio numbers in.');
 }
 
 function stayed() {
@@ -347,7 +385,7 @@ function goat() {
 	console.log(`Latest posted: Goat ${pb.goatCount ?? 0}. Next Short: "Goat: ${(pb.goatCount ?? 0) + 1}. You: 0."`);
 }
 
-const run: Record<string, () => unknown> = {scout, hooks, check, plan, props, learn, stayed, status, posted, goat, ab, hits};
+const run: Record<string, () => unknown> = {scout, hooks, check, plan, props, learn, stayed, proxy, status, posted, goat, ab, hits};
 if (!cmd || !run[cmd]) {
 	console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('*/')[0]);
 	process.exit(cmd ? 1 : 0);

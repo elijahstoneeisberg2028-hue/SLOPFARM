@@ -87,7 +87,7 @@
   },
   {
    "dir": "broke-2010",
-   "title": "Money Mistakes #3 \u2014 Broke in 2010",
+   "title": "Money Mistakes #3 — Broke in 2010",
    "hook": "You time-traveled to buy Bitcoin.",
    "stayed": 65.6,
    "source": "owner, Dec 10 chat",
@@ -95,7 +95,7 @@
   },
   {
    "dir": "bank",
-   "title": "Money Mistakes #5 \u00e2\u20ac\u201d You Bought a Bank With Its Own Loan",
+   "title": "Money Mistakes #5 â€” You Bought a Bank With Its Own Loan",
    "hook": "You borrow a billion dollars from a bank. To buy the bank.",
    "stayed": 65,
    "source": "owner, Dec 10 chat",
@@ -171,5 +171,58 @@
    "55": "you"
   },
   "after": "deal"
+ },
+ "stayedProxy": {
+  "n": 7,
+  "r": -0.54,
+  "slope": -0.861,
+  "intercept": 109.56,
+  "maeLoo": 5.2,
+  "usable": false,
+  "date": "2026-12-11",
+  "rows": [
+   {
+    "dir": "tap-2010",
+    "stayed": 75.2,
+    "engagedPct": 49.7,
+    "views": 30224
+   },
+   {
+    "dir": "heartbeat",
+    "stayed": 70.3,
+    "engagedPct": 47.3,
+    "views": 18674
+   },
+   {
+    "dir": "spend30",
+    "stayed": 56,
+    "engagedPct": 51.2,
+    "views": 9625
+   },
+   {
+    "dir": "broke-2010",
+    "stayed": 65.6,
+    "engagedPct": 51.9,
+    "views": 4002
+   },
+   {
+    "dir": "bank",
+    "stayed": 65,
+    "engagedPct": 55.3,
+    "views": 3258
+   },
+   {
+    "dir": "backyard",
+    "stayed": 70,
+    "engagedPct": 43.8,
+    "views": 530
+   },
+   {
+    "dir": "pocket",
+    "stayed": 60,
+    "engagedPct": 55,
+    "views": 2839
+   }
+  ]
  }
 }
