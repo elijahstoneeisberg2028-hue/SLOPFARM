@@ -150,8 +150,7 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 		else if (at < 0.5) warn(`The goat reveal starts at ${Math.round(at * 100)}%: it is the payoff, so put it in the last half.`);
 		else ok(`Goat reveal "${r.id}" at ${Math.round(at * 100)}%.`);
 	}
-	if (!s.scoreboard?.goat) err('No scoreboard: run "npm run engine -- plan <dir> --write" to set "Goat: N. You: 0."');
-	else ok(`End card: "Goat: ${s.scoreboard.goat}. You: ${s.scoreboard.you ?? 0}."`);
+	// no on-screen scoreboard any more (owner, Dec 2026: overlays look AI-made); the goat count is still tracked
 	if (s.post?.description && !s.post.description.includes(FORMAT.tagline)) warn(`The description is missing the tagline "${FORMAT.tagline}" (plan --write adds it).`);
 	const twists = s.scenes.filter((x) => x.twist);
 	if (twists.length > 1) err(`Mark at most one line with "twist": true (found ${twists.length}).`);
@@ -186,7 +185,7 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 	if (!s.engage) warn('No "engage" ending: add a question, an A-or-B choice or a part-two nudge so viewers comment and subscribe.');
 	else {
 		if (!ENGAGE_KINDS.includes(s.engage.kind)) err(`engage.kind must be one of ${ENGAGE_KINDS.join(', ')}.`);
-		if (s.engage.text.length > 60) warn(`engage.text is ${s.engage.text.length} characters: keep the on-screen question under 60.`);
+		if (s.engage.text.length > 60) warn(`engage.text is ${s.engage.text.length} characters: keep the question under 60 (it goes in the description and pinned comment, not on screen).`);
 		if (s.engage.kind === 'choice' && !s.engage.options) warn('engage kind "choice" needs two options.');
 		if (s.post?.description && !s.post.description.includes(s.engage.text)) warn('The description does not repeat the engage question (run plan --write to add it).');
 		ok(`Engagement: ${s.engage.kind} "${s.engage.text}".`);

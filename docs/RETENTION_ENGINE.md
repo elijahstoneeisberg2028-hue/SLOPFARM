@@ -8,10 +8,11 @@ Claude does the thinking in chat (steps 2–4); the owner runs two commands on t
 1. **Opener:** Chewbert stares into the camera: "Chewbert has a deal for you." then the offer (the first line always starts with that sentence; the hook lab scores only the offer).
 2. **Middle:** the hero takes the deal and it goes wrong; one turn near the middle (`"twist": true`) holds viewers.
 3. **Reveal:** one line lands on "It's always the goat." (the hero turns, Chewbert is lounging on the money). Put it in the last half, never as the last line.
-4. **End card:** "Goat: N. You: 0." during the last line, N = the episode number. `plan` sets it from `engine/playbook.json` (`goatCount` + 1); `episode.py post` records it; `npm run engine -- goat <N>` corrects it.
-5. **Loop + engagement:** the last line runs back into "Chewbert has a deal for you."; the engagement question shows on screen and goes in the description, which ends with "Not financial advice. Goat advice."
+4. **Loop + engagement:** the last line runs back into "Chewbert has a deal for you."; the engagement question goes in the description and the pinned comment (never on screen); the description ends with "Not financial advice. Goat advice."
 
-`npm run engine -- check <dir>` refuses a script that breaks 1, 3 or 4.
+**Overlays (owner, Dec 2026): captions and the bare money number only.** No "MONEY MISTAKES" label, no cards (comment / question / freeze labels), no "Goat: N. You: 0." scoreboard, no disclaimer line, no white flash. On-screen cards read as AI-made. This applies to every new video, engine or hand-built. The goat count is still tracked in `engine/playbook.json`.
+
+`npm run engine -- check <dir>` refuses a script that breaks 1 or 3.
 
 ## What each part does
 
