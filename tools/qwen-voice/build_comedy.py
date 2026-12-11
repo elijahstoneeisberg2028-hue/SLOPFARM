@@ -244,6 +244,21 @@ if mr:
     mvol[r:] = (0.24 - 0.1 * speak[r:]) * ramp
 fade = np.clip(np.arange(n) / (0.05 * SR), 0, 1)
 mix = v + music * mvol * fade
+# optional city ambience bed (opt-in): "ambience": [["cityamb", 0.12], ["rain", 0.08]] in script.json.
+# It ducks under the voice, goes silent with the music at musicStop and comes back at musicResume.
+for amb_name, amb_vol in SCRIPT.get("ambience", []):
+    import os
+    ap = f"{CA}/{amb_name}.wav"
+    if not os.path.exists(ap):
+        print(f"ambience {amb_name}.wav not found, skipped (run tools/sfx/make_sfx.py)", file=sys.stderr)
+        continue
+    bed = load(ap)
+    bed = np.tile(bed, int(np.ceil(n / len(bed))) + 1)[:n]
+    avol = amb_vol * (1 - 0.35 * speak)
+    avol[k:] = 0
+    if mr:
+        avol[r:] = amb_vol * (1 - 0.35 * speak[r:]) * ramp
+    mix = mix + bed * avol * fade
 
 
 def sfx(name):
