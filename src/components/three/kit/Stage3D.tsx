@@ -54,7 +54,14 @@ const isBlocker = (h: THREE.Intersection): boolean => {
     _m.decompose(_v, _q, _s2);
     sc *= Math.max(_s2.x, _s2.y, _s2.z);
   }
-  return (g.boundingSphere?.radius ?? 0) * sc >= 1.4;
+  if ((g.boundingSphere?.radius ?? 0) * sc < 1.4) return false;
+  // thin posts are tall but don't block a shot; clearView hides them instead of pulling the camera in
+  if (!(o as any).isInstancedMesh) {
+    if (!g.boundingBox) g.computeBoundingBox();
+    const bb = g.boundingBox!;
+    if (Math.max((bb.max.x - bb.min.x) * _s.x, (bb.max.z - bb.min.z) * _s.z) < 0.6) return false;
+  }
+  return true;
 };
 /**
  * Sets the camera. With `avoid`, casts a ray camera → target and, if a wall / tree / building is in the way, moves
@@ -89,7 +96,12 @@ const isClutter = (h: THREE.Intersection): boolean => {
   if (!g.boundingSphere) g.computeBoundingSphere();
   o.getWorldScale(_s);
   const r = (g.boundingSphere?.radius ?? 0) * Math.max(_s.x, _s.y, _s.z);
-  return r >= 0.1 && r < 1.4;
+  if (r < 0.1) return false;
+  if (r < 1.4) return true;
+  // tall but thin things (lamp posts, sign poles, trees' trunks) count as clutter: judge them by their footprint
+  if (!g.boundingBox) g.computeBoundingBox();
+  const bb = g.boundingBox!;
+  return Math.max((bb.max.x - bb.min.x) * _s.x, (bb.max.z - bb.min.z) * _s.z) < 0.6;
 };
 
 const CameraRig: React.FC<{ position: Vec3; target: Vec3; fov: number; avoid?: boolean; clearView?: boolean }> = ({
@@ -109,15 +121,20 @@ const CameraRig: React.FC<{ position: Vec3; target: Vec3; fov: number; avoid?: b
     }
     if (check && avoid) {
       scene.updateMatrixWorld();
-      _d.copy(_t).sub(_p);
+      // Cast from the TARGET back toward the camera: a camera that sits inside a building or wall only sees that
+      // mesh's back faces, which a camera→target ray misses, so the old forward ray let walls fill the frame.
+      // The first big blocker hit from the subject's side is the one in the way; the camera moves to just in front of it.
+      _d.copy(_p).sub(_t);
       const dist = _d.length();
       _d.normalize();
-      ray.set(_p, _d);
-      ray.near = 0;
-      ray.far = Math.max(0, dist - 0.8);
-      let block: THREE.Intersection | null = null;
-      for (const h of ray.intersectObjects(scene.children, true)) if (isBlocker(h)) block = h;
-      if (block) _p.copy(block.point).addScaledVector(_d, 0.35);
+      ray.set(_t, _d);
+      ray.near = 0.8;
+      ray.far = dist;
+      for (const h of ray.intersectObjects(scene.children, true)) {
+        if (!isBlocker(h)) continue;
+        _p.copy(_t).addScaledVector(_d, Math.max(0.8, h.distance - 0.35));
+        break;
+      }
     }
     if (check && clearView) {
       scene.updateMatrixWorld();

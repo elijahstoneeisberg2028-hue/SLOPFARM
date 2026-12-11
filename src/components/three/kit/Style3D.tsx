@@ -195,7 +195,8 @@ export const Polish: React.FC<{opts: PolishOpts; focus: number}> = ({opts, focus
 		composer.addPass(new RenderPass(scene, camera));
 		const bokeh = new BokehPass(scene, camera, {focus, aperture: 0.004, maxblur: 0.007});
 		composer.addPass(bokeh);
-		const bloom = new UnrealBloomPass(new THREE.Vector2(size.width / 2, size.height / 2), 0.3, 0.35, 1.15);
+		// threshold 1.8 (was 1.15): sunlit white pavement, shop windows and yellow shirts were blooming into a white haze
+		const bloom = new UnrealBloomPass(new THREE.Vector2(size.width / 2, size.height / 2), 0.3, 0.25, 1.8);
 		composer.addPass(bloom);
 		composer.addPass(new OutputPass());
 		const fin = new ShaderPass(FinishShader);
@@ -211,7 +212,7 @@ export const Polish: React.FC<{opts: PolishOpts; focus: number}> = ({opts, focus
 	u.aperture!.value = 0.006 * b;
 	u.maxblur!.value = 0.014 * b;
 	fx.bloom.enabled = (opts.bloom ?? 0) > 0;
-	fx.bloom.strength = opts.bloom ?? 0;
+	fx.bloom.strength = Math.min(opts.bloom ?? 0, 0.35); // capped: strong bloom reads as a white flash on phones
 	const fu = fx.fin.uniforms as Record<string, {value: unknown}>;
 	(fu.res!.value as THREE.Vector2).set(size.width, size.height);
 	(fu.dir!.value as THREE.Vector2).set(opts.motion?.dx ?? 0, opts.motion?.dy ?? 0);

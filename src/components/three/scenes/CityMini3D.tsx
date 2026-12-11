@@ -41,7 +41,7 @@ export const BEATS = {
 const KIOSK: Vec3 = [-3.2, S, -5.5];
 const STEVE0: Vec3 = [-2.4, S, -4.4];
 const CHASE: Vec3[] = [STEVE0, [0, S, -4.4], [5, S, -4.6], [10, S, -4.3]];
-const GOAT_SNEAK: Vec3[] = [[1.5, S, -5.6], [-1.6, S, -4.6]];
+const GOAT_SNEAK: Vec3[] = [[-0.2, S, -5.3], [-1.6, S, -4.6]];
 const GOAT_RUN: Vec3[] = [[-1.6, S, -4.6], [1, S, -4.4], [6, S, -4.6], [14, S, -4.3]];
 const CLUTTER: Vec3[] = [[1.8, S, -4.5], [4.2, S, -4.6], [6.8, S, -4.4]];
 const KNOCKS = hitFramesAlong(GOAT_RUN, BEATS.chase, 3.2, CLUTTER);
@@ -71,10 +71,16 @@ const chewbert = (f: number) => {
 /* 3. SHOTS: the camera as a function of the story frame (one line per shot) */
 const shot = (f: number): Cam => {
 	if (f < BEATS.sneak) return opener('push', STEVE0, f, {yaw: 0.5, dist: 3.4, height: 0.3, dur: 22});
-	if (f < BEATS.chase) return crashZoom({p: [0.6, 1.7, -1.6], t: [-1.6, 1.2, -4.6], fov: 48}, f, BEATS.eat + 2, {ratio: 0.55, push: 0.2});
-	if (f < TRIP_AT + 8) return shakeFor(chaseCam((x) => steve(x).position, (x) => steve(x).facing, f, {back: 4.6, up: 1.5, lag: 8, side: 2.6, fov: 54}), f, KNOCKS[1]!, 30, 4);
-	const p = steve(TRIP_AT + 8).position;
-	return {p: [p[0] + 1.6, 1.0, p[2] + 2.4], t: [p[0], 0.5, p[2]], fov: 44};
+	if (f < BEATS.chase) {
+		// frame the hero and Chewbert together from the street side (the old fixed target missed the goat and hit the kiosk)
+		const a = STEVE0;
+		const b = chewbert(BEATS.eat).position;
+		const m: Vec3 = [(a[0] + b[0]) / 2, 1.0, (a[2] + b[2]) / 2];
+		return crashZoom({p: [m[0] + 0.8, 1.55, m[2] + 4.2], t: m, fov: 46}, f, BEATS.eat + 2, {ratio: 0.6, push: 0.2});
+	}
+	if (f < TRIP_AT + 8) return shakeFor(chaseCam((x) => steve(x).position, (x) => steve(x).facing, f, {back: 4.6, up: 1.5, lag: 8, side: -2.6, fov: 54}), f, KNOCKS[1]!, 30, 4);
+	const p = steve(TRIP_AT + 40).position;
+	return {p: [p[0] + 2.0, 1.9, p[2] + 3.9], t: [p[0] + 0.7, 0.4, p[2]], fov: 44};
 };
 
 /* 4. SOUNDS on the raw timeline (slow-mo shifts them: keep hits before the slow-mo or remap with punchSlowmo) */
@@ -109,12 +115,12 @@ export const CityMini3D: React.FC<{frame: number}> = ({frame}) => {
 			<Street clear />
 			<LotteryKiosk p={KIOSK} r={[0, 0.5, 0]} frame={f} />
 			<NeonSign p={[-3.2, 3.2, -6.4]} text="LUCKY" color="#FFD23F" w={1.4} h={0.45} frame={f} on={0.7} />
-			{[-6, 3, 9].map((x) => <StreetLamp key={x} p={[x, S, -3.8]} />)}
+			{[-6, 3, 9].map((x) => <StreetLamp key={x} p={[x, S, -6.2]} />)}
 			<Cone p={CLUTTER[0]!} frame={f} hitAt={KNOCKS[0]} dir={Math.PI / 2} />
 			<TrashCan p={CLUTTER[1]!} frame={f} hitAt={KNOCKS[1]} dir={Math.PI / 2} />
 			<Mailbox p={CLUTTER[2]!} frame={f} hitAt={KNOCKS[2]} dir={Math.PI / 2} />
 			<Pigeons center={[4.8, S, -5.4]} frame={f} scatterAt={KNOCKS[1]! + 2} from={CLUTTER[1]!} />
-			<BenchSitter p={[8.5, S, -5.7]} frame={f} lookAt={TRIP_AT} />
+			<BenchSitter p={[12.5, S, -5.9]} frame={f} lookAt={TRIP_AT} />
 			<CrowdSim n={7} center={[2, S, -5.6]} area={[16, 1]} frame={f} events={[{at: 0, mode: 'stroll'}, {at: BEATS.chase, mode: 'part', focus: [0, S, -4.4]}, {at: TRIP_AT, mode: 'point', focus: s.position}]} seed="test" />
 			<group position={s.position} rotation={[0, s.facing, 0]}>
 				<group position={[0, 0.9, 0]} rotation={s.rot ?? [0, 0, 0]}>
