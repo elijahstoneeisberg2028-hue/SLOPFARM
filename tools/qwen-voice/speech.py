@@ -81,7 +81,8 @@ def for_tts(text):
 
 def words(text, extra=None):
     """Lower-case words with numbers spelled out and known mishearings mapped back."""
-    t = spell(re.sub(r"\*+", '', text))
+    t = re.sub(r"(\d) ,(\d{3})", r"\1,\2", re.sub(r"\*+", '', text))  # the transcriber writes "$10 ,000"
+    t = spell(t)
     t = t.lower().replace('’', "'").replace('…', ' ').replace('é', 'e').replace('-', ' ').replace('—', ' ')
     t = re.sub(r"[^a-z0-9' ]", ' ', t)
     t = ' ' + ' '.join(t.split()) + ' '
