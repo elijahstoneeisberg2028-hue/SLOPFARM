@@ -49,7 +49,8 @@
   "A bigger city world did not lift stayed %, but lifted rewatches (Speed Bump ~180% avg viewed).",
   "Seamless loop: the last line runs into the first (\"which is why\" -> hook).",
   "Owner, Dec 11: about 30k views but only two new subscribers and few likes or comments; viewers watch passively, so every script now ends with an engagement ask.",
-  "Owner, Dec 11: channel format for every Short: opener \"Chewbert has a deal for you.\" + the offer, reveal \"It's always the goat.\" with Chewbert on the money, end card \"Goat: N. You: 0.\" (N = episode number), description tagline \"Not financial advice. Goat advice.\""
+  "Owner, Dec 11: channel format for every Short: opener \"Chewbert has a deal for you.\" + the offer, reveal \"It's always the goat.\" with Chewbert on the money, end card \"Goat: N. You: 0.\" (N = episode number), description tagline \"Not financial advice. Goat advice.\"",
+  "Owner's review, Dec 11: show money by about 1.5 s, say the offer by 2.5 s, re-hook at least every 3 s; Penny/Pizza premises, maths-lesson tone, news echoes and fragment openers flopped (check warns). YouTube Studio is the source of truth; the API lagged at about a third of real views."
  ],
  "videos": [
   {
@@ -159,5 +160,16 @@
  ],
  "lineStats": {},
  "engageStats": {},
- "goatCount": 51
+ "goatCount": 51,
+ "abTest": {
+  "name": "opener",
+  "note": "Owner's review, Dec 11: hits open with 'You + premise' and show money by 1.5 s. Goat 52 and 53 open with 'Chewbert has a deal for you.'; Goat 54 and 55 open with 'You get $X every time...'. learn compares stayed %, average % viewed and views at 24 h and 48 h. The hook lab score is a tiebreaker only until about 15 videos have a stayed %.",
+  "schedule": {
+   "52": "deal",
+   "53": "deal",
+   "54": "you",
+   "55": "you"
+  },
+  "after": "deal"
+ }
 }

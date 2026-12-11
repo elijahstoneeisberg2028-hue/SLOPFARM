@@ -7,7 +7,7 @@
 
 export const SETS = ['street', 'suburb', 'beach', 'industrial'] as const;
 export const TIMES = ['day', 'golden', 'night'] as const;
-export const CAMS = ['push', 'crash', 'orbit', 'chase', 'wide', 'low', 'skydive', 'whip'] as const;
+export const CAMS = ['push', 'crash', 'orbit', 'chase', 'wide', 'low', 'skydive', 'whip', 'scare'] as const;
 export const ACTS = ['stand', 'cheer', 'shock', 'goat-in', 'goat-eats', 'goat-pitch', 'goat-rich', 'chase', 'trip', 'smash', 'spill', 'pour', 'rain', 'crash', 'walk', 'sad'] as const;
 
 /**
@@ -16,11 +16,26 @@ export const ACTS = ['stand', 'cheer', 'shock', 'goat-in', 'goat-eats', 'goat-pi
  * the running scoreboard "Goat: N. You: 0." where N goes up by one every episode.
  */
 export const FORMAT = {opener: 'Chewbert has a deal for you.', reveal: "It's always the goat.", tagline: 'Not financial advice. Goat advice.'} as const;
+/**
+ * OPENER A/B TEST (owner's review, Dec 11): his 60%+ hits open with "You + premise" and show money by about 1.5 s.
+ * 'deal' = "Chewbert has a deal for you." + the offer; 'you' = the offer itself, starting "You get $X every time...".
+ * A script picks one with "opener"; `npm run engine -- plan` fills it in from the playbook's test schedule.
+ */
+export const OPENERS = ['deal', 'you'] as const;
+export type OpenerKind = (typeof OPENERS)[number];
+export const openerOf = (s: {opener?: OpenerKind}): OpenerKind => s.opener ?? 'deal';
 /** The offer that follows the opener (what the hook lab scores). */
 export const offerOf = (hook: string) => hook.replace(/\*/g, '').replace(/^\s*chewbert has a deal for you[.!:,]?\s*/i, '').trim();
-export const hasOpener = (hook: string) => /^\s*chewbert has a deal for you\b/i.test(hook.replace(/\*/g, ''));
+const startsDeal = (hook: string) => /^\s*chewbert has a deal for you\b/i.test(hook.replace(/\*/g, ''));
+const startsYou = (hook: string) => /^\W*(you|your|you're)\b/i.test(hook.replace(/\*/g, ''));
+export const hasOpener = (hook: string, kind: OpenerKind = 'deal') => (kind === 'deal' ? startsDeal(hook) : startsYou(hook) && !startsDeal(hook));
+/** Turns a hook into the other opener's form (used by the hook lab and the A/B plan). */
+export const withOpener = (hook: string, kind: OpenerKind) => {
+	const offer = offerOf(hook);
+	return kind === 'deal' ? `${FORMAT.opener} ${offer}` : offer;
+};
 export const hasReveal = (text: string) => /it['’]s always the goat/i.test(text.replace(/\*/g, ''));
-export const PROPS = ['cash', 'ticket', 'phone', 'coin', 'card', 'none'] as const;
+export const PROPS = ['cash', 'ticket', 'phone', 'coin', 'card', 'contract', 'none'] as const;
 
 export type SetKind = (typeof SETS)[number];
 export type TimeKind = (typeof TIMES)[number];
@@ -42,6 +57,8 @@ export type EngineShot = {
 	/** freeze-frame label shown on this line's hit */
 	freeze?: string;
 	weather?: 'rain' | 'snow';
+	/** speed ramp: a short slow-down on the hit word, then back to full speed (default on money changes) */
+	ramp?: boolean;
 	crowd?: 'stroll' | 'gather' | 'stare' | 'point' | 'flee';
 };
 
@@ -69,6 +86,13 @@ export type EngineScript = {
 	engage?: {kind: EngageKind; text: string; options?: [string, string]; series?: string};
 	/** The end card "Goat: N. You: 0."; N is the episode count, set by `npm run engine -- plan` from engine/playbook.json. */
 	scoreboard?: {goat: number; you?: number};
+	/** Which opener this episode uses ('deal' when missing). See OPENERS. */
+	opener?: OpenerKind;
+	/** Music bed: 'bouncy' (default) or 'tension' (heartbeat, silence, then the lunge; for Blink/Breath style rules). */
+	music?: 'bouncy' | 'tension';
+	/** Optional look switches (all off unless set): Chewbert creeps closer each line, colder light after the twist,
+	 * a cash pile that grows and shrinks with the money counter. */
+	look?: {creep?: boolean; coldAfterTwist?: boolean; moneyPile?: boolean};
 };
 export const ENGAGE_KINDS = ['question', 'choice', 'part2'] as const;
 export type EngageKind = (typeof ENGAGE_KINDS)[number];
@@ -81,6 +105,34 @@ export type Timeline = {fps: number; end: number; scenes: Record<string, number>
 export type EngineProps = {script: EngineScript; timeline: Timeline};
 
 /* ── shared helpers (pure) ── */
+
+const NUMW: Record<string, number> = {one: 1, a: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twenty: 20, thirty: 30, forty: 40, fifty: 50, hundred: 100};
+const SCALEW: Record<string, number> = {thousand: 1e3, grand: 1e3, k: 1e3, million: 1e6, billion: 1e9};
+/** Biggest money amount said in a line ("fifty grand", "$10,000", "a million dollars"), or undefined. */
+export const moneyIn = (text: string): number | undefined => {
+	const t = text.replace(/\*/g, '').toLowerCase();
+	let best: number | undefined;
+	for (const m of t.matchAll(/\$\s?([\d,.]+)\s*(k|thousand|grand|million|billion)?/g)) {
+		const v = parseFloat(m[1]!.replace(/,/g, '')) * (m[2] ? SCALEW[m[2]]! : 1);
+		if (!isNaN(v)) best = Math.max(best ?? 0, v);
+	}
+	for (const m of t.matchAll(/\b(a|one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|forty|fifty|hundred|\d+)\s+(?:hundred\s+)?(thousand|grand|million|billion)\b/g)) {
+		const n = /^\d+$/.test(m[1]!) ? parseInt(m[1]!, 10) : NUMW[m[1]!]!;
+		const v = n * (m[0].includes('hundred ') ? 100 : 1) * SCALEW[m[2]!]!;
+		best = Math.max(best ?? 0, v);
+	}
+	return best;
+};
+/** A word that carries money ("$1,000,000", "million", "grand", "dollars"). */
+export const isMoneyWord = (w: string) => /\$|\d|\b(thousand|grand|million|billion|dollars?|bucks|cents?)\b/i.test(w.replace(/\*/g, ''));
+/** The stake named in the hook, for the frame-0 chip: "$1,000,000" and "BLINK" from "...$1,000,000 every time you blink." */
+export const stakeOf = (hook: string): {amount: number; per?: string} | undefined => {
+	const amount = moneyIn(hook);
+	if (amount === undefined) return undefined;
+	const t = hook.replace(/\*/g, '').toLowerCase();
+	const m = t.match(/every time (?:you(?:r \w+)? |someone |a \w+ )?(\w+)/) ?? t.match(/\b(?:every|each|per) (\w+)/);
+	return {amount, ...(m ? {per: m[1]!.toUpperCase()} : {})};
+};
 
 export const norm = (w: string) => w.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9'$]/g, '');
 

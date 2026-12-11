@@ -4,7 +4,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import {ACTS, CAMS, ENGAGE_KINDS, FORMAT, PROPS, SETS, TIMES, beatsOf, hasOpener, hasReveal, offerOf, estimateTimeline, markedWords, norm, type EngineScene, type EngineScript, type EngineShot, type Timeline} from '../../src/engine/plan';
+import {ACTS, CAMS, ENGAGE_KINDS, FORMAT, PROPS, SETS, TIMES, beatsOf, hasOpener, hasReveal, isMoneyWord, moneyIn, offerOf, openerOf, estimateTimeline, markedWords, norm, stakeOf, type EngineScene, type EngineScript, type EngineShot, type Timeline} from '../../src/engine/plan';
 
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../..');
 export const ENGINE_DIR = path.join(ROOT, 'engine');
@@ -27,6 +27,11 @@ export type VideoRecord = {
 	shares?: number;
 	subs?: number; // subscribers gained from this video
 	engage?: string; // engage kind used ('none' for older videos)
+	opener?: 'deal' | 'you'; // which opener the episode used (A/B test)
+	goat?: number; // its "Goat: N" number
+	views24?: number; // views 24 h after posting (YouTube Studio)
+	views48?: number; // views 48 h after posting (YouTube Studio)
+	studio?: {apv?: number; views?: number; date: string}; // numbers typed in from YouTube Studio win over the API
 	source: string;
 	updated: string;
 };
@@ -45,6 +50,19 @@ export type Playbook = {
 	engageStats: Record<string, {n: number; views: number; likesPer1k: number; commentsPer1k: number; sharesPer1k: number; subsPer1k: number}>;
 	/** Last scoreboard number used ("Goat: N. You: 0."); the next episode gets goatCount + 1. */
 	goatCount?: number;
+	/** The opener A/B test: which opener each Goat number gets, and the default after the schedule ends. */
+	abTest?: {name: string; note: string; schedule: Record<string, 'deal' | 'you'>; after: 'deal' | 'you'};
+};
+
+/** The opener for the Short with this Goat number, from the A/B schedule. */
+export const openerFor = (pb: Playbook, goat: number): 'deal' | 'you' => pb.abTest?.schedule[String(goat)] ?? pb.abTest?.after ?? 'deal';
+
+/** One row per posted Short: engine/scoreboard.csv (open it in Sheets or Excel). Studio numbers win over the API. */
+export const scoreboardCsv = (pb: Playbook) => {
+	const head = ['goat', 'dir', 'title', 'opener', 'formula', 'stayed', 'apv', 'views', 'views24', 'views48', 'comments', 'likes', 'subs', 'updated'];
+	const esc = (v: unknown) => (v === undefined || v === null ? '' : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
+	const rows = [...pb.videos].sort((a, b) => (a.goat ?? 0) - (b.goat ?? 0)).map((v) => [v.goat, v.dir, v.title, v.opener, featuresOf(v.hook).join(' '), v.stayed, v.studio?.apv ?? v.apv, v.studio?.views ?? v.views, v.views24, v.views48, v.comments, v.likes, v.subs, v.updated].map(esc).join(','));
+	fs.writeFileSync(path.join(ENGINE_DIR, 'scoreboard.csv'), [head.join(','), ...rows].join('\n') + '\n');
 };
 
 export const loadPlaybook = (): Playbook => JSON.parse(fs.readFileSync(PLAYBOOK, 'utf8'));
@@ -133,7 +151,12 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 	else if (secs > 23) warn(`Runs ${secs.toFixed(1)} s${est}: close to the 25 s limit.`);
 	else ok(`Runs ${secs.toFixed(1)} s${est}.`);
 	const hook = s.scenes[0]?.text ?? '';
-	if (!hasOpener(hook)) err(`The first line must start with "${FORMAT.opener}" and then the offer.`);
+	const kind = openerOf(s);
+	if (kind === 'deal' && !hasOpener(hook, 'deal')) err(`This episode uses the "deal" opener: the first line must start with "${FORMAT.opener}" and then the offer.`);
+	if (kind === 'you' && !hasOpener(hook, 'you')) err('This episode uses the "you" opener: the first line must start with "You" and the premise (no "Chewbert has a deal").');
+	ok(`Opener: ${kind}${s.opener ? '' : ' (default)'}.`);
+	for (const c of timingChecks(s, tl)) out.push(c);
+	for (const c of flopChecks(s)) out.push(c);
 	const offer = offerOf(hook);
 	const hw = words(offer).length;
 	if (hw > 14) err(`The offer is ${hw} words: keep it to 14 or fewer so the stakes land fast.`);
@@ -200,25 +223,89 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 	return out;
 };
 
+/* ───────── time-based rules (owner's review, Dec 11) ───────── */
+
+const secOf = (tl: Timeline, frame: number) => frame / tl.fps;
+/** Frame where the hook's first money word starts, or undefined. */
+export const moneyWordAt = (s: EngineScript, tl: Timeline): number | undefined => {
+	const id = s.scenes[0]?.id;
+	return tl.words.find((w) => w.scene === id && isMoneyWord(w.text))?.start;
+};
+/** Frames where something happens on screen: each line's hit word, every sound effect cue and every money change. */
+export const eventFrames = (s: EngineScript, tl: Timeline): number[] => {
+	const ev = new Set<number>([0]);
+	for (const b of beatsOf(s, tl)) {
+		ev.add(b.start);
+		ev.add(b.hitAt);
+	}
+	for (const x of s.sfx ?? []) {
+		const [, id, word] = x;
+		const w = word ? tl.words.find((y) => y.scene === id && norm(y.text) === norm(word)) : undefined;
+		const f = w?.start ?? tl.scenes[id];
+		if (f !== undefined) ev.add(f);
+	}
+	return [...ev].sort((a, b) => a - b);
+};
+
+export const timingChecks = (s: EngineScript, tl: Timeline): Check[] => {
+	const out: Check[] = [];
+	const est = tl.estimated ? ' (estimated; build the voice for the real number)' : '';
+	const kind = openerOf(s);
+	const mw = moneyWordAt(s, tl);
+	if (mw === undefined) out.push({level: 'error', msg: 'The hook never says an amount of money: say it in the first line.'});
+	else {
+		const t = secOf(tl, mw);
+		// Money by 1.5 s is the frame-0 rule from the hits; the 'deal' arm of the A/B test is allowed to miss it.
+		if (t > 1.5) out.push({level: kind === 'deal' ? 'warn' : 'error', msg: `The first money word lands at ${t.toFixed(2)} s${est}: hits show money by 1.5 s${kind === 'deal' ? ' (expected for the "deal" opener in the A/B test)' : ''}.`});
+		else out.push({level: 'ok', msg: `Money word at ${t.toFixed(2)} s${est}.`});
+		if (t > 2.5) out.push({level: 'error', msg: `The offer's money lands after 2.5 s (${t.toFixed(2)} s${est}): shorten the offer.`});
+	}
+	const hookId = s.scenes[0]?.id;
+	const next = s.scenes[1]?.id;
+	if (hookId && next && tl.scenes[next] !== undefined) {
+		const hs = secOf(tl, tl.scenes[next]!);
+		if (hs > 3.2) out.push({level: 'warn', msg: `The hook line runs ${hs.toFixed(2)} s${est}: aim for 3 s or less (the demo hook ran 3.86 s).`});
+	}
+	// Frame 0: hero on screen (always), money number on screen (the counter shows from frame 0; no labels or chips, owner Dec 2026), camera already moving.
+	const stake = stakeOf(s.scenes[0]?.text ?? '');
+	if (!s.counter) out.push({level: 'warn', msg: 'Frame 0: no money counter, so no money is on screen at frame 0 (plan --write adds one).'});
+	else if (!stake) out.push({level: 'warn', msg: 'Frame 0: the hook names no amount, so the counter starts empty.'});
+	else out.push({level: 'ok', msg: `Frame 0: hero and the money number on screen; the hook's stake is ${stake.amount.toLocaleString('en-US')}${stake.per ? ' / ' + stake.per : ''}.`});
+	const cam0 = s.scenes[0]?.shot?.cam;
+	if (s.scenes[0]?.shot?.act !== 'goat-pitch' && cam0 === 'wide') out.push({level: 'warn', msg: 'Frame 0: the hook camera is "wide" (barely moves); use push, crash, whip or orbit so the frame is moving at 0.'});
+	// Re-hooks: something new must happen at least every ~3 s.
+	const ev = [...eventFrames(s, tl), tl.end];
+	for (let i = 1; i < ev.length; i++) {
+		const gap = secOf(tl, ev[i]! - ev[i - 1]!);
+		if (gap > 3) {
+			const b = beatsOf(s, tl).find((x) => ev[i - 1]! >= x.start && ev[i - 1]! < x.end);
+			out.push({level: 'warn', msg: `Re-hook gap: nothing new for ${gap.toFixed(1)} s from ${secOf(tl, ev[i - 1]!).toFixed(1)} s${b ? ` (line "${b.id}")` : ''}: add a hit word, a sound or a money change.`});
+		}
+	}
+	return out;
+};
+
+/** Patterns from the channel's flops (owner's review): warnings only. */
+export const FLOPS: Array<{test: RegExp; msg: string; hookOnly?: boolean}> = [
+	{test: /\bpenn(y|ies)\b|\bpizza\b/i, msg: 'Penny / pizza premise: those flopped on the channel.', hookOnly: true},
+	{test: /\b(compound(ing)?|interest rate|apr|percent|per ?cent|exponential|doubl(e|es|ing) every|formula|equation|calculat\w*|maths?)\b|%/i, msg: 'Sounds like a maths lesson: flops on the channel; keep it a story.'},
+	{test: /\b(breaking|announced|reported|news|this week|today|senators?|congress|the fed|ceo said|according to)\b/i, msg: 'Echoes the news: flops on the channel; keep it a made-up premise.', hookOnly: true},
+];
+export const flopChecks = (s: EngineScript): Check[] => {
+	const out: Check[] = [];
+	s.scenes.forEach((sc, i) => {
+		const t = (i === 0 ? offerOf(sc.text) : sc.text).replace(/\*/g, '');
+		for (const f of FLOPS) if ((!f.hookOnly || i === 0) && f.test.test(t)) out.push({level: 'warn', msg: `Line "${sc.id}": ${f.msg}`});
+	});
+	// Fragment opener: the offer starts with a few words and a full stop ("2017. Your wedding.") instead of a sentence.
+	const first = offerOf(s.scenes[0]?.text ?? '').split(/(?<=[.!?])\s+/)[0] ?? '';
+	if (first.split(/\s+/).filter(Boolean).length <= 3) out.push({level: 'warn', msg: `Fragment opener "${first}": hits open with a full "You + premise" sentence.`});
+	return out;
+};
+
 /* ───────── shot planner ───────── */
 
-const NUM: Record<string, number> = {one: 1, a: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twenty: 20, thirty: 30, forty: 40, fifty: 50, hundred: 100};
-const SCALE: Record<string, number> = {thousand: 1e3, grand: 1e3, k: 1e3, million: 1e6, billion: 1e9};
-/** Biggest money amount said in a line ("fifty grand", "$10,000", "a million dollars"), or undefined. */
-export const moneyIn = (text: string): number | undefined => {
-	const t = text.replace(/\*/g, '').toLowerCase();
-	let best: number | undefined;
-	for (const m of t.matchAll(/\$\s?([\d,.]+)\s*(k|thousand|grand|million|billion)?/g)) {
-		const v = parseFloat(m[1]!.replace(/,/g, '')) * (m[2] ? SCALE[m[2]]! : 1);
-		if (!isNaN(v)) best = Math.max(best ?? 0, v);
-	}
-	for (const m of t.matchAll(/\b(a|one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|forty|fifty|hundred|\d+)\s+(?:hundred\s+)?(thousand|grand|million|billion)\b/g)) {
-		const n = /^\d+$/.test(m[1]!) ? parseInt(m[1]!, 10) : NUM[m[1]!]!;
-		const v = n * (m[0].includes('hundred ') ? 100 : 1) * SCALE[m[2]!]!;
-		best = Math.max(best ?? 0, v);
-	}
-	return best;
-};
+export {moneyIn} from '../../src/engine/plan';
 
 const SFX: Partial<Record<NonNullable<EngineShot['act']>, [string, number]>> = {
 	smash: ['glass', 0.55],
@@ -248,17 +335,26 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 	const notes: string[] = [];
 	const n = s.scenes.length;
 	let goatSeen = false;
-	const rotation: Array<NonNullable<EngineShot['cam']>> = ['orbit', 'low', 'wide', 'push', 'whip'];
+	// Seeded shot palettes: each episode gets its own order of camera moves, so two Shorts never cut the same way.
+	const PALETTES: Array<Array<NonNullable<EngineShot['cam']>>> = [
+		['orbit', 'low', 'wide', 'push', 'whip'],
+		['low', 'whip', 'push', 'orbit', 'wide'],
+		['whip', 'orbit', 'low', 'wide', 'push'],
+		['push', 'low', 'orbit', 'whip', 'wide'],
+	];
+	const rotation = PALETTES[Math.abs(s.seed ?? 1) % PALETTES.length]!;
 	let r = 0;
+	const kind = openerOf(s);
 	let money: number | undefined;
-	const scenes = s.scenes.map((sc, i) => {
+	const scenes = s.scenes.map((sc, i): EngineScene & {shot: EngineShot} => {
 		const t = sc.text.replace(/\*/g, '').toLowerCase();
 		const sh: EngineShot = {...(sc.shot ?? {})};
 		const has = (re: RegExp) => re.test(t);
 		const goat = has(/chewbert|goat/);
 		let act: EngineShot['act'] | undefined;
 		const reveal = !!sc.reveal || hasReveal(sc.text);
-		if (i === 0 && hasOpener(sc.text)) act = 'goat-pitch';
+		if (i === 0 && kind === 'deal' && hasOpener(sc.text, 'deal')) act = 'goat-pitch';
+		else if (i === 0) act = 'cheer'; // "You get $X...": the hero with the money, from frame 0
 		else if (reveal) act = 'goat-rich';
 		else if (goat && has(/\b(eat|eats|ate|chew|chews|chewing|swallow|swallows)\b/)) act = 'goat-eats';
 		else if (goat && !goatSeen) act = 'goat-in';
@@ -280,6 +376,7 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 			sh.slowmo ??= true;
 		}
 		if (sh.act === 'chase') sh.cam ??= 'chase';
+		if (has(/\b(jump ?scares?|boo|scream|screams|scares?)\b/)) sh.cam ??= 'scare';
 		if (sh.act === 'crash' || sh.act === 'smash') sh.cam ??= 'crash';
 		if (i === n - 1) {
 			const first = s.scenes[0]!.shot ?? {};
@@ -294,8 +391,8 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		if (i === 0) {
 			sh.set ??= 'street';
 			sh.time ??= 'day';
-			sh.prop ??= /bitcoin|coin/.test(t) ? 'coin' : /card/.test(t) ? 'card' : /phone/.test(t) ? 'phone' : /ticket/.test(t) ? 'ticket' : 'cash';
-		}
+			sh.prop ??= /bitcoin|coin/.test(t) ? 'coin' : /card/.test(t) ? 'card' : /phone/.test(t) ? 'phone' : /ticket/.test(t) ? 'ticket' : /contract|sign|deal/.test(t) ? 'contract' : 'cash';
+		} else if (/\b(contract|signs?|signed)\b/.test(t)) sh.prop ??= 'contract';
 		const m = moneyIn(sc.text);
 		// A line that states the rule ("every time", "per", "costs") sets no amount; any other amount is the new total.
 		const isRule = /\b(every|each|per|costs?)\b/.test(t);
@@ -308,7 +405,8 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 			money = 0;
 		}
 		sh.hit ??= reveal ? 'goat' : pickHit(sc);
-		const out: EngineScene = {...sc, shot: sh};
+		if (i > 0 && sh.money !== undefined && !sh.slowmo) sh.ramp ??= true; // a quick speed ramp on every money change
+		const out: EngineScene & {shot: EngineShot} = {...sc, shot: sh};
 		if (reveal) out.reveal = true;
 		return out;
 	});
@@ -331,8 +429,14 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		post = {...post, description: `${d0}\n\n${q}\n\n${FORMAT.tagline}`};
 		notes.push('added the engage question to the description');
 	}
-	const counter = s.counter ?? (scenes.some((x) => x.shot.money !== undefined) ? {label: 'YOUR MONEY'} : undefined);
-	return {script: {...s, comp: 'EngineEpisode', scenes, sfx, ...(counter ? {counter} : {}), ...(post ? {post} : {})}, notes};
+	const counter = s.counter ?? (scenes.some((x) => x.shot.money !== undefined) || stakeOf(s.scenes[0]?.text ?? '') ? {label: 'YOUR MONEY'} : undefined);
+	// Tension template: body-clock rules (blink, breath, heartbeat) get the heartbeat bed that goes silent before the lunge.
+	let music = s.music;
+	if (!music && /\b(blink|blinks|breath|breathe|breathes|heart|heartbeat)\b/i.test(s.scenes[0]?.text ?? '')) {
+		music = 'tension';
+		notes.push('music "tension": heartbeat bed, silence before the reveal, then the lunge');
+	}
+	return {script: {...s, comp: 'EngineEpisode', opener: kind, scenes, sfx, ...(music ? {music} : {}), ...(counter ? {counter} : {}), ...(post ? {post} : {})}, notes};
 };
 
 export const timelineFor = (dir: string, s: EngineScript): Timeline => {
@@ -381,9 +485,10 @@ export const updateLineStats = (pb: Playbook): Playbook => {
 	return {...pb, lineStats};
 };
 
-/** Finds the samples/<dir> for each uploaded video id, from the upload lines in CLAUDE.md and each script's "out". */
+/** Finds the samples/<dir> for each uploaded video id, from the upload lines (docs/EPISODE_LOG.md, then CLAUDE.md) and each script's "out". */
 export const uploadsFromClaudeMd = (): Record<string, string> => {
-	const md = fs.readFileSync(path.join(ROOT, 'CLAUDE.md'), 'utf8');
+	// Upload lines now go to docs/EPISODE_LOG.md; the older ones are still in CLAUDE.md.
+	const md = ['docs/EPISODE_LOG.md', 'CLAUDE.md'].map((f) => path.join(ROOT, f)).filter((f) => fs.existsSync(f)).map((f) => fs.readFileSync(f, 'utf8')).join('\n');
 	const outToDir: Record<string, string> = {};
 	for (const d of fs.readdirSync(path.join(ROOT, 'samples'))) {
 		const p = path.join(ROOT, 'samples', d, 'script.json');

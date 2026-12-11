@@ -9,18 +9,25 @@
  *   props <dir>                    samples/<dir>/engine-props.json for the EngineEpisode render (episode.py does this)
  *   learn [--days 90]              your channel's numbers (your YouTube connection): retention per line, likes,
  *                                  comments, shares, subscribers -> engine/learn/latest.md + playbook
- *   stayed <dir> <percent>         record "stayed to watch" % from YouTube Studio (not in the API) and re-learn hook weights
+ *   stayed <dir> <percent> [--apv P] [--views N] [--at 24|48]
+ *                                  record YouTube Studio numbers (Studio is the source of truth; the API lags), re-learn
  *   status                         playbook summary
- *   posted <dir>                   record that this episode went up, so the next one gets the next "Goat: N" (episode.py post does it)
+ *   posted <dir> [videoId]         record that this episode went up, so the next one gets the next "Goat: N" (episode.py post does it)
  *   goat [N]                       show the scoreboard count, or set it to N (the number on your latest posted Short)
+ *   ab                             the opener A/B test: schedule and results so far
+ *   hits <dir>                     one frame per line on its hit word (episode.py stills uses it for a stills-first check)
  *
- * Channel format (docs/RETENTION_ENGINE.md): opener "Chewbert has a deal for you." + the offer; the reveal says
+ * Opener A/B test (engine/playbook.json abTest): Goat 52-53 open "Chewbert has a deal for you.", Goat 54-55 open
+ * "You get $X every time..."; plan fills in "opener" from the schedule. The hook lab is a tiebreaker only until about
+ * 15 videos have a stayed %.
+ *
+ * Channel format (docs/RETENTION_ENGINE.md): opener (A/B: "Chewbert has a deal for you." or "You ...") + the offer; the reveal says
  * "It's always the goat."; end card "Goat: N. You: 0."; description ends "Not financial advice. Goat advice."
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import {ENGINE_DIR, ROOT, autoPlan, checkScript, featuresOf, fitWeights, lineLosses, loadPlaybook, rankHooks, savePlaybook, timelineFor, updateEngageStats, updateLineStats, uploadsFromClaudeMd, type Curve, type Playbook, type VideoRecord} from './lib';
-import {FORMAT, estimateTimeline, hasOpener, type EngineScript} from '../../src/engine/plan';
+import {ENGINE_DIR, ROOT, autoPlan, checkScript, featuresOf, fitWeights, lineLosses, loadPlaybook, openerFor, rankHooks, savePlaybook, scoreboardCsv, timelineFor, updateEngageStats, updateLineStats, uploadsFromClaudeMd, type Curve, type Playbook, type VideoRecord} from './lib';
+import {beatsOf, estimateTimeline, hasOpener, offerOf, openerOf, withOpener, type EngineScript} from '../../src/engine/plan';
 
 const [cmd, ...args] = process.argv.slice(2);
 const flag = (name: string, d?: string) => {
@@ -106,10 +113,17 @@ async function scout() {
 function hooks() {
 	const dir = dirOf(args[0]);
 	const pb = loadPlaybook();
-	// hooks.txt holds offers; the opener is added in front of any line that lacks it, and only the offer is scored.
-	const list = fs.readFileSync(path.join(dir, 'hooks.txt'), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')).map((l) => (hasOpener(l) ? l : `${FORMAT.opener} ${l}`));
+	// hooks.txt holds offers; each is shown in the opener this episode's A/B arm uses, and only the offer is scored.
+	let kind: 'deal' | 'you' = openerFor(pb, (pb.goatCount ?? 0) + 1);
+	try {
+		kind = readScript(dir).opener ?? kind;
+	} catch {
+		/* no script yet */
+	}
+	const list = fs.readFileSync(path.join(dir, 'hooks.txt'), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')).map((l) => (hasOpener(l, kind) ? l : withOpener(l, kind)));
 	const ranked = rankHooks(list, pb);
-	const md = [`# Hook lab: ${path.basename(dir)} (${today()})`, '', `Base ${pb.base}, keeper line ${pb.keeperLine}. Scores rank hooks against your past results; they are not a promise.`, '', ...ranked.map((h, i) => `${i + 1}. **${h.score}**  ${h.hook}\n   ${h.why.join('; ') || 'no strong signals'}`)].join('\n');
+	const rated = pb.videos.filter((v) => v.stayed !== undefined).length;
+	const md = [`# Hook lab: ${path.basename(dir)} (${today()}, opener "${kind}")`, '', `Base ${pb.base}, keeper line ${pb.keeperLine}. Scores rank hooks against your past results; they are not a promise.`, rated < 15 ? `Only ${rated} videos have a stayed %: use the score as a tiebreaker between hooks you already like, not to pick one.` : '', '', ...ranked.map((h, i) => `${i + 1}. **${h.score}**  ${h.hook}\n   ${h.why.join('; ') || 'no strong signals'}`)].join('\n');
 	write(path.join(dir, 'hooks.ranked.md'), md + '\n');
 	console.log(md);
 }
@@ -130,6 +144,20 @@ function plan() {
 	const {notes} = planned;
 	let script = planned.script;
 	const next = (pb.goatCount ?? 0) + 1;
+	const raw = readScript(dir);
+	if (!raw.opener) {
+		const kind = openerFor(pb, script.scoreboard?.goat && script.scoreboard.goat >= next ? script.scoreboard.goat : next);
+		script = {...script, opener: kind};
+		notes.push(`opener "${kind}" (A/B test schedule in engine/playbook.json)`);
+	}
+	const hook = script.scenes[0]!;
+	const k = openerOf(script);
+	if (!hasOpener(hook.text, k)) {
+		if (k === 'deal') {
+			script = {...script, scenes: [{...hook, text: withOpener(hook.text, 'deal')}, ...script.scenes.slice(1)]};
+			notes.push('added "Chewbert has a deal for you." in front of the hook');
+		} else notes.push(`REWRITE THE HOOK for the "you" opener: start with "You ..." and say the money by 1.5 s, e.g. "You get $1,000,000 every time you blink." (now: "${offerOf(hook.text)}")`);
+	}
 	if (!script.scoreboard || script.scoreboard.goat < next) {
 		script = {...script, scoreboard: {goat: next, you: 0}};
 		notes.push(`end card "Goat: ${next}. You: 0." (your latest posted Short is ${pb.goatCount ?? 0}; change with: npm run engine -- goat <N>)`);
@@ -156,7 +184,7 @@ async function learn() {
 	const days = +(flag('days', '90')!);
 	const map = uploadsFromClaudeMd();
 	const ids = Object.keys(map);
-	if (!ids.length) throw new Error('No uploads found in CLAUDE.md upload lines.');
+	if (!ids.length) throw new Error('No uploads found in the upload lines (docs/EPISODE_LOG.md or CLAUDE.md).');
 	const meta: Record<string, any> = {};
 	for (let i = 0; i < ids.length; i += 50) for (const v of (await ytOAuth(`https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails,status&id=${ids.slice(i, i + 50).join(',')}`)).items ?? []) meta[v.id] = v;
 	const end = today();
@@ -194,8 +222,10 @@ async function learn() {
 			videoId: id,
 			title: meta[id].snippet.title,
 			hook: s.scenes[0]?.text.replace(/\*/g, '') ?? '',
-			views: t.views ?? +(meta[id].statistics.viewCount ?? 0),
+			views: t.views ?? +(meta[id].statistics.viewCount ?? 0), // the API lags; Studio numbers in rec.studio win in reports
 			apv: t.apv,
+			opener: old?.opener ?? openerOf(s),
+			goat: old?.goat ?? s.scoreboard?.goat,
 			likes: t.likes ?? +(meta[id].statistics.likeCount ?? 0),
 			comments: t.comments ?? +(meta[id].statistics.commentCount ?? 0),
 			shares: t.shares,
@@ -209,10 +239,24 @@ async function learn() {
 		pb.videos = [...pb.videos.filter((v) => v.dir !== dir), rec];
 		const worst = [...(lines ?? [])].sort((a, b) => b.lossPerSec - a.lossPerSec)[0];
 		const per1k = (x?: number) => (rec.views ? Math.round(((x ?? 0) / rec.views) * 1000 * 10) / 10 : 0);
-		report.push(`- **${rec.title}** (${dir}): ${rec.views?.toLocaleString()} views, ${rec.apv ?? '?'}% avg viewed${rec.stayed !== undefined ? `, ${rec.stayed}% stayed` : ''}; per 1,000 views ${per1k(rec.likes)} likes, ${per1k(rec.comments)} comments, ${per1k(rec.subs)} subs${worst ? `. Biggest drop: "${worst.text}" (${worst.id})` : ''}`);
+		report.push(`- **${rec.title}** (${dir}): ${(rec.studio?.views ?? rec.views)?.toLocaleString()} views${rec.studio?.views ? ' (Studio)' : ' (API, may lag)'}, ${rec.studio?.apv ?? rec.apv ?? '?'}% avg viewed${rec.stayed !== undefined ? `, ${rec.stayed}% stayed` : ''}; per 1,000 views ${per1k(rec.likes)} likes, ${per1k(rec.comments)} comments, ${per1k(rec.subs)} subs${worst ? `. Biggest drop: "${worst.text}" (${worst.id})` : ''}`);
 	}
 	pb = updateEngageStats(updateLineStats(fitWeights(pb)));
 	savePlaybook(pb);
+	scoreboardCsv(pb);
+	// Weekly report: which opener won so far, the lines that lost the most viewers, and the next three pitches.
+	report.push('', '## Opener A/B test', ...abLines(pb));
+	const worstLines = pb.videos.flatMap((v) => (v.lines ?? []).map((l) => ({...l, dir: v.dir}))).sort((a, b) => b.lossPerSec - a.lossPerSec).slice(0, 5);
+	report.push('', '## Lines that lost the most viewers', ...worstLines.map((l) => `- "${l.text}" (${l.dir}, ${l.act ?? 'line'}): ${l.lossPerSec} per second`));
+	const used = new Set(pb.videos.map((v) => offerOf(v.hook).toLowerCase()));
+	const pitches: Array<{hook: string; score: number; dir: string}> = [];
+	for (const d of fs.readdirSync(path.join(ROOT, 'samples'))) {
+		const hp = path.join(ROOT, 'samples', d, 'hooks.txt');
+		if (!fs.existsSync(hp)) continue;
+		for (const h of rankHooks(fs.readFileSync(hp, 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')), pb)) if (!used.has(offerOf(h.hook).toLowerCase())) pitches.push({hook: h.hook, score: h.score, dir: d});
+	}
+	pitches.sort((a, b) => b.score - a.score);
+	report.push('', '## Next three pitches (unused hooks from your hooks.txt files, best score first; a tiebreaker, not a verdict)', ...(pitches.length ? pitches.slice(0, 3).map((p) => `- ${p.score}: ${p.hook} (${p.dir})`) : ['- none: add ideas to samples/<dir>/hooks.txt']));
 	report.push('', '## Endings (per 1,000 views)', ...Object.entries(pb.engageStats).map(([k, v]) => `- ${k}: ${v.n} videos, ${v.commentsPer1k} comments, ${v.subsPer1k} subs, ${v.likesPer1k} likes, ${v.sharesPer1k} shares`));
 	report.push('', '## Line types (share of viewers lost per second, lower is better)', ...Object.entries(pb.lineStats).sort((a, b) => a[1].meanLossPerSec - b[1].meanLossPerSec).map(([k, v]) => `- ${k}: ${v.meanLossPerSec} over ${v.n} lines`));
 	report.push('', '## Hook weights (from your "stayed" numbers)', ...Object.entries(pb.weights).sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${v > 0 ? '+' : ''}${v} ${k} (${pb.featureCounts[k]} videos)`));
@@ -224,14 +268,48 @@ async function learn() {
 function stayed() {
 	const dir = path.basename(dirOf(args[0]));
 	const pct = parseFloat(args[1] ?? '');
-	if (isNaN(pct)) throw new Error('Give the stayed %, e.g. stayed heartbeat 70.3');
+	if (isNaN(pct)) throw new Error('Give the stayed %, e.g. stayed heartbeat 70.3 --apv 92 --views 31000 --at 24');
 	let pb = loadPlaybook();
 	const s = readScript(path.join(ROOT, 'samples', dir));
 	const old = pb.videos.find((v) => v.dir === dir);
-	pb.videos = [...pb.videos.filter((v) => v.dir !== dir), {...(old ?? {source: 'owner (YouTube Studio)'}), dir, hook: s.scenes[0]?.text.replace(/\*/g, '') ?? '', stayed: pct, updated: today(), source: old?.source ?? 'owner (YouTube Studio)'} as VideoRecord];
+	const apv = flag('apv') ? parseFloat(flag('apv')!) : undefined;
+	const views = flag('views') ? parseInt(flag('views')!.replace(/,/g, ''), 10) : undefined;
+	const at = flag('at');
+	const rec = {...(old ?? {source: 'owner (YouTube Studio)'}), dir, hook: s.scenes[0]?.text.replace(/\*/g, '') ?? '', stayed: pct, opener: old?.opener ?? openerOf(s), goat: old?.goat ?? s.scoreboard?.goat, updated: today(), source: old?.source ?? 'owner (YouTube Studio)'} as VideoRecord;
+	if (apv !== undefined || views !== undefined) rec.studio = {...(old?.studio ?? {}), ...(apv !== undefined ? {apv} : {}), ...(views !== undefined ? {views} : {}), date: today()};
+	if (views !== undefined && at === '24') rec.views24 = views;
+	if (views !== undefined && at === '48') rec.views48 = views;
+	pb.videos = [...pb.videos.filter((v) => v.dir !== dir), rec];
 	pb = fitWeights(pb);
 	savePlaybook(pb);
-	console.log(`${dir}: ${pct}% stayed saved. Base now ${pb.base}.`);
+	scoreboardCsv(pb);
+	console.log(`${dir}: ${pct}% stayed${apv !== undefined ? `, ${apv}% viewed` : ''}${views !== undefined ? `, ${views.toLocaleString()} views${at ? ` at ${at} h` : ''}` : ''} saved (engine/scoreboard.csv). Base now ${pb.base}.`);
+}
+
+/** Opener A/B results so far, from the numbers you typed in from Studio. */
+const abLines = (pb: Playbook): string[] => {
+	const out = [`Schedule: ${Object.entries(pb.abTest?.schedule ?? {}).map(([g, k]) => `Goat ${g} ${k}`).join(', ') || '(none)'}; after that "${pb.abTest?.after ?? 'deal'}".`];
+	for (const k of ['deal', 'you'] as const) {
+		const vs = pb.videos.filter((v) => v.opener === k);
+		const avg = (f: (v: VideoRecord) => number | undefined) => {
+			const xs = vs.map(f).filter((x): x is number => typeof x === 'number');
+			return xs.length ? `${Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10} (${xs.length})` : '-';
+		};
+		out.push(`- ${k}: ${vs.length} posted; stayed % ${avg((v) => v.stayed)}; avg % viewed ${avg((v) => v.studio?.apv ?? v.apv)}; views 24 h ${avg((v) => v.views24)}; views 48 h ${avg((v) => v.views48)}`);
+	}
+	out.push('Call it after both arms have two videos with 48 h numbers; one video each is too few to decide.');
+	return out;
+};
+
+function ab() {
+	console.log(abLines(loadPlaybook()).join('\n'));
+}
+
+function hits() {
+	const dir = dirOf(args[0]);
+	const s = readScript(dir);
+	const tl = timelineFor(dir, s);
+	console.log(beatsOf(s, tl).map((b) => Math.min(b.end - 1, b.hitAt + 6)).join(' '));
 }
 
 function status() {
@@ -249,7 +327,12 @@ function posted() {
 	const pb = loadPlaybook();
 	if (!s.scoreboard) return console.log('No scoreboard on this script: nothing to record.');
 	pb.goatCount = Math.max(pb.goatCount ?? 0, s.scoreboard.goat);
+	const d = path.basename(dir);
+	const old = pb.videos.find((v) => v.dir === d);
+	pb.videos = [...pb.videos.filter((v) => v.dir !== d), {...(old ?? {source: 'posted'}), dir: d, hook: s.scenes[0]?.text.replace(/\*/g, '') ?? '', title: s.post?.title, goat: s.scoreboard.goat, opener: openerOf(s), engage: s.engage?.kind ?? 'none', ...(args[1] ? {videoId: args[1]} : {}), source: old?.source ?? 'posted', updated: today()} as VideoRecord];
 	savePlaybook(pb);
+	scoreboardCsv(pb);
+	console.log('Check stayed % in YouTube Studio at 24 h and 48 h:  npm run engine -- stayed ' + d + ' <stayed%> --apv <avg %> --views <views> --at 24');
 	console.log(`Scoreboard now Goat: ${pb.goatCount}. The next Short gets ${pb.goatCount + 1}.`);
 }
 
@@ -264,7 +347,7 @@ function goat() {
 	console.log(`Latest posted: Goat ${pb.goatCount ?? 0}. Next Short: "Goat: ${(pb.goatCount ?? 0) + 1}. You: 0."`);
 }
 
-const run: Record<string, () => unknown> = {scout, hooks, check, plan, props, learn, stayed, status, posted, goat};
+const run: Record<string, () => unknown> = {scout, hooks, check, plan, props, learn, stayed, status, posted, goat, ab, hits};
 if (!cmd || !run[cmd]) {
 	console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('*/')[0]);
 	process.exit(cmd ? 1 : 0);
