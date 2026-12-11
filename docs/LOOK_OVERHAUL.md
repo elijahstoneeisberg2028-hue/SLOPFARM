@@ -881,3 +881,26 @@ All new looks are opt-in: Yawn, Breath and EngineEpisode keep their old look unl
 - See-through materials are shared, never rebuilt per frame. Blinking lights (router, CCTV, lasers) change on slow steady rhythms, never for a single frame.
 - Showcase: `DressedRoomsShowcase` (12 sets, 2 s each). Not rendered here; prop placement is checked in code only, so a few pieces may need nudging once seen.
 - Stills on the PC: `node tools/stills.cjs DressedRoomsShowcase out/rooms 0.4 40 100 160 220 280 340 400 460 520 580 640 700`
+
+### Step 4: movement basics (section 8, items 66-125 and the motion bible 8J-8X) — built
+
+New file `src/components/three/kit/Moves3D.tsx`, all opt-in and all pure functions of the frame with fixed seeds:
+
+- **Timing (8K):** `spring`, `wobble`, `snap` (1 frame anticipation, 2 frames to the pose, overshoot settle), `snapPose`, `beats` (hold-then-snap keys), `breathe` (moving holds), `beatBefore`, `reactDelay`, `rippleDelay`, `comedyThird`.
+- **Bodies (8L):** `gait` (walk, run, sprint, carry, sneak with arm swing opposite the legs, lean and bob), `walkLine` (distance-driven cycle so feet don't slide, two-step speed-up and slow-down), `skidStop`, `sitDown` (look back, chair slides 3 cm, cushion squash), `standUp`, `leadTurn` (eyes, then head, then body), `stepTurn`, `pickUp`, `carryHeavy`, `runBreath`.
+- **Reactions (75):** `reaction('shocked' | 'defeated' | 'smug' | 'panic' | 'disbelief' | 'faint')`.
+- **Hands (8N):** `GESTURES` and `gesture()`: stop, thumbs up, shrug, facepalm, count, finger guns, chef's kiss, slow clap, phone, cup.
+- **Big gags (8O):** `plankFall` (90° in 14 frames, one bounce), `slip`, `wallSplat` (hold 8, slide 1.5 m), `launchArc` (1.3x gravity, slow spin, trailing limbs, squash landing) and `landFrame`.
+- **Chewbert (8P):** `goatWalk4` (24-frame four-beat walk), `villainWalk` (0.5 m/s, head level), `hindStand` + `<GoatStand>`, `lensStare`, `chewAt`, `earFlick`, `goatEat`.
+- **Secondary (8T):** `follow` (spring lag, damping 0.6) and `<Dangle>`.
+- **Effects (8C, 8R, 8U):** `<Puffs>` (grow in 4 frames, fade over 12), `<DustRing>`, `<SpeedLines>`, `<SoundWord>`, `<Steam>`, `<CartoonFire>`, `<Sparks>`, `<ScreenCrack>`, `<WoodBreak>`, `<SkidMarks>`, `<FlutterBills>` (1.2 m/s, rock ±30°, bent in two, slide on landing, generic green notes), `<BouncingCoins>` (45 % bounce, roll and spiral flat).
+- **Vehicles (8S):** `drive` (speed-up, cruise, brake, nose lift and dip blended over 6 frames, stop rock, wheel spin), `turnLean`, `<Suspended>`.
+- **Crowds (8V):** `crowdCue` (distance ripple plus scatter), `crowdPose` (cheer, clap, point, phones, flinch, faint), `idlePose` (never statue-still).
+- **Camera (8W):** `kick` (2-3 % push, eased back over 6 frames), `bigShake` (low frequency, decays).
+- **Physics tables (8J):** `MASS`, `BOUNCE`, `FRICTION`, `transfer`, `asleep`.
+
+Showcase composition `MovesShowcase` (16 cards, 2.5 s each). Checks: `npx tsc --noEmit` clean; a frame-by-frame script over the main moves found no one-frame jumps (a car's nose pitch jump at the brake was found and fixed). No renders here; stills on the PC:
+
+```
+node tools/stills.cjs MovesShowcase out/moves 0.4 40 115 190 265 340 415 490 565 640 715 790 865 940 1015 1090 1165
+```

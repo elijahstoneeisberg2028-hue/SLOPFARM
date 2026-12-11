@@ -76,6 +76,7 @@ import {RoomsShowcase, ROOMS_SHOWCASE_FRAMES} from './compositions/RoomsShowcase
 import {LookShowcase, LOOK_SHOWCASE_FRAMES} from './compositions/LookShowcase';
 import {FacesShowcase, FACES_SHOWCASE_FRAMES} from './compositions/FacesShowcase';
 import {DressedRoomsShowcase, DRESSED_ROOMS_SHOWCASE_FRAMES} from './compositions/DressedRoomsShowcase';
+import {MovesShowcase, MOVES_SHOWCASE_FRAMES} from './compositions/MovesShowcase';
 import {CastShowcase, CAST_FRAMES} from './compositions/CastShowcase';
 import {PONZI3D_FRAMES} from './components/three/scenes/Ponzi3D';
 import {PONZI_FRAMES} from './components/sketch/PonziScene';
@@ -174,6 +175,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="LookShowcase" component={LookShowcase} width={1080} height={1920} fps={30} durationInFrames={LOOK_SHOWCASE_FRAMES} />
 		<Composition id="FacesShowcase" component={FacesShowcase} width={1080} height={1920} fps={30} durationInFrames={FACES_SHOWCASE_FRAMES} />
 		<Composition id="DressedRoomsShowcase" component={DressedRoomsShowcase} width={1080} height={1920} fps={30} durationInFrames={DRESSED_ROOMS_SHOWCASE_FRAMES} />
+		<Composition id="MovesShowcase" component={MovesShowcase} width={1080} height={1920} fps={30} durationInFrames={MOVES_SHOWCASE_FRAMES} />
 		<Composition id="CastShowcase" component={CastShowcase} width={1080} height={1920} fps={30} durationInFrames={CAST_FRAMES} />
 		<Composition id="Kit3D-Characters" component={KitCharacters} width={1080} height={1920} fps={30} durationInFrames={240} />
 		<Composition id="Kit3D-Money" component={KitMoney} width={1080} height={1920} fps={30} durationInFrames={240} />
