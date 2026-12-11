@@ -271,10 +271,29 @@ if mr:
     mvol[r:] = (0.24 - 0.1 * speak[r:]) * ramp
 fade = np.clip(np.arange(n) / (0.05 * SR), 0, 1)
 mix = v + music * mvol * fade
-# optional city ambience bed (opt-in): "ambience": [["cityamb", 0.12], ["rain", 0.08]] in script.json.
-# It ducks under the voice, goes silent with the music at musicStop and comes back at musicResume.
-for amb_name, amb_vol in SCRIPT.get("ambience", []):
+# optional ambience beds: "ambience": [["cityamb", 0.12], ["murmur", 0.1, ["bank1", "bank2"]]] in script.json.
+# A third item lists the scenes the bed plays under (a place's own background sound; 0.15 s fades at the cuts);
+# without it the bed plays all through. It ducks under the voice, goes silent with the music at musicStop and
+# comes back at musicResume.
+_order = sorted(cues.items(), key=lambda kv: kv[1])
+_span = {sid: (f0 / FPS, (_order[i + 1][1] / FPS) if i + 1 < len(_order) else total) for i, (sid, f0) in enumerate(_order)}
+
+
+def _scene_gate(ids):
+    g = np.zeros(n, dtype=np.float32)
+    for sid in ids:
+        if sid not in _span:
+            continue
+        a0, b0 = int(_span[sid][0] * SR), int(_span[sid][1] * SR)
+        g[max(0, a0):min(n, b0)] = 1
+    k_ = max(1, int(0.15 * SR))
+    return np.convolve(g, np.ones(k_, dtype=np.float32) / k_, mode="same")
+
+
+for amb in SCRIPT.get("ambience", []):
     import os
+    amb_name, amb_vol = amb[0], amb[1]
+    gate = _scene_gate(amb[2]) if len(amb) > 2 else 1.0
     ap = f"{CA}/{amb_name}.wav"
     if not os.path.exists(ap):
         print(f"ambience {amb_name}.wav not found, skipped (run tools/sfx/make_sfx.py)", file=sys.stderr)
@@ -285,7 +304,7 @@ for amb_name, amb_vol in SCRIPT.get("ambience", []):
     avol[k:] = 0
     if mr:
         avol[r:] = amb_vol * (1 - 0.35 * speak[r:]) * ramp
-    mix = mix + bed * avol * fade
+    mix = mix + bed * avol * fade * gate
 
 
 def sfx(name):

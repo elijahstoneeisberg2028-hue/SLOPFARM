@@ -211,12 +211,87 @@ def cityamb(sec=16):
     return loopable(out)
 
 
+# ---- engine upgrades (Dec 11): an impact for every hit, and a background bed for each kind of place ----
+def impact():
+    """a short punchy hit: low thump + a snap on top"""
+    out = np.zeros(int(0.6 * SR))
+    x = t(0.5)
+    thump = np.sin(2 * np.pi * (90 * np.exp(-x * 9) + 45) * x) * np.exp(-x / 0.12)
+    place(out, thump, 0, 1.0)
+    place(out, highpass(noise(0.03), 1800) * env(int(0.03 * SR), 0.0005, 0.008), 0, 0.5)
+    return out
+
+
+def _voices(sec, n, lo, hi, vol):
+    """many far-off voices: band-passed noise with slow syllable-rate swells"""
+    out = np.zeros(int(sec * SR))
+    for i in range(n):
+        d = rng.uniform(0.8, 2.5)
+        k = int(d * SR)
+        syl = 0.5 + 0.5 * np.sin(2 * np.pi * rng.uniform(3, 6) * np.arange(k) / SR + rng.uniform(0, 6)) ** 2
+        v = bandish(noise(d), lo, hi) * syl * np.sin(np.pi * np.arange(k) / k) ** 2
+        place(out, v, rng.uniform(0, sec - d), vol * rng.uniform(0.5, 1))
+    return out
+
+
+def murmur(sec=10):
+    """indoor chatter (bank, shop, office, museum): voices plus a soft room hum and a few clicks"""
+    out = _voices(sec, 40, 250, 1400, 0.5) + lowpass(noise(sec), 120) * 0.3
+    for i in range(6):
+        place(out, highpass(noise(0.01), 2500) * env(int(0.01 * SR), 0.0005, 0.004), rng.uniform(0, sec - 0.1), 0.15)
+    return loopable(out)
+
+
+def crowdamb(sec=10):
+    """a stadium full of people: a wide roar with swells"""
+    roar = bandish(noise(sec), 200, 2500)
+    swell = 0.6 + 0.4 * np.sin(2 * np.pi * t(sec) * 0.11) ** 2
+    return loopable(roar * swell + _voices(sec, 30, 300, 1800, 0.6))
+
+
+def waves(sec=12):
+    """sea waves rolling in every few seconds"""
+    out = lowpass(noise(sec), 400) * 0.25
+    c = 0.0
+    while c < sec - 3:
+        d = rng.uniform(2.5, 4.0)
+        k = int(d * SR)
+        shape = np.sin(np.pi * np.arange(k) / k) ** 3
+        place(out, bandish(noise(d), 300, 3000) * shape, c, rng.uniform(0.6, 1.0))
+        c += rng.uniform(2.5, 4.0)
+    return loopable(out)
+
+
+def washer(sec=10):
+    """laundromat: machines humming and sloshing"""
+    x = t(sec)
+    hum = np.sin(2 * np.pi * 58 * x) * 0.4 + np.sin(2 * np.pi * 116 * x) * 0.15
+    slosh = lowpass(noise(sec), 300) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.8 * x) ** 2)
+    return loopable(hum + slosh * 0.8)
+
+
+def roomtone(sec=10):
+    """a quiet room: low air and a fridge-like hum"""
+    x = t(sec)
+    return loopable(lowpass(noise(sec), 180) * 0.6 + np.sin(2 * np.pi * 60 * x) * 0.05)
+
+
+def birds(sec=12):
+    """a suburb: soft air with bird chirps"""
+    out = lowpass(noise(sec), 300) * 0.2
+    for i in range(18):
+        ch = np.sin(2 * np.pi * np.cumsum(2800 + 1400 * np.sin(2 * np.pi * rng.uniform(15, 30) * t(0.1))) / SR) * env(int(0.1 * SR), 0.005, 0.04)
+        place(out, ch, rng.uniform(0, sec - 0.2), rng.uniform(0.05, 0.15))
+    return loopable(out)
+
+
 MAKERS = {
     "glass": glass, "carcrash": carcrash, "coinpour": coinpour, "cartoonfall": cartoonfall, "honk": honk,
     "bark": bark, "pigeons": pigeons, "metalhit": metalhit, "woodhit": woodhit, "coinhit": coinhit,
     "cityamb": cityamb, "rain": rain, "wind": wind, "dominoes": dominoes,
+    "impact": impact, "murmur": murmur, "crowdamb": crowdamb, "waves": waves, "washer": washer, "roomtone": roomtone, "birds": birds,
 }
-BEDS = {"cityamb", "rain", "wind"}
+BEDS = {"cityamb", "rain", "wind", "murmur", "crowdamb", "waves", "washer", "roomtone", "birds"}
 
 
 def write(path, x):
