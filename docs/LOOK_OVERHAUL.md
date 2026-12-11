@@ -187,6 +187,95 @@ Every step ends with a showcase still, the flicker scan and a side-by-side with 
 - **Control room:** "ON AIR" red light, control room with screens behind glass, a director with headphones.
 - **Odds and ends:** makeup chair, coffee cup, clock.
 
+### 5.7 Chewbert's evil lair: "THE GOAT VAULT" (the grand set)
+
+**What it is:** where every Short's money really ends up. It's the place the reveal can cut to ("It's always the goat") and the home of the YOU 0 | GOAT N scoreboard. It should feel huge, expensive and silly at the same time: a goat's idea of a billionaire villain base.
+
+**Where it is:** inside a hollowed-out mountain under the city.
+- **Outside view:** a grassy mountain on the edge of the skyline with a giant goat-head carved into the rock face. Its eyes glow yellow at night and its mouth is the hangar door.
+- **Hidden entrance:** an ordinary petting zoo with a "FREE HUGS" sign. The feeding trough lifts to reveal a slide down.
+- **Distance shot:** a lone goat silhouette on the mountain peak against the moon.
+
+**Zone 1: The Grand Hall (the main reveal shot)**
+1. A cavern several storeys high, carved rock walls with gold veins, and a polished black marble floor that reflects everything.
+2. **The Hay Throne:**
+   - a giant golden throne made of stacked gold bars, cushioned with a hay-bale seat
+   - steps up to it, each step a giant gold coin
+   - Chewbert sits on top chewing, with a tiny crown tilted on one horn
+3. **The Money Mountain:** a hill of cash bundles and coins behind the throne, taller than a house, with bills sliding down its sides now and then.
+4. **The Scoreboard:** a stadium-size version of YOU 0 | GOAT N hanging from the ceiling on chains, with chunky flip-numbers that clack when GOAT goes up. Spotlights sweep across it.
+5. **Banners:** tall red-and-gold banners hanging down the walls with a goat-head crest and our own mottos ("NOT FINANCIAL ADVICE", "GOAT ADVICE", "IT'S ALWAYS THE GOAT").
+6. **Statues:** a row of giant gold Chewbert statues in heroic poses (one flexing, one holding a briefcase, one chewing a dollar bill).
+7. **Moat:** a moat of liquid gold coins around the throne, crossed by a drawbridge that lowers for visitors.
+8. **Light:**
+   - warm gold from below
+   - purple-red rim light from torches on the walls
+   - one cold white spotlight straight down on the throne
+9. **Atmosphere:** floating dust in the light beams, and haze at the ceiling so the scale reads.
+
+**Zone 2: The Deal Room (where "Chewbert has a deal for you" is filmed)**
+10. A dark, intimate office: a long glossy desk, a green banker's lamp, a single chair for the victim (lower than his, on purpose).
+11. **Contracts:** a stack of contracts with endless small print, plus a scroll that unrolls across the floor and out the door. The pen is chained to the desk (callback to banks).
+12. **Mirror wall:** a two-way mirror behind the chair; other goats watch through it, chewing.
+13. **Trophy case:** stolen items from past Shorts, one per episode:
+    - the USB stick (Backyard)
+    - the pizza box (Pizza)
+    - the sunglasses (Blink)
+    - a breath mint (Breath)
+    - a yawning-kid photo (Yawn)
+    - ...a new one added every Short as an easter egg
+14. **Trap door:** a big red button under the desk opens a trap door under the victim's chair.
+
+**Zone 3: The Control Room**
+15. A wall of 30+ screens showing the hero in every past Short, CCTV-style, with "TARGET: YOU" in red.
+16. **Map table:** a giant city map table with little goat markers on every bank, plus a tablet showing "YOU: $0".
+17. **Goat henchmen:** goats in tiny headsets at control desks, typing with their hooves, and a goat in a lab coat with a clipboard.
+18. **Big lever:** a big lever labelled "TAKE ALL THE MONEY" and a smaller one labelled "ALSO TAKE THE SNACKS".
+19. **Alert light:** a rotating red alarm light that spins whenever money comes in, with a "CHA-CHING" sign that lights up.
+
+**Zone 4: The Money Factory**
+20. Conveyor belts carrying the hero's money (wallets, piggy banks, cash, crypto USBs) up into a giant shredder-shaped goat mouth.
+21. **Printing presses** (no real currency designs) printing "GOAT BUCKS" with Chewbert's face.
+22. **Sorting machines:** coin-sorting machines with tubes spraying coins into vats.
+23. **Workers:** goats in hard hats driving forklifts loaded with cash pallets.
+24. **Pipes:** catwalks above with railings, steam pipes and pressure gauges in the "MAX GREED" zone.
+
+**Zone 5: The Vault**
+25. A round vault door the size of a building, with a goat-horn handle and spinning locks.
+26. **Inside:** a swimming pool full of coins with a diving board. Chewbert dives in.
+27. **Safes:** walls of small safes, each labelled with a victim's name ("YOU", "ALSO YOU", "YOU AGAIN").
+28. **Lasers:** a laser security grid in red that dances when the camera moves through it.
+
+**Zone 6: The Hangar (for the biggest escalations)**
+29. **The Goat Mobile:** a gold armoured truck with horns on the bumper.
+30. **The Goat Copter:** a helicopter with a dangling hay net.
+31. **The Goat Rocket:** a rocket on a launch pad with "TO THE MOON" painted on it (crypto joke). It can launch in a finale.
+32. **Hangar door:** a runway lit with yellow lights that opens out of the goat-head mouth on the mountain.
+
+**Small easter eggs everywhere**
+33. **Dartboard:** a dartboard with the hero's face.
+34. **Calendar:** every day marked "PAYDAY".
+35. **Lunch:** a vending machine full of dollar bills as snacks.
+36. **Rules sign:** "RULE 1: IT'S ALWAYS THE GOAT".
+37. **Portrait wall:** framed photos of Chewbert shaking hooves with the hero in every past Short.
+38. **Self-portrait:** an oil painting of Chewbert in a monocle.
+39. **Pet:** a tiny pet hamster in a gold wheel that powers the lights (it's Chewbert's employee of the month).
+
+**Animations for the lair**
+40. **Arrival:** the camera dives from the mountain through the goat mouth, down a shaft of falling money into the Grand Hall. This is the money shot for a finale.
+41. **Throne turn:** Chewbert slowly spins round on the throne to face the camera (the classic villain reveal), chewing.
+42. **Scoreboard tick:** the giant board flips GOAT N-1 to N with a clack, and confetti made of the hero's money falls.
+43. **Henchmen cheer:** every goat in the lair raises its hooves together.
+44. **Money in:** a new bundle slides down a chute onto the Money Mountain, and the alarm light spins.
+45. **Trap door:** the hero drops through the floor and slides down a tube back to the bedroom, which loops to frame 0.
+46. **Lights up:** torches light one by one down the hall towards the throne (the city-wave tool, indoors).
+
+**How we use it**
+- **Sparingly.** One of every 4–6 Shorts reveals the lair, or a big "season finale" Short. That keeps it special.
+- **In other Shorts:** a quick 1-second cut there for "It's always the goat", plus the trophy case filling up as a running gag fans can track.
+- **It's a built set:** made once with fixed camera spots (throne wide, throne close, deal desk, control wall, vault door, hangar). Each Short picks spots instead of building new.
+- **Sound:** a low hum, distant machinery, coins pouring, and an echo on Chewbert's bleat. It needs its own ambience bed and an echo setting.
+
 ---
 
 ## 6. City
