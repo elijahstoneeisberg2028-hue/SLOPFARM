@@ -871,3 +871,13 @@ All new looks are opt-in: Yawn, Breath and EngineEpisode keep their old look unl
 - Showcase: `FacesShowcase` (old vs new hero talking, the acting face through 10 moods, hair + faces line-up, uniforms line-up, Chewbert old vs HD).
 - Stills on the PC: `node tools/stills.cjs FacesShowcase out/faces 0.4 40 100 130 160 190 265 340 380 415 440`
 - Checked: `npx tsc --noEmit` clean. Not rendered in the cloud, so the face proportions (lid caps, mouth sizes, paint placement) want one look on the PC before scenes adopt them.
+
+### Step 3: room props (section 4, rooms 4.1-4.12) — built
+
+- New `src/components/three/kit/RoomProps3D.tsx`: about 150 small generic props (metres, standing on y = 0, facing +Z), every moving part a pure function of frame, every sign made up (no brands, no real money or seals).
+- Bedroom, kitchen, living room, office, shop: one dressing group each, placed around the walls so the hero's spot and the ready camera moves stay clear. Opt-in: `<RoomSet kind="bedroom" ... dressed />`. Without `dressed` every existing scene renders exactly as before.
+- Bank hall, laundromat, museum (RoomsPlus) and courtroom (Tuesday3D): add `<BankDressing />`, `<LaundromatDressing />`, `<MuseumDressing />` or `<CourtroomDressing />` beside the set; each is fitted to that set's walls and furniture.
+- Classroom, bus and lift live inside episodes #52 and #50, which stay untouched, so they come as standalone kits for new scenes: `<ClassroomKit board="..." />`, `<BusKit route="..." stop />` (city scrolls past the windows, handles sway), `<LiftKit doors={0..1} floor="7" lit={[7]} />`.
+- See-through materials are shared, never rebuilt per frame. Blinking lights (router, CCTV, lasers) change on slow steady rhythms, never for a single frame.
+- Showcase: `DressedRoomsShowcase` (12 sets, 2 s each). Not rendered here; prop placement is checked in code only, so a few pieces may need nudging once seen.
+- Stills on the PC: `node tools/stills.cjs DressedRoomsShowcase out/rooms 0.4 40 100 160 220 280 340 400 460 520 580 640 700`
