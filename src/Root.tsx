@@ -80,6 +80,7 @@ import {MovesShowcase, MOVES_SHOWCASE_FRAMES} from './compositions/MovesShowcase
 import {StreetsShowcase, STREETS_SHOWCASE_FRAMES} from './compositions/StreetsShowcase';
 import {AreasShowcase, AREAS_SHOWCASE_FRAMES} from './compositions/AreasShowcase';
 import {BuildingsShowcase, BUILDINGS_SHOWCASE_FRAMES} from './compositions/BuildingsShowcase';
+import {LairShowcase, LAIR_SHOWCASE_FRAMES} from './compositions/LairShowcase';
 import {CastShowcase, CAST_FRAMES} from './compositions/CastShowcase';
 import {PONZI3D_FRAMES} from './components/three/scenes/Ponzi3D';
 import {PONZI_FRAMES} from './components/sketch/PonziScene';
@@ -182,6 +183,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="StreetsShowcase" component={StreetsShowcase} width={1080} height={1920} fps={30} durationInFrames={STREETS_SHOWCASE_FRAMES} />
 		<Composition id="AreasShowcase" component={AreasShowcase} width={1080} height={1920} fps={30} durationInFrames={AREAS_SHOWCASE_FRAMES} />
 		<Composition id="BuildingsShowcase" component={BuildingsShowcase} width={1080} height={1920} fps={30} durationInFrames={BUILDINGS_SHOWCASE_FRAMES} />
+		<Composition id="LairShowcase" component={LairShowcase} width={1080} height={1920} fps={30} durationInFrames={LAIR_SHOWCASE_FRAMES} />
 		<Composition id="CastShowcase" component={CastShowcase} width={1080} height={1920} fps={30} durationInFrames={CAST_FRAMES} />
 		<Composition id="Kit3D-Characters" component={KitCharacters} width={1080} height={1920} fps={30} durationInFrames={240} />
 		<Composition id="Kit3D-Money" component={KitMoney} width={1080} height={1920} fps={30} durationInFrames={240} />

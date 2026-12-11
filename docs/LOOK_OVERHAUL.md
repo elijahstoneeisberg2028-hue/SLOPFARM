@@ -956,3 +956,32 @@ Showcase composition `BuildingsShowcase` (19 cards, 3 s each: six interiors with
 ```
 node tools/stills.cjs BuildingsShowcase out/buildings 0.4 45 135 225 315 405 495 585 675 765 855 945 1035 1125 1215 1305 1395 1485 1575 1665
 ```
+
+### Step 8: THE GOAT VAULT lair (section 5.7, items 1-46) — built
+
+- `kit/Lair3D.tsx`: lair materials (gold-vein rock texture, black marble, gold, velvet, hay), inside-facing room boxes
+  with an open front, `Gilded` (turns any prop to gold), henchgoats (hard hat, headset, lab coat, typing, cheering on
+  their hind legs), the outside (`GoatMountain`: carved goat head with glowing eyes and a hangar-door mouth, a goat on
+  the peak against the moon; `PettingZoo`: FREE HUGS sign, trough that lifts to show the slide), zone 1 `GrandHall`
+  (Hay Throne of gold bars with coin steps and Chewbert in a tilted crown, Money Mountain with sliding notes and the
+  money chute, chained YOU 0 | GOAT N flip-digit scoreboard with sweeping beams, six banners, gold statues, gold-coin
+  moat with drawbridge, gold under-light, purple-red torches, white spot on the throne, dust and ceiling haze), zone 2
+  `DealRoom` (glossy desk, banker's lamp, contracts, unrolling scroll, chained pen, two-way mirror with goats behind,
+  trophy case, red button and the trap door the hero falls through), zone 3 `ControlRoom` (30 CCTV screens with
+  TARGET: YOU, city map table with goat markers and the YOU: $0 tablet, headset goats typing, lab-coat goat, the two
+  levers, spinning alarm and CHA-CHING sign) and the easter eggs 33-39 (dartboard, PAYDAY calendar, cash vending
+  machine, RULE 1 sign, portrait wall, monocle painting, hamster wheel that powers a bulb).
+- `kit/LairZones3D.tsx`: zone 4 `MoneyFactory` (conveyor into a goat-mouth shredder, GOAT BUCKS presses, coin sorters,
+  forklift goats, catwalk patrol, pipes, steam and MAX GREED gauges), zone 5 `VaultZone` (building-size round door with
+  a goat-horn handle and lock rings that unlock and swing open, coin pool with a diving board and a splash, YOU / ALSO
+  YOU / YOU AGAIN safe walls, swaying red laser grid), zone 6 `Hangar` (Goat Mobile, Goat Copter with hay net, Goat
+  Rocket TO THE MOON that launches through a sliding roof, chasing runway lights), the arrival dive (`ArrivalDive` set
+  plus `diveCam(u)` camera path through the mouth, down the tunnel and the shaft of falling bills into the hall),
+  `LAIR_CAMS` (outside, entrance, throne wide, throne close, deal desk, control wall, factory, vault door, hangar),
+  `LAIR_SKY`, and the one-liner `<GoatVault zone=... frame=... />` with event props `turnAt`, `tickAt`, `cheerAt`,
+  `moneyAt`, `lightsAt`, `trapAt`, `alarmAt`, `unlockAt`, `diveAt`, `launchAt`.
+- Animations 40-46 are all start-frame events with eased motion; loops (conveyor bills, press sheets, coins, steam,
+  shaft bills, sliding notes) fade before they restart. Checked in code for single-frame jumps (diver, forklift turns,
+  rocket rumble, bundle drop, bill fades). Existing episodes are unchanged; everything here is opt-in.
+- Showcase: `LairShowcase` (13 cards, 55 s). Stills on the PC:
+  `node tools/stills.cjs LairShowcase out/lair 0.4 60 200 280 330 390 480 600 720 830 990 1100 1200 1320 1450 1600`
