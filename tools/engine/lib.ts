@@ -516,7 +516,7 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		post = {...post, description: `${d0}\n\n${q}\n\n${FORMAT.tagline}`};
 		notes.push('added the engage question to the description');
 	}
-	const counter = s.counter ?? (scenes.some((x) => x.shot.money !== undefined) || stakeOf(s.scenes[0]?.text ?? '') ? {label: 'YOUR MONEY'} : undefined);
+	const counter = s.counter; // no longer drawn on screen (owner, 10 Dec 2026); kept only so old scripts still load
 	// Tension template: body-clock rules (blink, breath, heartbeat) get the heartbeat bed that goes silent before the lunge.
 	let music = s.music;
 	if (!music && /\b(blink|blinks|breath|breathe|breathes|heart|heartbeat)\b/i.test(s.scenes[0]?.text ?? '')) {
