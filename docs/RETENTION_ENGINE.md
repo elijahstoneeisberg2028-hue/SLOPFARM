@@ -10,7 +10,7 @@ Claude does the thinking in chat (steps 2–4); the owner runs two commands on t
 3. **Reveal:** one line lands on "It's always the goat." (the hero turns, Chewbert is lounging on the money). Put it in the last half, never as the last line.
 4. **Loop + engagement:** the last line runs back into "Chewbert has a deal for you."; the engagement question goes in the description and the pinned comment (never on screen); the description ends with "Not financial advice. Goat advice."
 
-**Overlays (owner, Dec 2026): captions and the bare money number only.** No "MONEY MISTAKES" label, no cards (comment / question / freeze labels), no "Goat: N. You: 0." scoreboard, no disclaimer line, no white flash. On-screen cards read as AI-made. This applies to every new video, engine or hand-built. The goat count is still tracked in `engine/playbook.json`.
+**Overlays (owner, Dec 2026): captions only.** No money counter (10 Dec: Semigenius shows none; money goes in the words or as an in-world sign), no "MONEY MISTAKES" label, no cards (comment / question / freeze labels), no "Goat: N. You: 0." scoreboard, no disclaimer line, no white flash. On-screen cards read as AI-made. This applies to every new video, engine or hand-built. The goat count is still tracked in `engine/playbook.json`.
 
 `npm run engine -- check <dir>` refuses a script that breaks 1 or 3.
 
@@ -21,7 +21,7 @@ Claude does the thinking in chat (steps 2–4); the owner runs two commands on t
 | Trend scout | `npm run engine -- scout` (PC) | This week's top niche Shorts, ranked by views per hour; trending title words go into the playbook. Uses `YOUTUBE_API_KEY` if set, else the existing YouTube connection. The key never goes through chat. |
 | Hook lab | `npm run engine -- hooks <dir>` | `samples/<dir>/hooks.txt` holds one offer per line; each gets the opener in front and the offer is ranked against past "stayed to watch" results. Scores rank; they are not promises. |
 | Script rules | `npm run engine -- check <dir>` | Under 25 s, hook ≤ 14 words, one twist at 35–70 %, last line runs into the first (loop), Chewbert in it, every line has a gold/red caption word, an engagement ending. |
-| Shot planner | `npm run engine -- plan <dir> --write` | Gives every line a set, time of day, camera move, action (smash, spill, chase, goat eats…), hit word, money counter and sound effect. Twist gets a crash zoom + slow motion; the last line copies the first shot so the loop is seamless. |
+| Shot planner | `npm run engine -- plan <dir> --write` | Gives every line a set, time of day, camera move, action (smash, spill, chase, goat eats…), hit word, money amount (spoken, not drawn) and sound effect. Twist gets a crash zoom + slow motion; the last line copies the first shot so the loop is seamless. |
 | Renderer | `EngineEpisode` composition | Plays any engine script on the city kit with the usual hero and Chewbert. The camera never sits behind props: big blockers move the camera (`avoid`), small props between the camera and the hero are hidden for that frame (`clearView`). |
 | Learning loop | `npm run engine -- learn` (PC) | Pulls views, % viewed, likes, comments, shares, subscribers and the retention curve per video; ties each drop-off to the exact line; learns which endings bring comments and subscribers. Writes `engine/learn/latest.md` and updates `engine/playbook.json`. |
 | Stayed % | `npm run engine -- stayed <dir> <pct> [--apv P] [--views N] [--at 24\|48]` | "Stayed to watch" is only in YouTube Studio, not the API, so type it in; hook weights re-learn from it. Studio is the source of truth: the API lagged at about a third of the views, so `learn` prefers these numbers. Every row also lands in `engine/scoreboard.csv`. |
@@ -32,14 +32,14 @@ Claude does the thinking in chat (steps 2–4); the owner runs two commands on t
 
 `check` now also looks at timing and known flops:
 - **Money by 1.5 s:** the first money word must land by 1.5 s (warning for the "deal" opener, error for "you"); the offer must be spoken by 2.5 s (error). A hook line over 3.2 s is a warning (the demo hook ran 3.86 s).
-- **Frame 0:** the money number is on screen from frame 0 (no label or chip); a wide hook camera is a warning.
+- **Frame 0:** the hero is on screen and the hook line names the amount; a wide hook camera is a warning.
 - **Re-hooks:** a gap of more than 3 s between events (hits, money changes, twist) is a warning.
 - **Flop patterns (warnings):** penny/pizza hooks, maths-lesson words and percentages, news echoes in the hook, fragment openers ("A million dollars.").
 - **Loop seam:** `episode.py render` compares the last frame with frame 0 (SSIM 0.8 or more counts as seamless).
 
 The planner also adds: seeded shot palettes (a different look per episode), a jump-scare close-up (`scare` cam) on scare words, speed ramps on money events, a contract prop for signing lines, `music: "tension"` for blink/breath/heart hooks (heartbeat, then silence before the goat line, then the music back on the last line), and `look` flags: `creep` (Chewbert creeps closer each line), `moneyPile` (cash piles up beside the hero), `coldAfterTwist` (cold blue light after the twist).
 
-The renderer keeps the captions and the money number inside the Shorts safe zone (top 12 %, bottom 20 %) and pulls the camera back when the hero would be cut off (auto-framing; skipped for the goat-pitch, goat-rich, chase, scare and skydive cameras).
+The renderer keeps the captions inside the Shorts safe zone (top 12 %, bottom 20 %) and pulls the camera back when the hero would be cut off (auto-framing; skipped for the goat-pitch, goat-rich, chase, scare and skydive cameras).
 
 ## Script switches (script.json)
 

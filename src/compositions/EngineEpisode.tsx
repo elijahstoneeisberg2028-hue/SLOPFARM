@@ -57,27 +57,16 @@ export const SAFE = {top: 230, bottom: 1536} as const;
 const Inner: React.FC<EngineProps> = ({script, timeline}) => {
 	const frame = useCurrentFrame();
 	const beats = React.useMemo(() => beatsOf(script, timeline), [script, timeline]);
-	// Frame 0 rule: the money number is on screen from the first frame. Until the first money change it shows the
-	// stake (the first amount in the script), never $0: the hook is about the money, so frame 0 must show it.
-	const stake = beats.find((x) => x.shot.money !== undefined && x.shot.money !== 0)?.shot.money ?? 0;
-	const money = script.counter ? moneyAt(beats, frame) ?? stake : null;
 	const twist = beats.find((x) => x.twist);
 	const cold = script.look?.coldAfterTwist && twist ? Math.max(0, Math.min(1, (frame - twist.hitAt) / 12)) : 0;
 	const b = beats.find((x) => frame >= x.start && frame < x.end) ?? beats[beats.length - 1]!;
-	const changed = beats.find((x) => x.shot.money !== undefined && frame >= x.hitAt && frame < x.hitAt + 14);
-	const kick = changed ? 1 + 0.15 * (1 - (frame - changed.hitAt) / 14) : 1;
-	const negative = money !== null && money <= 0 && beats.some((x) => x.shot.money !== undefined && x.shot.money > 0 && x.start < frame);
 	return (
 		<AbsoluteFill style={{background: '#111'}}>
 			<AbsoluteFill style={{filter: `saturate(${1.3 - 0.45 * cold}) contrast(1.08) brightness(${0.97 - 0.07 * cold}) hue-rotate(${-12 * cold}deg)`}}>
 				<EngineEpisode3D script={script} timeline={timeline} frame={frame} />
 			</AbsoluteFill>
 			{cold > 0 ? <AbsoluteFill style={{background: '#2A4A8A', opacity: 0.16 * cold, mixBlendMode: 'multiply'}} /> : null}
-			{script.counter && money !== null ? (
-				<div style={{position: 'absolute', left: 0, right: 0, top: 250, display: 'flex', justifyContent: 'center'}}>
-					<div style={{transform: `scale(${kick})`, fontFamily: font.sans, fontWeight: 900, fontStretch: '80%', fontSize: 112, lineHeight: 1, color: negative ? RED : YELLOW, whiteSpace: 'nowrap', ...outline(12)}}>{fmtMoney(money, script.counter.prefix ?? '$', script.counter.suffix ?? '')}</div>
-				</div>
-			) : null}
+			{/* No on-screen money counter (owner, 10 Dec 2026: Semigenius shows none). Captions are the only overlay. */}
 			<Captions tl={timeline} frame={frame} />
 			{timeline.estimated ? <div style={{position: 'absolute', right: 40, top: 110, fontFamily: font.mono, fontSize: 26, color: '#fff', background: 'rgba(0,0,0,0.6)', padding: '4px 10px', borderRadius: 8}}>ESTIMATED TIMING · {b.id}</div> : null}
 		</AbsoluteFill>

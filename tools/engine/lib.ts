@@ -235,7 +235,6 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 			if (sh?.hit && !markedWords(sc.text).some((w) => norm(w.text) === norm(sh.hit!))) err(`Line "${sc.id}": hit word "${sh.hit}" is not in the line.`);
 		}
 	}
-	if (s.scenes.some((x) => x.shot?.money !== undefined) && !s.counter) warn('Lines set money but there is no "counter" label.');
 	if (!s.engage) warn('No "engage" ending: add a question, an A-or-B choice or a part-two nudge so viewers comment and subscribe.');
 	else {
 		if (!ENGAGE_KINDS.includes(s.engage.kind)) err(`engage.kind must be one of ${ENGAGE_KINDS.join(', ')}.`);
@@ -297,11 +296,10 @@ export const timingChecks = (s: EngineScript, tl: Timeline): Check[] => {
 		const hs = secOf(tl, tl.scenes[next]!);
 		if (hs > 3.2) out.push({level: 'warn', msg: `The hook line runs ${hs.toFixed(2)} s${est}: aim for 3 s or less (the demo hook ran 3.86 s).`});
 	}
-	// Frame 0: hero on screen (always), money number on screen (the counter shows from frame 0; no labels or chips, owner Dec 2026), camera already moving.
+	// Frame 0: hero on screen and camera already moving. No money counter on screen (owner, 10 Dec 2026): the hook line says the amount.
 	const stake = stakeOf(s.scenes[0]?.text ?? '');
-	if (!s.counter) out.push({level: 'warn', msg: 'Frame 0: no money counter, so no money is on screen at frame 0 (plan --write adds one).'});
-	else if (!stake) out.push({level: 'warn', msg: 'Frame 0: the hook names no amount, so the counter starts empty.'});
-	else out.push({level: 'ok', msg: `Frame 0: hero and the money number on screen; the hook's stake is ${stake.amount.toLocaleString('en-US')}${stake.per ? ' / ' + stake.per : ''}.`});
+	if (!stake) out.push({level: 'warn', msg: 'The hook names no amount: say the money in the first line.'});
+	else out.push({level: 'ok', msg: `Hook names the stake: ${stake.amount.toLocaleString('en-US')}${stake.per ? ' / ' + stake.per : ''}.`});
 	const cam0 = s.scenes[0]?.shot?.cam;
 	if (s.scenes[0]?.shot?.act !== 'goat-pitch' && cam0 === 'wide') out.push({level: 'warn', msg: 'Frame 0: the hook camera is "wide" (barely moves); use push, crash, whip or orbit so the frame is moving at 0.'});
 	// Re-hooks: something new must happen at least every ~3 s.
@@ -460,7 +458,7 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		post = {...post, description: `${d0}\n\n${q}\n\n${FORMAT.tagline}`};
 		notes.push('added the engage question to the description');
 	}
-	const counter = s.counter ?? (scenes.some((x) => x.shot.money !== undefined) || stakeOf(s.scenes[0]?.text ?? '') ? {label: 'YOUR MONEY'} : undefined);
+	const counter = s.counter; // no longer drawn on screen (owner, 10 Dec 2026); kept only so old scripts still load
 	// Tension template: body-clock rules (blink, breath, heartbeat) get the heartbeat bed that goes silent before the lunge.
 	let music = s.music;
 	if (!music && /\b(blink|blinks|breath|breathe|breathes|heart|heartbeat)\b/i.test(s.scenes[0]?.text ?? '')) {
