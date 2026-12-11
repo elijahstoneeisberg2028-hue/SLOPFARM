@@ -57,8 +57,10 @@ export const SAFE = {top: 230, bottom: 1536} as const;
 const Inner: React.FC<EngineProps> = ({script, timeline}) => {
 	const frame = useCurrentFrame();
 	const beats = React.useMemo(() => beatsOf(script, timeline), [script, timeline]);
-	// Frame 0 rule: the money number is on screen from the first frame (it reads $0 until the first money change).
-	const money = script.counter ? moneyAt(beats, frame) ?? 0 : null;
+	// Frame 0 rule: the money number is on screen from the first frame. Until the first money change it shows the
+	// stake (the first amount in the script), never $0: the hook is about the money, so frame 0 must show it.
+	const stake = beats.find((x) => x.shot.money !== undefined && x.shot.money !== 0)?.shot.money ?? 0;
+	const money = script.counter ? moneyAt(beats, frame) ?? stake : null;
 	const twist = beats.find((x) => x.twist);
 	const cold = script.look?.coldAfterTwist && twist ? Math.max(0, Math.min(1, (frame - twist.hitAt) / 12)) : 0;
 	const b = beats.find((x) => frame >= x.start && frame < x.end) ?? beats[beats.length - 1]!;

@@ -197,7 +197,10 @@ const rawCam = (b: Beat, f: number, seed: number): Cam => {
 		// Crash zoom onto Chewbert on the pile, the hero in the foreground of the frame.
 		const g = add(besideOf(b.shot.set), [0, PILE_H, 0]);
 		const mid = add(a.hero, g, 1).map((v) => v / 2) as Vec3;
-		return crashZoom({p: add(mid, [Math.sin(yaw) * 4.4, 1.3, Math.cos(yaw) * 4.4]), t: add(g, [0, 0.45, 0]), fov: 44}, f, b.hitAt, {ratio: 0.5, push: 0.25});
+		// Aim between the hero and the pile (weighted to Chewbert) and zoom less, so both stay in frame; the camera sits
+		// closer and higher so set trees in the foreground don't cover the corner (the 'you turn around' shot problem).
+		const aim = add(g, [(a.hero[0] - g[0]) * 0.3, 0.3, (a.hero[2] - g[2]) * 0.3]);
+		return crashZoom({p: add(mid, [Math.sin(yaw) * 3.8, 1.7, Math.cos(yaw) * 3.8]), t: aim, fov: 46}, f, b.hitAt, {ratio: 0.72, push: 0.2});
 	}
 	switch (b.shot.cam) {
 		case 'crash':
@@ -309,6 +312,7 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 	const b = beatAt(beats, frame);
 	const f = storyFrame(b, frame);
 	const c = handheld(loopCam(camAt, frame, total, 10), frame, 0.4, 2);
+	// no motion blur on the first 8 frames: frame 0 is the first impression and must be sharp
 	const {stage, tod} = stageFor(b);
 	const a = ANCHOR[b.shot.set];
 	const h = heroAt(b, f, seed);
@@ -321,7 +325,7 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 	const creep = creepAt(script, beats, b, g !== null);
 	const pile = pileAt(script, beats, frame);
 	return (
-		<Stage3D width={1080} height={1920} {...stage} camera={toStage(c)} polish={{...POLISH, ...((stage as {polish?: object}).polish ?? {}), motion: cameraBlur(camAt, frame)}} lowPoly avoid clearView>
+		<Stage3D width={1080} height={1920} {...stage} camera={toStage(c)} polish={{...POLISH, ...((stage as {polish?: object}).polish ?? {}), motion: frame < 8 ? undefined : cameraBlur(camAt, frame)}} lowPoly avoid clearView>
 			<SetPiece set={b.shot.set} frame={f} mood={tod.mood} lamps={tod.lamps} />
 			{b.shot.weather === 'rain' ? <Rain center={add(a.hero, [0, 0, -2])} frame={f} /> : null}
 			{b.shot.weather === 'snow' ? <Snow center={add(a.hero, [0, 0, -2])} frame={f} /> : null}

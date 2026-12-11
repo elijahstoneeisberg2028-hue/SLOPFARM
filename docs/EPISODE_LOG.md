@@ -112,3 +112,6 @@ Preset us-deadpan-comedy voice (no pitch shift, tempo 1.2), 34.4 s, 11 beats: Ch
 - Money Mistakes #50 "Hold Your Breath" RENDERED, NOT POSTED (9 Dec 2026, owner: 'do 5', Blink formula): samples/money-mistakes-50-breath.mp4 (20.6 s, 619 frames) from samples/breath/ + scenes/Breath3D.tsx + compositions/Breath.tsx (tension.wav = accelerating heartbeat + dropout + stab from make_music_horror.py; heartbeat-synced tunnel vignette; Chewbert in every background, closer each scene; hard-cut face jump scare; meme/channel poster easter eggs). Planned title 'You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.'
 
 - You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.: uploaded 2026-12-09 (now) https://youtu.be/DFnxaYIoxz4 — samples/money-mistakes-50-breath.mp4
+
+- You Get 1 Bitcoin Every Time Your Heart Beats. Only in 2010.: uploaded 2026-12-10 (2026-12-11T01:08:00Z) https://youtu.be/ug7yTsBEj6o — samples/money-mistakes-51-beatcoin.mp4
+- #51 Beatcoin made PUBLIC early on 10 Dec 2026 at the owner's request (schedule cleared); channel comment posted (owner pins it).
