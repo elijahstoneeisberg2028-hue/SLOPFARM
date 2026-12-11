@@ -326,7 +326,7 @@ export const facadeTexture = (o: {wall: WallKind; color: string; cols: number; r
 	return out;
 };
 const facadeMatCache = new Map<string, THREE.MeshStandardMaterial>();
-const facadeMat = (o: Parameters<typeof facadeTexture>[0]) => {
+export const facadeMat = (o: Parameters<typeof facadeTexture>[0]) => {
 	const key = JSON.stringify(o);
 	let m = facadeMatCache.get(key);
 	if (!m) {

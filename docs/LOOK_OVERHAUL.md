@@ -935,3 +935,24 @@ Showcase composition `AreasShowcase` (10 cards, 3 s each, one `CityBlock` line e
 ```
 node tools/stills.cjs AreasShowcase out/areas 0.4 45 135 225 315 405 495 585 675 765 855
 ```
+
+### Step 7: new buildings (section 5.1-5.6 and 6B item 37) — built
+
+New files `src/components/three/kit/Interiors3D.tsx` and `src/components/three/kit/Exteriors3D.tsx`, all opt-in:
+
+- **Interiors (5.1-5.6):** six open-front sets at human scale (16 x 12 x 4.5 m, camera from +Z), one line each: `<Interior kind="casino" frame={frame} />`. `INTERIORS[kind]` gives the hero's spot and facing, a backdrop colour and two camera moves (wide, close).
+  - `<Hospital>`: ward beds with patients, `<HeartMonitor>` with a sweeping trace (and a `flatline` frame), IV stands, swaying curtains, gurney, crash cart, wheelchairs, lit X-ray box, a GET WELL balloon, nurses' station, TAKE A NUMBER with NOW SERVING counting up, waiting chairs, vending machine, QUIET PLEASE, numbered doors, sanitiser and the clipboard bill.
+  - `<Casino>`: rows of `<SlotMachine>`s (chase lights, reels that stop one by one, a lever), `<RouletteTable>` (the wheel spins, the ball circles, drops and rides the wheel with no jump), poker and blackjack `<CardTable>`s with a dealer in a vest, cashier cage, a JACKPOT number rolling up, bar, VIP rope, patterned red carpet, chandeliers, mirrored pillars, a gold statue, dome camera, NO CLOCKS.
+  - `<FastFood>`: tills with staff, lit menu board, kiosk, ORDER number screen, bell and bags, NOW HIRING, `<Fryer>` with bubbling oil and a basket that lifts, grill with smoke, soda fountain, trays, sauces, drive-through window with a headset, booths, ball pit, burger mascot, THANK YOU bin with a swinging flap, wet-floor sign, checker floor.
+  - `<Gym>`: `<Treadmill>`s (one with a runner dripping sweat), bench press, squat rack, pull-up bar, swinging punching bag, turning fan, dumbbell rack, plates, kettlebells, mats, mirror wall, rubber floor, NO PAIN NO GAIN poster, speaker, sports TV, front desk with a card scanner that glows, towels, lockers, fountain, protein bar.
+  - `<Terminal>`: check-in desks with belts, a `<DeparturesBoard>` whose rows flip one at a time, trolleys, security belt and arch, a `<Carousel>` with suitcases going round, LOST BAGGAGE, gate desk and joined seats, charging post, duty-free, coffee, a moving walkway, windows onto parked jets, a pilot, crew and a cleaner walking loops.
+  - `<NewsStudio>`: curved news desk with GOAT NEWS, two anchors, headline screens, a seamless scrolling ticker, weather map, green screen, `<StudioCamera>`s with tally lights, teleprompter, light grid, boom mic, cables, ON AIR light, control room behind glass with a director in headphones, makeup mirror, a `<WallClock>` with moving hands.
+  - Patterned floors are drawn once and cached: `floorMat('lino' | 'checker' | 'carpet' | 'rubber' | 'terrazzo' | 'tile' | 'studio')`.
+- **Exteriors (6B 37):** street-scale buildings that drop into `CityBlock` / `MainStreet`: `<GlassTower tint="blue" | "green">`, `<LandmarkTower>` (stepped, with a spire, lit ledges and a slow red light at night), `<OfficeBlock logo="NOPE CORP">` (revolving door, planters), `<WalkUps>`, `<HospitalBuilding>` (red cross, EMERGENCY bay, ambulance), `<PoliceStation>` (blue lamps, patrol cars, flag), `<FireStation>` (bay doors that roll up with `open`, a truck that rolls out with `rollOut`), `<School>` (clock, flag, fence, bus, kids), `<Church>` (steeple, bell that swings with `ring`, round coloured window), `<ParkingGarage>` (decks with cars, ramp, barrier arm, price sign), `<DriveThru>` (a queue of cars that creeps forward a car length at a time, glowing speaker box, OPEN LATE pole sign), `<GasStation>` (canopy lights, pumps, a customer, a price board that creeps up). One line each: `<Exterior kind="fire" frame={frame} night />`; `EXTERIOR_CAMS[kind]` gives a street-height camera. Windows use the shared cached facade textures (`facadeMat` is now exported from Streets3D; nothing else there changed).
+- **No pops:** blinking things fade over several frames (beacons, chase lights, card scanner, bin flap); the departures board changes a row's words at the thinnest point of its flip; cars leaving the drive-through queue slide down out of sight; grill smoke grows and shrinks to nothing.
+
+Showcase composition `BuildingsShowcase` (19 cards, 3 s each: six interiors with the hero standing in each, then 13 exteriors, the last three at night). Checks: `npx tsc --noEmit` clean; frame-by-frame script: roulette ball at most 0.07 m a frame, drive-through cars at most 0.24 m a frame with no jumps above ground, departures board text only changes while a row is folded. No renders here; stills on the PC:
+
+```
+node tools/stills.cjs BuildingsShowcase out/buildings 0.4 45 135 225 315 405 495 585 675 765 855 945 1035 1125 1215 1305 1395 1485 1575 1665
+```
