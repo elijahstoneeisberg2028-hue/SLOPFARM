@@ -904,3 +904,18 @@ Showcase composition `MovesShowcase` (16 cards, 2.5 s each). Checks: `npx tsc --
 ```
 node tools/stills.cjs MovesShowcase out/moves 0.4 40 115 190 265 340 415 490 565 640 715 790 865 940 1015 1090 1165
 ```
+
+### Step 5: streets and city life (section 6A-6D, items 24-53) — built
+
+New file `src/components/three/kit/Streets3D.tsx`, all opt-in, pure functions of the frame with fixed seeds. A street runs along X with the road on z = 0 and building fronts facing +Z.
+
+- **6A light:** `<CitySky time>` (blue-to-pale gradient dome for morning, midday, golden, night), `<SunDisc>`, `<GlassGlint>` (swells and fades over 40 frames), `<LightPool>` (lamp, headlight and shop-window light on the ground without extra real lights), `cityGrade(time)` picks the matching colour grade.
+- **6B buildings:** `FACADE_COLORS` (12 colours), `JOKE_SHOPS` (LOANS 4 GOATS, BROKE BURGER, BANK OF NOPE and more), `facadeTexture` (brick, concrete, glass or plaster with a window grid; by day curtains, blinds, plants and the odd person; at night about 40 % of windows lit warm or cool), `<Storefront>` (striped awning, sign, glass, stocked shelves, door, OPEN sign), `<RoofKit>` (AC units with turning fans, vents, antenna, dish, roof door, thick railings, optional solar, helipad, pigeons), `<FireEscape>`, `<Balcony>`, `<WindowAC>`, `<Drainpipe>`, `<StreetBuilding>` (all of it in one line, with a cheap `far` version) and `<BuildingRow>`.
+- **6C streets:** `<Road>` (grain, patches, double yellow, lane dashes, bike lanes, manholes, kerb drains), `<LaneArrow>` with stop line, `<Crosswalk>`, `<Sidewalk>` (raised kerb, tiles, cracks, gum, ramps with yellow tactile pads), `lightPhase` + `<TrafficLight>` (lamps fade over 3 frames), `<WalkSignal>`, `<StopSign>`, `<StreetNameSign>`, `<StreetBench>`, `<RecycleBin>`, `<NewspaperBox>`, `<Hydrant>`, `<BikeRack>` with bikes, `<ParkingMeter>`, `<Bollard>`, `<PhoneBooth>`, `<BusStop>` with an ad, `<PlanterTree>` (3 shapes, 2 greens, gentle sway), `<Bush>`, `<FlowerBox>`, `<GrassStrip>`, `<PolesAndWires>` (thick sagging wires that won't shimmer), `<ParkedCars>`, `<StreetLight>`, `<Leaves>`, `<PaperCup>`, `<HoleBarrier>`, `<Scaffolding>`.
+- **6D life:** `<SidewalkLife>` (walkers both ways on phones, with bags, dogs on leads, joggers, kids; each fades in and out over 3 m at the loop ends so nobody pops), `trafficSim` + `<StreetTraffic>` (cars speed up, keep their gap, stop at amber or red and go on green; simulated from frame 0 so it never jumps; brake lights when slow), `<Van kind>` (delivery, food truck, police, ambulance, fire truck, garbage truck, ice cream truck, bus, taxi; siren bars alternate smoothly, never strobe), `<DeliveryScooter>`, `<Clouds>`, `<Plane>`, `<Helicopter>` (soft rotor disc, slow blades), `<Blimp>`, `<SpinningSign>`, `<ManholeSteam>`, `<VendorFlip>`, `StreetFlag`, and `streetMoment` (the whole street freezes, stares, runs, cheers or turns together, cued by distance with scatter; pass `moment` to `SidewalkLife`).
+
+Showcase composition `StreetsShowcase` (11 cards, 3 s each, one street): midday, golden hour, night, storefronts, rooftops, red means stop, city vehicles, sky life, street furniture, everyone runs, everyone stares. Checks: `npx tsc --noEmit` clean; a frame-by-frame script found no jumps in traffic (largest step 0.37 m at 11 m/s), no car crossing the stop line on red, walkers moving at most 0.1 m a frame with fades of at most 0.05 a frame, and traffic lamps changing over 3 frames (the red lamp popped off at the end of its cycle; fixed). No renders here; stills on the PC:
+
+```
+node tools/stills.cjs StreetsShowcase out/streets 0.4 45 135 225 315 405 495 585 675 765 855 945
+```
