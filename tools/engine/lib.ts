@@ -4,7 +4,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import {ACTS, CAMS, ENGAGE_KINDS, FORMAT, PROPS, SETS, TIMES, beatsOf, hasOpener, hasReveal, hasSignature, isMoneyWord, moneyIn, offerOf, openerOf, estimateTimeline, markedWords, norm, stakeOf, type EngineScene, type EngineScript, type EngineShot, type Timeline} from '../../src/engine/plan';
+import {ACTS, CAMS, ENGAGE_KINDS, FORMAT, PROPS, SETS, TIMES, beatsOf, hasOpener, hasReveal, hasSignature, isMoneyWord, isRoom, moneyIn, offerOf, openerOf, estimateTimeline, markedWords, norm, stakeOf, type EngineScene, type EngineScript, type EngineShot, type SetKind, type Timeline} from '../../src/engine/plan';
 
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../..');
 export const ENGINE_DIR = path.join(ROOT, 'engine');
@@ -373,6 +373,45 @@ const SFX: Partial<Record<NonNullable<EngineShot['act']>, [string, number]>> = {
 	cheer: ['chaching', 0.45],
 	rain: ['chaching', 0.4],
 	chase: ['zoom', 0.4],
+	shock: ['impact', 0.5],
+	sad: ['sadtrombone', 0.3],
+	walk: ['impact', 0.35],
+	stand: ['impact', 0.4],
+	'goat-pitch': ['impact', 0.3],
+};
+/** Every hit gets an impact sound: acts with no sound of their own get this one. */
+const IMPACT: [string, number] = ['impact', 0.45];
+
+/** Background sound bed for each set (files made by tools/sfx/make_sfx.py), with its volume. */
+const AMBIENCE: Record<SetKind, [string, number]> = {
+	street: ['cityamb', 0.1], city: ['cityamb', 0.12], skyline: ['wind', 0.1], industrial: ['cityamb', 0.08], suburb: ['birds', 0.1],
+	beach: ['waves', 0.12], ocean: ['waves', 0.14], tower: ['wind', 0.1], stadium: ['crowdamb', 0.14],
+	bank: ['murmur', 0.1], shop: ['murmur', 0.09], office: ['murmur', 0.07], museum: ['murmur', 0.06], laundromat: ['washer', 0.1],
+	living: ['roomtone', 0.08], bedroom: ['roomtone', 0.07], kitchen: ['roomtone', 0.08],
+};
+
+/** NEW PLACE EVERY STEP: the ladder from small places to absurdly big ones (owner's review, Dec 11). */
+const LADDER: SetKind[][] = [
+	['bedroom', 'kitchen', 'living', 'laundromat', 'shop'],
+	['street', 'bank', 'office', 'museum', 'suburb'],
+	['city', 'stadium', 'tower', 'skyline', 'ocean'],
+];
+const OUTDOOR: SetKind[] = ['street', 'suburb', 'beach', 'industrial', 'city', 'ocean', 'tower', 'stadium'];
+
+/** A sign written for the joke ("WORLD RECORD", "SOLD OUT", a price tag) from what the line says, or none. */
+export const signFor = (text: string): string | undefined => {
+	const t = text.replace(/\*/g, '').toLowerCase();
+	if (/\b(world record|record|fastest|biggest|longest)\b/.test(t)) return 'WORLD RECORD';
+	if (/\bsold out\b/.test(t)) return 'SOLD OUT';
+	if (/\b(bankrupt|bankruptcy)\b/.test(t)) return 'BANKRUPT';
+	if (/\b(closed|closes|shut down)\b/.test(t)) return 'CLOSED';
+	if (/\b(winner|wins|won|champion)\b/.test(t)) return 'WINNER';
+	if (/\b(debt|owe|owes|loan)\b/.test(t)) return 'DEBT';
+	if (/\b(sale|discount|half off|% off)\b/.test(t)) return 'SALE';
+	if (/\bfree\b/.test(t)) return 'FREE';
+	const m = moneyIn(text);
+	if (m !== undefined && /\b(buy|buys|bought|price|costs?|for \$|pays?|paid|sells?|sold)\b/.test(t)) return `$${m.toLocaleString('en-US')}`;
+	return undefined;
 };
 
 const pickHit = (sc: EngineScene) => {
@@ -402,6 +441,9 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 	let money: number | undefined;
 	const firstStake = stakeOf(s.scenes[0]?.text ?? '')?.amount ?? moneyIn(s.scenes[0]?.text ?? '');
 	const twistAt = s.scenes.findIndex((x) => x.twist || x.reveal || hasReveal(x.text));
+	let prevSet: SetKind | undefined;
+	const usedSets = new Set<SetKind>();
+	const isRoomSet = (x?: SetKind) => x !== undefined && isRoom(x);
 	const scenes = s.scenes.map((sc, i): EngineScene & {shot: EngineShot} => {
 		const t = sc.text.replace(/\*/g, '').toLowerCase();
 		const sh: EngineShot = {...(sc.shot ?? {})};
@@ -456,6 +498,7 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 			[/\b(water tower|tower|flood|floods)\b/, 'tower'],
 			[/\b(house|suburb|neighbou?r|yard|backyard)\b/, 'suburb'],
 			[/\b(factory|warehouse|industrial|port)\b/, 'industrial'],
+			[/\b(stadium|arena|race|races|racing|olympics?|marathon|sprint|world record|finish line|running track|the track)\b/, 'stadium'],
 			[/\b(the whole (city|country|world|planet)|every city|the world|the country|skyline)\b/, 'skyline'],
 			[/\b(city|downtown|everyone|everybody|the whole town|traffic|highway)\b/, 'city'],
 		];
@@ -469,14 +512,37 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 			sh.set = has(/\b(ocean|sea)\b/) ? 'ocean' : has(/\b(world|planet|country|billion|trillion)\b/) ? 'skyline' : 'city';
 			notes.push(`escalation: "${sc.id}" plays on the ${sh.set} set`);
 		}
-		if (sh.set === 'skyline' || sh.set === 'city') sh.cam ??= i % 2 ? 'aerial' : 'worm';
+		// NEW PLACE EVERY STEP: a line that names no place moves on to the next place on the ladder (small rooms first,
+		// then the street and the bank, then giant places), never the place before it, and never a room for a chase.
+		if (!sh.set && i > 0 && i < n - 1) {
+			const u = twistAt > 0 ? Math.min(1, i / twistAt) : i / Math.max(1, n - 1);
+			const tier = u < 0.34 ? 0 : u < 0.75 ? 1 : 2;
+			const runs = sh.act === 'chase' || sh.act === 'crash';
+			const pool = (runs ? [...LADDER[1]!, ...LADDER[2]!].filter((x) => OUTDOOR.includes(x)) : LADDER[tier]!).filter((x) => x !== prevSet);
+			const fresh = pool.filter((x) => !usedSets.has(x));
+			const from = fresh.length ? fresh : pool;
+			sh.set = from[Math.abs((s.seed ?? 1) * 7 + i * 3) % from.length]!;
+			notes.push(`new place: "${sc.id}" moves to the ${sh.set} set`);
+		}
+		if (sh.set === 'skyline' || sh.set === 'city' || sh.set === 'stadium') sh.cam ??= i % 2 ? 'aerial' : 'worm';
 		else if (sh.set === 'tower' || sh.set === 'ocean') sh.cam ??= 'worm';
 		sh.cam ??= rotation[r++ % rotation.length];
 		// CUT on the stressed word: longer lines get a second, closer angle on the hit word
 		const words = sc.text.split(/\s+/).filter(Boolean).length;
 		if (i > 0 && words >= 8 && !sc.twist && !reveal && !['chase', 'goat-pitch', 'goat-rich', 'crash'].includes(sh.act ?? '')) sh.cut ??= true;
 		// CROWD: crowds chant at a big money moment and cheer when the hero wins
+		if (has(/\b(dogpile|dog pile|pile on|piles on|tackle|tackles|jump on|jumps on)\b/)) sh.crowd ??= 'dogpile';
+		else if (has(/\b(stampede|everyone runs|everybody runs|rush|rushes|run for it)\b/)) sh.crowd ??= 'run';
+		else if (has(/\b(turns? to look|everyone (turns|looks|stares)|everybody (turns|looks|stares)|silence|goes quiet|stares?)\b/)) sh.crowd ??= 'turn';
 		if (has(/\b(crowd|everyone|everybody|people|fans|town)\b/)) sh.crowd ??= sh.act === 'cheer' ? 'cheer' : sh.money !== undefined || mNow !== undefined ? 'chant' : 'point';
+		if (sh.set === 'stadium' && i > 0) sh.crowd ??= sh.act === 'cheer' || sh.act === 'goat-rich' ? 'cheer' : 'stare';
+		// CROWDS OF HUNDREDS: outside, any crowd also fills the background with hundreds of people
+		if (sh.crowd && !isRoomSet(sh.set)) sh.bigCrowd ??= true;
+		// SIGNS: a sign written for the joke stands in the scene
+		if (sh.sign === undefined) {
+			const sg = signFor(sc.text);
+			if (sg) sh.sign = sg;
+		}
 		if (i === 0) {
 			sh.set ??= 'street';
 			sh.time ??= 'day';
@@ -505,15 +571,40 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 			}
 		}
 		if (reveal) out.reveal = true;
+		if (sh.set) {
+			prevSet = sh.set;
+			usedSets.add(sh.set);
+		}
 		return out;
 	});
 	const sfx = [...(s.sfx ?? [])];
+	// IMPACT ON EVERY HIT: each line's hit word gets a sound (the act's own, or an impact), and every change of place
+	// gets a quick swish on the cut.
+	let lastSet: SetKind | undefined;
 	for (const sc of scenes) {
-		const e = SFX[sc.shot.act!];
-		if (!e || !sc.shot.hit) continue;
-		if (sfx.some((x) => x[1] === sc.id && x[0] === e[0])) continue;
+		const set = sc.shot.set ?? lastSet ?? 'street';
+		if (lastSet !== undefined && set !== lastSet && !sfx.some((x) => x[1] === sc.id && x[0] === 'swish')) sfx.push(['swish', sc.id, null, 0, 0.3]);
+		lastSet = set;
+		const e = SFX[sc.shot.act!] ?? IMPACT;
+		if (!sc.shot.hit) continue;
+		if (sfx.some((x) => x[1] === sc.id && x[2] !== null)) continue; // the line already has a sound on a word
 		sfx.push([e[0], sc.id, sc.shot.hit, 0, e[1]]);
 		notes.push(`sound "${e[0]}" on "${sc.shot.hit}" (${sc.id})`);
+	}
+	// BACKGROUND SOUND for each place: one bed per kind of place, playing only under its lines.
+	let ambience = s.ambience;
+	if (!ambience) {
+		const beds = new Map<string, [number, string[]]>();
+		let cur: SetKind = 'street';
+		for (const sc of scenes) {
+			cur = sc.shot.set ?? cur;
+			const [f, v] = AMBIENCE[cur];
+			const e = beds.get(f) ?? [v, []];
+			e[1].push(sc.id);
+			beds.set(f, e);
+		}
+		ambience = [...beds].map(([f, [v, ids]]) => [f, v, ids] as [string, number, string[]]);
+		notes.push(`background sound: ${ambience.map((x) => x[0]).join(', ')}`);
 	}
 	let post = s.post;
 	if (post && !post.description.includes(FORMAT.tagline)) {
@@ -533,7 +624,7 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		music = 'tension';
 		notes.push('music "tension": heartbeat bed, silence before the reveal, then the lunge');
 	}
-	return {script: {...s, comp: 'EngineEpisode', opener: kind, scenes, sfx, ...(music ? {music} : {}), ...(counter ? {counter} : {}), ...(post ? {post} : {})}, notes};
+	return {script: {...s, comp: 'EngineEpisode', opener: kind, scenes, sfx, ambience, ...(music ? {music} : {}), ...(counter ? {counter} : {}), ...(post ? {post} : {})}, notes};
 };
 
 export const timelineFor = (dir: string, s: EngineScript): Timeline => {

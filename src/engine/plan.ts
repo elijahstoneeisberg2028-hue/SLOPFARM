@@ -10,15 +10,15 @@
  * laundromat, museum) and giant-scale sets for "it got huge" beats (ocean, tower = a water tower over the city,
  * skyline = the whole city from above).
  */
-export const SETS = ['street', 'suburb', 'beach', 'industrial', 'city', 'living', 'office', 'shop', 'bedroom', 'kitchen', 'bank', 'laundromat', 'museum', 'ocean', 'tower', 'skyline'] as const;
+export const SETS = ['street', 'suburb', 'beach', 'industrial', 'city', 'living', 'office', 'shop', 'bedroom', 'kitchen', 'bank', 'laundromat', 'museum', 'ocean', 'tower', 'skyline', 'stadium'] as const;
 export const ROOM_SETS = ['living', 'office', 'shop', 'bedroom', 'kitchen', 'bank', 'laundromat', 'museum'] as const;
-export const GIANT_SETS = ['ocean', 'tower', 'skyline'] as const;
+export const GIANT_SETS = ['ocean', 'tower', 'skyline', 'stadium'] as const;
 export const isRoom = (s: string) => (ROOM_SETS as readonly string[]).includes(s);
 export const isGiant = (s: string) => (GIANT_SETS as readonly string[]).includes(s);
 export const TIMES = ['day', 'golden', 'dusk', 'night'] as const;
 /** worm = worm's-eye (ground level, looking up); aerial = high above, looking down (for "it got huge" beats). */
 export const CAMS = ['push', 'crash', 'orbit', 'chase', 'wide', 'low', 'skydive', 'whip', 'scare', 'worm', 'aerial'] as const;
-export const CROWD_MODES = ['stroll', 'gather', 'stare', 'point', 'flee', 'chant', 'cheer'] as const;
+export const CROWD_MODES = ['stroll', 'gather', 'stare', 'point', 'flee', 'chant', 'cheer', 'run', 'turn', 'dogpile'] as const;
 export const ACTS = ['stand', 'cheer', 'shock', 'goat-in', 'goat-eats', 'goat-pitch', 'goat-rich', 'chase', 'trip', 'smash', 'spill', 'pour', 'rain', 'crash', 'walk', 'sad'] as const;
 
 /**
@@ -79,6 +79,10 @@ export type EngineShot = {
 	crowd?: (typeof CROWD_MODES)[number];
 	/** cut to a second, closer angle on the hit word (stressed word); the planner turns it on for longer lines */
 	cut?: boolean;
+	/** a sign written for this joke, standing in the scene beside the hero ("WORLD RECORD", "SOLD OUT"); "$..." draws a price tag */
+	sign?: string;
+	/** a crowd of hundreds behind the near crowd (outdoor sets; the planner turns it on with any crowd outside) */
+	bigCrowd?: boolean;
 };
 
 /** `beat`: a short silence before one word of the line (a pause before the punchline), as "word" (0.3 s) or ["word", seconds]. */
@@ -115,6 +119,9 @@ export type EngineScript = {
 	look?: {creep?: boolean; coldAfterTwist?: boolean; moneyPile?: boolean};
 	/** '2010': the 2010 series (old shop signs, Bitcoin at 8 cents on a price board, older cars on the street). */
 	era?: '2010';
+	/** Background sound beds: [file in public/audio/comedy, volume, scene ids it plays under (all when missing)].
+	 * The planner fills it from each line's set (bank chatter, crowd roar, waves...). */
+	ambience?: Array<[string, number] | [string, number, string[]]>;
 };
 export const ENGAGE_KINDS = ['question', 'choice', 'part2'] as const;
 export type EngageKind = (typeof ENGAGE_KINDS)[number];
