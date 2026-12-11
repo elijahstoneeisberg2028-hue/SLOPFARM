@@ -31,6 +31,10 @@ export type VideoRecord = {
 	goat?: number; // its "Goat: N" number
 	views24?: number; // views 24 h after posting (YouTube Studio)
 	views48?: number; // views 48 h after posting (YouTube Studio)
+	stayed24?: number; // stayed % at 24 h and 48 h (YouTube Studio), so both checks sit side by side in one sheet
+	stayed48?: number;
+	apv24?: number; // average % viewed at 24 h and 48 h
+	apv48?: number;
 	studio?: {apv?: number; views?: number; date: string}; // numbers typed in from YouTube Studio win over the API
 	/** API stand-in for "stayed to watch": engagedViews / views (views counts every start incl. swipe-aways). */
 	engagedPct?: number;
@@ -90,9 +94,9 @@ export const openerFor = (pb: Playbook, goat: number): 'deal' | 'you' => pb.abTe
 
 /** One row per posted Short: engine/scoreboard.csv (open it in Sheets or Excel). Studio numbers win over the API. */
 export const scoreboardCsv = (pb: Playbook) => {
-	const head = ['goat', 'dir', 'title', 'opener', 'formula', 'stayed', 'apv', 'views', 'views24', 'views48', 'comments', 'likes', 'subs', 'updated'];
+	const head = ['goat', 'dir', 'title', 'opener', 'formula', 'stayed', 'apv', 'views', 'stayed24', 'apv24', 'views24', 'stayed48', 'apv48', 'views48', 'comments', 'likes', 'subs', 'updated'];
 	const esc = (v: unknown) => (v === undefined || v === null ? '' : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
-	const rows = [...pb.videos].sort((a, b) => (a.goat ?? 0) - (b.goat ?? 0)).map((v) => [v.goat, v.dir, v.title, v.opener, featuresOf(v.hook).join(' '), v.stayed, v.studio?.apv ?? v.apv, v.studio?.views ?? v.views, v.views24, v.views48, v.comments, v.likes, v.subs, v.updated].map(esc).join(','));
+	const rows = [...pb.videos].sort((a, b) => (a.goat ?? 0) - (b.goat ?? 0)).map((v) => [v.goat, v.dir, v.title, v.opener, featuresOf(v.hook).join(' '), v.stayed, v.studio?.apv ?? v.apv, v.studio?.views ?? v.views, v.stayed24, v.apv24, v.views24, v.stayed48, v.apv48, v.views48, v.comments, v.likes, v.subs, v.updated].map(esc).join(','));
 	fs.writeFileSync(path.join(ENGINE_DIR, 'scoreboard.csv'), [head.join(','), ...rows].join('\n') + '\n');
 };
 
@@ -235,7 +239,6 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 			if (sh?.hit && !markedWords(sc.text).some((w) => norm(w.text) === norm(sh.hit!))) err(`Line "${sc.id}": hit word "${sh.hit}" is not in the line.`);
 		}
 	}
-	if (s.scenes.some((x) => x.shot?.money !== undefined) && !s.counter) warn('Lines set money but there is no "counter" label.');
 	if (!s.engage) warn('No "engage" ending: add a question, an A-or-B choice or a part-two nudge so viewers comment and subscribe.');
 	else {
 		if (!ENGAGE_KINDS.includes(s.engage.kind)) err(`engage.kind must be one of ${ENGAGE_KINDS.join(', ')}.`);
@@ -297,11 +300,22 @@ export const timingChecks = (s: EngineScript, tl: Timeline): Check[] => {
 		const hs = secOf(tl, tl.scenes[next]!);
 		if (hs > 3.2) out.push({level: 'warn', msg: `The hook line runs ${hs.toFixed(2)} s${est}: aim for 3 s or less (the demo hook ran 3.86 s).`});
 	}
-	// Frame 0: hero on screen (always), money number on screen (the counter shows from frame 0; no labels or chips, owner Dec 2026), camera already moving.
+	// Frame 0: hero on screen (always), money on screen (a cash stack in the 3D scene from frame 0, in both openers;
+	// captions are the only overlay, owner Dec 2026), camera already moving.
 	const stake = stakeOf(s.scenes[0]?.text ?? '');
-	if (!s.counter) out.push({level: 'warn', msg: 'Frame 0: no money counter, so no money is on screen at frame 0 (plan --write adds one).'});
-	else if (!stake) out.push({level: 'warn', msg: 'Frame 0: the hook names no amount, so the counter starts empty.'});
-	else out.push({level: 'ok', msg: `Frame 0: hero and the money number on screen; the hook's stake is ${stake.amount.toLocaleString('en-US')}${stake.per ? ' / ' + stake.per : ''}.`});
+	if (!stake) out.push({level: 'warn', msg: 'Frame 0: the hook names no amount: say the money in the first line ("You get $1,000 every time...").'});
+	else out.push({level: 'ok', msg: `Frame 0: hero and a cash stack on screen; the hook's stake is ${stake.amount.toLocaleString('en-US')}${stake.per ? ' / ' + stake.per : ''}.`});
+	// Escalation: the money should climb from the hook toward the twist (small to absurdly big).
+	{
+		const twistI = s.scenes.findIndex((x) => x.twist || x.reveal || hasReveal(x.text));
+		const upTo = twistI > 0 ? s.scenes.slice(0, twistI) : s.scenes;
+		const vals = upTo.map((x) => x.shot?.money ?? moneyIn(x.text)).filter((v): v is number => v !== undefined && v > 0);
+		const drop = vals.findIndex((v, i) => i > 0 && v < vals[i - 1]! * 0.5);
+		if (vals.length >= 2 && vals.every((v) => v <= vals[0]!)) out.push({level: 'ok', msg: 'Escalation: a losing story (the money drains from the hook), so the losses carry the build.'});
+		else if (vals.length >= 2 && drop > 0) out.push({level: 'warn', msg: `Escalation: the money drops from ${vals[drop - 1]!.toLocaleString('en-US')} to ${vals[drop]!.toLocaleString('en-US')} before the twist; hits keep climbing until the twist.`});
+		else if (vals.length >= 2 && vals[vals.length - 1]! < vals[0]! * 10) out.push({level: 'warn', msg: `Escalation: the money only goes from ${vals[0]!.toLocaleString('en-US')} to ${vals[vals.length - 1]!.toLocaleString('en-US')} before the twist; hits end at least 10x bigger (absurdly big).`});
+		else if (vals.length >= 2) out.push({level: 'ok', msg: `Escalation: ${vals[0]!.toLocaleString('en-US')} up to ${vals[vals.length - 1]!.toLocaleString('en-US')} before the twist.`});
+	}
 	const cam0 = s.scenes[0]?.shot?.cam;
 	if (s.scenes[0]?.shot?.act !== 'goat-pitch' && cam0 === 'wide') out.push({level: 'warn', msg: 'Frame 0: the hook camera is "wide" (barely moves); use push, crash, whip or orbit so the frame is moving at 0.'});
 	// Re-hooks: something new must happen at least every ~3 s.
@@ -377,6 +391,8 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 	let r = 0;
 	const kind = openerOf(s);
 	let money: number | undefined;
+	const firstStake = stakeOf(s.scenes[0]?.text ?? '')?.amount ?? moneyIn(s.scenes[0]?.text ?? '');
+	const twistAt = s.scenes.findIndex((x) => x.twist || x.reveal || hasReveal(x.text));
 	const scenes = s.scenes.map((sc, i): EngineScene & {shot: EngineShot} => {
 		const t = sc.text.replace(/\*/g, '').toLowerCase();
 		const sh: EngineShot = {...(sc.shot ?? {})};
@@ -415,10 +431,42 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 			sh.set ??= first.set ?? 'street';
 			sh.time ??= first.time ?? 'day'; // same look as frame 0 so the loop is seamless
 		}
+		// Sets from what the line says (rooms, then outdoor, then giant scale). A line with no match keeps the last set.
+		const SET_WORDS: Array<[RegExp, EngineShot['set']]> = [
+			[/\b(laundry|laundromat|washer|washing machine|dryer|socks?)\b/, 'laundromat'],
+			[/\b(bank|banks|loan|loans|vault|teller|atm|savings account)\b/, 'bank'],
+			[/\b(museum|painting|paintings|exhibit|gallery)\b/, 'museum'],
+			[/\b(office|boss|job|meeting|coworkers?|desk|salary|paycheck)\b/, 'office'],
+			[/\b(couch|sofa|tv|netflix|living room|movie night)\b/, 'living'],
+			[/\b(shop|store|mall|checkout|cashier|groceries|grocery)\b/, 'shop'],
+			[/\b(bed|bedroom|sleep|sleeps|asleep|wakes? up|alarm|nap)\b/, 'bedroom'],
+			[/\b(kitchen|fridge|cook|cooks|dinner|breakfast|oven)\b/, 'kitchen'],
+			[/\b(ocean|sea|wave|waves)\b/, 'ocean'],
+			[/\b(beach|sand)\b/, 'beach'],
+			[/\b(water tower|tower|flood|floods)\b/, 'tower'],
+			[/\b(house|suburb|neighbou?r|yard|backyard)\b/, 'suburb'],
+			[/\b(factory|warehouse|industrial|port)\b/, 'industrial'],
+			[/\b(the whole (city|country|world|planet)|every city|the world|the country|skyline)\b/, 'skyline'],
+			[/\b(city|downtown|everyone|everybody|the whole town|traffic|highway)\b/, 'city'],
+		];
+		const setHit = SET_WORDS.find(([re]) => has(re));
+		if (setHit) sh.set ??= setHit[1];
+		// ESCALATION: small to absurdly big. Before the twist, a line whose money is 100x the opening stake (or that says
+		// "billion", "the whole world"...) plays on a giant set, seen from above or from the ground looking up.
+		const mNow = moneyIn(sc.text);
+		const huge = has(/\b(billion|billions|trillion|the whole|entire|the world|every single|everyone on earth)\b/) || (mNow !== undefined && firstStake !== undefined && firstStake > 0 && mNow >= firstStake * 100 && mNow >= 1e6);
+		if (huge && i > 0 && (twistAt < 0 || i < twistAt) && !sh.set) {
+			sh.set = has(/\b(ocean|sea)\b/) ? 'ocean' : has(/\b(world|planet|country|billion|trillion)\b/) ? 'skyline' : 'city';
+			notes.push(`escalation: "${sc.id}" plays on the ${sh.set} set`);
+		}
+		if (sh.set === 'skyline' || sh.set === 'city') sh.cam ??= i % 2 ? 'aerial' : 'worm';
+		else if (sh.set === 'tower' || sh.set === 'ocean') sh.cam ??= 'worm';
 		sh.cam ??= rotation[r++ % rotation.length];
-		if (has(/\bbeach|ocean|sand\b/)) sh.set ??= 'beach';
-		else if (has(/\bhouse|suburb|neighbou?r|yard|backyard\b/)) sh.set ??= 'suburb';
-		else if (has(/\bfactory|warehouse|industrial|port\b/)) sh.set ??= 'industrial';
+		// CUT on the stressed word: longer lines get a second, closer angle on the hit word
+		const words = sc.text.split(/\s+/).filter(Boolean).length;
+		if (i > 0 && words >= 8 && !sc.twist && !reveal && !['chase', 'goat-pitch', 'goat-rich', 'crash'].includes(sh.act ?? '')) sh.cut ??= true;
+		// CROWD: crowds chant at a big money moment and cheer when the hero wins
+		if (has(/\b(crowd|everyone|everybody|people|fans|town)\b/)) sh.crowd ??= sh.act === 'cheer' ? 'cheer' : sh.money !== undefined || mNow !== undefined ? 'chant' : 'point';
 		if (i === 0) {
 			sh.set ??= 'street';
 			sh.time ??= 'day';
@@ -438,6 +486,14 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		sh.hit ??= reveal ? 'goat' : pickHit(sc);
 		if (i > 0 && sh.money !== undefined && !sh.slowmo) sh.ramp ??= true; // a quick speed ramp on every money change
 		const out: EngineScene & {shot: EngineShot} = {...sc, shot: sh};
+		// PAUSE before the punchline: a short silence before the twist's or the reveal's hit word (not the first word)
+		if ((sc.twist || reveal) && out.beat === undefined && sh.hit) {
+			const first = norm(markedWords(sc.text)[0]?.text ?? '');
+			if (norm(sh.hit) !== first) {
+				out.beat = [sh.hit, reveal ? 0.35 : 0.25];
+				notes.push(`pause before "${sh.hit}" (${sc.id})`);
+			}
+		}
 		if (reveal) out.reveal = true;
 		return out;
 	});
