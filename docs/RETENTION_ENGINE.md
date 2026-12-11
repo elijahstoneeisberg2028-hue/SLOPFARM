@@ -56,7 +56,23 @@ The renderer keeps the captions inside the Shorts safe zone (top 12 %, bottom 20
 - **Crowd:** every crowd member gets their own hair, skin and clothes; modes `chant` (pointing, angry) and `cheer` (bouncing) join `point` and `flee`.
 - **Pauses:** `plan` adds a short `beat` silence before the twist and reveal hit words.
 - **Frame check:** `episode.py render` fails a render where the picture is mostly one colour (a wall or empty sky) for more than 0.3 s, with the time range; shorter flashes only print a note. `FRAME_CHECK=0` skips it. On the old renders it caught speedbump's empty "into orbit" sky at 3.4–4.0 s.
-- **Not done:** deadpan faces (would change how the hero and Chewbert look; waiting on the owner).
+- Deadpan faces: done in the third round (below).
+
+## Third round: the status list (Dec 11)
+
+- **A new place every story step:** `plan` gives every middle line without a set its own place. It climbs three tiers as the money grows (bedroom, kitchen, living room, laundromat, shop → street, bank, office, museum, suburb → city, stadium, tower, skyline, ocean), never repeats the place before, prefers places not used yet, and sends chases and crashes outdoors. Words still win ("bank", "stadium", "beach").
+- **Quick cut on each change of place:** the first 6 frames of a line on a new place start 22 % closer and snap out (a punch-in), and `plan` adds a `swish` on that frame.
+- **Signs for the joke:** `plan` writes `"sign"` on a shot from the line: WORLD RECORD (record, fastest, biggest), SOLD OUT, BANKRUPT, CLOSED, WINNER, DEBT, SALE, FREE, or a price tag (`"$3"`) when the line buys or prices something. The sign pops up beside the hero on the hit word. Set `"sign"` yourself to write any text.
+- **Crowds of hundreds:** `"bigCrowd": true` on an outdoor shot (set by `plan` when a line has a crowd outdoors) adds 60–300 people behind the hero, drawn as instanced figures, still doing the line's crowd action.
+- **Crowd actions:** new `crowd` modes `run` (everyone runs past), `turn` (everyone turns to look, nearest first) and `dogpile` (everyone runs in and piles on; on Chewbert when he is in the shot). `plan` picks them from words ("run", "turns to look", "dogpile", "piles on").
+- **Impact sounds:** an `impact` on every hit word that has no other sound (shock, walk-in, stand, the goat's pitch); a sad trombone on sad lines.
+- **Background sound for each place:** `ambience` entries can name the scenes they play under: `["murmur", 0.2, ["bank1", "bank2"]]`. `plan` writes one bed per place (city noise, wind up high, birds in the suburb, waves, crowd noise in the stadium, chatter in the bank, shop, office and museum, a washer hum in the laundromat, room tone at home), and the mix fades each one in and out with its scenes. New sounds in `public/audio/comedy`: impact, murmur, crowdamb, waves, washer, roomtone, birds (made by `tools/sfx/make_sfx.py`).
+- **Stadium set:** `set: "stadium"`: a running track (six lanes, finish line, hurdles), stands with hundreds of people round the far side and both ends, floodlights and a big screen. The stands do the line's crowd action (cheer by default).
+- **Bright daylight:** `time: "day"` is now a clear midday: blue gradient sky, a high white sun, a lighter grade.
+- **Deadpan faces:** the hero's resting face and Chewbert's plain face are deadpan (half-closed eyes, flat brows, flat mouth). Everything else about how they look is unchanged; reactions (shocked, angry, happy, smug, chewing) still play on the hit.
+- **Walking and running:** the leg cycle is a planted-foot gait: each foot stays put on the ground while the body passes over it, then swings forward, so feet never slide or sink. Checked numerically: 0 slide on planted feet, 4 cm hip bob walking, 6 cm running.
+- **No clipping:** each set lists its furniture as floor circles; the hero, Chewbert and the crowd are pushed clear of them every frame, crowd members keep 0.55 m apart and clear of the hero and Chewbert, and in a chase the hero runs a lane beside Chewbert instead of through him. The smoke check counts 0 overlaps over 8,772 frames on every set.
+- **Not checked here:** stills; this container can't run the renderer. Run `episode.py <dir> stills` on the PC to look at the new sets.
 
 ## Script switches (script.json)
 
@@ -70,6 +86,9 @@ The renderer keeps the captions inside the Shorts safe zone (top 12 %, bottom 20
 | `look` | `{"creep": true, "moneyPile": true, "coldAfterTwist": true}`. |
 | `era` | `"2010"` dresses the street sets as 2010. |
 | `cut` (on a shot) | Cut to a tight angle on the hit word. |
+| `sign` (on a shot) | Text on a sign beside the hero (`"WORLD RECORD"`), or a price tag (`"$3"`). |
+| `bigCrowd` (on a shot) | Hundreds of people behind the hero (outdoor sets). |
+| `ambience` | `[[sound, volume, [scene ids]]]`: a background bed under those scenes only. |
 | `take` (on a line) | Pins that take so a rebuild never swaps it (`episode.py <dir> pin` writes these). |
 
 ## "Run the video engine" (what Claude does in chat)
