@@ -985,3 +985,17 @@ node tools/stills.cjs BuildingsShowcase out/buildings 0.4 45 135 225 315 405 495
   rocket rumble, bundle drop, bill fades). Existing episodes are unchanged; everything here is opt-in.
 - Showcase: `LairShowcase` (13 cards, 55 s). Stills on the PC:
   `node tools/stills.cjs LairShowcase out/lair 0.4 60 200 280 330 390 480 600 720 830 990 1100 1200 1320 1450 1600`
+
+### Step 9: the 30 city animations (section 7) — built
+
+- **Shared tools** (`kit/CityFX3D.tsx`): a 7×7-block city (`cityLayout`, hero's house in the block south of centre) drawn by `<FxCity>` with instanced window shells, roofs, signs, lamps, trees, people, cars, birds and rooftop billboards. Everything is driven by a `CityFx` rule set: per-building windows/signs/height/tilt, per-lamp light, per-person look-up/turn/run/cheer/yawn/goat, per-lane traffic speed, billboards flipping to a poster. Walking and traffic speeds are integrated (`cumul`), so a freeze or a jam never makes anyone jump. Ripples use `wave(distance, frame, at, speed, soft)`. Sky layers: `MoneyRain`, `CoinFlood`, `Fireworks`, `Weather` (rain/snow).
+- **The thirty** (`kit/CityAnims3D.tsx`, `CITY_ANIMS` 1-30, `<CityAnim id frame start>`, `cityAnimCam`, `cityAnimLight`): blackout (hero's window last), lights on, power surge, everyone looks up (a giant gold coin), everyone turns to the hero, freeze, stampede, city applause (windows pulse), everyone yawns, goat takeover, traffic jam ripple, all-red/all-green, evacuation (police, ambulance, fire, buses with sirens), helicopter swarm with searchlights, money rain, money flood (cars and people float), bank run queues, prices ticking up, windows exploding outward with a shock ring, earthquake (sway grows with height, dust), sinking, the hero's house rising 160 m, tornado (car, cash and a cow in orbit), giant Chewbert eating the top off a tower in three bites, fireworks, billboard takeover, instant snow (roofs and streets whiten), day to night in two seconds, 2010 to 2026 time-lapse (in-world year sign, buildings go up, a few knocked down and rebuilt, trees grow), and the zoom-out from the street to the whole Earth with a beacon on the house.
+- **No pops**: every change is a ramp, a wave or a smooth oscillation. Code check of all 30 per frame: windows/lamps/signs change at most 0.25 per frame (0.41 in the power-surge flutter, a smooth sine), crowd poses at most 0.19, building heights at most 0.24, cameras smooth, the zoom-out grows by at most 9.4% distance per frame. Nobody vanishes (the tornado makes people run; cars stop). Fireworks add soft coloured light, never white flashes. The freeze stops walkers and cars over three frames on purpose.
+- **Sound**: the traffic jam's honks, sirens, applause and the bites are left to the sound pass.
+- **Opt-in**: nothing existing changed; showcase `CityAnimsShowcase` (30 cards, 3830 frames).
+
+Stills on the PC (one frame two-thirds into each card):
+
+```
+node tools/stills.cjs CityAnimsShowcase out/cityanims 0.4 79 199 319 439 559 679 799 919 1039 1159 1279 1399 1539 1669 1789 1909 2029 2149 2269 2389 2529 2659 2799 2949 3099 3229 3349 3469 3602 3769
+```
