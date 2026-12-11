@@ -856,3 +856,18 @@ All new looks are opt-in: Yawn, Breath and EngineEpisode keep their old look unl
   Polish post stack with the grade's colour (new `look` option in `PolishOpts`; neutral when unset).
 - **Showcase:** `LookShowcase` (home, office, TV glow, club, flashback, neon night, city midday).
 - **Stills (PC):** `node tools/stills.cjs LookShowcase out/look 0.4 40 115 190 265 340 415 490`
+
+### Step 2: faces and characters (items 1-10, 75, 77-78, 8M) — built
+
+- New `kit/Faces3D.tsx`. All of it is opt-in through the new `kit` prop on `Character`; without it every figure draws exactly as before.
+- Acting face (`kit.face`): eyeballs with pupils that look and dart, catchlights, real upper and lower lids (deadpan 50%, smug 40%, tired 65%, shock 0% with dot pupils), thick brows with height, angle and a single raised brow, and mouths (closed, small, O, talk, shout, yawn, grin, grimace, smirk, frown) with a dark inside, top teeth and a tongue. Puffed cheeks and a red flush for holding breath. `rigFor(mood)`, `mixRig(a, b, t)`.
+- Face timing helpers: `blinkAt` (seeded blinks every 2-6 s, 4 frames, never inside a stare range, optional double blink), `dartAt`, `takeAt` (big take: head stretch + eye pop, 3 up and 6 settle), `faceSquashAt` (15% squash on a slap with cheek wobble), `lipSyncRig` (jaw opens one frame before each stressed syllable).
+- Painted face (`kit.paint`): eye sockets, blush, freckles, stubble, lip line, nose-to-mouth creases and a warm crease under the chin. `paintFor('hero' | 'clean' | 'rough' | 'freckled' | seed)`.
+- 8 sculpted chunky hairstyles with a real hairline (`kit.sculpt`: quiff, swoop, afro, crop, waves, mohawk, mullet, topknot) and volume facial hair (`kit.beard`: full, chin, handlebar, scruff).
+- 10 uniforms (`kit.uniform`): SWAT, cop, nurse, doctor, chef, security, judge, pilot, construction, delivery. New `torsoProp` on `Character` for anything worn on the body.
+- Clothes and body detail (`kit.detail`): collar, belt with buckle, pocket lines, soft wrinkles, shoe soles and laces, broader shoulders, a thicker neck in a warmer crease tone, hands 15% bigger with a thumb.
+- Chewbert HD (`hd` on `Goat` / `Chewbert`): off-white fur with chunky fur clumps, darker muzzle, eyes 15% bigger with catchlights and lids (the sideways pupil stays), a beard tuft, new `yawn` and `shout` faces with teeth and tongue, seeded blinks. Same silhouette and bow tie, so he stays Chewbert.
+- The hero keeps his look: yellow tee, navy legs, short hair. The kit only adds the face and detail.
+- Showcase: `FacesShowcase` (old vs new hero talking, the acting face through 10 moods, hair + faces line-up, uniforms line-up, Chewbert old vs HD).
+- Stills on the PC: `node tools/stills.cjs FacesShowcase out/faces 0.4 40 100 130 160 190 265 340 380 415 440`
+- Checked: `npx tsc --noEmit` clean. Not rendered in the cloud, so the face proportions (lid caps, mouth sizes, paint placement) want one look on the PC before scenes adopt them.
