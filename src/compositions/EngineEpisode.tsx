@@ -48,21 +48,31 @@ const fmtMoney = (v: number, prefix = '$', suffix = '') => {
 	return (neg ? '-' : '') + prefix + a.toLocaleString('en-US') + suffix;
 };
 
+/**
+ * SAFE ZONES (owner's review): YouTube covers the top ~12% (230 px) and the bottom ~20% (384 px) of a Short, so the
+ * money number sits at y 250 and the captions stay above y 1536.
+ */
+export const SAFE = {top: 230, bottom: 1536} as const;
+
 const Inner: React.FC<EngineProps> = ({script, timeline}) => {
 	const frame = useCurrentFrame();
 	const beats = React.useMemo(() => beatsOf(script, timeline), [script, timeline]);
-	const money = script.counter ? moneyAt(beats, frame) : null;
+	// Frame 0 rule: the money number is on screen from the first frame (it reads $0 until the first money change).
+	const money = script.counter ? moneyAt(beats, frame) ?? 0 : null;
+	const twist = beats.find((x) => x.twist);
+	const cold = script.look?.coldAfterTwist && twist ? Math.max(0, Math.min(1, (frame - twist.hitAt) / 12)) : 0;
 	const b = beats.find((x) => frame >= x.start && frame < x.end) ?? beats[beats.length - 1]!;
 	const changed = beats.find((x) => x.shot.money !== undefined && frame >= x.hitAt && frame < x.hitAt + 14);
 	const kick = changed ? 1 + 0.15 * (1 - (frame - changed.hitAt) / 14) : 1;
 	const negative = money !== null && money <= 0 && beats.some((x) => x.shot.money !== undefined && x.shot.money > 0 && x.start < frame);
 	return (
 		<AbsoluteFill style={{background: '#111'}}>
-			<AbsoluteFill style={{filter: 'saturate(1.3) contrast(1.08) brightness(0.97)'}}>
+			<AbsoluteFill style={{filter: `saturate(${1.3 - 0.45 * cold}) contrast(1.08) brightness(${0.97 - 0.07 * cold}) hue-rotate(${-12 * cold}deg)`}}>
 				<EngineEpisode3D script={script} timeline={timeline} frame={frame} />
 			</AbsoluteFill>
+			{cold > 0 ? <AbsoluteFill style={{background: '#2A4A8A', opacity: 0.16 * cold, mixBlendMode: 'multiply'}} /> : null}
 			{script.counter && money !== null ? (
-				<div style={{position: 'absolute', left: 0, right: 0, top: 200, display: 'flex', justifyContent: 'center'}}>
+				<div style={{position: 'absolute', left: 0, right: 0, top: 250, display: 'flex', justifyContent: 'center'}}>
 					<div style={{transform: `scale(${kick})`, fontFamily: font.sans, fontWeight: 900, fontStretch: '80%', fontSize: 112, lineHeight: 1, color: negative ? RED : YELLOW, whiteSpace: 'nowrap', ...outline(12)}}>{fmtMoney(money, script.counter.prefix ?? '$', script.counter.suffix ?? '')}</div>
 				</div>
 			) : null}

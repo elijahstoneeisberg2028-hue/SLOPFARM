@@ -17,7 +17,7 @@ import {doubleTake, withHead, runPlus, floppyFall, DizzyStars, goatTrot, Chewber
 import {timeOfDay, TrashCan, Cone, Mailbox, Pigeons, hitFramesAlong, Rain, Snow, Suburb, Beach, Industrial} from '../kit/CityLife';
 import {chaseCam, crashZoom, skyDive, shakeFor, punchSlowmo, loopCam} from '../kit/CameraPlus';
 import {CashPile} from '../kit/Money3D';
-import {beatsOf, type Beat, type EngineProps, type SetKind} from '../../../engine/plan';
+import {beatsOf, moneyAt, type Beat, type EngineProps, type SetKind} from '../../../engine/plan';
 
 const S = 0.14;
 const TOD = {day: 0.1, golden: 0.55, night: 0.95} as const;
@@ -42,6 +42,7 @@ const beatAt = (beats: Beat[], f: number) => beats.find((b) => f >= b.start && f
 const storyFrame = (b: Beat, f: number) => {
 	let t = f;
 	if (b.shot.slowmo) t = punchSlowmo(t, b.hitAt - 4, {dur: 26, rate: 0.28}).t;
+	else if (b.shot.ramp) t = punchSlowmo(t, b.hitAt - 2, {dur: 8, rate: 0.45, ramp: 3}).t; // quick speed ramp on a money change
 	if (b.shot.freeze) t = holdFrame(t, b.hitAt + 8, 40);
 	return t;
 };
@@ -132,7 +133,56 @@ const goatAt = (b: Beat, f: number) => {
 	}
 };
 
+/**
+ * AUTO-FRAMING: pulls the camera back along its line of sight until every point (the hero's feet and head) sits
+ * inside the safe area of a 9:16 frame: clear of the top 12% (channel name, counter) and the bottom 20% (YouTube's
+ * buttons and title), with a little room at the sides. Fixes shots like #44 and #50 that cut the hero off.
+ */
+export const frameSubject = (c: Cam, pts: Vec3[], o: {top?: number; bottom?: number; side?: number} = {}): Cam => {
+	const top = 1 - 2 * (o.top ?? 0.12);
+	const bottom = -1 + 2 * (o.bottom ?? 0.2);
+	const side = o.side ?? 0.88;
+	const aspect = 9 / 16;
+	const inside = (cam: Cam) => {
+		const f = norm3(sub(cam.t, cam.p));
+		const r = norm3(cross(f, [0, 1, 0]));
+		const u = cross(r, f);
+		const th = Math.tan(((cam.fov ?? 45) * Math.PI) / 360);
+		return pts.every((q) => {
+			const v = sub(q, cam.p);
+			const z = dot(v, f);
+			if (z <= 0.2) return false;
+			const x = dot(v, r) / (z * th * aspect);
+			const y = dot(v, u) / (z * th);
+			return x > -side && x < side && y > bottom && y < top;
+		});
+	};
+	let cam = c;
+	for (let i = 0; i < 10 && !inside(cam); i++) {
+		const back = sub(cam.p, cam.t);
+		cam = {...cam, p: add(cam.t, back, 1.12)};
+	}
+	return cam;
+};
+const sub = (a: Vec3, b: Vec3): Vec3 => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+const dot = (a: Vec3, b: Vec3) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const cross = (a: Vec3, b: Vec3): Vec3 => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+const norm3 = (a: Vec3): Vec3 => {
+	const l = Math.hypot(a[0], a[1], a[2]) || 1;
+	return [a[0] / l, a[1] / l, a[2] / l];
+};
+
+/** Shots that frame on purpose: Chewbert's pitch close-up, the crash zoom onto Chewbert on the money, the chase, the jump-scare close-up. */
+const NO_AUTOFRAME = new Set(['goat-pitch', 'goat-rich', 'chase']);
 const camFor = (b: Beat, f: number, seed: number): Cam => {
+	const c = rawCam(b, f, seed);
+	if (NO_AUTOFRAME.has(b.shot.act) || b.shot.cam === 'scare' || b.shot.cam === 'skydive') return c;
+	const h = heroAt(b, f, seed);
+	// head clear of the top 12%; feet may sit low in the frame (behind YouTube's buttons) but never off it
+	return frameSubject(c, [h.pos, add(h.pos, [0, h.down ? 0.5 : 1.95, 0])], {top: 0.12, bottom: 0.06, side: 0.9});
+};
+
+const rawCam = (b: Beat, f: number, seed: number): Cam => {
 	const a = ANCHOR[b.shot.set];
 	const lf = f - b.start;
 	const yaw = a.yaw * (b.index % 2 ? -1 : 1);
@@ -164,6 +214,13 @@ const camFor = (b: Beat, f: number, seed: number): Cam => {
 			return opener('orbit', subject, lf, {yaw, dist: 3.6, height: 0.4, dur: Math.max(20, b.end - b.start)});
 		case 'whip':
 			return opener('whip', subject, lf, {yaw, dist: 3.2, height: 0.3, dur: 14});
+		case 'scare': {
+			// Jump-scare close-up: a calm medium shot, then a snap to the hero's face on the hit word.
+			if (f < b.hitAt) return opener('push', subject, lf, {yaw, dist: 3.6, height: 0.35, dur: 22});
+			const k = Math.min(1, (f - b.hitAt) / 2);
+			const d = 3.6 - 2.6 * k;
+			return {p: add(subject, [Math.sin(yaw) * d, 1.55, Math.cos(yaw) * d]), t: add(subject, [0, 1.6, 0]), fov: 45 + 15 * k};
+		}
 		default:
 			return opener('push', subject, lf, {yaw, dist: 3.4, height: 0.35, dur: 22});
 	}
@@ -179,6 +236,14 @@ const handProp = (prop: string): React.ReactNode => {
 			return <B p={[0, -0.08, 0.03]} s={[0.08, 0.15, 0.012]} c="#1D1D22" />;
 		case 'card':
 			return <B p={[0, -0.08, 0.03]} s={[0.13, 0.08, 0.006]} c="#2F80ED" />;
+		case 'contract':
+			return (
+				<group>
+					<B p={[0, -0.1, 0.03]} s={[0.15, 0.2, 0.004]} c="#FAFAF5" />
+					{[0.03, 0.0, -0.03, -0.06].map((y) => <B key={y} p={[0, -0.1 + y, 0.033]} s={[0.11, 0.008, 0.002]} c="#8A8A8A" />)}
+					<B p={[0.03, -0.18, 0.033]} s={[0.06, 0.006, 0.002]} c="#1F3BB3" />
+				</group>
+			);
 		case 'coin':
 			return (
 				<mesh position={[0, -0.08, 0.04]} rotation={[Math.PI / 2, 0, 0]} material={pm('#F5C518', 0.35, 0.8)}>
@@ -208,6 +273,26 @@ const stageFor = (b: Beat) => {
 	return {stage: {...CITY_STAGE, fogNear: 60, fogFar: 400, ...(b.shot.time === 'day' ? {} : tod.stage)}, tod};
 };
 
+/**
+ * Optional looks (script.look): Chewbert creeps a little closer every line (stands in the back, watching), and a
+ * cash pile beside the hero grows and shrinks with the money counter.
+ */
+const creepAt = (s: EngineProps['script'], beats: Beat[], b: Beat, goatOnScreen: boolean): Vec3 | null => {
+	if (!s.look?.creep || goatOnScreen || b.index === 0 || b.reveal) return null;
+	const reveal = beats.findIndex((x) => x.reveal);
+	const last = reveal > 0 ? reveal : beats.length - 1;
+	if (b.index >= last) return null;
+	const a = ANCHOR[b.shot.set];
+	const k = b.index / Math.max(1, last); // 0 -> 1 as the reveal gets closer
+	return add(a.hero, [-a.run[0] * (8 - 5.5 * k) + 1.4, 0, -2.2 + 1.4 * k]);
+};
+const pileAt = (s: EngineProps['script'], beats: Beat[], frame: number): number => {
+	if (!s.look?.moneyPile) return 0;
+	const max = Math.max(0, ...beats.map((x) => x.shot.money ?? 0));
+	const v = moneyAt(beats, frame);
+	return max > 0 && v !== null ? Math.max(0, Math.min(1, v / max)) : 0;
+};
+
 export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script, timeline, frame}) => {
 	const beats = React.useMemo(() => beatsOf(script, timeline), [script, timeline]);
 	const seed = script.seed ?? 1;
@@ -218,7 +303,8 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 		const c = camFor(b, storyFrame(b, xx), seed);
 		const hits = beats.filter((y) => y.shot.act === 'smash' || y.shot.act === 'crash');
 		const h = hits.find((y) => xx >= y.hitAt && xx < y.hitAt + 20);
-		return h ? shakeFor(c, xx, h.hitAt, 40, 5) : c;
+		const sc = beats.find((y) => y.shot.cam === 'scare' && xx >= y.hitAt && xx < y.hitAt + 14);
+		return h ? shakeFor(c, xx, h.hitAt, 40, 5) : sc ? shakeFor(c, xx, sc.hitAt, 30, 4) : c;
 	};
 	const b = beatAt(beats, frame);
 	const f = storyFrame(b, frame);
@@ -232,6 +318,8 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 	const near = add(a.hero, [0.75, 0, 0.45]);
 	const clutter = clutterOf(a);
 	const knocks = b.shot.act === 'chase' ? hitFramesAlong(goatRun(a), b.start, 3.4, clutter) : [];
+	const creep = creepAt(script, beats, b, g !== null);
+	const pile = pileAt(script, beats, frame);
 	return (
 		<Stage3D width={1080} height={1920} {...stage} camera={toStage(c)} polish={{...POLISH, ...((stage as {polish?: object}).polish ?? {}), motion: cameraBlur(camAt, frame)}} lowPoly avoid clearView>
 			<SetPiece set={b.shot.set} frame={f} mood={tod.mood} lamps={tod.lamps} />
@@ -257,6 +345,12 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 				</group>
 			) : null}
 			{b.shot.act === 'crash' ? <CrashCar from={add(a.hero, [-14, 0, 1.8])} to={add(a.hero, [1.6, 0, 1.2])} frame={f} at={b.hitAt} drive={30} /> : null}
+			{creep ? <ChewbertActor m={goatStill(creep, Math.atan2(a.hero[0] - creep[0], a.hero[2] - creep[2]))} frame={f} face="smug" chewing /> : null}
+			{pile > 0 && b.shot.act !== 'goat-rich' ? (
+				<group position={add(a.hero, [-0.95, 0, 0.3])} scale={[0.9, 0.5 + 0.5 * pile, 0.9]} userData={{keepInView: true}}>
+					<CashPile level={pile} seed={3} showEmpty={false} />
+				</group>
+			) : null}
 			<group position={h.pos} rotation={[0, h.facing, 0]}>
 				<group position={[0, 0.9, 0]} rotation={h.rot ?? [0, 0, 0]}>
 					<Character {...HERO} position={[0, -0.9, 0]} facing={0} pose={h.pose} expression={h.expression} blink={f % 70 > 66} squash={h.squash} rightHand={handProp(prop)} />
@@ -277,4 +371,4 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 };
 
 /** For tools/engine smoke checks only: the pure per-frame helpers behind the renderer. */
-export const __engineTest = {heroAt, goatAt, camFor, storyFrame, beatAt};
+export const __engineTest = {heroAt, goatAt, camFor, rawCam, storyFrame, beatAt, frameSubject};
