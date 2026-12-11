@@ -341,116 +341,193 @@ export const Rider: React.FC<{kind: RideKind; pts: Vec3[]; frame: number; start:
 
 /* ───────── 24. crowds ───────── */
 /** chant: gathered round the focus, fists pumping in time; cheer: gathered, both arms up and bouncing. */
-export type CrowdMode = 'stroll' | 'gather' | 'flee' | 'stare' | 'point' | 'part' | 'chant' | 'cheer';
+export type CrowdMode = 'stroll' | 'gather' | 'flee' | 'stare' | 'point' | 'part' | 'chant' | 'cheer' | 'run' | 'turn' | 'dogpile';
 export type CrowdEvent = {at: number; mode: CrowdMode; focus?: Vec3};
 /**
- * Background people with a timeline of moods: stroll past, gather round a focus, flee from it, stare at it
- * (shocked), point at it, or part to make way along the focus line (x axis through focus).
+ * Background people with a timeline of moods: stroll past, gather round a focus, flee from it, stare at it (shocked),
+ * point at it, part to make way, chant, cheer, run past (all the same way), turn (everyone turns to look, nearest
+ * first) or dogpile (everyone runs at the focus and piles on top of it).
+ * People keep 0.55 m apart and stay out of the `avoid` circles (the hero, Chewbert, furniture), so nobody walks
+ * through anyone or anything. The walk cycle follows the total distance walked, so feet never jump between moods.
  */
-/** Cheering crowds bounce on their toes (each person out of step). */
 const cheerBounce = (mode: CrowdMode, moving: boolean, frame: number, i: number) => (mode === 'cheer' && !moving ? Math.abs(Math.sin(frame * 0.35 + i * 1.7)) * 0.08 : 0);
-export const CrowdSim: React.FC<{n: number; center: Vec3; area?: [number, number]; frame: number; events: CrowdEvent[]; seed?: string; scale?: number}> = ({n, center, area = [10, 4], frame, events, seed = 'cs', scale = 1}) => (
-	<group>
-		{Array.from({length: n}, (_, i) => {
-			const r = (k: string) => random(`${seed}${i}${k}`);
-			const home: Vec3 = [center[0] + (r('x') - 0.5) * area[0], center[1], center[2] + (r('z') - 0.5) * area[1]];
-			const evs = [...events].sort((a, b) => a.at - b.at);
-			let pos: Vec3 = home;
-			let mode: CrowdMode = 'stroll';
-			let focus: Vec3 = center;
-			let since = 0;
-			let speed = 1.3;
-			let travelled = 0;
-			let target: Vec3 = home;
-			const react = r('r') * 8;
-			const step = (from: Vec3, to: Vec3, frames: number, sp: number): [Vec3, number] => {
-				const dx = to[0] - from[0];
-				const dz = to[2] - from[2];
-				const d = Math.hypot(dx, dz);
-				const go = Math.min(d, (sp * Math.max(0, frames)) / FPS);
-				return [d > 0 ? [from[0] + (dx / d) * go, from[1], from[2] + (dz / d) * go] : from, go];
-			};
-			const targetFor = (mo: CrowdMode, from: Vec3, f: Vec3): [Vec3, number] => {
-				if (mo === 'stroll') {
-					const dir = r('d') > 0.5 ? 1 : -1;
-					return [[from[0] + dir * 14, from[1], from[2]], 1.1 + r('v') * 0.5];
+type Agent = {p: Vec3; mode: CrowdMode; moving: boolean; run: boolean; travelled: number; since: number; focus: Vec3; target: Vec3; i: number; pile: number};
+export const CROWD_GAP = 0.55;
+export const CrowdSim: React.FC<{n: number; center: Vec3; area?: [number, number]; frame: number; events: CrowdEvent[]; seed?: string; scale?: number; avoid?: Array<[Vec3, number]>; runDir?: Vec3}> = ({n, center, area = [10, 4], frame, events, seed = 'cs', scale = 1, avoid = [], runDir = [1, 0, 0]}) => {
+	const agents = crowdAgents(n, center, area, frame, events, seed, avoid, runDir);
+	return (
+		<group>
+			{agents.map((ag) => {
+				const {i, p, mode, moving, run, travelled, since, focus, target, pile} = ag;
+				const r = (k: string) => random(`${seed}${i}${k}`);
+				const ph = ((travelled + r('ph') * 3) / (run ? 2.4 : 1.4)) * Math.PI * 2;
+				const toFocus = headingOf(focus[0] - p[0], focus[2] - p[2]);
+				let facing = moving ? headingOf(target[0] - p[0], target[2] - p[2]) : mode === 'stroll' ? r('h') * 6 : toFocus;
+				let pose: Pose = moving ? (run ? runPose(ph) : walkPose(ph)) : idle(frame, i).pose;
+				let expression: Expression = 'neutral';
+				let lie = 0;
+				if (mode === 'stare' || mode === 'point') {
+					facing = angLerp(facing, toFocus, smooth(since / 8));
+					expression = 'shocked';
+					pose = mode === 'point' ? POSES.point : mixPose(POSES.stand, POSES.shocked, smooth(since / 6));
 				}
-				if (mo === 'gather' || mo === 'chant' || mo === 'cheer') {
-					const a = r('ga') * Math.PI * 2;
-					const rad = 1.6 + r('gr') * 1.4;
-					return [[f[0] + Math.sin(a) * rad, from[1], f[2] + Math.cos(a) * rad], 2.2];
+				if (mode === 'turn') {
+					// nearest first: the turn ripples back through the crowd, a beat apart
+					const d = Math.hypot(focus[0] - p[0], focus[2] - p[2]);
+					const k = smooth((since - d * 1.2) / 7);
+					facing = angLerp(moving ? facing : r('h') * 6, toFocus, k);
+					expression = k > 0.5 ? 'shocked' : 'neutral';
+					if (k > 0.5) pose = mixPose(pose, POSES.shocked, 0.4);
 				}
-				if (mo === 'flee') {
-					const dx = from[0] - f[0];
-					const dz = from[2] - f[2];
-					const d = Math.hypot(dx, dz) || 1;
-					return [[from[0] + (dx / d) * 14, from[1], from[2] + (dz / d) * 14], 5 + r('fv') * 1.5];
+				if (mode === 'flee' || mode === 'run') expression = mode === 'flee' ? 'shocked' : 'happy';
+				if (mode === 'chant' && !moving) {
+					// everyone in time (a chant), fists pumping, facing the focus
+					facing = toFocus;
+					expression = 'angry';
+					const beat = Math.max(0, Math.sin(frame * 0.42));
+					pose = mixPose(POSES.point, POSES.cheer, 0.35 + 0.55 * beat);
 				}
-				if (mo === 'part') return [[from[0], from[1], from[2] + (from[2] >= f[2] ? 1.6 : -1.6)], 2];
-				return [from, 0];
-			};
-			let segStart = 0;
-			[target, speed] = targetFor('stroll', home, center);
-			for (const e of evs) {
-				if (frame < e.at + react) break;
-				[pos, travelled] = step(pos, target, e.at + react - segStart, speed);
-				mode = e.mode;
-				focus = e.focus ?? center;
-				segStart = e.at + react;
-				[target, speed] = targetFor(mode, pos, focus);
+				if (mode === 'cheer' && !moving) {
+					facing = toFocus;
+					expression = 'happy';
+					pose = POSES.cheer;
+				}
+				if (mode === 'gather' && !moving) {
+					facing = toFocus;
+					expression = 'happy';
+					pose = mixPose(POSES.stand, POSES.cheer, 0.3 + 0.3 * Math.sin(frame * 0.2 + i));
+				}
+				if (mode === 'dogpile' && !moving) {
+					// arrived: dive flat onto the pile (face down, arms out), each one a layer higher
+					facing = toFocus + (r('dp') - 0.5) * 1.2;
+					expression = 'happy';
+					lie = smooth(since / 5);
+					pose = mixPose(POSES.stand, POSES.cheer, lie);
+				}
+				// Variety (owner's review): each passer-by gets their own hair style and colour, facial hair, hat, glasses,
+				// build and clothes from person(); a quarter wear office clothes. The hero and Chewbert are never in a crowd.
+				const look = person(`${seed}-${i}`);
+				const k = scale * (0.9 + r('sc') * 0.16);
+				const y = p[1] + cheerBounce(mode, moving, frame, i) + pile * 0.32 * lie;
+				return (
+					<group key={i} position={[p[0], y, p[2]]} rotation={[0, facing, 0]}>
+						<group position={[0, 0.25 * lie, 0]} rotation={[(Math.PI / 2) * 0.92 * lie, 0, 0]}>
+							<Character {...look} position={[0, 0, 0]} facing={0} pose={pose} expression={expression} scale={k} outfit={r('o') > 0.75 ? 'businessperson' : 'generic'} blink={(frame + Math.floor(r('b') * 60)) % 80 < 3} />
+						</group>
+					</group>
+				);
+			})}
+		</group>
+	);
+};
+
+/** The crowd's positions at a frame (pure, so the smoke check can count overlaps). */
+export const crowdAgents = (n: number, center: Vec3, area: [number, number], frame: number, events: CrowdEvent[], seed: string, avoid: Array<[Vec3, number]> = [], runDir: Vec3 = [1, 0, 0]): Agent[] => {
+	const evs = [...events].sort((a, b) => a.at - b.at);
+	const out: Agent[] = [];
+	for (let i = 0; i < n; i++) {
+		const r = (k: string) => random(`${seed}${i}${k}`);
+		let home: Vec3 = [center[0] + (r('x') - 0.5) * area[0], center[1], center[2] + (r('z') - 0.5) * area[1]];
+		home = pushOut(home, avoid, 0.3);
+		let pos: Vec3 = home;
+		let mode: CrowdMode = 'stroll';
+		let focus: Vec3 = center;
+		let speed = 1.3;
+		let travelled = 0;
+		let target: Vec3 = home;
+		const react = r('r') * 8;
+		const step = (from: Vec3, to: Vec3, frames: number, sp: number): [Vec3, number] => {
+			const dx = to[0] - from[0];
+			const dz = to[2] - from[2];
+			const d = Math.hypot(dx, dz);
+			const go = Math.min(d, (sp * Math.max(0, frames)) / FPS);
+			return [d > 0 ? [from[0] + (dx / d) * go, from[1], from[2] + (dz / d) * go] : from, go];
+		};
+		const targetFor = (mo: CrowdMode, from: Vec3, f: Vec3): [Vec3, number] => {
+			if (mo === 'stroll') {
+				const dir = r('d') > 0.5 ? 1 : -1;
+				return [[from[0] + dir * 14, from[1], from[2]], 1.1 + r('v') * 0.5];
 			}
-			since = frame - segStart;
-			const [p, go] = step(pos, target, since, speed);
+			if (mo === 'gather' || mo === 'chant' || mo === 'cheer') {
+				const a = r('ga') * Math.PI * 2;
+				const rad = 1.6 + r('gr') * 1.4;
+				return [[f[0] + Math.sin(a) * rad, from[1], f[2] + Math.cos(a) * rad], 2.2];
+			}
+			if (mo === 'flee') {
+				const dx = from[0] - f[0];
+				const dz = from[2] - f[2];
+				const d = Math.hypot(dx, dz) || 1;
+				return [[from[0] + (dx / d) * 14, from[1], from[2] + (dz / d) * 14], 5 + r('fv') * 1.5];
+			}
+			if (mo === 'run') return [[from[0] + runDir[0] * 18, from[1], from[2] + runDir[2] * 18], 4.6 + r('rv') * 1.4];
+			if (mo === 'dogpile') {
+				// a tight heap on the focus: everyone lands within half a metre of it
+				const a = r('pa') * Math.PI * 2;
+				const rad = 0.15 + r('pr') * 0.45;
+				return [[f[0] + Math.sin(a) * rad, from[1], f[2] + Math.cos(a) * rad], 4.8 + r('pv') * 1.2];
+			}
+			if (mo === 'part') return [[from[0], from[1], from[2] + (from[2] >= f[2] ? 1.6 : -1.6)], 2];
+			return [from, 0];
+		};
+		let segStart = 0;
+		[target, speed] = targetFor('stroll', home, center);
+		for (const e of evs) {
+			if (frame < e.at + react) break;
+			let go: number;
+			[pos, go] = step(pos, target, e.at + react - segStart, speed);
 			travelled += go;
-			const moving = speed > 0 && Math.hypot(target[0] - p[0], target[2] - p[2]) > 0.02;
-			const run = mode === 'flee';
-			const ph = ((go + r('ph') * 3) / (run ? 2.4 : 1.4)) * Math.PI * 2;
-			const toFocus = headingOf(focus[0] - p[0], focus[2] - p[2]);
-			let facing = moving ? headingOf(target[0] - p[0], target[2] - p[2]) : mode === 'stroll' ? r('h') * 6 : toFocus;
-			let pose: Pose = moving ? (run ? runPose(ph) : walkPose(ph)) : idle(frame, i).pose;
-			let expression: Expression = 'neutral';
-			if (mode === 'stare' || mode === 'point') {
-				facing = angLerp(facing, toFocus, smooth(since / 8));
-				expression = 'shocked';
-				pose = mode === 'point' ? POSES.point : mixPose(POSES.stand, POSES.shocked, smooth(since / 6));
+			mode = e.mode;
+			focus = e.focus ?? center;
+			segStart = e.at + react;
+			[target, speed] = targetFor(mode, pos, focus);
+		}
+		const since = frame - segStart;
+		const [p, go] = step(pos, target, since, speed);
+		travelled += go;
+		const moving = speed > 0 && Math.hypot(target[0] - p[0], target[2] - p[2]) > 0.02;
+		out.push({p, mode, moving, run: mode === 'flee' || mode === 'run' || mode === 'dogpile', travelled, since, focus, target, i, pile: 0});
+	}
+	// spacing: push people apart (a few relaxation passes), then out of the keep-out circles; a dogpile stacks instead
+	for (let pass = 0; pass < 4; pass++) {
+		for (let a = 0; a < out.length; a++) {
+			for (let b = a + 1; b < out.length; b++) {
+				const A = out[a]!;
+				const Bb = out[b]!;
+				if (A.mode === 'dogpile' && Bb.mode === 'dogpile' && !A.moving && !Bb.moving) continue;
+				const dx = Bb.p[0] - A.p[0];
+				const dz = Bb.p[2] - A.p[2];
+				const d = Math.hypot(dx, dz);
+				if (d >= CROWD_GAP) continue;
+				const ux = d > 1e-4 ? dx / d : Math.cos(a * 2.4 + b);
+				const uz = d > 1e-4 ? dz / d : Math.sin(a * 2.4 + b);
+				const push = (CROWD_GAP - d) / 2;
+				A.p = [A.p[0] - ux * push, A.p[1], A.p[2] - uz * push];
+				Bb.p = [Bb.p[0] + ux * push, Bb.p[1], Bb.p[2] + uz * push];
 			}
-			if (mode === 'flee') expression = 'shocked';
-			if (mode === 'chant' && !moving) {
-				// everyone in time (a chant), fists pumping, facing the focus
-				facing = toFocus;
-				expression = 'angry';
-				const beat = Math.max(0, Math.sin(frame * 0.42));
-				pose = mixPose(POSES.point, POSES.cheer, 0.35 + 0.55 * beat);
-			}
-			if (mode === 'cheer' && !moving) {
-				facing = toFocus;
-				expression = 'happy';
-				pose = POSES.cheer;
-			}
-			if (mode === 'gather' && !moving) {
-				facing = toFocus;
-				expression = 'happy';
-				pose = mixPose(POSES.stand, POSES.cheer, 0.3 + 0.3 * Math.sin(frame * 0.2 + i));
-			}
-			// Variety (owner's review): each passer-by gets their own hair style and colour, facial hair, hat, glasses,
-			// build and clothes from person(); a quarter wear office clothes. The hero and Chewbert are never in a crowd.
-			const look = person(`${seed}-${i}`);
-			return (
-				<Character
-					key={i}
-					{...look}
-					position={[p[0], p[1] + cheerBounce(mode, moving, frame, i), p[2]]}
-					facing={facing}
-					pose={pose}
-					expression={expression}
-					scale={scale * (0.9 + r('sc') * 0.16)}
-					outfit={r('o') > 0.75 ? 'businessperson' : 'generic'}
-					blink={(frame + Math.floor(r('b') * 60)) % 80 < 3}
-				/>
-			);
-		})}
-	</group>
-);
+		}
+		for (const ag of out) if (!(ag.mode === 'dogpile' && !ag.moving)) ag.p = pushOut(ag.p, avoid, 0.3);
+	}
+	let layer = 0;
+	for (const ag of out) if (ag.mode === 'dogpile' && !ag.moving) ag.pile = layer++ % 4;
+	return out;
+};
+/** Moves a point out of every keep-out circle (centre, radius), plus a body radius. */
+export const pushOut = (p: Vec3, avoid: Array<[Vec3, number]>, body = 0): Vec3 => {
+	let q = p;
+	for (let k = 0; k < 3; k++) {
+		for (const [c, rad] of avoid) {
+			const dx = q[0] - c[0];
+			const dz = q[2] - c[2];
+			const d = Math.hypot(dx, dz);
+			const need = rad + body;
+			if (d >= need) continue;
+			const ux = d > 1e-4 ? dx / d : 0;
+			const uz = d > 1e-4 ? dz / d : 1;
+			q = [c[0] + ux * need, q[1], c[2] + uz * need];
+		}
+	}
+	return q;
+};
 
 /* ───────── 25. Chewbert moves ───────── */
 export type GoatMotion = {position: Vec3; facing: number; walk: number; headTilt: number; headTurn: number; lunge: number; low: number};

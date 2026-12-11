@@ -15,7 +15,8 @@ import {CITY_STAGE, CITY_GOLDEN, CITY_NIGHT, City} from '../kit/City3D';
 import type {Vec3} from '../kit/materials';
 import {walkPath} from '../kit/Motion3D';
 import {PiggySmash, CoinSpill, CoinPour, PaperFall, Confetti, CrashCar, pm} from '../kit/PhysicsPlus';
-import {doubleTake, withHead, runPlus, floppyFall, DizzyStars, goatTrot, ChewbertActor, goatStill, idle, headbutt, CrowdSim, holdFrame} from '../kit/MotionPlus';
+import {doubleTake, withHead, runPlus, floppyFall, DizzyStars, goatTrot, ChewbertActor, goatStill, idle, headbutt, CrowdSim, holdFrame, pushOut} from '../kit/MotionPlus';
+import {Stadium, MassCrowd, JokeSign, areaSpots, STADIUM_HERO, type MassMode} from '../kit/Venues3D';
 import {timeOfDay, TrashCan, Cone, Mailbox, Pigeons, hitFramesAlong, Rain, Snow, Suburb, Beach, Industrial} from '../kit/CityLife';
 import {Scoreboard3D} from '../kit/Scoreboard3D';
 import {chaseCam, crashZoom, skyDive, shakeFor, punchSlowmo, loopCam} from '../kit/CameraPlus';
@@ -25,7 +26,10 @@ import {beatsOf, moneyAt, isRoom, type Beat, type EngineProps, type SetKind} fro
 const S = 0.14;
 const ROOF = 24; // rooftop height on the skyline set
 const add = (a: Vec3, b: Vec3, k = 1): Vec3 => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
-const TOD = {day: 0.1, golden: 0.55, dusk: 0.7, night: 0.95} as const;
+const TOD = {day: 0, golden: 0.55, dusk: 0.7, night: 0.95} as const;
+/** Bright daylight (owner's review: the sky still looked like dusk): a high white sun, a clear blue sky, a lighter grade. */
+const DAY_LIGHT = {sky: '#8FCBF2', dim: 1, sun: {color: '#FFFAF0', position: [6, 14, 8] as Vec3, intensity: 2.9}, hemi: ['#E6F4FF', '#86B972', 1.15] as [string, string, number]};
+const DAY_POLISH = {...POLISH, grade: 0.4};
 /** A little richer colour than the default finish (owner's review: richer colour, softer light). Glow stays low. */
 const ENGINE_POLISH = {...POLISH, grade: 0.55};
 
@@ -46,7 +50,41 @@ const ANCHOR: Record<SetKind, {hero: Vec3; facing: number; run: Vec3; goatFrom: 
 	ocean: {hero: [0, 0, -1.5], facing: 0.2, run: [1, 0, 0], goatFrom: [5, 0, -1], yaw: 0.3},
 	tower: {hero: [0, 0.12, 3.7], facing: 0.3, run: [1, 0, 0], goatFrom: [5, 0.12, 4.2], yaw: 0.3},
 	skyline: {hero: [0, ROOF, 40], facing: 0.1, run: [1, 0, 0], goatFrom: [3.6, ROOF, 40.4], yaw: 0.3},
+	// the stadium: in the middle of the near straight of the running track, the stands across the infield behind
+	stadium: {hero: STADIUM_HERO, facing: 0.15, run: [1, 0, 0], goatFrom: [6, 0, STADIUM_HERO[2] + 0.6], yaw: 0.3},
 };
+
+/**
+ * NO CLIPPING (owner's review): the furniture on each set as circles on the floor (centre, radius). The hero, Chewbert and
+ * the crowd are pushed out of them every frame, so nobody walks through a sofa, a desk or a counter.
+ */
+const OBSTACLES: Partial<Record<SetKind, Array<[Vec3, number]>>> = {
+	bedroom: [[[-1, 0, -1.4], 1.1], [[2.7, 0, -0.5], 0.6], [[2.55, 0, -2.1], 0.35]],
+	kitchen: [[[-2.4, 0, -2.18], 0.55], [[-0.9, 0, -2.18], 0.55], [[0.6, 0, -2.18], 0.55], [[2.1, 0, -2.1], 0.55], [[0.25, 0, 0.7], 0.5], [[0.95, 0, 0.7], 0.5], [[0.1, 0, 0.1], 0.3], [[1.1, 0, 0.1], 0.3], [[0.1, 0, 1.3], 0.3], [[-2.6, 0, 1.4], 0.35]],
+	living: [[[-1.5, 0, -1.95], 0.55], [[-0.6, 0, -1.95], 0.55], [[0.3, 0, -1.95], 0.55], [[-0.6, 0, -0.6], 0.5], [[2.55, 0, -2.15], 0.35]],
+	office: [[[-1.3, 0, -1.5], 0.7], [[1.3, 0, -1.5], 0.7], [[-2.6, 0, -2.1], 0.35]],
+	shop: [[[-1.6, 0, -2.6], 0.6], [[-0.2, 0, -2.6], 0.6], [[-1.6, 0, 0], 0.6], [[0.4, 0, 0], 0.6], [[2.4, 0, 1.4], 0.6], [[3, 0, -2.5], 0.35]],
+	bank: [...[-3, -1.8, -0.6, 0.6, 1.8, 3].map((x) => [[x, 0, -1.7], 0.5] as [Vec3, number]), [[2.7, 0, 0.8], 0.6], [[3.1, 0, -2], 0.35], [[-3, 0, 1.9], 0.35]],
+	laundromat: [[[-0.8, 0, 0.3], 0.6], ...[-0.6, 0.4, 1.4].map((z) => [[-3.0, 0, z], 0.5] as [Vec3, number]), [[-3.3, 0, 1.6], 0.35], [[3, 0, 1.9], 0.35]],
+	museum: [[[-2.2, 0, -1.4], 0.45], [[2.2, 0, -1.4], 0.45], [[2.6, 0, 1.0], 0.45], [[-1.1, 0, 1.3], 0.45], [[-0.1, 0, 1.3], 0.45], [[3.4, 0, 2.3], 0.35]],
+	street: [[[-3, 0, -4.0], 0.35], [[3, 0, -4.0], 0.35], [[9, 0, -4.0], 0.35], [[1.3, 0, -3.8], 0.2], [[-1.5, 0, -5.6], 0.5], [[-6, 0, -3.8], 0.15], [[3, 0, -3.8], 0.15], [[9, 0, -3.8], 0.15]],
+};
+const HERO_R = 0.28;
+const GOAT_R = 0.35;
+/** A spot pushed clear of the set's furniture. */
+const clear = (set: SetKind, p: Vec3, body: number): Vec3 => pushOut(p, OBSTACLES[set] ?? [], body);
+/** Where a crowd of hundreds stands on each outdoor set (offset from the hero, area, head count): behind the hero, in view. */
+const CROWD_ZONE: Partial<Record<SetKind, {at: Vec3; size: [number, number]; n: number}>> = {
+	street: {at: [0, 0, -0.75], size: [28, 2.2], n: 150},
+	city: {at: [0, 0, -2.4], size: [30, 2.6], n: 220},
+	suburb: {at: [0, 0, -6], size: [22, 6], n: 300},
+	tower: {at: [0, 0, -6], size: [22, 6], n: 300},
+	beach: {at: [0, 0, -5], size: [22, 5], n: 300},
+	ocean: {at: [0, 0, -5], size: [22, 5], n: 300},
+	industrial: {at: [0, 0, -3], size: [20, 2.5], n: 160},
+	skyline: {at: [0, 0, -2.6], size: [8.5, 3.4], n: 60},
+};
+const MASS: Record<string, MassMode> = {cheer: 'cheer', chant: 'chant', stare: 'stare', point: 'stare', turn: 'turn', run: 'run', flee: 'run', stroll: 'stroll', gather: 'cheer', dogpile: 'cheer'};
 /** Room sets that are the kit's own rooms (Rooms3D), with their spot and facing. */
 function roomAnchors() {
 	const kinds: RoomKind[] = ['living', 'office', 'shop', 'bedroom', 'kitchen'];
@@ -81,14 +119,20 @@ const storyFrame = (b: Beat, f: number) => {
 
 type Cast = {pos: Vec3; facing: number; pose: Pose; expression: Expression; squash: number; dizzy: number; down: boolean; rot?: Vec3};
 
-const runPath = (a: (typeof ANCHOR)[SetKind]): Vec3[] => [a.hero, add(a.hero, a.run, 3), add(a.hero, a.run, 7), add(a.hero, a.run, 12)];
+/** The hero's chase lane is 0.85 m behind Chewbert's (away from the camera), so when he catches up they run side by side. */
+const laneOf = (a: (typeof ANCHOR)[SetKind]): Vec3 => [a.run[2] * 0.85, 0, -a.run[0] * 0.85];
+const runPath = (a: (typeof ANCHOR)[SetKind]): Vec3[] => [a.hero, add(add(a.hero, a.run, 3), laneOf(a)), add(add(a.hero, a.run, 7), laneOf(a)), add(add(a.hero, a.run, 12), laneOf(a))];
 const goatRun = (a: (typeof ANCHOR)[SetKind]): Vec3[] => [add(a.hero, a.run, 1.2), add(a.hero, a.run, 4), add(a.hero, a.run, 9), add(a.hero, a.run, 16)];
 const clutterOf = (a: (typeof ANCHOR)[SetKind]): Vec3[] => [add(add(a.hero, a.run, 3.2), [0, 0, -0.1]), add(add(a.hero, a.run, 5.6), [0, 0, -0.2]), add(add(a.hero, a.run, 8.2), [0, 0, 0])];
 
 const heroAt = (b: Beat, f: number, seed: number): Cast => {
+	const c = heroRaw(b, f, seed);
+	return c.down ? c : {...c, pos: clear(setOf(b), c.pos, HERO_R)};
+};
+const heroRaw = (b: Beat, f: number, seed: number): Cast => {
 	const a = ANCHOR[setOf(b)];
 	const id = idle(f, seed);
-	const base: Cast = {pos: a.hero, facing: a.facing, pose: id.pose, expression: 'neutral', squash: 0, dizzy: 0, down: false};
+	const base: Cast = {pos: a.hero, facing: a.facing, pose: id.pose, expression: 'deadpan', squash: 0, dizzy: 0, down: false};
 	const after = f >= b.hitAt;
 	switch (b.shot.act) {
 		case 'cheer':
@@ -117,14 +161,14 @@ const heroAt = (b: Beat, f: number, seed: number): Cast => {
 			return {...base, pose: after ? POSES.cheer : POSES.holdMoney, expression: 'happy'};
 		case 'walk': {
 			const w = walkPath([add(a.hero, a.run, -2.5), a.hero], f, b.start, {speed: 1.3});
-			return {...base, pos: w.position, facing: w.done ? a.facing : w.facing, pose: w.done ? id.pose : w.pose, expression: 'smug'};
+			return {...base, pos: w.position, facing: w.done ? a.facing : w.facing, pose: w.done ? id.pose : w.pose, expression: 'deadpan'};
 		}
 		case 'sad':
 			return {...base, pose: POSES.worried, expression: 'worried'};
 		case 'goat-pitch': {
 			// Chewbert pitches to camera; the hero waits behind him, already tempted.
 			const g = besideOf(setOf(b));
-			return {...base, facing: Math.atan2(g[0] - a.hero[0], g[2] - a.hero[2]), pose: after ? POSES.holdMoney : id.pose, expression: 'happy'};
+			return {...base, facing: Math.atan2(g[0] - a.hero[0], g[2] - a.hero[2]), pose: after ? POSES.holdMoney : id.pose, expression: after ? 'happy' : 'deadpan'};
 		}
 		case 'goat-rich': {
 			// The hero turns, sees Chewbert lounging on the money, and is furious.
@@ -135,11 +179,15 @@ const heroAt = (b: Beat, f: number, seed: number): Cast => {
 			return {...base, facing: a.facing + (face - a.facing) * k, pose: withHead(after ? POSES.panic : POSES.worried, dt.turn), expression: after ? 'angry' : 'worried', squash: dt.squash};
 		}
 		default:
-			return {...base, expression: 'smug'};
+			return {...base, expression: 'deadpan'};
 	}
 };
 
 const goatAt = (b: Beat, f: number) => {
+	const g = goatRaw(b, f);
+	return g ? {...g, position: clear(setOf(b), g.position, GOAT_R)} : null;
+};
+const goatRaw = (b: Beat, f: number) => {
 	const a = ANCHOR[setOf(b)];
 	const beside = add(a.hero, [0.9, 0, 0.35]);
 	switch (b.shot.act) {
@@ -322,11 +370,11 @@ const handProp = (prop: string): React.ReactNode => {
 };
 
 type Time = keyof typeof TOD;
-const OUTDOOR_SKY = new Set<SetKind>(['street', 'suburb', 'beach', 'industrial', 'ocean', 'tower']);
+const OUTDOOR_SKY = new Set<SetKind>(['street', 'suburb', 'beach', 'industrial', 'ocean', 'tower', 'stadium']);
 
-const SetPiece: React.FC<{set: SetKind; frame: number; mood: 'day' | 'evening' | 'night'; lamps: number; time: Time; era?: '2010'; full?: boolean}> = ({set, frame, mood, lamps, time, era, full}) => {
-	// gradient skies at golden hour and dusk (the city draws its own sky)
-	const sky = OUTDOOR_SKY.has(set) && (time === 'golden' || time === 'dusk') ? <GradientSky time={time} radius={250} /> : null;
+const SetPiece: React.FC<{set: SetKind; frame: number; mood: 'day' | 'evening' | 'night'; lamps: number; time: Time; era?: '2010'; full?: boolean; crowd?: MassMode; crowdAt?: number; focus?: Vec3}> = ({set, frame, mood, lamps, time, era, full, crowd, crowdAt, focus}) => {
+	// gradient skies: a clear blue day, golden hour and dusk (the city draws its own sky)
+	const sky = OUTDOOR_SKY.has(set) && time !== 'night' ? <GradientSky time={time} radius={250} /> : null;
 	const city = <City frame={frame} night={time === 'night'} golden={time === 'golden' || time === 'dusk'} />;
 	switch (set) {
 		case 'suburb':
@@ -344,6 +392,8 @@ const SetPiece: React.FC<{set: SetKind; frame: number; mood: 'day' | 'evening' |
 					<WaterTower p={[-6, 0, -18]} label={era === '2010' ? 'EST. 2010' : 'TOWN'} fill={full ? 1 : 0} frame={frame} />
 				</>
 			);
+		case 'stadium':
+			return <>{sky}<Stadium frame={frame} crowd={crowd ?? 'idle'} crowdAt={crowdAt} focus={focus} /></>;
 		case 'city':
 			return city;
 		case 'skyline':
@@ -397,16 +447,18 @@ const SetPiece: React.FC<{set: SetKind; frame: number; mood: 'day' | 'evening' |
 const stageFor = (b: Beat) => {
 	const set = setOf(b);
 	const tod = timeOfDay(TOD[b.shot.time]);
-	if (set === 'street') return {stage: {...roomStage('street', tod.mood), ...(b.shot.time === 'day' ? {} : tod.stage), polish: ENGINE_POLISH}, tod};
+	const day = b.shot.time === 'day';
+	if (set === 'street') return {stage: {...roomStage('street', tod.mood), ...(day ? DAY_LIGHT : tod.stage), polish: day ? DAY_POLISH : ENGINE_POLISH}, tod};
 	if (isRoom(set)) {
 		const kind: RoomKind = set === 'bank' || set === 'laundromat' || set === 'museum' ? 'office' : (set as RoomKind);
 		return {stage: {...roomStage(kind, tod.mood), polish: ENGINE_POLISH}, tod};
 	}
 	if (set === 'city' || set === 'skyline') {
 		const base = b.shot.time === 'night' ? CITY_NIGHT : b.shot.time === 'day' ? CITY_STAGE : CITY_GOLDEN;
-		return {stage: {...base, polish: ENGINE_POLISH}, tod};
+		return {stage: {...base, ...(day ? {sun: DAY_LIGHT.sun, hemi: DAY_LIGHT.hemi} : {}), polish: day ? DAY_POLISH : ENGINE_POLISH}, tod};
 	}
-	return {stage: {...CITY_STAGE, fogNear: 60, fogFar: 400, ...(b.shot.time === 'day' ? {} : tod.stage), polish: ENGINE_POLISH}, tod};
+	if (set === 'stadium') return {stage: {...CITY_STAGE, fogNear: 140, fogFar: 700, ...(day ? DAY_LIGHT : tod.stage), polish: day ? DAY_POLISH : ENGINE_POLISH}, tod};
+	return {stage: {...CITY_STAGE, fogNear: 60, fogFar: 400, ...(day ? DAY_LIGHT : tod.stage), polish: day ? DAY_POLISH : ENGINE_POLISH}, tod};
 };
 
 /**
@@ -420,14 +472,28 @@ const creepAt = (s: EngineProps['script'], beats: Beat[], b: Beat, goatOnScreen:
 	if (b.index >= last) return null;
 	const a = ANCHOR[setOf(b)];
 	const k = b.index / Math.max(1, last); // 0 -> 1 as the reveal gets closer
-	if (isRoom(setOf(b))) return add(a.hero, [-2.2 + 1.0 * k, 0, -1.5 + 0.7 * k]); // inside the room, by the back wall
-	return add(a.hero, [-a.run[0] * (8 - 5.5 * k) + 1.4, 0, -2.2 + 1.4 * k]);
+	if (isRoom(setOf(b))) return clear(setOf(b), add(a.hero, [-2.2 + 1.0 * k, 0, -1.5 + 0.7 * k]), GOAT_R); // inside the room, by the back wall
+	return clear(setOf(b), add(a.hero, [-a.run[0] * (8 - 5.5 * k) + 1.4, 0, -2.2 + 1.4 * k]), GOAT_R);
 };
 const pileAt = (s: EngineProps['script'], beats: Beat[], frame: number): number => {
 	if (!s.look?.moneyPile) return 0;
 	const max = Math.max(0, ...beats.map((x) => x.shot.money ?? 0));
 	const v = moneyAt(beats, frame);
 	return max > 0 && v !== null ? Math.max(0, Math.min(1, v / max)) : 0;
+};
+
+/**
+ * QUICK CUT on every change of place (owner's review): the first 6 frames of a line on a new set start 22% closer and
+ * snap back out, so the change reads as a hard cut with a punch (the mix plays a swish on the same frame).
+ */
+export const PUNCH_FRAMES = 6;
+const punchIn = (beats: Beat[], b: Beat, x: number, c: Cam): Cam => {
+	const prev = beats[b.index - 1];
+	if (!prev || setOf(prev) === setOf(b)) return c;
+	const u = x - b.start;
+	if (u < 0 || u >= PUNCH_FRAMES) return c;
+	const k = 0.22 * Math.pow(1 - u / PUNCH_FRAMES, 2);
+	return {...c, p: add(c.p, sub(c.t, c.p), k)};
 };
 
 export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script, timeline, frame}) => {
@@ -441,7 +507,8 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 		const hits = beats.filter((y) => y.shot.act === 'smash' || y.shot.act === 'crash');
 		const h = hits.find((y) => xx >= y.hitAt && xx < y.hitAt + 20);
 		const sc = beats.find((y) => y.shot.cam === 'scare' && xx >= y.hitAt && xx < y.hitAt + 14);
-		return h ? shakeFor(c, xx, h.hitAt, 40, 5) : sc ? shakeFor(c, xx, sc.hitAt, 30, 4) : c;
+		const shaken = h ? shakeFor(c, xx, h.hitAt, 40, 5) : sc ? shakeFor(c, xx, sc.hitAt, 30, 4) : c;
+		return punchIn(beats, b, xx, shaken);
 	};
 	const b = beatAt(beats, frame);
 	const f = storyFrame(b, frame);
@@ -468,12 +535,18 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 	const firstMoney = b.index === 0 && b.shot.act !== 'goat-rich' && pile === 0;
 	const firstSpot = b.shot.act === 'goat-pitch' ? add(besideOf(set), [-0.45, 0, 0.4]) : add(h.pos, [0.42, 0, 0.5]);
 	const full = ['pour', 'rain', 'spill', 'cheer', 'goat-rich'].includes(b.shot.act ?? '') && f >= b.hitAt;
+	// crowds keep clear of the hero, Chewbert and the furniture (a dogpile lands on its focus on purpose)
+	const crowdAvoid: Array<[Vec3, number]> = [[h.pos, 0.75], ...(g ? [[g.position, 0.7] as [Vec3, number]] : []), ...(OBSTACLES[set] ?? [])];
+	const zone = CROWD_ZONE[set];
+	const massSpots = React.useMemo(() => (zone ? areaSpots(add(a.hero, zone.at), zone.size, zone.n, Math.PI, `mass${set}`, [[a.hero, 2.2], [besideOf(set), 1.2], ...(OBSTACLES[set] ?? [])]) : []), [zone, set, a.hero]);
 	return (
 		<Stage3D width={1080} height={1920} {...stage} camera={toStage(c)} focus={blur > 0 ? camDist : undefined} polish={{...POLISH, ...((stage as {polish?: object}).polish ?? {}), motion: frame < 8 ? undefined : cameraBlur(camAt, frame), ...(blur > 0 ? {blur} : {})}} lowPoly avoid clearView>
-			<SetPiece set={set} frame={f} mood={tod.mood} lamps={tod.lamps} time={b.shot.time} era={script.era} full={full} />
+			<SetPiece set={set} frame={f} mood={tod.mood} lamps={tod.lamps} time={b.shot.time} era={script.era} full={full} crowd={b.shot.crowd ? MASS[b.shot.crowd] ?? 'cheer' : 'idle'} crowdAt={b.shot.crowd ? b.hitAt : 0} focus={a.hero} />
+			{zone && b.shot.bigCrowd ? <MassCrowd spots={massSpots} frame={f} mode={b.shot.crowd ? MASS[b.shot.crowd] ?? 'idle' : 'idle'} at={b.hitAt} focus={a.hero} seed={`mass${set}`} runDir={a.run} /> : null}
+			{b.shot.sign ? <JokeSign text={b.shot.sign} p={clear(set, add(a.hero, [-1.25, 0, -0.55]), 0.4)} yaw={camYaw(b) * 0.7} frame={f} at={b.hitAt} /> : null}
 			{b.shot.weather === 'rain' ? <Rain center={add(a.hero, [0, 0, -2])} frame={f} /> : null}
 			{b.shot.weather === 'snow' ? <Snow center={add(a.hero, [0, 0, -2])} frame={f} /> : null}
-			{b.shot.crowd ? <CrowdSim n={room ? 5 : 7} center={add(a.hero, room ? [0.6, 0, -1.1] : [1.5, 0, -1.4])} area={room ? [4, 0.8] : [12, 1.2]} frame={f} events={[{at: 0, mode: 'stroll'}, {at: b.hitAt, mode: b.shot.crowd, focus: a.hero}]} seed={`${b.id}`} /> : null}
+			{b.shot.crowd ? <CrowdSim n={room ? 5 : 7} center={add(a.hero, room ? [0.6, 0, -1.1] : [1.5, 0, -1.4])} area={room ? [4, 0.8] : [12, 1.2]} frame={f} events={[{at: 0, mode: 'stroll'}, {at: b.hitAt, mode: b.shot.crowd, focus: b.shot.crowd === 'dogpile' && g ? g.position : a.hero}]} seed={`${b.id}`} avoid={crowdAvoid} runDir={a.run} /> : null}
 			{b.shot.act === 'chase' ? (
 				<>
 					<Cone p={clutter[0]!} frame={f} hitAt={knocks[0]} dir={Math.PI / 2} />
@@ -528,7 +601,7 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 				<ChewbertActor
 					m={g}
 					frame={f}
-					face={ate ? 'chew' : b.shot.act === 'chase' || b.shot.act === 'goat-pitch' || b.shot.act === 'goat-rich' ? 'smug' : 'neutral'}
+					face={ate ? 'chew' : b.shot.act === 'chase' || b.shot.act === 'goat-pitch' || b.shot.act === 'goat-rich' ? 'smug' : 'deadpan'}
 					chewing={ate || b.shot.act === 'goat-pitch' || b.shot.act === 'goat-rich'}
 					mouth={ate && f < b.hitAt + 24 ? handProp(b.shot.prop) : undefined}
 				/>
@@ -538,4 +611,4 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 };
 
 /** For tools/engine smoke checks only: the pure per-frame helpers behind the renderer. */
-export const __engineTest = {heroAt, goatAt, camFor, rawCam, storyFrame, beatAt, frameSubject};
+export const __engineTest = {heroAt, goatAt, camFor, rawCam, storyFrame, beatAt, frameSubject, punchIn, setOf, OBSTACLES, HERO_R, GOAT_R};

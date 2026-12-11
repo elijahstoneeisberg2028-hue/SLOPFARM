@@ -70,41 +70,77 @@ export const mixPose = (a: Pose, b: Pose, t: number): Pose => ({
 	lift: lerp(a.lift, b.lift, t),
 });
 
-/** Walk cycle at `phase` (radians; advance ~0.32 per frame for a normal pace). */
-export const walkPose = (phase: number, amount = 1): Pose => {
-	const s = Math.sin(phase);
-	const c = Math.cos(phase);
-	const p: Pose = {
-		lArm: arm(-s * 0.45, 0.08, 0.25 + Math.max(0, -s) * 0.3),
-		rArm: arm(s * 0.45, 0.08, 0.25 + Math.max(0, s) * 0.3),
-		lLeg: leg(s * 0.42, Math.max(0, -c) * 0.7 + 0.05),
-		rLeg: leg(-s * 0.42, Math.max(0, c) * 0.7 + 0.05),
-		spine: 0.05,
-		head: {turn: 0, tilt: 0},
-		lift: Math.abs(c) * 0.035 - 0.02,
+/*
+ * PLANTED-FOOT GAIT (owner's review: no sliding feet). Each leg spends part of the cycle on the ground (stance) and the
+ * rest swinging forward. In stance the foot moves back in a straight line at exactly the speed the body moves forward
+ * (Motion3D advances the phase by distance: one cycle = one stride), so it stays planted; the hips sit as high as the
+ * stance legs allow and each leg is solved (two-bone IK) to put its foot exactly where it belongs: on the ground in
+ * stance, lifted a little in swing. So no foot slides, floats or sinks into the floor.
+ * Geometry: foot forward of the hip = thigh·sin(fwd) + shin·sin(fwd − bend), foot below the hip = thigh·cos(fwd) + shin·cos(fwd − bend).
+ */
+const THIGH = 0.44;
+const SHIN = 0.43;
+const LEG = THIGH + SHIN;
+const ss = (k: number) => {
+	const x = Math.min(1, Math.max(0, k));
+	return x * x * (3 - 2 * x);
+};
+/** Two-bone IK: hip angle and knee bend that put the foot x forward of and h below the hip. */
+const solveLeg = (x: number, h: number): {fwd: number; bend: number} => {
+	const d = Math.min(LEG - 1e-4, Math.max(0.2, Math.hypot(x, h)));
+	const knee = Math.acos(Math.max(-1, Math.min(1, (THIGH * THIGH + SHIN * SHIN - d * d) / (2 * THIGH * SHIN))));
+	const a = Math.acos(Math.max(-1, Math.min(1, (THIGH * THIGH + d * d - SHIN * SHIN) / (2 * THIGH * d))));
+	return {fwd: Math.atan2(x, h) + a, bend: Math.PI - knee};
+};
+type Foot = {x: number; up: number; stance: boolean};
+/** One foot at cycle position u (0..1): on the ground for the first `duty` of the cycle, then swinging forward. */
+const footAt = (u: number, duty: number, reach: number, clearance: number): Foot => {
+	const v = u - Math.floor(u);
+	if (v < duty) return {x: reach * (1 - (2 * v) / duty), up: 0, stance: true}; // from in front of the hip to behind it, steady
+	const k = (v - duty) / (1 - duty);
+	return {x: -reach + 2 * reach * ss(k), up: Math.sin(Math.PI * k) * clearance, stance: false};
+};
+/** Shared cycle: `stride` metres per cycle, so phase 2π = one stride (matches Motion3D STRIDE_WALK / STRIDE_RUN). */
+const gait = (phase: number, o: {stride: number; duty: number; clearance: number; crouch: number; bob: number; arms: number; armBend: number; spine: number; tilt: number; hop: number}): Pose => {
+	const u = phase / (Math.PI * 2);
+	const reach = (o.duty * o.stride) / 2;
+	const L = footAt(u, o.duty, reach, o.clearance);
+	const R = footAt(u + 0.5, o.duty, reach, o.clearance);
+	const reachOf = (x: number) => Math.sqrt(Math.max(0, (LEG - o.crouch) ** 2 - x * x)); // hip height a slightly bent stance leg gives
+	// hips: as high as every planted foot allows; in the air (running) a small hop between the two landings
+	let hip: number;
+	if (L.stance || R.stance) hip = Math.min(L.stance ? reachOf(L.x) : 9, R.stance ? reachOf(R.x) : 9, reachOf(reach) + o.bob); // knees soften mid-step: a gentle rise and fall
+	else {
+		const v = (u - Math.floor(u)) % 0.5;
+		const k = Math.max(0, Math.min(1, (v - o.duty) / (0.5 - o.duty)));
+		hip = reachOf(reach) + Math.sin(Math.PI * k) * o.hop;
+	}
+	const l = solveLeg(L.x, hip - L.up);
+	const r = solveLeg(R.x, hip - R.up);
+	// arms swing against the legs (left arm with the right leg)
+	const la = (R.x / Math.max(0.01, reach)) * o.arms;
+	const ra = (L.x / Math.max(0.01, reach)) * o.arms;
+	return {
+		lArm: arm(la, 0.09, o.armBend + Math.max(0, la) * 0.3),
+		rArm: arm(ra, 0.09, o.armBend + Math.max(0, ra) * 0.3),
+		lLeg: leg(l.fwd, l.bend),
+		rLeg: leg(r.fwd, r.bend),
+		spine: o.spine,
+		head: {turn: 0, tilt: o.tilt},
+		lift: hip - LEG,
 	};
-	return mixPose(POSES.stand, p, amount);
 };
 
-/** Run cycle at `phase` (advance ~0.5 per frame). */
-export const runPose = (phase: number, amount = 1): Pose => {
-	const s = Math.sin(phase);
-	const c = Math.cos(phase);
-	const p: Pose = {
-		lArm: arm(-s * 0.95, 0.1, 1.5),
-		rArm: arm(s * 0.95, 0.1, 1.5),
-		lLeg: leg(s * 0.85, Math.max(0, -c) * 1.6 + 0.2),
-		rLeg: leg(-s * 0.85, Math.max(0, c) * 1.6 + 0.2),
-		spine: 0.32,
-		head: {turn: 0, tilt: -0.15},
-		lift: Math.abs(c) * 0.09 - 0.04,
-	};
-	return mixPose(POSES.stand, p, amount);
-};
+/** Walk cycle at `phase` (radians; one cycle = a 1.4 m stride, so the planted foot never slides). */
+export const walkPose = (phase: number, amount = 1): Pose => mixPose(POSES.stand, gait(phase, {stride: 1.4, duty: 0.58, clearance: 0.1, crouch: 0.012, bob: 0.04, arms: 0.42, armBend: 0.25, spine: 0.05, tilt: 0, hop: 0}), amount);
+
+/** Run cycle at `phase` (one cycle = a 2.4 m stride: short ground contact, a little time in the air). */
+export const runPose = (phase: number, amount = 1): Pose => mixPose(POSES.stand, gait(phase, {stride: 2.4, duty: 0.38, clearance: 0.38, crouch: 0.06, bob: 0.03, arms: 0.95, armBend: 1.5, spine: 0.32, tilt: -0.15, hop: 0.06}), amount);
 
 /* ------------------------------------------------------------------ outfits */
 export type Outfit = 'generic' | 'businessperson' | 'investor' | 'banker' | 'executive' | 'worker';
-export type Expression = 'neutral' | 'happy' | 'worried' | 'shocked' | 'angry' | 'smug';
+/** deadpan (owner's review): half-closed eyes, flat brows, a flat mouth: the bored straight face of the format. */
+export type Expression = 'neutral' | 'happy' | 'worried' | 'shocked' | 'angry' | 'smug' | 'deadpan';
 export type Hair = 'none' | 'short' | 'bun' | 'cap' | 'long' | 'bob' | 'curly' | 'side' | 'buzz' | 'spiky' | 'ponytail' | 'beanie' | 'bald';
 export type Facial = 'none' | 'beard' | 'mustache' | 'goatee';
 export type HeadShape = 'round' | 'long' | 'wide';
@@ -182,10 +218,10 @@ const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean
 	const eyeX = 0.052;
 	const shocked = expression === 'shocked';
 	const happy = expression === 'happy' || expression === 'smug';
-	const eyeScale: Vec3 = blink ? [1.1, 0.15, 0.6] : shocked ? [1.45, 1.75, 0.6] : happy ? [1.05, 0.5, 0.6] : expression === 'angry' ? [1.1, 0.75, 0.6] : [1, 1.15, 0.6];
+	const eyeScale: Vec3 = blink ? [1.1, 0.15, 0.6] : expression === 'deadpan' ? [1.05, 0.55, 0.6] : shocked ? [1.45, 1.75, 0.6] : happy ? [1.05, 0.5, 0.6] : expression === 'angry' ? [1.1, 0.75, 0.6] : [1, 1.15, 0.6];
 	// brows: [rotation of left brow, height]
 	const browRot = expression === 'worried' ? -0.45 : expression === 'angry' ? 0.55 : expression === 'shocked' ? -0.2 : expression === 'smug' ? 0.18 : 0;
-	const browY = expression === 'shocked' ? 0.08 : expression === 'worried' ? 0.062 : expression === 'angry' ? 0.044 : 0.052;
+	const browY = expression === 'deadpan' ? 0.04 : expression === 'shocked' ? 0.08 : expression === 'worried' ? 0.062 : expression === 'angry' ? 0.044 : 0.052;
 	const mouth = (() => {
 		if (talk > 0.05)
 			return (

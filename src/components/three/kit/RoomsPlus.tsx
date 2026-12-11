@@ -275,7 +275,7 @@ export const WaterTower: React.FC<{p: Vec3; label?: string; fill?: number; frame
 
 /** Gradient sky dome with drifting-free colours per time of day (dusk = deep blue over orange-pink). */
 export const SKY_COLORS = {
-	day: {top: '#3F8FD8', hor: '#D6ECF8'},
+	day: {top: '#1E78E0', hor: '#BFE4FA'}, // a clear midday blue (owner's review: day looked like dusk)
 	golden: {top: '#5C78B8', hor: '#FFC07E'},
 	dusk: {top: '#2C3A7A', hor: '#FF8F6B'},
 	night: {top: '#05081A', hor: '#1E2A4A'},

@@ -96,7 +96,7 @@ export const Leaf: React.FC = () => (
 );
 
 /* ───────────── the goat (≈ 0.85 m to the top of the horns, faces +Z) ───────────── */
-export type GoatFace = 'neutral' | 'smug' | 'shocked' | 'chew';
+export type GoatFace = 'neutral' | 'smug' | 'shocked' | 'chew' | 'deadpan';
 export const Goat: React.FC<{frame?: number; face?: GoatFace; headTurn?: number; headTilt?: number; mouth?: React.ReactNode; helmet?: boolean; walk?: number; blink?: boolean}> = ({frame = 0, face = 'neutral', headTurn = 0, headTilt = 0, mouth, helmet = false, walk = 0, blink = false}) => {
 	const legs: Array<[number, number, number]> = [
 		[-0.11, 0.22, 0],
@@ -105,7 +105,7 @@ export const Goat: React.FC<{frame?: number; face?: GoatFace; headTurn?: number;
 		[0.11, -0.2, 0],
 	];
 	const chew = face === 'chew' ? Math.sin(frame * 0.9) * 0.012 : 0;
-	const eyeS: Vec3 = blink ? [1, 0.12, 1] : face === 'shocked' ? [1.35, 1.35, 1] : face === 'smug' ? [1.05, 0.5, 1] : [1, 1, 1];
+	const eyeS: Vec3 = blink ? [1, 0.12, 1] : face === 'shocked' ? [1.35, 1.35, 1] : face === 'smug' ? [1.05, 0.5, 1] : face === 'deadpan' ? [1.05, 0.62, 1] : [1, 1, 1];
 	return (
 		<group>
 			{legs.map(([x, z, ph], i) => (
