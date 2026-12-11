@@ -5,9 +5,20 @@
  * script + timeline into frames, so a new episode needs no new scene code.
  */
 
-export const SETS = ['street', 'suburb', 'beach', 'industrial'] as const;
-export const TIMES = ['day', 'golden', 'night'] as const;
-export const CAMS = ['push', 'crash', 'orbit', 'chase', 'wide', 'low', 'skydive', 'whip', 'scare'] as const;
+/**
+ * Sets: outdoor (street, suburb, beach, industrial, city), rooms (living, office, shop, bedroom, kitchen, bank,
+ * laundromat, museum) and giant-scale sets for "it got huge" beats (ocean, tower = a water tower over the city,
+ * skyline = the whole city from above).
+ */
+export const SETS = ['street', 'suburb', 'beach', 'industrial', 'city', 'living', 'office', 'shop', 'bedroom', 'kitchen', 'bank', 'laundromat', 'museum', 'ocean', 'tower', 'skyline'] as const;
+export const ROOM_SETS = ['living', 'office', 'shop', 'bedroom', 'kitchen', 'bank', 'laundromat', 'museum'] as const;
+export const GIANT_SETS = ['ocean', 'tower', 'skyline'] as const;
+export const isRoom = (s: string) => (ROOM_SETS as readonly string[]).includes(s);
+export const isGiant = (s: string) => (GIANT_SETS as readonly string[]).includes(s);
+export const TIMES = ['day', 'golden', 'dusk', 'night'] as const;
+/** worm = worm's-eye (ground level, looking up); aerial = high above, looking down (for "it got huge" beats). */
+export const CAMS = ['push', 'crash', 'orbit', 'chase', 'wide', 'low', 'skydive', 'whip', 'scare', 'worm', 'aerial'] as const;
+export const CROWD_MODES = ['stroll', 'gather', 'stare', 'point', 'flee', 'chant', 'cheer'] as const;
 export const ACTS = ['stand', 'cheer', 'shock', 'goat-in', 'goat-eats', 'goat-pitch', 'goat-rich', 'chase', 'trip', 'smash', 'spill', 'pour', 'rain', 'crash', 'walk', 'sad'] as const;
 
 /**
@@ -65,10 +76,13 @@ export type EngineShot = {
 	weather?: 'rain' | 'snow';
 	/** speed ramp: a short slow-down on the hit word, then back to full speed (default on money changes) */
 	ramp?: boolean;
-	crowd?: 'stroll' | 'gather' | 'stare' | 'point' | 'flee';
+	crowd?: (typeof CROWD_MODES)[number];
+	/** cut to a second, closer angle on the hit word (stressed word); the planner turns it on for longer lines */
+	cut?: boolean;
 };
 
-export type EngineScene = {id: string; text: string; pause?: number; twist?: boolean; reveal?: boolean; shot?: EngineShot; take?: string};
+/** `beat`: a short silence before one word of the line (a pause before the punchline), as "word" (0.3 s) or ["word", seconds]. */
+export type EngineScene = {id: string; text: string; pause?: number; twist?: boolean; reveal?: boolean; shot?: EngineShot; take?: string; beat?: string | [string, number]};
 
 export type EngineScript = {
 	title: string;
@@ -99,6 +113,8 @@ export type EngineScript = {
 	/** Optional look switches (all off unless set): Chewbert creeps closer each line, colder light after the twist,
 	 * a cash pile that grows and shrinks with the money counter. */
 	look?: {creep?: boolean; coldAfterTwist?: boolean; moneyPile?: boolean};
+	/** '2010': the 2010 series (old shop signs, Bitcoin at 8 cents on a price board, older cars on the street). */
+	era?: '2010';
 };
 export const ENGAGE_KINDS = ['question', 'choice', 'part2'] as const;
 export type EngageKind = (typeof ENGAGE_KINDS)[number];
@@ -184,7 +200,13 @@ export const estimateTimeline = (s: EngineScript, fps = 30): Timeline => {
 	const scenes: Record<string, number> = {};
 	for (const sc of s.scenes) {
 		scenes[sc.id] = Math.round(t * fps);
+		const bw = sc.beat === undefined ? undefined : typeof sc.beat === 'string' ? [sc.beat, 0.3] as const : sc.beat;
+		let beatDone = false;
 		for (const w of markedWords(sc.text)) {
+			if (bw && !beatDone && norm(w.text) === norm(bw[0])) {
+				t += bw[1]; // the pause before the punchline word
+				beatDone = true;
+			}
 			const dur = (0.55 + 0.45 * Math.min(2, w.text.replace(/[^a-z]/gi, '').length / 5)) / wps;
 			const extra = /[.,!?:;]$/.test(w.text) ? 0.12 : 0;
 			words.push({scene: sc.id, text: w.text, start: Math.round(t * fps), end: Math.round((t + dur) * fps), emphasis: w.emphasis});

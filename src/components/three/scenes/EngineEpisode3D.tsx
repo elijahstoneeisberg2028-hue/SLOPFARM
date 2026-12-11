@@ -5,11 +5,13 @@
  */
 import React from 'react';
 import {Stage3D} from '../kit/Stage3D';
-import {Street, StreetLamp, roomStage, B} from '../kit/Rooms3D';
+import {Street, StreetLamp, roomStage, B, RoomSet, ROOMS, Car, type RoomKind} from '../kit/Rooms3D';
+import {BankHall, Laundromat, Museum, WaterTower, GradientSky, SIGNS_2010} from '../kit/RoomsPlus';
+import {PriceBoard} from '../kit/Retro3D';
 import {Character, HERO, POSES, mixPose, type Expression, type Pose} from '../kit/Characters3D';
 import {handheld, toStage, cameraBlur, opener, type Cam} from '../kit/CameraFX';
 import {POLISH} from '../kit/Style3D';
-import {CITY_STAGE} from '../kit/City3D';
+import {CITY_STAGE, CITY_GOLDEN, CITY_NIGHT, City} from '../kit/City3D';
 import type {Vec3} from '../kit/materials';
 import {walkPath} from '../kit/Motion3D';
 import {PiggySmash, CoinSpill, CoinPour, PaperFall, Confetti, CrashCar, pm} from '../kit/PhysicsPlus';
@@ -18,10 +20,14 @@ import {timeOfDay, TrashCan, Cone, Mailbox, Pigeons, hitFramesAlong, Rain, Snow,
 import {Scoreboard3D} from '../kit/Scoreboard3D';
 import {chaseCam, crashZoom, skyDive, shakeFor, punchSlowmo, loopCam} from '../kit/CameraPlus';
 import {CashPile} from '../kit/Money3D';
-import {beatsOf, moneyAt, type Beat, type EngineProps, type SetKind} from '../../../engine/plan';
+import {beatsOf, moneyAt, isRoom, type Beat, type EngineProps, type SetKind} from '../../../engine/plan';
 
 const S = 0.14;
-const TOD = {day: 0.1, golden: 0.55, night: 0.95} as const;
+const ROOF = 24; // rooftop height on the skyline set
+const add = (a: Vec3, b: Vec3, k = 1): Vec3 => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
+const TOD = {day: 0.1, golden: 0.55, dusk: 0.7, night: 0.95} as const;
+/** A little richer colour than the default finish (owner's review: richer colour, softer light). Glow stays low. */
+const ENGINE_POLISH = {...POLISH, grade: 0.55};
 
 /** Where the hero stands on each set, which way is open for running, and where Chewbert comes from. */
 const ANCHOR: Record<SetKind, {hero: Vec3; facing: number; run: Vec3; goatFrom: Vec3; yaw: number}> = {
@@ -29,13 +35,38 @@ const ANCHOR: Record<SetKind, {hero: Vec3; facing: number; run: Vec3; goatFrom: 
 	suburb: {hero: [0, 0.12, 3.7], facing: 0.3, run: [1, 0, 0], goatFrom: [5, 0.12, 4.2], yaw: 0.3},
 	beach: {hero: [-0.5, 0, 3], facing: 0.4, run: [1, 0, 0], goatFrom: [4.5, 0, 3.6], yaw: 0.4},
 	industrial: {hero: [0, 0, -2], facing: 0.3, run: [1, 0, 0], goatFrom: [5, 0, -1.6], yaw: 0.3},
+	// the big city: on the grass beside the highway, downtown towers behind
+	city: {hero: [0, 0, 21], facing: 0.15, run: [1, 0, 0], goatFrom: [6, 0, 21.6], yaw: 0.3},
+	// rooms: open at the front (+Z), so the camera stays in front with a small swing
+	...roomAnchors(),
+	bank: {hero: [0.4, 0, 0.6], facing: 0.15, run: [1, 0, 0], goatFrom: [2.9, 0, 1.6], yaw: 0.25},
+	laundromat: {hero: [0.8, 0, 0.9], facing: 0.1, run: [1, 0, 0], goatFrom: [2.6, 0, 1.8], yaw: 0.25},
+	museum: {hero: [0, 0, 0.3], facing: 0.1, run: [1, 0, 0], goatFrom: [3, 0, 1.4], yaw: 0.25},
+	// giant scale: the shoreline with the open ocean behind, a giant water tower over the suburb, a rooftop over the city
+	ocean: {hero: [0, 0, -1.5], facing: 0.2, run: [1, 0, 0], goatFrom: [5, 0, -1], yaw: 0.3},
+	tower: {hero: [0, 0.12, 3.7], facing: 0.3, run: [1, 0, 0], goatFrom: [5, 0.12, 4.2], yaw: 0.3},
+	skyline: {hero: [0, ROOF, 40], facing: 0.1, run: [1, 0, 0], goatFrom: [3.6, ROOF, 40.4], yaw: 0.3},
 };
-const add = (a: Vec3, b: Vec3, k = 1): Vec3 => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
+/** Room sets that are the kit's own rooms (Rooms3D), with their spot and facing. */
+function roomAnchors() {
+	const kinds: RoomKind[] = ['living', 'office', 'shop', 'bedroom', 'kitchen'];
+	return Object.fromEntries(kinds.map((k) => [k, {hero: ROOMS[k].spot, facing: ROOMS[k].facing, run: [1, 0, 0] as Vec3, goatFrom: add(ROOMS[k].spot, [2.3, 0, 1.0]), yaw: 0.25}])) as Record<'living' | 'office' | 'shop' | 'bedroom' | 'kitchen', {hero: Vec3; facing: number; run: Vec3; goatFrom: Vec3; yaw: number}>;
+}
+/** The set a beat is drawn on: a chase or a car crash needs room to run, so in a room (or on the rooftop) it plays on
+ * the street (or in the city) instead. */
+const setOf = (b: Beat): SetKind => {
+	const s = b.shot.set;
+	const run = b.shot.act === 'chase' || b.shot.act === 'crash';
+	if (run && isRoom(s)) return 'street';
+	if (run && s === 'skyline') return 'city';
+	return s;
+};
 /** Camera side for a beat (alternates line to line so cuts read as cuts). */
-const camYaw = (b: Beat) => ANCHOR[b.shot.set].yaw * (b.index % 2 ? -1 : 1);
+const camYaw = (b: Beat) => ANCHOR[setOf(b)].yaw * (b.index % 2 ? -1 : 1);
 /** Where Chewbert stands next to the hero (pitch, eat, lounge on the cash). */
 const besideOf = (set: SetKind) => add(ANCHOR[set].hero, [0.9, 0, 0.35]);
 const PILE_H = 0.55;
+const INDOOR = new Set<string>(['living', 'office', 'shop', 'bedroom', 'kitchen', 'bank', 'laundromat', 'museum']);
 
 const beatAt = (beats: Beat[], f: number) => beats.find((b) => f >= b.start && f < b.end) ?? (f < 0 ? beats[0]! : beats[beats.length - 1]!);
 
@@ -55,7 +86,7 @@ const goatRun = (a: (typeof ANCHOR)[SetKind]): Vec3[] => [add(a.hero, a.run, 1.2
 const clutterOf = (a: (typeof ANCHOR)[SetKind]): Vec3[] => [add(add(a.hero, a.run, 3.2), [0, 0, -0.1]), add(add(a.hero, a.run, 5.6), [0, 0, -0.2]), add(add(a.hero, a.run, 8.2), [0, 0, 0])];
 
 const heroAt = (b: Beat, f: number, seed: number): Cast => {
-	const a = ANCHOR[b.shot.set];
+	const a = ANCHOR[setOf(b)];
 	const id = idle(f, seed);
 	const base: Cast = {pos: a.hero, facing: a.facing, pose: id.pose, expression: 'neutral', squash: 0, dizzy: 0, down: false};
 	const after = f >= b.hitAt;
@@ -92,12 +123,12 @@ const heroAt = (b: Beat, f: number, seed: number): Cast => {
 			return {...base, pose: POSES.worried, expression: 'worried'};
 		case 'goat-pitch': {
 			// Chewbert pitches to camera; the hero waits behind him, already tempted.
-			const g = besideOf(b.shot.set);
+			const g = besideOf(setOf(b));
 			return {...base, facing: Math.atan2(g[0] - a.hero[0], g[2] - a.hero[2]), pose: after ? POSES.holdMoney : id.pose, expression: 'happy'};
 		}
 		case 'goat-rich': {
 			// The hero turns, sees Chewbert lounging on the money, and is furious.
-			const g = besideOf(b.shot.set);
+			const g = besideOf(setOf(b));
 			const dt = doubleTake(f, b.hitAt - 6, 1);
 			const face = Math.atan2(g[0] - a.hero[0], g[2] - a.hero[2]);
 			const k = Math.min(1, Math.max(0, (f - b.start) / 10));
@@ -109,7 +140,7 @@ const heroAt = (b: Beat, f: number, seed: number): Cast => {
 };
 
 const goatAt = (b: Beat, f: number) => {
-	const a = ANCHOR[b.shot.set];
+	const a = ANCHOR[setOf(b)];
 	const beside = add(a.hero, [0.9, 0, 0.35]);
 	switch (b.shot.act) {
 		case 'goat-in':
@@ -175,28 +206,51 @@ const norm3 = (a: Vec3): Vec3 => {
 
 /** Shots that frame on purpose: Chewbert's pitch close-up, the crash zoom onto Chewbert on the money, the chase, the jump-scare close-up. */
 const NO_AUTOFRAME = new Set(['goat-pitch', 'goat-rich', 'chase']);
+/** Cams that frame their own way (no tight framing, no cut on the hit word). */
+const OWN_FRAMING = new Set(['scare', 'skydive', 'chase', 'aerial', 'worm', 'crash', 'wide']);
+/**
+ * TIGHT FRAMING (owner's review): the hero fills about 60% of the frame height with the head in the top third.
+ * Keeps the camera's direction (and its push-in) and moves it to the distance that gives that size.
+ */
+export const tighten = (c: Cam, hero: Vec3, height = 1.95): Cam => {
+	const back = sub(c.p, c.t);
+	const d = Math.hypot(back[0], back[1], back[2]) || 1;
+	const dir: Vec3 = [back[0] / d, back[1] / d, back[2] / d];
+	const th = Math.tan(((c.fov ?? 45) * Math.PI) / 360);
+	const k = Math.max(0.85, Math.min(2.6, d / 3.4)); // keep the opener's push-in: further at the start, closer at the end
+	const z = (height / (1.2 * th)) * k;
+	const t = add(hero, [0, 0.54 * height, 0]); // head about halfway between the middle and the top edge (top third)
+	return {...c, t, p: add(t, dir, z)};
+};
+/** CUT on the stressed word: a closer angle from the other side, held to the end of the line. */
+const cutCam = (b: Beat, hero: Vec3): Cam => {
+	const yaw = -camYaw(b) * 1.4;
+	return {p: add(hero, [Math.sin(yaw) * 2.3, 1.55, Math.cos(yaw) * 2.3]), t: add(hero, [0, 1.4, 0]), fov: 42};
+};
 const camFor = (b: Beat, f: number, seed: number): Cam => {
-	const c = rawCam(b, f, seed);
+	let c = rawCam(b, f, seed);
 	if (NO_AUTOFRAME.has(b.shot.act) || b.shot.cam === 'scare' || b.shot.cam === 'skydive') return c;
 	const h = heroAt(b, f, seed);
+	const own = OWN_FRAMING.has(b.shot.cam ?? 'push');
+	if (!own && !h.down) c = b.shot.cut && b.hitAt > b.start && f >= b.hitAt ? cutCam(b, h.pos) : tighten(c, h.pos);
 	// head clear of the top 12%; feet may sit low in the frame (behind YouTube's buttons) but never off it
 	return frameSubject(c, [h.pos, add(h.pos, [0, h.down ? 0.5 : 1.95, 0])], {top: 0.12, bottom: 0.06, side: 0.9});
 };
 
 const rawCam = (b: Beat, f: number, seed: number): Cam => {
-	const a = ANCHOR[b.shot.set];
+	const a = ANCHOR[setOf(b)];
 	const lf = f - b.start;
 	const yaw = a.yaw * (b.index % 2 ? -1 : 1);
 	const subject = b.shot.act === 'chase' ? heroAt(b, f, seed).pos : a.hero;
 	if (b.shot.act === 'goat-pitch') {
 		// Close on Chewbert's face, slow push in: he is talking to the viewer.
-		const g = besideOf(b.shot.set);
+		const g = besideOf(setOf(b));
 		const d = 2.1 - Math.min(0.5, lf * 0.006);
 		return {p: add(g, [Math.sin(yaw) * d, 0.62, Math.cos(yaw) * d]), t: add(g, [0, 0.5, 0]), fov: 42};
 	}
 	if (b.shot.act === 'goat-rich') {
 		// Crash zoom onto Chewbert on the pile, the hero in the foreground of the frame.
-		const g = add(besideOf(b.shot.set), [0, PILE_H, 0]);
+		const g = add(besideOf(setOf(b)), [0, PILE_H, 0]);
 		const mid = add(a.hero, g, 1).map((v) => v / 2) as Vec3;
 		// Aim between the hero and the pile (weighted to Chewbert) and zoom less, so both stay in frame; the camera sits
 		// closer and higher so set trees in the foreground don't cover the corner (the 'you turn around' shot problem).
@@ -218,6 +272,14 @@ const rawCam = (b: Beat, f: number, seed: number): Cam => {
 			return opener('orbit', subject, lf, {yaw, dist: 3.6, height: 0.4, dur: Math.max(20, b.end - b.start)});
 		case 'whip':
 			return opener('whip', subject, lf, {yaw, dist: 3.2, height: 0.3, dur: 14});
+		case 'worm':
+			// worm's-eye: from the ground, looking up past the hero at the sky (makes things look huge)
+			return {p: add(subject, [Math.sin(yaw) * (2.4 - lf * 0.004), 0.14, Math.cos(yaw) * (2.4 - lf * 0.004)]), t: add(subject, [0, 2.3, 0]), fov: 62};
+		case 'aerial': {
+			// high above, looking down on the hero and the whole set, sinking slowly
+			const h = Math.max(7, 15 - lf * 0.05);
+			return {p: add(subject, [Math.sin(yaw) * 7, h, Math.cos(yaw) * 7]), t: add(subject, [0, 0.6, 0]), fov: 46};
+		}
 		case 'scare': {
 			// Jump-scare close-up: a calm medium shot, then a snap to the hero's face on the hit word.
 			if (f < b.hitAt) return opener('push', subject, lf, {yaw, dist: 3.6, height: 0.35, dur: 22});
@@ -259,22 +321,92 @@ const handProp = (prop: string): React.ReactNode => {
 	}
 };
 
-const SetPiece: React.FC<{set: SetKind; frame: number; mood: 'day' | 'evening' | 'night'; lamps: number}> = ({set, frame, mood, lamps}) => {
-	if (set === 'suburb') return <Suburb frame={frame} lights={lamps} />;
-	if (set === 'beach') return <Beach frame={frame} />;
-	if (set === 'industrial') return <Industrial frame={frame} />;
-	return (
-		<>
-			<Street mood={mood} clear />
-			{[-6, 3, 9].map((x) => <StreetLamp key={x} p={[x, S, -3.8]} on={lamps} />)}
-		</>
-	);
+type Time = keyof typeof TOD;
+const OUTDOOR_SKY = new Set<SetKind>(['street', 'suburb', 'beach', 'industrial', 'ocean', 'tower']);
+
+const SetPiece: React.FC<{set: SetKind; frame: number; mood: 'day' | 'evening' | 'night'; lamps: number; time: Time; era?: '2010'; full?: boolean}> = ({set, frame, mood, lamps, time, era, full}) => {
+	// gradient skies at golden hour and dusk (the city draws its own sky)
+	const sky = OUTDOOR_SKY.has(set) && (time === 'golden' || time === 'dusk') ? <GradientSky time={time} radius={250} /> : null;
+	const city = <City frame={frame} night={time === 'night'} golden={time === 'golden' || time === 'dusk'} />;
+	switch (set) {
+		case 'suburb':
+			return <>{sky}<Suburb frame={frame} lights={lamps} /></>;
+		case 'beach':
+		case 'ocean':
+			return <>{sky}<Beach frame={frame} /></>;
+		case 'industrial':
+			return <>{sky}<Industrial frame={frame} /></>;
+		case 'tower':
+			return (
+				<>
+					{sky}
+					<Suburb frame={frame} lights={lamps} />
+					<WaterTower p={[-6, 0, -18]} label={era === '2010' ? 'EST. 2010' : 'TOWN'} fill={full ? 1 : 0} frame={frame} />
+				</>
+			);
+		case 'city':
+			return city;
+		case 'skyline':
+			// a rooftop high over the city: the hero stands on it, the whole city below
+			return (
+				<>
+					{city}
+					<group position={[0, 0, 40]}>
+						<B p={[0, ROOF / 2, 0]} s={[10, ROOF, 10]} c="#8F96A3" />
+						<B p={[0, ROOF + 0.05, 0]} s={[10.2, 0.1, 10.2]} c="#6E747E" />
+						{[-1, 1].map((x) => <B key={x} p={[x * 5, ROOF + 0.5, 0]} s={[0.2, 1, 10]} c="#A3AAB5" />)}
+						<B p={[0, ROOF + 0.5, -5]} s={[10, 1, 0.2]} c="#A3AAB5" />
+						<B p={[-3, ROOF + 0.6, -3]} s={[1.6, 1.1, 1.2]} c="#C9CDD2" />
+						<B p={[3.2, ROOF + 0.45, -2.6]} s={[1.2, 0.8, 1.2]} c="#B8BEC6" />
+					</group>
+				</>
+			);
+		case 'living':
+		case 'office':
+		case 'shop':
+		case 'bedroom':
+		case 'kitchen':
+			return <RoomSet kind={set} mood={mood} frame={frame} />;
+		case 'bank':
+			return <BankHall mood={mood} frame={frame} vaultOpen={full ? 1 : 0} />;
+		case 'laundromat':
+			return <Laundromat mood={mood} frame={frame} />;
+		case 'museum':
+			return <Museum mood={mood} frame={frame} />;
+		default:
+			return (
+				<>
+					{sky}
+					<Street mood={mood} clear signs={era === '2010' ? SIGNS_2010 : undefined} />
+					{[-6, 3, 9].map((x) => <StreetLamp key={x} p={[x, S, -3.8]} on={lamps} />)}
+					{era === '2010' ? (
+						<>
+							{/* the 2010 series: Bitcoin at 8 cents on a board, older boxy cars parked at the kerb */}
+							<group position={[3.4, S, -5.3]} rotation={[0, -0.2, 0]}>
+								<PriceBoard lines={['BITCOIN', '8¢']} />
+							</group>
+							<Car p={[-8.5, 0, -2.3]} c="#8C8F94" />
+							<Car p={[8.5, 0, -2.3]} c="#7A2E35" />
+						</>
+					) : null}
+				</>
+			);
+	}
 };
 
 const stageFor = (b: Beat) => {
+	const set = setOf(b);
 	const tod = timeOfDay(TOD[b.shot.time]);
-	if (b.shot.set === 'street') return {stage: {...roomStage('street', tod.mood), ...(b.shot.time === 'day' ? {} : tod.stage), polish: POLISH}, tod};
-	return {stage: {...CITY_STAGE, fogNear: 60, fogFar: 400, ...(b.shot.time === 'day' ? {} : tod.stage)}, tod};
+	if (set === 'street') return {stage: {...roomStage('street', tod.mood), ...(b.shot.time === 'day' ? {} : tod.stage), polish: ENGINE_POLISH}, tod};
+	if (isRoom(set)) {
+		const kind: RoomKind = set === 'bank' || set === 'laundromat' || set === 'museum' ? 'office' : (set as RoomKind);
+		return {stage: {...roomStage(kind, tod.mood), polish: ENGINE_POLISH}, tod};
+	}
+	if (set === 'city' || set === 'skyline') {
+		const base = b.shot.time === 'night' ? CITY_NIGHT : b.shot.time === 'day' ? CITY_STAGE : CITY_GOLDEN;
+		return {stage: {...base, polish: ENGINE_POLISH}, tod};
+	}
+	return {stage: {...CITY_STAGE, fogNear: 60, fogFar: 400, ...(b.shot.time === 'day' ? {} : tod.stage), polish: ENGINE_POLISH}, tod};
 };
 
 /**
@@ -286,8 +418,9 @@ const creepAt = (s: EngineProps['script'], beats: Beat[], b: Beat, goatOnScreen:
 	const reveal = beats.findIndex((x) => x.reveal);
 	const last = reveal > 0 ? reveal : beats.length - 1;
 	if (b.index >= last) return null;
-	const a = ANCHOR[b.shot.set];
+	const a = ANCHOR[setOf(b)];
 	const k = b.index / Math.max(1, last); // 0 -> 1 as the reveal gets closer
+	if (isRoom(setOf(b))) return add(a.hero, [-2.2 + 1.0 * k, 0, -1.5 + 0.7 * k]); // inside the room, by the back wall
 	return add(a.hero, [-a.run[0] * (8 - 5.5 * k) + 1.4, 0, -2.2 + 1.4 * k]);
 };
 const pileAt = (s: EngineProps['script'], beats: Beat[], frame: number): number => {
@@ -315,7 +448,7 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 	const c = handheld(loopCam(camAt, frame, total, 10), frame, 0.4, 2);
 	// no motion blur on the first 8 frames: frame 0 is the first impression and must be sharp
 	const {stage, tod} = stageFor(b);
-	const a = ANCHOR[b.shot.set];
+	const a = ANCHOR[setOf(b)];
 	const h = heroAt(b, f, seed);
 	const g = goatAt(b, f);
 	const ate = b.shot.act === 'goat-eats' && f >= b.hitAt;
@@ -325,12 +458,22 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 	const knocks = b.shot.act === 'chase' ? hitFramesAlong(goatRun(a), b.start, 3.4, clutter) : [];
 	const creep = creepAt(script, beats, b, g !== null);
 	const pile = pileAt(script, beats, frame);
+	const set = setOf(b);
+	const room = isRoom(set);
+	// close-ups get a soft background (depth of field focused on the hero's face)
+	const head = add(h.pos, [0, 1.5, 0]);
+	const camDist = Math.hypot(c.p[0] - head[0], c.p[1] - head[1], c.p[2] - head[2]);
+	const blur = camDist < 3.4 ? Math.min(0.6, (3.4 - camDist) * 0.45 + 0.2) : 0;
+	// money on screen from frame 0 in both openers: a stack of cash beside whoever is talking in the first line
+	const firstMoney = b.index === 0 && b.shot.act !== 'goat-rich' && pile === 0;
+	const firstSpot = b.shot.act === 'goat-pitch' ? add(besideOf(set), [-0.45, 0, 0.4]) : add(h.pos, [0.42, 0, 0.5]);
+	const full = ['pour', 'rain', 'spill', 'cheer', 'goat-rich'].includes(b.shot.act ?? '') && f >= b.hitAt;
 	return (
-		<Stage3D width={1080} height={1920} {...stage} camera={toStage(c)} polish={{...POLISH, ...((stage as {polish?: object}).polish ?? {}), motion: frame < 8 ? undefined : cameraBlur(camAt, frame)}} lowPoly avoid clearView>
-			<SetPiece set={b.shot.set} frame={f} mood={tod.mood} lamps={tod.lamps} />
+		<Stage3D width={1080} height={1920} {...stage} camera={toStage(c)} focus={blur > 0 ? camDist : undefined} polish={{...POLISH, ...((stage as {polish?: object}).polish ?? {}), motion: frame < 8 ? undefined : cameraBlur(camAt, frame), ...(blur > 0 ? {blur} : {})}} lowPoly avoid clearView>
+			<SetPiece set={set} frame={f} mood={tod.mood} lamps={tod.lamps} time={b.shot.time} era={script.era} full={full} />
 			{b.shot.weather === 'rain' ? <Rain center={add(a.hero, [0, 0, -2])} frame={f} /> : null}
 			{b.shot.weather === 'snow' ? <Snow center={add(a.hero, [0, 0, -2])} frame={f} /> : null}
-			{b.shot.crowd ? <CrowdSim n={7} center={add(a.hero, [1.5, 0, -1.4])} area={[12, 1.2]} frame={f} events={[{at: 0, mode: 'stroll'}, {at: b.hitAt, mode: b.shot.crowd, focus: a.hero}]} seed={`${b.id}`} /> : null}
+			{b.shot.crowd ? <CrowdSim n={room ? 5 : 7} center={add(a.hero, room ? [0.6, 0, -1.1] : [1.5, 0, -1.4])} area={room ? [4, 0.8] : [12, 1.2]} frame={f} events={[{at: 0, mode: 'stroll'}, {at: b.hitAt, mode: b.shot.crowd, focus: a.hero}]} seed={`${b.id}`} /> : null}
 			{b.shot.act === 'chase' ? (
 				<>
 					<Cone p={clutter[0]!} frame={f} hitAt={knocks[0]} dir={Math.PI / 2} />
@@ -345,7 +488,7 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 			{b.shot.act === 'rain' ? <PaperFall center={add(a.hero, [0.4, 0, 0])} frame={f} at={b.start} n={40} colors={['#5DBB63', '#7BCB7F', '#4A9E50']} size={[0.16, 0.08]} ground={a.hero[1]} /> : null}
 			{b.shot.act === 'cheer' ? <Confetti center={add(a.hero, [0, 1.6, 0])} frame={f} at={b.hitAt} n={60} ground={a.hero[1]} /> : null}
 			{b.shot.act === 'goat-rich' ? (
-				<group position={besideOf(b.shot.set)} scale={[1.3, PILE_H / 0.9, 1.3]} userData={{keepInView: true}}>
+				<group position={besideOf(setOf(b))} scale={[1.3, PILE_H / 0.9, 1.3]} userData={{keepInView: true}}>
 					<CashPile level={1} seed={7} showEmpty={false} />
 				</group>
 			) : null}
@@ -354,14 +497,22 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 				const g = add(besideOf(b.shot.set), [0, PILE_H, 0]);
 				const mid = add(a.hero, g, 1).map((v) => v / 2) as Vec3;
 				const yaw = camYaw(b);
+				// Indoors the back wall is close, so the board stands nearer and smaller (it vanished behind the bedroom wall).
+				const inside = INDOOR.has(b.shot.set);
+				const back = inside ? 1.6 : 3.4, side = inside ? 0.55 : 0.8, sc = inside ? 0.5 : 0.8;
 				return (
-					<group position={[mid[0] - Math.sin(yaw) * 3.4 + Math.cos(yaw) * 0.8, a.hero[1] - 0.75, mid[2] - Math.cos(yaw) * 3.4 - Math.sin(yaw) * 0.8]} rotation={[0, yaw, 0]} scale={0.8}>
+					<group position={[mid[0] - Math.sin(yaw) * back + Math.cos(yaw) * side, a.hero[1] - (inside ? 0.35 : 0.75), mid[2] - Math.cos(yaw) * back - Math.sin(yaw) * side]} rotation={[0, yaw, 0]} scale={sc}>
 						<Scoreboard3D goat={script.scoreboard.goat} you={script.scoreboard.you ?? 0} lit={Math.max(0, Math.min(1, (f - b.start - 14) / 10))} />
 					</group>
 				);
 			})() : null}
 			{b.shot.act === 'crash' ? <CrashCar from={add(a.hero, [-14, 0, 1.8])} to={add(a.hero, [1.6, 0, 1.2])} frame={f} at={b.hitAt} drive={30} /> : null}
 			{creep ? <ChewbertActor m={goatStill(creep, Math.atan2(a.hero[0] - creep[0], a.hero[2] - creep[2]))} frame={f} face="smug" chewing /> : null}
+			{firstMoney ? (
+				<group position={firstSpot} scale={[0.5, 0.45, 0.5]} userData={{keepInView: true}}>
+					<CashPile level={1} seed={11} showEmpty={false} />
+				</group>
+			) : null}
 			{pile > 0 && b.shot.act !== 'goat-rich' ? (
 				<group position={add(a.hero, [-0.95, 0, 0.3])} scale={[0.9, 0.5 + 0.5 * pile, 0.9]} userData={{keepInView: true}}>
 					<CashPile level={pile} seed={3} showEmpty={false} />

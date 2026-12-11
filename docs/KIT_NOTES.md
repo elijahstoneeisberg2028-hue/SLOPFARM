@@ -23,3 +23,6 @@ Deterministic (pure function of frame) gravity in metres, bounces, friction, air
 
 ### Upgrade 5 (8 Dec): walking, falling, tumbling — kit/Motion3D.tsx
 `<Actor {...HERO} m={motion} expression=… />` renders a Character driven by a Motion. `walkPath(points, frame, start, {speed, run})` (feet don't skate: leg cycle advances with distance, eases in/out, smooth corners); `fallDown(pos, facing, frame, at, {back, getUp})` (stumble → face-plant/back-flop with bounce → optional get-up); `tumble(feet, velocity, frame, at, {getUp})` (ragdoll launch via Physics3D: spins with flailing limbs, lands flat, bounces). `headingOf(dx, dz)` gives a facing. Test comp: MotionTest (samples/motion-test/sheet.png). Use instead of sliding characters with static poses.
+
+### Sets and textures (11 Dec): kit/RoomsPlus.tsx
+`BankHall` (marble floor, teller glass, TELLER signs, round vault door, `vaultOpen`), `Laundromat` (washers, stacked dryers, folding table, change machine), `Museum` (framed paintings with spotlights, plinths, ropes), `WaterTower` (about 22 m; `fill` spills bills), `GradientSky` (shader sky sphere; `SKY_COLORS` day/golden/dusk/night), `LabelShelf`, `RopeLine`, `SIGNS_2010`. Rooms3D gained `brickTex`, `fabricTex`, `asphaltTex` and a `signs` prop on `Street`. MotionPlus crowds vary each person with `person(seed)` and add `chant` and `cheer` modes.

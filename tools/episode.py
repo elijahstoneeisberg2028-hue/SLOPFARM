@@ -6,7 +6,8 @@
                                                        # hearing check of the final sped-up voice, engine timing check
   python tools/episode.py samples/<dir> pin            # write the chosen takes into script.json as "take" (keeps them)
   python tools/episode.py samples/<dir> stills [f ..]  # contact sheet -> samples/<dir>/sheet.png (no frames: every hit)
-  python tools/episode.py samples/<dir> render         # render + mux -> samples/<out>.mp4, loop-seam check, <30 MiB preview
+  python tools/episode.py samples/<dir> render         # render + mux -> samples/<out>.mp4, loop-seam check, <30 MiB preview,
+                                                       # frame check (fails on a wall or an empty sky for 0.3 s or more)
   python tools/episode.py samples/<dir> post [now|ISO] # upload (public now, or scheduled) + log to docs/EPISODE_LOG.md
   python tools/episode.py samples/<dir> clean          # after posting: delete unused takes and scratch audio
   python tools/episode.py samples/<dir> all            # voice + build + render
@@ -241,6 +242,7 @@ def render(d, S):
     run(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {out}')
     seam(d, out)
     preview(out)
+    frame_check(out)
 
 
 def seam(d, out):
@@ -259,6 +261,62 @@ def seam(d, out):
             os.remove(f'{ROOT}/{d}/{f}')
         except OSError:
             pass
+
+
+# Frame check (owner's review): a render fails when the scene is one flat colour (a wall filling the frame, or an empty
+# sky with nothing in it) for 0.3 s or more. Tuned on 38 earlier renders: normal shots stay under 0.85 of one colour;
+# the blocked "mirror" shot and an empty-sky shot read 0.91-0.93. FRAME_CHECK=0 skips it.
+FC_W, FC_FPS, FC_DIST, FC_LIMIT, FC_MIN = 36, 10, 28, 0.88, 0.3
+FC_BANDS = [(0.12, 0.57), (0.74, 0.96)]  # the scene above the captions and below them (captions left out)
+
+
+def one_colour(path):
+    """Per sampled frame (10 a second): the share of the scene within a small distance of its most common colour."""
+    bands = []
+    for y0, y1 in FC_BANDS:
+        h = max(4, int(round(FC_W * 1920 / 1080 * (y1 - y0))))
+        vf = f'fps={FC_FPS},crop=iw:ih*{y1 - y0}:0:ih*{y0},scale={FC_W}:{h}:flags=area,format=rgb24'
+        raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-vf', vf, '-f', 'rawvideo', '-'], capture_output=True, cwd=ROOT).stdout
+        n = FC_W * h * 3
+        bands.append([raw[k * n:(k + 1) * n] for k in range(len(raw) // n)])
+    out = []
+    for parts in zip(*bands):
+        px = [tuple(b[i:i + 3]) for b in parts for i in range(0, len(b), 3)]
+        cnt = {}
+        for r, g, b in px:
+            k = (r >> 5, g >> 5, b >> 5)
+            cnt[k] = cnt.get(k, 0) + 1
+        top = max(cnt, key=cnt.get)
+        mem = [p for p in px if (p[0] >> 5, p[1] >> 5, p[2] >> 5) == top]
+        m = [sum(p[c] for p in mem) / len(mem) for c in range(3)]
+        out.append(sum(1 for p in px if (p[0] - m[0]) ** 2 + (p[1] - m[1]) ** 2 + (p[2] - m[2]) ** 2 <= FC_DIST ** 2) / len(px))
+    return out
+
+
+def frame_check(out):
+    if os.environ.get('FRAME_CHECK', '1') == '0':
+        print('  frame check skipped (FRAME_CHECK=0)')
+        return
+    st = one_colour(f'{ROOT}/{out}')
+    if not st:
+        print('  frame check skipped (no frames read)')
+        return
+    runs, cur = [], None
+    for i, v in enumerate(st + [0.0]):
+        if v >= FC_LIMIT:
+            cur = i if cur is None else cur
+        elif cur is not None:
+            runs.append((cur / FC_FPS, i / FC_FPS))
+            cur = None
+    bad = [r for r in runs if r[1] - r[0] >= FC_MIN - 1e-9]
+    short = [r for r in runs if r not in bad]
+    if short:
+        print('  frame check: brief flat frames at ' + ', '.join(f'{a:.1f} s' for a, _ in short) + ' (under 0.3 s, allowed)')
+    if bad:
+        sys.exit('FAILED frame check: the scene is one flat colour (a wall, or an empty sky) at '
+                 + ', '.join(f'{a:.1f}-{b:.1f} s' for a, b in bad)
+                 + f'. Look at those seconds in {out}, fix the camera or the set for that line, and render again (FRAME_CHECK=0 skips this check).')
+    print(f'  frame check: no wall or empty frames ({len(st)} frames sampled)')
 
 
 def preview(out):

@@ -18,7 +18,7 @@
 import React from 'react';
 import * as THREE from 'three';
 import {random} from 'remotion';
-import {Character, POSES, mixPose, runPose, walkPose, type CharacterProps, type Expression, type Hair, type Pose} from './Characters3D';
+import {Character, POSES, mixPose, person, runPose, walkPose, type CharacterProps, type Expression, type Hair, type Pose} from './Characters3D';
 import {Actor, fallDown, walkPath, headingOf, type Motion} from './Motion3D';
 import {Chewbert} from './Vending3D';
 import type {GoatFace} from './BuyLow3D';
@@ -340,15 +340,15 @@ export const Rider: React.FC<{kind: RideKind; pts: Vec3[]; frame: number; start:
 };
 
 /* ───────── 24. crowds ───────── */
-export type CrowdMode = 'stroll' | 'gather' | 'flee' | 'stare' | 'point' | 'part';
+/** chant: gathered round the focus, fists pumping in time; cheer: gathered, both arms up and bouncing. */
+export type CrowdMode = 'stroll' | 'gather' | 'flee' | 'stare' | 'point' | 'part' | 'chant' | 'cheer';
 export type CrowdEvent = {at: number; mode: CrowdMode; focus?: Vec3};
-const SKIN = ['#F1C9A5', '#E0AC86', '#C68B62', '#A86E4A', '#7E4E33', '#5C3A26'];
-const TOPS = ['#E05A47', '#2F80ED', '#3DAA6B', '#B967DB', '#F2994A', '#56CCF2', '#EB5757', '#6FCF97', '#9B9B9B', '#F2C94C'];
-const HAIRS: Hair[] = ['short', 'bun', 'cap', 'long', 'bob', 'curly', 'side', 'buzz', 'spiky', 'ponytail', 'beanie', 'bald'];
 /**
  * Background people with a timeline of moods: stroll past, gather round a focus, flee from it, stare at it
  * (shocked), point at it, or part to make way along the focus line (x axis through focus).
  */
+/** Cheering crowds bounce on their toes (each person out of step). */
+const cheerBounce = (mode: CrowdMode, moving: boolean, frame: number, i: number) => (mode === 'cheer' && !moving ? Math.abs(Math.sin(frame * 0.35 + i * 1.7)) * 0.08 : 0);
 export const CrowdSim: React.FC<{n: number; center: Vec3; area?: [number, number]; frame: number; events: CrowdEvent[]; seed?: string; scale?: number}> = ({n, center, area = [10, 4], frame, events, seed = 'cs', scale = 1}) => (
 	<group>
 		{Array.from({length: n}, (_, i) => {
@@ -375,7 +375,7 @@ export const CrowdSim: React.FC<{n: number; center: Vec3; area?: [number, number
 					const dir = r('d') > 0.5 ? 1 : -1;
 					return [[from[0] + dir * 14, from[1], from[2]], 1.1 + r('v') * 0.5];
 				}
-				if (mo === 'gather') {
+				if (mo === 'gather' || mo === 'chant' || mo === 'cheer') {
 					const a = r('ga') * Math.PI * 2;
 					const rad = 1.6 + r('gr') * 1.4;
 					return [[f[0] + Math.sin(a) * rad, from[1], f[2] + Math.cos(a) * rad], 2.2];
@@ -415,24 +415,36 @@ export const CrowdSim: React.FC<{n: number; center: Vec3; area?: [number, number
 				pose = mode === 'point' ? POSES.point : mixPose(POSES.stand, POSES.shocked, smooth(since / 6));
 			}
 			if (mode === 'flee') expression = 'shocked';
+			if (mode === 'chant' && !moving) {
+				// everyone in time (a chant), fists pumping, facing the focus
+				facing = toFocus;
+				expression = 'angry';
+				const beat = Math.max(0, Math.sin(frame * 0.42));
+				pose = mixPose(POSES.point, POSES.cheer, 0.35 + 0.55 * beat);
+			}
+			if (mode === 'cheer' && !moving) {
+				facing = toFocus;
+				expression = 'happy';
+				pose = POSES.cheer;
+			}
 			if (mode === 'gather' && !moving) {
 				facing = toFocus;
 				expression = 'happy';
 				pose = mixPose(POSES.stand, POSES.cheer, 0.3 + 0.3 * Math.sin(frame * 0.2 + i));
 			}
+			// Variety (owner's review): each passer-by gets their own hair style and colour, facial hair, hat, glasses,
+			// build and clothes from person(); a quarter wear office clothes. The hero and Chewbert are never in a crowd.
+			const look = person(`${seed}-${i}`);
 			return (
 				<Character
 					key={i}
-					position={p}
+					{...look}
+					position={[p[0], p[1] + cheerBounce(mode, moving, frame, i), p[2]]}
 					facing={facing}
 					pose={pose}
 					expression={expression}
 					scale={scale * (0.9 + r('sc') * 0.16)}
 					outfit={r('o') > 0.75 ? 'businessperson' : 'generic'}
-					top={TOPS[Math.floor(r('t') * TOPS.length)]}
-					legs={r('l') > 0.5 ? '#2E3A55' : '#5B4A3A'}
-					hair={HAIRS[Math.floor(r('hr') * HAIRS.length)]}
-					skin={SKIN[Math.floor(r('k') * SKIN.length)]}
 					blink={(frame + Math.floor(r('b') * 60)) % 80 < 3}
 				/>
 			);

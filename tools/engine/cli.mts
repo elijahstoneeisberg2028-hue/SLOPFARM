@@ -159,7 +159,7 @@ function plan() {
 		} else notes.push(`REWRITE THE HOOK for the "you" opener: start with "You ..." and say the money by 1.5 s, e.g. "You get $1,000,000 every time you blink." (now: "${offerOf(hook.text)}")`);
 	}
 	if (openerOf(script) === 'you' && !script.scenes.some((x, i) => i > 0 && hasSignature(x.text))) {
-		script = {...script, scenes: [script.scenes[0]!, {id: 'deal', text: FORMAT.signature, shot: {set: script.scenes[0]!.shot!.set, time: script.scenes[0]!.shot!.time, act: 'goat-pitch', hit: 'Chewbert'}}, ...script.scenes.slice(1)]};
+		script = {...script, scenes: [script.scenes[0]!, {id: 'deal', text: FORMAT.signature.replace('Chewbert', '*Chewbert*'), shot: {set: script.scenes[0]!.shot!.set, time: script.scenes[0]!.shot!.time, act: 'goat-pitch', hit: 'Chewbert'}}, ...script.scenes.slice(1)]};
 		notes.push(`added the signature line "${FORMAT.signature}" as line 2 (record the voice after this)`);
 	}
 	if (!script.scoreboard || script.scoreboard.goat < next) {
@@ -319,8 +319,8 @@ function stayed() {
 	const at = flag('at');
 	const rec = {...(old ?? {source: 'owner (YouTube Studio)'}), dir, hook: s.scenes[0]?.text.replace(/\*/g, '') ?? '', stayed: pct, opener: old?.opener ?? openerOf(s), goat: old?.goat ?? s.scoreboard?.goat, updated: today(), source: old?.source ?? 'owner (YouTube Studio)'} as VideoRecord;
 	if (apv !== undefined || views !== undefined) rec.studio = {...(old?.studio ?? {}), ...(apv !== undefined ? {apv} : {}), ...(views !== undefined ? {views} : {}), date: today()};
-	if (views !== undefined && at === '24') rec.views24 = views;
-	if (views !== undefined && at === '48') rec.views48 = views;
+	if (at === '24') Object.assign(rec, {stayed24: pct}, apv !== undefined ? {apv24: apv} : {}, views !== undefined ? {views24: views} : {});
+	if (at === '48') Object.assign(rec, {stayed48: pct}, apv !== undefined ? {apv48: apv} : {}, views !== undefined ? {views48: views} : {});
 	pb.videos = [...pb.videos.filter((v) => v.dir !== dir), rec];
 	pb = fitWeights(pb);
 	savePlaybook(pb);
