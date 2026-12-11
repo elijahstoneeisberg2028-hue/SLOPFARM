@@ -2,33 +2,33 @@
  "version": 1,
  "note": "Retention engine playbook. Hook weights are learned from \"stayed to watch\" %; endings and line types from the YouTube API via `npm run engine -- learn`. Scores rank ideas against past results; they are not promises.",
  "keeperLine": 58,
- "base": 60,
+ "base": 59.3,
  "weights": {
-  "you_first": 1.1,
-  "money": 2.2,
-  "per_unit": 5.4,
-  "catch_rule": 2.8,
-  "time_travel": 5.1,
-  "crypto": 5.1,
-  "chewbert": -2.7,
-  "genius": 4.7,
-  "deal": 0.3,
-  "pun": -9,
-  "short": 0
+  "you_first": 0.9,
+  "money": 1.1,
+  "per_unit": 6.3,
+  "catch_rule": 3.7,
+  "time_travel": 5.6,
+  "crypto": 5.6,
+  "chewbert": -5.1,
+  "genius": 5.3,
+  "deal": 0.7,
+  "pun": -8.7,
+  "short": -1.2
  },
  "featureCounts": {
-  "you_first": 12,
-  "money": 7,
-  "per_unit": 3,
-  "catch_rule": 1,
-  "time_travel": 3,
-  "crypto": 3,
-  "chewbert": 1,
-  "genius": 3,
+  "you_first": 15,
+  "money": 9,
+  "per_unit": 4,
+  "catch_rule": 2,
+  "time_travel": 6,
+  "crypto": 6,
+  "chewbert": 4,
+  "genius": 4,
   "deal": 3,
   "question": 0,
   "pun": 2,
-  "short": 7,
+  "short": 10,
   "long": 0
  },
  "scoutQueries": [
@@ -102,38 +102,6 @@
    "updated": "2026-12-11"
   },
   {
-   "dir": "blink2",
-   "title": "You Get $100,000 Every Time You Blink. Unless Someone Sees You.",
-   "hook": "You get a hundred thousand dollars every time you blink. Unless someone sees you.",
-   "stayed": 71,
-   "source": "owner Dec 10: \"over 70%\"",
-   "updated": "2026-12-11"
-  },
-  {
-   "dir": "breath",
-   "title": "You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.",
-   "hook": "You get one hundred thousand dollars every second you hold your breath. Breathe, and you lose it all.",
-   "stayed": 71,
-   "source": "owner Dec 10: \"over 70%\"",
-   "updated": "2026-12-11"
-  },
-  {
-   "dir": "backyard",
-   "title": "You Buried Bitcoin in Your Backyard in 2010. It's a Mall Now.",
-   "hook": "You went back to 2010 and buried Bitcoin in your backyard. Genius.",
-   "stayed": 70,
-   "source": "CLAUDE.md Dec 9",
-   "updated": "2026-12-11"
-  },
-  {
-   "dir": "face",
-   "title": "You Sold Your Face for $1 Million. Chewbert Is Wearing It.",
-   "hook": "You sold your face for a million dollars. Chewbert is wearing it.",
-   "stayed": 49,
-   "source": "CLAUDE.md Dec 9",
-   "updated": "2026-12-11"
-  },
-  {
    "dir": "haircut",
    "title": "Money Mistakes - Your Portfolio Needs a Haircut",
    "hook": "Your advisor says your portfolio needs a haircut. So you go to a barber.",
@@ -156,6 +124,119 @@
    "stayed": 60,
    "source": "CLAUDE.md",
    "updated": "2026-12-11"
+  },
+  {
+   "source": "owner (YouTube Studio)",
+   "dir": "beatcoin",
+   "hook": "You get one Bitcoin every time your heart beats. But only in 2010.",
+   "stayed": 68.4,
+   "opener": "you",
+   "updated": "2026-12-11",
+   "studio": {
+    "apv": 94.8,
+    "views": 2400,
+    "date": "2026-12-11"
+   }
+  },
+  {
+   "dir": "breath",
+   "title": "You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.",
+   "hook": "You get one hundred thousand dollars every second you hold your breath. Breathe, and you lose it all.",
+   "stayed": 74.1,
+   "source": "owner Dec 10: \"over 70%\"",
+   "updated": "2026-12-11",
+   "opener": "you",
+   "studio": {
+    "views": 6700,
+    "date": "2026-12-11"
+   }
+  },
+  {
+   "dir": "face",
+   "title": "You Sold Your Face for $1 Million. Chewbert Is Wearing It.",
+   "hook": "You sold your face for a million dollars. Chewbert is wearing it.",
+   "stayed": 49.2,
+   "source": "CLAUDE.md Dec 9",
+   "updated": "2026-12-11",
+   "opener": "you",
+   "studio": {
+    "views": 1000,
+    "date": "2026-12-11"
+   }
+  },
+  {
+   "dir": "blink2",
+   "title": "You Get $100,000 Every Time You Blink. Unless Someone Sees You.",
+   "hook": "You get a hundred thousand dollars every time you blink. Unless someone sees you.",
+   "stayed": 68.6,
+   "source": "owner Dec 10: \"over 70%\"",
+   "updated": "2026-12-11",
+   "opener": "you",
+   "studio": {
+    "views": 25100,
+    "date": "2026-12-11"
+   }
+  },
+  {
+   "source": "owner (YouTube Studio)",
+   "dir": "rent",
+   "hook": "You go back to 2010 and pay your rent in Bitcoin. Your landlord is Chewbert.",
+   "stayed": 61,
+   "opener": "you",
+   "updated": "2026-12-11",
+   "studio": {
+    "views": 2000,
+    "date": "2026-12-11"
+   }
+  },
+  {
+   "source": "owner (YouTube Studio)",
+   "dir": "pizzabtc",
+   "hook": "You just watched Chewbert eat eight hundred million.",
+   "stayed": 39.2,
+   "opener": "you",
+   "updated": "2026-12-11",
+   "studio": {
+    "views": 1100,
+    "date": "2026-12-11"
+   }
+  },
+  {
+   "dir": "backyard",
+   "title": "You Buried Bitcoin in Your Backyard in 2010. It's a Mall Now.",
+   "hook": "You went back to 2010 and buried Bitcoin in your backyard. Genius.",
+   "stayed": 70.8,
+   "source": "CLAUDE.md Dec 9",
+   "updated": "2026-12-11",
+   "opener": "you",
+   "studio": {
+    "views": 21700,
+    "date": "2026-12-11"
+   }
+  },
+  {
+   "source": "owner (YouTube Studio)",
+   "dir": "price99",
+   "hook": "Every price ends in 99. Chewbert knows why.",
+   "stayed": 52.5,
+   "opener": "you",
+   "updated": "2026-12-11",
+   "studio": {
+    "views": 1100,
+    "date": "2026-12-11"
+   }
+  },
+  {
+   "source": "owner (YouTube Studio)",
+   "dir": "brick2016",
+   "hook": "2016. Ten thousand dollars. You're buying Bitcoin. Genius.",
+   "stayed": 65.3,
+   "opener": "you",
+   "updated": "2026-12-11",
+   "studio": {
+    "views": 10100,
+    "date": "2026-12-11"
+   }
   }
  ],
  "lineStats": {},
