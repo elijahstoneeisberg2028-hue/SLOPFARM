@@ -836,3 +836,23 @@ Everything below is measured at **30 fps**, with **1 unit = 1 m**. A hero is 1.8
 - **Showcase reel per step:** each area at day, golden hour and night, plus the overhead, rooftop and street-corner shots.
 - **Flicker scan:** one-frame pops (`flick.py`), loop seam SSIM ≥ 0.9, and the frame check (no wall or empty frames).
 - **Side-by-side:** stills next to reference frames, sent to the owner before any change goes into a posted Short.
+
+---
+
+## Build status (branch `look-overhaul`, built 11 Dec 2026)
+
+Built in the cloud without a GPU or a render browser, so no stills were rendered there. Every step passes
+`npx tsc --noEmit`. Each step lists the still commands to run on the PC (render with `--gl=angle`).
+All new looks are opt-in: Yawn, Breath and EngineEpisode keep their old look unless a scene passes the new props.
+
+### Step 1: colour, light and haze (items 11-16, 24-31) — built
+- **kit/Look3D.tsx:** `GRADES` (neutral, home, office, night, flashback, club, tv, morning, midday, golden, cityNight, lair)
+  with blue-purple shadow tints and a soft white cap; `ShotLights` (warm key from one side, cool fill, rim);
+  `ColorLight`, `TvGlow`, `LampGlow`, `ClubLights`, `softFlicker` (no one-frame pops); `ContactShadow`, `FeetShadows`;
+  `OFF_WHITE` (#E8E0D2), `offWhite()`, `tame()`; `GlowPanel` + `screenPicture()`, `NeonTube`, `LedWall`;
+  `GradientSky` + `SKY` (morning/midday/golden/night), `SunDisc`, `SunGlint`, `DistanceHaze`, `LightBeam`, `DustMotes`,
+  `CeilingHaze`; night city `LampPool`, `CarLights`.
+- **Stage3D (opt-in props):** `grade`, `lighting="shot"`, `keySide`, `lightTarget`, `haze`. A grade also turns on the
+  Polish post stack with the grade's colour (new `look` option in `PolishOpts`; neutral when unset).
+- **Showcase:** `LookShowcase` (home, office, TV glow, club, flashback, neon night, city midday).
+- **Stills (PC):** `node tools/stills.cjs LookShowcase out/look 0.4 40 115 190 265 340 415 490`

@@ -17,6 +17,7 @@ import { color } from "../../../design/tokens";
 import { MAT, type Vec3 } from "./materials";
 import { DepthBlur, LowPolyPass, Polish, type PolishOpts } from "./Style3D";
 import { ChunkyCtx } from "./Characters3D";
+import { GRADES, ShotLights, type GradeName } from "./Look3D";
 
 const Environment: React.FC<{ intensity: number }> = ({ intensity }) => {
   const { gl, scene } = useThree();
@@ -208,6 +209,16 @@ export type Stage3DProps = {
   sun?: { color?: string; position?: Vec3; intensity?: number };
   /** Hemisphere (sky, ground, intensity) override for the 'day' look. */
   hemi?: [string, string, number];
+  /** LOOK OVERHAUL (opt-in): per-scene colour grade (Look3D GRADES): light colours, blue-purple shadows, haze colour,
+   *  post grade with a soft white cap. Adds the Polish post stack (grade only) when `polish` is not given. */
+  grade?: GradeName;
+  /** 'even' (default, the old all-round light) or 'shot': one warm key from `keySide`, a cool fill and a rim (Look3D ShotLights). */
+  lighting?: "even" | "shot";
+  keySide?: "left" | "right";
+  /** Where the shot lights aim (default: the camera target). */
+  lightTarget?: Vec3;
+  /** Distance haze 0..1 in the grade's haze colour (replaces the linear fog). */
+  haze?: number;
 };
 
 const dayFloor = new Map<string, THREE.Material>();
@@ -235,7 +246,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
   fogNear = 14,
   fogFar = 34,
   look = "studio",
-  sky = "#BFE3F2",
+  sky: skyProp,
   ground = "#9CCB86",
   children,
   style,
@@ -248,7 +259,17 @@ export const Stage3D: React.FC<Stage3DProps> = ({
   clearView = false,
   sun,
   hemi,
+  grade,
+  lighting = "even",
+  keySide = "left",
+  lightTarget,
+  haze,
 }) => {
+  const G = grade ? GRADES[grade] : undefined;
+  const sky = skyProp ?? (G ? G.sky : "#BFE3F2");
+  const shot = lighting === "shot";
+  const polishOpts = polish ?? (G ? { grade: 0 } : undefined);
+  const lookPost = G ? { ...(polishOpts ?? {}), look: G.post } : polishOpts;
   const focusDist =
     focus ??
     Math.hypot(
@@ -278,41 +299,56 @@ export const Stage3D: React.FC<Stage3DProps> = ({
       style={{ background: "transparent", ...style }}
       onCreated={({ gl }) => {
         gl.shadowMap.type = THREE.PCFSoftShadowMap;
-        gl.toneMappingExposure = 0.95;
+        gl.toneMappingExposure = G ? G.exposure : 0.95;
       }}
     >
-      <Environment intensity={envIntensity} />
+      <Environment intensity={G && envIntensity === 1 ? G.env : envIntensity} />
       {day ? <color attach="background" args={[sky]} /> : null}
-      <fog attach="fog" args={[day ? sky : color.charcoal, fogNear, fogFar]} />
-      <hemisphereLight
-        args={
-          day
-            ? hemi ? [hemi[0], hemi[1], hemi[2] * dim] : ["#E8F6FF", "#7FA36A", 1.1 * dim]
-            : ["#EFE6D2", "#0A0A0B", 0.35 * dim]
-        }
-      />
-      <directionalLight
-        position={sun?.position ?? [4, 9, 6]}
-        intensity={(sun?.intensity ?? (day ? 2.3 : 1.7)) * dim}
-        color={sun?.color ?? (day ? "#FFF1D6" : "#FFF4DE")}
-        castShadow
-        shadow-mapSize-width={2048}
-        shadow-mapSize-height={2048}
-        shadow-camera-left={-12}
-        shadow-camera-right={12}
-        shadow-camera-top={12}
-        shadow-camera-bottom={-12}
-        shadow-camera-near={1}
-        shadow-camera-far={40}
-        shadow-bias={-0.0004}
-        shadow-radius={4}
-      />
-      {/* gold rim light from behind */}
-      <directionalLight
-        position={[-6, 5, -8]}
-        intensity={(day ? 0.6 : 1.6) * dim}
-        color={day ? "#FFFFFF" : color.goldBright}
-      />
+      {haze !== undefined && haze > 0 ? (
+        <fogExp2 attach="fog" args={[G ? G.haze : day ? sky : color.charcoal, 0.004 + 0.05 * haze * (40 / Math.max(10, fogFar))]} />
+      ) : (
+        <fog attach="fog" args={[day ? sky : G ? G.haze : color.charcoal, fogNear, fogFar]} />
+      )}
+      {shot ? (
+        <>
+          <hemisphereLight args={G ? [G.hemi[0], G.hemi[1], G.hemi[2] * dim] : ["#E6EEF8", "#6E6488", 0.45 * dim]} />
+          <ShotLights grade={grade ?? "neutral"} keySide={keySide} target={lightTarget ?? camera.target} dim={dim} />
+        </>
+      ) : (
+        <>
+          <hemisphereLight
+            args={
+              G
+                ? [G.hemi[0], G.hemi[1], (day ? 1.1 : 0.6) * dim]
+                : day
+                  ? hemi ? [hemi[0], hemi[1], hemi[2] * dim] : ["#E8F6FF", "#7FA36A", 1.1 * dim]
+                  : ["#EFE6D2", "#0A0A0B", 0.35 * dim]
+            }
+          />
+          <directionalLight
+            position={sun?.position ?? [4, 9, 6]}
+            intensity={(sun?.intensity ?? (G ? G.key[1] : day ? 2.3 : 1.7)) * dim}
+            color={sun?.color ?? (G ? G.key[0] : day ? "#FFF1D6" : "#FFF4DE")}
+            castShadow
+            shadow-mapSize-width={2048}
+            shadow-mapSize-height={2048}
+            shadow-camera-left={-12}
+            shadow-camera-right={12}
+            shadow-camera-top={12}
+            shadow-camera-bottom={-12}
+            shadow-camera-near={1}
+            shadow-camera-far={40}
+            shadow-bias={-0.0004}
+            shadow-radius={4}
+          />
+          {/* gold rim light from behind */}
+          <directionalLight
+            position={[-6, 5, -8]}
+            intensity={(G ? G.rim[1] * 0.6 : day ? 0.6 : 1.6) * dim}
+            color={G ? G.rim[0] : day ? "#FFFFFF" : color.goldBright}
+          />
+        </>
+      )}
       {alarm > 0 ? (
         <pointLight
           position={[3, 4, 5]}
@@ -334,7 +370,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
       <ChunkyCtx.Provider value={lowPoly}>{children}</ChunkyCtx.Provider>
       <CameraRig position={camera.position} target={camera.target} fov={camera.fov ?? 35} avoid={avoid} clearView={clearView} />
       {lowPoly ? <LowPolyPass /> : null}
-      {polish ? <Polish opts={{ blur, ...polish }} focus={focusDist} /> : blur > 0 ? <DepthBlur focus={focusDist} amount={blur} /> : null}
+      {lookPost ? <Polish opts={{ blur, ...lookPost }} focus={focusDist} /> : blur > 0 ? <DepthBlur focus={focusDist} amount={blur} /> : null}
     </ThreeCanvas>
   );
 };
