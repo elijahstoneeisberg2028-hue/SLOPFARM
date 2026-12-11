@@ -113,6 +113,52 @@ export const stripeTex = (a: string, b: string, rx: number) =>
 		g.fillRect(0, 0, 40, 128);
 		g.fillRect(84, 0, 10, 128);
 	}, rx, 1);
+/** Brick: staggered courses with mortar lines and a little tone variation per brick. */
+export const brickTex = (base: string, rx: number, ry: number) =>
+	canvasTex(`brick${base}`, 256, 256, (g) => {
+		g.fillStyle = '#CFC6B8';
+		g.fillRect(0, 0, 256, 256);
+		const bh = 256 / 8;
+		const bw = 256 / 4;
+		for (let r = 0; r < 8; r++)
+			for (let k = -1; k < 5; k++) {
+				const x = k * bw + (r % 2 ? bw / 2 : 0);
+				g.fillStyle = shade(base, 0.85 + random(`br${r}${k}`) * 0.3);
+				g.fillRect(x + 3, r * bh + 3, bw - 6, bh - 6);
+				g.fillStyle = 'rgba(0,0,0,0.08)';
+				g.fillRect(x + 3, r * bh + bh - 9, bw - 6, 6);
+			}
+	}, rx, ry);
+/** Upholstery: a fine cross weave over the base colour (sofas, armchairs). */
+export const fabricTex = (base: string, rx = 3, ry = 3) =>
+	canvasTex(`fabric${base}`, 128, 128, (g) => {
+		g.fillStyle = base;
+		g.fillRect(0, 0, 128, 128);
+		for (let i = 0; i < 128; i += 4) {
+			g.fillStyle = 'rgba(255,255,255,0.07)';
+			g.fillRect(i, 0, 2, 128);
+			g.fillStyle = 'rgba(0,0,0,0.07)';
+			g.fillRect(0, i, 128, 2);
+		}
+		for (let i = 0; i < 300; i++) {
+			g.fillStyle = `rgba(0,0,0,${0.04 + random(`fb${i}`) * 0.05})`;
+			g.fillRect(random(`fx${i}`) * 128, random(`fy${i}`) * 128, 2, 1);
+		}
+	}, rx, ry);
+/** Asphalt: dark grey grit with lighter stones and a few patched squares. */
+export const asphaltTex = (rx: number, ry: number) =>
+	canvasTex('asphalt', 256, 256, (g) => {
+		g.fillStyle = '#4A4E56';
+		g.fillRect(0, 0, 256, 256);
+		for (let i = 0; i < 2600; i++) {
+			const v = random(`as${i}`);
+			g.fillStyle = v > 0.55 ? `rgba(255,255,255,${0.05 + v * 0.06})` : `rgba(0,0,0,${0.08 + v * 0.1})`;
+			g.fillRect(random(`ax${i}`) * 256, random(`ay${i}`) * 256, 2, 2);
+		}
+		g.fillStyle = 'rgba(20,22,26,0.35)';
+		g.fillRect(40, 70, 70, 50);
+		g.fillRect(170, 180, 50, 40);
+	}, rx, ry);
 /** The view through a window. */
 export const skyTex = (mood: Mood) =>
 	canvasTex(`sky${mood}`, 128, 256, (g) => {
@@ -326,10 +372,10 @@ export const Dresser: React.FC<{p: Vec3; r?: Vec3; c?: string}> = ({p, r, c = '#
 export const Sofa: React.FC<{p: Vec3; r?: Vec3; w?: number; c?: string}> = ({p, r, w = 2.2, c = '#3F7F6E'}) => (
 	<group position={p} rotation={r}>
 		<B p={[0, 0.12, 0]} s={[w, 0.18, 0.9]} c="#3A2A1C" />
-		<B p={[0, 0.32, 0.05]} s={[w - 0.36, 0.22, 0.8]} c={shade(c, 1.08)} />
-		<B p={[0, 0.62, -0.33]} s={[w - 0.2, 0.6, 0.24]} c={c} />
-		{[-1, 1].map((s) => <B key={s} p={[s * (w / 2 - 0.1), 0.42, 0]} s={[0.22, 0.44, 0.9]} c={c} />)}
-		{[-1, 1].map((s) => <B key={`c${s}`} p={[s * (w / 4 - 0.05), 0.47, 0.05]} s={[w / 2 - 0.3, 0.08, 0.72]} c={shade(c, 1.15)} />)}
+		<B p={[0, 0.32, 0.05]} s={[w - 0.36, 0.22, 0.8]} m={tm(`fab${c}a`, fabricTex(shade(c, 1.08)))} />
+		<B p={[0, 0.62, -0.33]} s={[w - 0.2, 0.6, 0.24]} m={tm(`fab${c}`, fabricTex(c))} />
+		{[-1, 1].map((s) => <B key={s} p={[s * (w / 2 - 0.1), 0.42, 0]} s={[0.22, 0.44, 0.9]} m={tm(`fab${c}`, fabricTex(c))} />)}
+		{[-1, 1].map((s) => <B key={`c${s}`} p={[s * (w / 4 - 0.05), 0.47, 0.05]} s={[w / 2 - 0.3, 0.08, 0.72]} m={tm(`fab${c}b`, fabricTex(shade(c, 1.15)))} />)}
 		<B p={[-w / 2 + 0.45, 0.62, -0.12]} s={[0.38, 0.36, 0.12]} c="#E9C46A" r={[-0.2, 0.2, 0.1]} />
 	</group>
 );
@@ -608,7 +654,7 @@ export const StoreRow: React.FC<{p: Vec3; r?: Vec3; count?: number; mood?: Mood;
 				const c = STORE[i % STORE.length];
 				return (
 					<group key={i} position={[x, 0, 0]}>
-						<B p={[0, h / 2, -0.6]} s={[w - 0.04, h, 1.2]} c={shade(c, 1)} />
+						<B p={[0, h / 2, -0.6]} s={[w - 0.04, h, 1.2]} {...(i % 2 ? {c: shade(c, 1)} : {m: tm(`brk${c}`, brickTex(shade(c, 0.9), 2, Math.round(h)))})} />
 						<B p={[0, h + 0.1, -0.55]} s={[w + 0.06, 0.2, 1.3]} c={shade(c, 0.75)} />
 						{/* shop window + door */}
 						<mesh position={[-0.35, 1.25, 0.005]} material={mc(lit ? '#FFE2A8' : '#BFD9EA', 0.3, lit ? '#FFCF7A' : '#9CC3DB', lit ? 0.9 : 0.25)}>
@@ -755,12 +801,12 @@ export const ShopInterior: React.FC<{mood?: Mood; sign?: string}> = ({mood = 'da
 	</group>
 );
 
-export const Street: React.FC<{mood?: Mood; clear?: boolean}> = ({mood = 'day', clear = false}) => {
+export const Street: React.FC<{mood?: Mood; clear?: boolean; signs?: string[]}> = ({mood = 'day', clear = false, signs}) => {
 	const lampOn = mood === 'day' ? 0 : 1;
 	return (
 		<group>
 			{/* road + markings */}
-			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow material={mc('#4A4E56', 0.95)}>
+			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow material={tm('asph', asphaltTex(15, 2), 0.95)}>
 				<planeGeometry args={[60, 7]} />
 			</mesh>
 			{Array.from({length: 12}, (_, i) => <B key={i} p={[-22 + i * 4, 0.005, 0]} s={[2, 0.01, 0.14]} c="#F4F1EA" shadow={false} />)}
@@ -778,7 +824,7 @@ export const Street: React.FC<{mood?: Mood; clear?: boolean}> = ({mood = 'day', 
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.01, 0]} receiveShadow material={mc('#7DAF6A', 0.95)}>
 				<planeGeometry args={[200, 200]} />
 			</mesh>
-			<StoreRow p={[0, 0.14, -6.5]} count={6} mood={mood} />
+			<StoreRow p={[0, 0.14, -6.5]} count={6} mood={mood} signs={signs} />
 			{clear ? null : (
 				<group>
 			{[-5, 3.5, 10].map((x) => <StreetLamp key={x} p={[x, 0.14, -3.8]} on={lampOn} />)}
