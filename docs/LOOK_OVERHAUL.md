@@ -531,6 +531,300 @@ Every step ends with a showcase still, the flicker scan and a side-by-side with 
 
 ---
 
+## 8 (expanded). The motion bible: exact specs
+
+Everything below is measured at **30 fps**, with **1 unit = 1 m**. A hero is 1.8 m tall, Chewbert 1.1 m at the head.
+
+"Real" means real gravity, weight and contact. "Like the reference" means that reality is pushed into comedy timing: long holds, fast snaps, and exaggeration on the punchline. Rule of thumb: **realistic physics for things, cartoon timing for people.**
+
+### 8J. The physics engine rules (all objects)
+- **Gravity:** 9.8 m/s² for real objects.
+  - Light things (bills, paper, leaves, feathers) use drag so they fall at about 1.2 m/s with sideways flutter.
+  - Comedy falls (a body off a building) use 1.3x gravity so they read faster.
+- **Mass classes:** set per object and used for every collision.
+
+  | Class | Example | Mass |
+  |---|---|---|
+  | Paper | bill, receipt | 1 g |
+  | Coin | coin | 8 g |
+  | Phone | phone | 0.2 kg |
+  | Chair | chair | 6 kg |
+  | Person | person | 75 kg |
+  | Goat | Chewbert | 60 kg |
+  | Car | car | 1,400 kg |
+
+  A car hitting a person moves the person a lot and the car barely at all. Heavy things never bounce off light things.
+- **Bounciness:**
+
+  | Material | Bounce |
+  |---|---|
+  | Coin on tile | 0.45 (2–3 bounces) |
+  | Person | 0.1 (one small bounce) |
+  | Car | 0.15 |
+  | Rubber ball | 0.8 |
+  | Glass shard | 0.2 |
+  | Cash stack | 0.05 (thud, no bounce) |
+  | Hay | 0 |
+
+- **Friction:**
+
+  | Surface | Friction | Effect |
+  |---|---|---|
+  | Marble or polished floor | 0.15 | things slide far (bank, lair) |
+  | Wood | 0.4 | |
+  | Carpet | 0.8 | things stop dead |
+  | Asphalt | 0.7 | |
+  | Ice | 0.03 | |
+
+- **Rest:** an object is "asleep" once it moves under 1 cm per frame for 5 frames. It then never moves again unless hit, so there's no jitter.
+- **Seeded:** every random number (spin, scatter, wobble) comes from a fixed seed, so re-renders are identical.
+- **Pre-computed:** physics is computed for the whole shot before rendering, then played back. That makes it fast and makes scrubbing and stills exact.
+
+### 8K. Timing: the comedy clock
+- **The hold:**
+  - After a pose lands, hold 12–45 frames, longer the drier the joke.
+  - A deadpan stare at the camera holds 20–40 frames.
+  - The reference channel holds more than it moves.
+- **The snap:** a pose change on a punchline takes **3 frames**: 1 frame of anticipation, 2 frames to the new pose, plus 2–4 frames of overshoot settle.
+- **Ease curves:**
+  - **Snaps:** fast-out, about 80% of the distance in the first frame.
+  - **Settles:** spring ease.
+  - **Drift:** slow in-out.
+  - Never linear motion on people.
+- **Moving holds:** while holding, the character still breathes, with the chest rising 1 cm every 3–4 s. Blinks follow the rules in 8L, and hair or fabric settles. Nothing is ever 100% frozen except on purpose (a freeze gag).
+- **The beat before the punchline:**
+  - 6–10 frames where nothing moves except the eyes, then the snap.
+  - The voice pause from the script ("pause": 0.4) lines up with this beat.
+- **Reaction delay:**
+  - Background characters react 4–8 frames after the event, not at the same moment.
+  - In a crowd, the nearest person reacts first and it spreads out at about 1 m per frame.
+- **Comedy multiples:** if an action repeats, the third one is the funny one. Repeat 1 is normal, 2 is quicker, 3 is the escalation or the twist.
+
+### 8L. Bodies: how people actually move
+- **Skeleton:** pelvis, spine (2 bones), neck, head, shoulders, upper and lower arms, hands (palm, thumb and finger block), upper and lower legs, feet (heel and toe).
+  - **IK:** both arms and legs use IK, so hands and feet can be pinned to things.
+- **Weight shift:** the hips sit over the standing foot.
+  - Standing on one leg moves the pelvis 6 cm over that foot.
+  - Standing relaxed, the weight is on one leg, the other knee is slightly bent, and the shoulders tilt opposite the hips (contrapposto).
+- **Walk cycle (1.3 m/s):**
+  - 32 frames per full cycle, stride 0.7 m.
+  - Heel strike, foot flat, push off from the toe.
+  - Pelvis drops 2 cm on each step and rotates ±6°; shoulders counter-rotate ±8°.
+  - Arms swing ±25° opposite the legs, elbows bent 15°.
+  - Head bobs 3 cm, eyes level.
+  - Feet planted: **0 cm slide**. **[have]**
+- **Run cycle (4 m/s):**
+  - 18 frames per cycle, stride 1.6 m.
+  - Both feet off the ground for 4 frames per cycle.
+  - Body leans forward 12°, elbows at 90°, arms pump ±50°.
+  - Knees lift to hip height on a comedy sprint.
+  - Head bob 6 cm. **[have]** 6 cm measured.
+- **Comedy sprint (the panic run):**
+  - Legs blur into a circle for 2–3 frames, plus speed lines.
+  - The body leans 25°, arms flail backwards, the head is stretched forward.
+  - A dust puff at the start, 6 frames of "wheels spinning" in place, then launch.
+- **Stopping:**
+  - Normal: 2 steps to stop.
+  - Sudden: skid over 8 frames with the heels dug in, 0.6 m of slide, the body leaning back 20°, the arms windmilling, and a smoke puff at the heels.
+- **Turning on the spot:** feet step around in 3–4 small steps. The body never rotates on the spot like a statue.
+- **Sitting down (24 frames):**
+  - Look back at the seat (4 f), hips back and down (12 f), hands on the knees or armrests (from f8), land with a 1 cm bounce (2 f).
+  - The chair slides 3 cm back and the cushion squashes.
+- **Standing up (20 frames):** lean forward 25° (6 f), push with the hands (from f4), rise (12 f), small sway to balance (4 f).
+- **Picking things up:** bend at the knees for heavy things and at the waist for light ones. The hand reaches 2 frames before the body leans. The grab closes the fingers 2 frames before the lift.
+- **Carrying heavy things:** lean back against the weight, shorter steps, slower walk (0.9 m/s), arms straight.
+- **Breathing:**
+  - Idle: chest and shoulders rise 1 cm every 3.5 s.
+  - After running: 1.5 s breaths with visible shoulder heaves.
+  - Holding breath (Breath gag): no movement, puffed cheeks, the face reddening.
+
+### 8M. Faces: the acting
+- **Blinks:**
+  - Every 2–6 s (random, seeded), each blink 4 frames (close 1, closed 1, open 2).
+  - Double blink on disbelief.
+  - **No blinking** during a deadpan stare or Chewbert's lens stare.
+- **Eye darts:** pupils jump (1–2 frames, no in-between) to whatever moved or made a sound, then the head follows 3 frames later.
+- **Eye lead:** on any turn, the eyes go first, then the head (3 f later), then the body (3 f after that).
+- **Eyelid moods:**
+
+  | Mood | Lid position |
+  |---|---|
+  | Deadpan | 50% closed |
+  | Smug | 40% closed + brows up 1 side |
+  | Shock | 0% (eyes wide, pupils shrink to dots) |
+  | Tired | 65% closed |
+  | Angry | 30% from the top, brows down in a V |
+
+- **Mouth:**
+  - Shapes: closed, small O, wide talk, big shout, yawn, grin and grimace.
+  - Talking opens on each stressed syllable from the voice timing, and the jaw drops with a 1-frame lead.
+  - Big moments (shout, scream) open the mouth to 3x the talking size with teeth and tongue showing.
+- **Face squash:** on a slap or impact, the face squashes 15% sideways for 2 frames, then springs back. Cheeks wobble 3 frames.
+- **Takes:**
+  - **Small take:** eyes wide, 4 frames.
+  - **Big take:** the whole head stretches up 20%, eyes pop out 5%, hair lifts, 3 frames up and 6 frames settle.
+  - **The slow realisation:** the face stays still, eyes move slowly to the camera over 20 frames, then a single blink.
+- **Chewbert's face:**
+  - Constant side-to-side chewing, 1 chew per 10 frames, stopping dead on a reveal.
+  - Ears flick every 4–8 s.
+  - A slow smug blink (8 frames) after a win.
+
+### 8N. Hands and contact
+- **Pinning:** when a hand touches something (a phone, door handle, table, pen, another person), the hand is pinned there with IK and the arm adjusts. A hand never floats near a thing or passes through it.
+- **Grip poses (5):** fist, point, open palm, hold a card or phone (thumb on top), hold a cup.
+- **Gestures (8):** "stop" palm, thumbs up, shrug (palms up, shoulders 4 cm up, head tilted), facepalm, counting on fingers, finger guns, chef's kiss, slow clap.
+- **Phone use:** the phone tilts toward the face, the thumb taps (2 frames down, 2 up), the screen glows on the face, and the head bends 15°.
+- **Contact pushes:** pushing a door, the body leans 10° and the door swings with a bounce at the end. Pushing a person, the person stumbles 2 steps back.
+
+### 8O. Ragdoll and big physical gags (the "flying body" toolkit)
+- **Ragdoll-lite:**
+  - The body is a chain of 11 parts with joint limits. Knees and elbows bend one way only; the neck turns ±70°.
+  - **Takeover:** at the moment of impact the animation hands over to physics, and when the body has settled it blends back to a pose over 10 frames.
+  - **Readable fall:** limbs trail the torso by 2–3 frames so the fall reads clearly. A full random ragdoll looks messy.
+- **Launch arcs:**
+  - A hit sends the body on a real arc (speed and angle from the hit), spinning 1–2 slow turns in the air.
+  - The face stays deadpan (that's the joke).
+  - **Slow-mo:** at most once per video, at 0.3x for 10–15 frames at the top of the arc.
+- **Landings:**
+  - **Belly flop:** squash 20%, a big puff, and a 1-frame camera kick.
+  - **Into a pile:** bills and coins splash out.
+  - **Through a table:** it breaks into planks.
+  - **Into a car roof:** the roof dents and the alarm goes off.
+- **The plank fall:** the body stays rigid and tips over like a tree, rotating 90° in 14 frames with gravity acceleration. Then 1 bounce, a dust puff, and a 10-frame still hold.
+- **The slip:**
+  - The feet shoot forward 0.5 m in 3 frames, the body hangs in mid-air for 3 frames with arms up (the comedy pause), drops flat in 4 frames, and lands with a slap.
+  - The thing slipped on (a banana or a coin) spins away.
+- **Wall splat:** the body hits a wall flat, holds 8 frames, then slides down 1.5 m over 20 frames, leaving a cartoon dent.
+- **The launch out of frame:** a body flies at the camera and fills the lens for 2 frames, then cut. Or it flies into the far sky with a 1-frame twinkle.
+- **Crowd surfing and carry:** a crowd lifts the hero above heads, and he moves along as the people underneath bob.
+
+### 8P. Chewbert's motion bible
+- **Walk:**
+  - Four-beat goat walk (back left, front left, back right, front right), 24 frames per cycle.
+  - The hips sway ±4°, the head nods 3 cm each step, the beard and ears bounce one frame behind the head.
+- **Trot:** two-beat diagonal legs, 14 frames per cycle, a small hop, ears flapping. **[have]** `goatTrot`.
+- **The villain walk:** extra slow (0.5 m/s), the head held perfectly level, chewing the whole time. This is his signature.
+- **Headbutt:**
+  - Rear back 8 frames, lunge 3 frames.
+  - Freeze 1 frame on contact, the target flies away, then Chewbert shakes his head 6 frames.
+  - **[have]** `headbutt`.
+- **Hind-leg stand (for the deal):** rises over 16 frames, the front hooves come together like a businessman, a slight wobble to balance every 2 s, and back down in 10 frames.
+- **The lens stare:** turns his head to the camera over 12 frames, stops chewing, no blinking for 30 frames, then resumes chewing.
+- **Eating:**
+  - He tears paper (bills, contracts) with a sideways head jerk.
+  - Pieces flutter down, and he chews 3 big chews then swallows (the neck bulges for 4 frames).
+- **Lying on the money:** legs tucked, the body sinks 8 cm into the pile, and coins and bills slip out around him.
+
+### 8Q. Money: the signature physics
+- **Bills:**
+  - Each bill is a thin card that bends 10–20° (2 bend segments), not a flat board.
+  - **Falling:** drifts down at 1.2 m/s, rocks side to side ±30° every 20–30 frames like a falling leaf, slowly spins, and sometimes flips over.
+  - **Landing:** slides 5–15 cm and comes to rest flat or curled.
+- **Wind on bills:** they drift with the wind direction and tumble along the ground in a breeze.
+- **Bundles:** a band holds them. On a hit the band snaps, the bills fan out in a burst (30–60 bills), and the burst follows the hit direction.
+- **Coins:**
+  - **Bounce:** 2–3 times, each bounce at 45% of the last height.
+  - **On edge:** roll in a curve for up to 1 m, then spiral and wobble faster and faster for about 20 frames ("Euler's disk"), then slap flat.
+  - **Sound:** each bounce plays a clink pitched by coin size.
+- **Coin piles and pours:** coins pour like sand, forming a cone at about a 30° slope, sliding down the sides as more land.
+- **Cash stacks:** wobble 2° when bumped and topple from the top when hit hard.
+- **Gold bars:** heavy. Thud, no bounce, a small dent in wooden floors, and a 1-frame camera kick when dropped near the lens.
+- **Wallets:** fall open, cards slide out, and a moth flies out of an empty one. **[have]**
+- **The money counter in the world:** the money amount is always shown by the size of the pile, never a number on screen.
+
+### 8R. Things that break
+- **Glass:**
+  - Breaks into 15–40 triangle shards sized by the hit (small shards at the hit point, big ones at the edges).
+  - Shards fly outward with spin, land, slide on smooth floors, and a few stay stuck in the frame.
+  - **Sound:** the crash, then 6–10 tinkles as pieces land.
+- **Wood:**
+  - Tables, chairs and doors split along the grain into 4–8 planks with splintered ends.
+  - Planks tumble and rattle (3 bounces), plus a sawdust puff.
+- **Ceramic:** piggy banks, vases and plates break into 6–12 curved pieces that rock on their curved backs before settling. **[have]** `PiggySmash`.
+- **Screens:**
+  - A spider crack spreads from the hit point in 3 frames.
+  - The picture glitches for 6 frames, then turns black with a small spark.
+- **Walls:**
+  - A cartoon hole in the exact shape of whatever went through it (a person outline or a goat outline).
+  - Bricks tumble out and dust hangs in the air.
+- **Domino chains:**
+  - Each piece falls with real rotation (about 10 frames per domino), knocking the next when it tips past 30°.
+  - Larger dominoes are slower and heavier, and the sound gets deeper.
+  - The camera follows the wave.
+
+### 8S. Vehicles: real driving
+- **Suspension:** the body sits on springs.
+  - Braking dips the nose 4° and accelerating lifts it 3°.
+  - Turns lean the body 3–5° to the outside, settling over 10 frames.
+- **Wheels:** spin at the right speed for the road (no sliding wheels), and the front wheels steer up to 35°.
+- **Skids:**
+  - Tyres leave black marks, white smoke trails behind, and the car slides sideways.
+  - The back end swings out and the driver's body leans in the cabin.
+- **Crash:**
+  - The front crumples (bonnet folds up), the car bounces back 0.5 m, the glass sprinkles out and the airbag pops.
+  - Then 2 frames of camera kick, the alarm goes off, and the lights flash. **[have]** `CrashCar`, `CarAlarm`.
+- **Passengers:** lean forward when the bus brakes and sway on turns. Standing people grab poles.
+- **Buses and trucks:** half the acceleration of cars and a heavier lean.
+
+### 8T. Cloth, hair and secondary motion
+- **Springs:**
+  - Every loose part (hair clumps, beard, ears, tie, backpack, coat tail, Chewbert's ears and beard) is on a spring.
+  - Stiffness is set so it settles in 6–10 frames, with damping 0.6 (1–2 visible wobbles).
+- **Clothes:**
+  - A T-shirt hem flaps on a sprint.
+  - A coat trails behind a running body.
+  - A shirt ripples on impact.
+- **Curtains and flags:** ripple waves travel along them. A door opening makes nearby curtains billow.
+- **Bedsheets and table cloths:** drape over things. A tablecloth trick yanks it out from under plates, and the plates wobble.
+- **Wind:** hair, clothes, trees, flags and bills all lean the same way at the same time.
+
+### 8U. Smoke, dust, liquids and fire (cartoon but solid)
+- **Puffs:**
+  - Soft round cartoon puffs (not realistic smoke).
+  - They grow from 0 to full size in 4 frames, drift up 20 cm and fade over 12 frames.
+  - 3–7 puffs per impact.
+  - Used on landings, skids, sprint starts and things slammed down.
+- **Dust clouds:** big impacts make a dust ring that spreads along the floor and hangs for 20 frames.
+- **Steam:** rising wiggly columns from coffee, kettles and manholes, fading at the top.
+- **Liquids:** cartoon blobs. A spilled drink makes an arc stream, a splash crown, and a puddle that spreads over 10 frames. Water drips off a wet hero.
+- **Fire:**
+  - Cartoon flame shapes flickering in 3 layers (red, orange, yellow).
+  - A soft orange glow light on everything nearby, and smoke on top.
+  - Used only for comedy (a burnt toaster, a "money on fire" joke).
+- **Sparks:** short-lived bright streaks on metal hits and screen deaths.
+
+### 8V. Crowds: real-looking masses
+- **Spacing:** keep 0.55 m apart, avoid the hero, the goat and furniture, and walk around obstacles, not through them. **[have]**
+- **Variety:** speed varies ±15% per person, and each starts an action 0–8 frames apart so it ripples.
+- **Group actions:**
+  - **Physical:** run, turn, dogpile **[have]**, scatter (radial run from a point), flinch (all duck at once).
+  - **Cheering and filming:** cheer, clap (each person at a slightly different speed), point, phones up with screens lit.
+  - **Faint:** a wave of people dropping in order of distance.
+- **The wave:** in the stadium, people stand and raise their arms in a travelling wave, 3 seats per frame.
+- **Queues:** shuffle forward one step every few seconds, with a few people checking phones and one tapping a foot.
+- **Instancing:** hundreds of people at almost no cost. The close ones get full detail, far ones are simpler. **[part]** MassCrowd.
+
+### 8W. The camera's physical feel
+- **Handheld:** gentle sway (under 1 cm) on calm shots, more on panic. **[have]**
+- **Camera kick on impact:** 1–2 frames, 2–3% zoom toward the hit. Then an eased settle over 6 frames.
+- **Shake:**
+  - Only on the 1–2 biggest hits.
+  - It decays over 8–12 frames and is low frequency, never a per-frame jitter. No white flashes.
+- **Whip pan:** 6–8 frames with motion blur, between two subjects, once per video.
+- **Following action:** the camera leads a moving subject by 15% of the frame and eases to catch up when the subject stops.
+- **Speed ramps:** for the biggest action beat, 1x → 0.3x for 12 frames → 1.5x snap back. Once per video.
+
+### 8X. The quality bar (how we check motion)
+- **Foot-slide check:** 0 cm slide on planted feet (measured automatically). **[have]**
+- **Clip check:** 0 overlaps between bodies and furniture (measured automatically). **[have]**
+- **Contact check:** hands touching objects stay within 1 cm. Objects resting on surfaces stay within 0.5 cm.
+- **Rest check:** nothing sleeping is allowed to move. No jitter on piles.
+- **Flicker check:** no one-frame pops over 1% of the screen except captions.
+- **Timing check:** every punchline has a held beat (6+ frames) before it and a snap (3 frames or fewer) on it.
+- **Eye test:** each new motion goes into a showcase clip next to a reference frame and is sent to the owner before it's used in a posted Short.
+
+---
+
 ## 9. Finishing touches
 
 126. **Captions:** 1–3 words per page, one yellow keyword, steady size, under the face. **[have]**
