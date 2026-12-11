@@ -8,7 +8,18 @@
 export const SETS = ['street', 'suburb', 'beach', 'industrial'] as const;
 export const TIMES = ['day', 'golden', 'night'] as const;
 export const CAMS = ['push', 'crash', 'orbit', 'chase', 'wide', 'low', 'skydive', 'whip'] as const;
-export const ACTS = ['stand', 'cheer', 'shock', 'goat-in', 'goat-eats', 'chase', 'trip', 'smash', 'spill', 'pour', 'rain', 'crash', 'walk', 'sad'] as const;
+export const ACTS = ['stand', 'cheer', 'shock', 'goat-in', 'goat-eats', 'goat-pitch', 'goat-rich', 'chase', 'trip', 'smash', 'spill', 'pour', 'rain', 'crash', 'walk', 'sad'] as const;
+
+/**
+ * THE CHANNEL FORMAT (owner, Dec 11): every Short opens with Chewbert pitching to camera ("Chewbert has a deal for you."
+ * then the offer), the reveal lands on "It's always the goat." (Chewbert lounging on the money), and the last line shows
+ * the running scoreboard "Goat: N. You: 0." where N goes up by one every episode.
+ */
+export const FORMAT = {opener: 'Chewbert has a deal for you.', reveal: "It's always the goat.", tagline: 'Not financial advice. Goat advice.'} as const;
+/** The offer that follows the opener (what the hook lab scores). */
+export const offerOf = (hook: string) => hook.replace(/\*/g, '').replace(/^\s*chewbert has a deal for you[.!:,]?\s*/i, '').trim();
+export const hasOpener = (hook: string) => /^\s*chewbert has a deal for you\b/i.test(hook.replace(/\*/g, ''));
+export const hasReveal = (text: string) => /it['’]s always the goat/i.test(text.replace(/\*/g, ''));
 export const PROPS = ['cash', 'ticket', 'phone', 'coin', 'card', 'none'] as const;
 
 export type SetKind = (typeof SETS)[number];
@@ -34,7 +45,7 @@ export type EngineShot = {
 	crowd?: 'stroll' | 'gather' | 'stare' | 'point' | 'flee';
 };
 
-export type EngineScene = {id: string; text: string; pause?: number; twist?: boolean; shot?: EngineShot; take?: string};
+export type EngineScene = {id: string; text: string; pause?: number; twist?: boolean; reveal?: boolean; shot?: EngineShot; take?: string};
 
 export type EngineScript = {
 	title: string;
@@ -56,6 +67,8 @@ export type EngineScript = {
 	 * part2: a series nudge ("Part 2 if this gets 1,000 comments").
 	 */
 	engage?: {kind: EngageKind; text: string; options?: [string, string]; series?: string};
+	/** The end card "Goat: N. You: 0."; N is the episode count, set by `npm run engine -- plan` from engine/playbook.json. */
+	scoreboard?: {goat: number; you?: number};
 };
 export const ENGAGE_KINDS = ['question', 'choice', 'part2'] as const;
 export type EngageKind = (typeof ENGAGE_KINDS)[number];
@@ -128,7 +141,7 @@ export const estimateTimeline = (s: EngineScript, fps = 30): Timeline => {
 	return {fps, end, scenes, words, pages, estimated: true};
 };
 
-export type Beat = {id: string; index: number; start: number; end: number; shot: Required<Pick<EngineShot, 'set' | 'time' | 'cam' | 'act' | 'prop'>> & EngineShot; hitAt: number; twist: boolean};
+export type Beat = {id: string; index: number; start: number; end: number; shot: Required<Pick<EngineShot, 'set' | 'time' | 'cam' | 'act' | 'prop'>> & EngineShot; hitAt: number; twist: boolean; reveal: boolean};
 
 /** Frame where `word` is spoken in scene `id` (first match), or the scene start. */
 export const cueFrame = (tl: Timeline, id: string, word?: string): number => {
@@ -151,7 +164,7 @@ export const beatsOf = (s: EngineScript, tl: Timeline): Beat[] => {
 		prev = shot;
 		const firstEmph = tl.words.find((w) => w.scene === sc.id && w.emphasis);
 		const hitAt = sh.hit ? cueFrame(tl, sc.id, sh.hit) : firstEmph ? firstEmph.start : Math.round(start + (end - start) * 0.4);
-		return {id: sc.id, index: i, start, end: Math.max(end, start + 1), shot, hitAt: Math.max(start, Math.min(end - 1, hitAt)), twist: !!sc.twist};
+		return {id: sc.id, index: i, start, end: Math.max(end, start + 1), shot, hitAt: Math.max(start, Math.min(end - 1, hitAt)), twist: !!sc.twist, reveal: !!sc.reveal || hasReveal(sc.text)};
 	});
 };
 

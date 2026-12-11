@@ -115,11 +115,13 @@ def post(d, S, when):
     if m:
         with open(f'{ROOT}/CLAUDE.md', 'a', encoding='utf-8') as f:
             f.write(f'\n- {S["post"]["title"]}: uploaded {datetime.date.today()} ({when}) https://youtu.be/{m.group(1)} — samples/{S["out"]}.mp4\n')
+        if S.get('comp') == 'EngineEpisode':
+            run(f'npx tsx tools/engine/cli.mts posted {d}')
         e = S.get('engage')
         if e:
-            q = e['text'] + (f' {e["options"][0]} or {e["options"][1]}?' if e.get('options') else '') + ' 👇'
+            q = e['text'] + (f' Comment "{e["options"][0]}" or "{e["options"][1]}"' if e.get('options') else '') + ' 👇'
             print('\nEngagement comment (YouTube does not let tools pin comments; pin it in Studio after posting):')
-            print(f'  npx tsx tools/post_comment.mts {m.group(1)} "{q}"')
+            print(f'  npx tsx tools/post_comment.mts {m.group(1)} "{q.replace(chr(34), chr(39))}"')
 
 
 if __name__ == '__main__':

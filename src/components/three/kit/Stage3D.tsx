@@ -82,6 +82,7 @@ const propOf = (o: THREE.Object3D, scene: THREE.Object3D, target: THREE.Vector3)
 const isClutter = (h: THREE.Intersection): boolean => {
   const o = h.object as THREE.Mesh;
   if (!(o as any).isMesh || (o as any).isInstancedMesh || !o.visible || o.userData?.noOcclude || o.userData?.keepInView) return false;
+  for (let p = o.parent; p; p = p.parent) if (p.userData?.keepInView) return false; // a whole group can opt out
   const m = (Array.isArray(o.material) ? o.material[0] : o.material) as THREE.Material | undefined;
   if (!m || m.side === THREE.BackSide || (m.transparent && m.opacity < 0.6)) return false;
   const g = o.geometry;
@@ -184,7 +185,7 @@ export type Stage3DProps = {
   /** Auto-unblock: if something solid sits between camera and target, move the camera in front of it. */
   avoid?: boolean;
   /** Clear view: props, cars, lamps and passers-by between the camera and its target are hidden for that frame
-   *  (big walls/buildings are still handled by `avoid`). Mark a mesh `userData.keepInView` to keep it. */
+   *  (big walls/buildings are still handled by `avoid`). Mark a mesh or a group `userData.keepInView` to keep it. */
   clearView?: boolean;
   /** Key (sun) light override: colour, position (direction), intensity. Used by golden hour. */
   sun?: { color?: string; position?: Vec3; intensity?: number };

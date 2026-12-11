@@ -4,7 +4,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import {ACTS, CAMS, ENGAGE_KINDS, PROPS, SETS, TIMES, beatsOf, estimateTimeline, markedWords, norm, type EngineScene, type EngineScript, type EngineShot, type Timeline} from '../../src/engine/plan';
+import {ACTS, CAMS, ENGAGE_KINDS, FORMAT, PROPS, SETS, TIMES, beatsOf, hasOpener, hasReveal, offerOf, estimateTimeline, markedWords, norm, type EngineScene, type EngineScript, type EngineShot, type Timeline} from '../../src/engine/plan';
 
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../..');
 export const ENGINE_DIR = path.join(ROOT, 'engine');
@@ -43,6 +43,8 @@ export type Playbook = {
 	videos: VideoRecord[];
 	lineStats: Record<string, {n: number; meanLossPerSec: number}>;
 	engageStats: Record<string, {n: number; views: number; likesPer1k: number; commentsPer1k: number; sharesPer1k: number; subsPer1k: number}>;
+	/** Last scoreboard number used ("Goat: N. You: 0."); the next episode gets goatCount + 1. */
+	goatCount?: number;
 };
 
 export const loadPlaybook = (): Playbook => JSON.parse(fs.readFileSync(PLAYBOOK, 'utf8'));
@@ -71,7 +73,9 @@ export const featuresOf = (h: string) => Object.keys(FEATURES).filter((k) => FEA
 
 export type HookScore = {hook: string; score: number; features: string[]; trend: string[]; why: string[]};
 /** Predicted "stayed %" style score: playbook base + learned weight of each feature + a small trend bonus. A ranking aid, not a promise. */
-export const scoreHook = (hook: string, pb: Playbook, trendWords: string[] = pb.trendWords): HookScore => {
+export const scoreHook = (full: string, pb: Playbook, trendWords: string[] = pb.trendWords): HookScore => {
+	// Every hook opens with the fixed line "Chewbert has a deal for you."; only the offer after it is scored.
+	const hook = offerOf(full);
 	const fs_ = featuresOf(hook);
 	let score = pb.base;
 	const why: string[] = [];
@@ -92,7 +96,7 @@ export const scoreHook = (hook: string, pb: Playbook, trendWords: string[] = pb.
 		score -= (n - 14) * 0.8;
 		why.push(`-${((n - 14) * 0.8).toFixed(1)} too long to say in 3 seconds (${n} words)`);
 	}
-	return {hook, score: Math.round(score * 10) / 10, features: fs_, trend, why};
+	return {hook: full, score: Math.round(score * 10) / 10, features: fs_, trend, why};
 };
 export const rankHooks = (hooks: string[], pb: Playbook) => hooks.map((h) => scoreHook(h, pb)).sort((a, b) => b.score - a.score);
 
@@ -129,14 +133,29 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 	else if (secs > 23) warn(`Runs ${secs.toFixed(1)} s${est}: close to the 25 s limit.`);
 	else ok(`Runs ${secs.toFixed(1)} s${est}.`);
 	const hook = s.scenes[0]?.text ?? '';
-	const hw = words(hook).length;
-	if (hw > 14) err(`Hook is ${hw} words: keep it to 14 or fewer so the stakes land in 3 seconds.`);
-	const hf = featuresOf(hook);
-	if (!hf.includes('you_first')) warn('Hook does not start with "You": every top Short does.');
-	if (!hf.includes('money') && !hf.includes('per_unit')) warn('Hook names no money and no pay rule: stakes are unclear on frame 0.');
+	if (!hasOpener(hook)) err(`The first line must start with "${FORMAT.opener}" and then the offer.`);
+	const offer = offerOf(hook);
+	const hw = words(offer).length;
+	if (hw > 14) err(`The offer is ${hw} words: keep it to 14 or fewer so the stakes land fast.`);
+	const hf = featuresOf(offer);
+	if (!hf.includes('money') && !hf.includes('per_unit')) warn('The offer names no money and no rule: stakes are unclear.');
 	if (pb) ok(`Hook score ${scoreHook(hook, pb).score} (keeper line ${pb.keeperLine}).`);
+	const reveals = s.scenes.filter((x) => x.reveal || hasReveal(x.text));
+	if (reveals.length !== 1) err(`Exactly one line must land on "${FORMAT.reveal}" (found ${reveals.length}).`);
+	else {
+		const r = reveals[0]!;
+		const at = (tl.scenes[r.id] ?? 0) / tl.end;
+		if (!hasReveal(r.text)) err(`Line "${r.id}" is marked reveal but does not say "${FORMAT.reveal}".`);
+		if (r === s.scenes[s.scenes.length - 1]) err('The reveal cannot be the last line: the last line loops back to the opener.');
+		else if (at < 0.5) warn(`The goat reveal starts at ${Math.round(at * 100)}%: it is the payoff, so put it in the last half.`);
+		else ok(`Goat reveal "${r.id}" at ${Math.round(at * 100)}%.`);
+	}
+	if (!s.scoreboard?.goat) err('No scoreboard: run "npm run engine -- plan <dir> --write" to set "Goat: N. You: 0."');
+	else ok(`End card: "Goat: ${s.scoreboard.goat}. You: ${s.scoreboard.you ?? 0}."`);
+	if (s.post?.description && !s.post.description.includes(FORMAT.tagline)) warn(`The description is missing the tagline "${FORMAT.tagline}" (plan --write adds it).`);
 	const twists = s.scenes.filter((x) => x.twist);
-	if (twists.length !== 1) err(`Mark exactly one line with "twist": true (found ${twists.length}).`);
+	if (twists.length > 1) err(`Mark at most one line with "twist": true (found ${twists.length}).`);
+	else if (!twists.length) warn('No mid-video turn ("twist": true): a turn near the middle holds viewers before the goat reveal.');
 	else {
 		const at = (tl.scenes[twists[0]!.id] ?? 0) / tl.end;
 		if (at < 0.35 || at > 0.7) warn(`Twist starts at ${Math.round(at * 100)}% of the video: aim for 35–70% (the middle).`);
@@ -148,9 +167,8 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 		else ok(`Loop: "…${last.text.replace(/\*/g, '').split(' ').slice(-3).join(' ')}" → "${hook.replace(/\*/g, '').split(' ').slice(0, 4).join(' ')}…"`);
 		if ((last.pause ?? 0.3) > 0.05) warn('Last line has a pause: set "pause": 0 so the loop is seamless.');
 	}
-	if (!s.scenes.some((x) => /chewbert/i.test(x.text))) warn('Chewbert never appears.');
 	for (const sc of s.scenes) {
-		const n = words(sc.text).length;
+		const n = words(sc === s.scenes[0] ? offerOf(sc.text) : sc.text).length;
 		if (n > 16) warn(`Line "${sc.id}" is ${n} words: split it.`);
 		if (!/\*/.test(sc.text)) warn(`Line "${sc.id}" has no *gold* or **red** caption word.`);
 		const sh = sc.shot;
@@ -211,6 +229,7 @@ const SFX: Partial<Record<NonNullable<EngineShot['act']>, [string, number]>> = {
 	trip: ['cartoonfall', 0.55],
 	'goat-eats': ['pop', 0.6],
 	'goat-in': ['scratch', 0.45],
+	'goat-rich': ['chaching', 0.55],
 	cheer: ['chaching', 0.45],
 	rain: ['chaching', 0.4],
 	chase: ['zoom', 0.4],
@@ -239,7 +258,10 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		const has = (re: RegExp) => re.test(t);
 		const goat = has(/chewbert|goat/);
 		let act: EngineShot['act'] | undefined;
-		if (goat && has(/\b(eat|eats|ate|chew|chews|chewing|swallow|swallows)\b/)) act = 'goat-eats';
+		const reveal = !!sc.reveal || hasReveal(sc.text);
+		if (i === 0 && hasOpener(sc.text)) act = 'goat-pitch';
+		else if (reveal) act = 'goat-rich';
+		else if (goat && has(/\b(eat|eats|ate|chew|chews|chewing|swallow|swallows)\b/)) act = 'goat-eats';
 		else if (goat && !goatSeen) act = 'goat-in';
 		else if (has(/\b(chase|chases|run|runs|ran|after him)\b/)) act = 'chase';
 		else if (has(/\b(trip|trips|fall|falls|fell|slip|slips)\b/)) act = 'trip';
@@ -254,7 +276,7 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		if (goat) goatSeen = true;
 		sh.act ??= act ?? (i === 0 ? 'cheer' : 'stand');
 		if (i === 0) sh.cam ??= 'push';
-		if (sc.twist) {
+		if (sc.twist || reveal) {
 			sh.cam ??= 'crash';
 			sh.slowmo ??= true;
 		}
@@ -263,7 +285,8 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		if (i === n - 1) {
 			const first = s.scenes[0]!.shot ?? {};
 			sh.cam ??= first.cam ?? 'push';
-			sh.set ??= first.set;
+			sh.set ??= first.set ?? 'street';
+			sh.time ??= first.time ?? 'day'; // same look as frame 0 so the loop is seamless
 		}
 		sh.cam ??= rotation[r++ % rotation.length];
 		if (has(/\bbeach|ocean|sand\b/)) sh.set ??= 'beach';
@@ -275,18 +298,20 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 			sh.prop ??= /bitcoin|coin/.test(t) ? 'coin' : /card/.test(t) ? 'card' : /phone/.test(t) ? 'phone' : /ticket/.test(t) ? 'ticket' : 'cash';
 		}
 		const m = moneyIn(sc.text);
-		// A line that states the rule ("every time", "per", "costs") sets no amount; a bigger number is the new total; a smaller one adds.
+		// A line that states the rule ("every time", "per", "costs") sets no amount; any other amount is the new total.
 		const isRule = /\b(every|each|per|costs?)\b/.test(t);
 		if (m !== undefined && sh.money === undefined && !isRule) {
-			money = m > (money ?? 0) ? m : (money ?? 0) + m;
+			money = m; // an amount said outside a rule line is the new total
 			sh.money = /\b(lose|lost|owe|gone|zero|broke)\b/.test(t) ? 0 : money;
 			if (sh.money === 0) money = 0;
-		} else if (/\b(zero|broke|lost it all|nothing left)\b/.test(t) && sh.money === undefined && money !== undefined) {
+		} else if (/\b(zero|broke|lost it all|nothing left|with nothing|left with nothing)\b/.test(t) && sh.money === undefined && money !== undefined) {
 			sh.money = 0;
 			money = 0;
 		}
-		sh.hit ??= pickHit(sc);
-		return {...sc, shot: sh};
+		sh.hit ??= reveal ? 'goat' : pickHit(sc);
+		const out: EngineScene = {...sc, shot: sh};
+		if (reveal) out.reveal = true;
+		return out;
 	});
 	const sfx = [...(s.sfx ?? [])];
 	for (const sc of scenes) {
@@ -297,12 +322,16 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		notes.push(`sound "${e[0]}" on "${sc.shot.hit}" (${sc.id})`);
 	}
 	let post = s.post;
-	if (s.post && s.engage && !s.post.description.includes(s.engage.text)) {
-		const q = `${s.engage.text}${s.engage.options ? ` ${s.engage.options[0]} or ${s.engage.options[1]}?` : ''} 👇`;
-		const d = s.post.description.includes('\n\nMoney Mistakes') ? s.post.description.replace('\n\nMoney Mistakes', `\n\n${q}\n\nMoney Mistakes`) : `${s.post.description}\n\n${q}`;
-		post = {...s.post, description: d};
+	if (post && !post.description.includes(FORMAT.tagline)) {
+		post = {...post, description: `${post.description}\n\n${FORMAT.tagline}`};
+		notes.push('added the tagline to the description');
 	}
-	if (post !== s.post) notes.push('added the engage question to the description');
+	if (post && s.engage && !post.description.includes(s.engage.text)) {
+		const q = `${s.engage.text}${s.engage.options ? ` Comment "${s.engage.options[0]}" or "${s.engage.options[1]}"` : ''} 👇`;
+		const d0 = post.description.replace(`\n\n${FORMAT.tagline}`, '');
+		post = {...post, description: `${d0}\n\n${q}\n\n${FORMAT.tagline}`};
+		notes.push('added the engage question to the description');
+	}
 	const counter = s.counter ?? (scenes.some((x) => x.shot.money !== undefined) ? {label: 'YOUR MONEY'} : undefined);
 	return {script: {...s, comp: 'EngineEpisode', scenes, sfx, ...(counter ? {counter} : {}), ...(post ? {post} : {})}, notes};
 };

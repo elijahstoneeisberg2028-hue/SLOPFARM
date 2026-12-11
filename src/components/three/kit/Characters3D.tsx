@@ -588,7 +588,7 @@ export const Character: React.FC<CharacterProps> = ({
 
 	const p = pose;
 	return (
-		<group position={position} rotation={[0, facing, 0]} scale={[scale / Math.sqrt(1 + squash), scale * (1 + squash), scale / Math.sqrt(1 + squash)]}>
+		<group userData={{keepInView: true}} position={position} rotation={[0, facing, 0]} scale={[scale / Math.sqrt(1 + squash), scale * (1 + squash), scale / Math.sqrt(1 + squash)]}>
 			<group position={[0, p.lift, 0]} scale={[BUILD_W[build], 1, BUILD_W[build]]}>
 				{missing.lLeg ? null : <Leg side={-1} l={p.lLeg} />}
 				{missing.rLeg ? null : <Leg side={1} l={p.rLeg} />}

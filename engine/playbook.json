@@ -48,7 +48,8 @@
   "Owner-voice clones and pun premises flopped (#31, #32 haircut 15% stayed); use the preset us-deadpan-comedy voice.",
   "A bigger city world did not lift stayed %, but lifted rewatches (Speed Bump ~180% avg viewed).",
   "Seamless loop: the last line runs into the first (\"which is why\" -> hook).",
-  "Owner, Dec 11: about 30k views but only two new subscribers and few likes or comments; viewers watch passively, so every script now ends with an engagement ask."
+  "Owner, Dec 11: about 30k views but only two new subscribers and few likes or comments; viewers watch passively, so every script now ends with an engagement ask.",
+  "Owner, Dec 11: channel format for every Short: opener \"Chewbert has a deal for you.\" + the offer, reveal \"It's always the goat.\" with Chewbert on the money, end card \"Goat: N. You: 0.\" (N = episode number), description tagline \"Not financial advice. Goat advice.\""
  ],
  "videos": [
   {
@@ -85,7 +86,7 @@
   },
   {
    "dir": "broke-2010",
-   "title": "Money Mistakes #3 — Broke in 2010",
+   "title": "Money Mistakes #3 \u2014 Broke in 2010",
    "hook": "You time-traveled to buy Bitcoin.",
    "stayed": 65.6,
    "source": "owner, Dec 10 chat",
@@ -93,7 +94,7 @@
   },
   {
    "dir": "bank",
-   "title": "Money Mistakes #5 â€” You Bought a Bank With Its Own Loan",
+   "title": "Money Mistakes #5 \u00e2\u20ac\u201d You Bought a Bank With Its Own Loan",
    "hook": "You borrow a billion dollars from a bank. To buy the bank.",
    "stayed": 65,
    "source": "owner, Dec 10 chat",
@@ -157,5 +158,6 @@
   }
  ],
  "lineStats": {},
- "engageStats": {}
+ "engageStats": {},
+ "goatCount": 51
 }

@@ -3,12 +3,22 @@
 The engine turns one idea into a finished Money Mistakes Short with as little PC work as possible.
 Claude does the thinking in chat (steps 2–4); the owner runs two commands on the PC.
 
+## The channel format (owner, Dec 11) — every Short
+
+1. **Opener:** Chewbert stares into the camera: "Chewbert has a deal for you." then the offer (the first line always starts with that sentence; the hook lab scores only the offer).
+2. **Middle:** the hero takes the deal and it goes wrong; one turn near the middle (`"twist": true`) holds viewers.
+3. **Reveal:** one line lands on "It's always the goat." (the hero turns, Chewbert is lounging on the money). Put it in the last half, never as the last line.
+4. **End card:** "Goat: N. You: 0." during the last line, N = the episode number. `plan` sets it from `engine/playbook.json` (`goatCount` + 1); `episode.py post` records it; `npm run engine -- goat <N>` corrects it.
+5. **Loop + engagement:** the last line runs back into "Chewbert has a deal for you."; the engagement question shows on screen and goes in the description, which ends with "Not financial advice. Goat advice."
+
+`npm run engine -- check <dir>` refuses a script that breaks 1, 3 or 4.
+
 ## What each part does
 
 | Part | Where | What it does |
 |---|---|---|
 | Trend scout | `npm run engine -- scout` (PC) | This week's top niche Shorts, ranked by views per hour; trending title words go into the playbook. Uses `YOUTUBE_API_KEY` if set, else the existing YouTube connection. The key never goes through chat. |
-| Hook lab | `npm run engine -- hooks <dir>` | Ranks every line of `samples/<dir>/hooks.txt` against past "stayed to watch" results. Scores rank; they are not promises. |
+| Hook lab | `npm run engine -- hooks <dir>` | `samples/<dir>/hooks.txt` holds one offer per line; each gets the opener in front and the offer is ranked against past "stayed to watch" results. Scores rank; they are not promises. |
 | Script rules | `npm run engine -- check <dir>` | Under 25 s, hook ≤ 14 words, one twist at 35–70 %, last line runs into the first (loop), Chewbert in it, every line has a gold/red caption word, an engagement ending. |
 | Shot planner | `npm run engine -- plan <dir> --write` | Gives every line a set, time of day, camera move, action (smash, spill, chase, goat eats…), hit word, money counter and sound effect. Twist gets a crash zoom + slow motion; the last line copies the first shot so the loop is seamless. |
 | Renderer | `EngineEpisode` composition | Plays any engine script on the city kit with the usual hero and Chewbert. The camera never sits behind props: big blockers move the camera (`avoid`), small props between the camera and the hero are hidden for that frame (`clearView`). |
@@ -18,8 +28,8 @@ Claude does the thinking in chat (steps 2–4); the owner runs two commands on t
 ## "Run the video engine" (what Claude does in chat)
 
 1. Read `engine/playbook.json`, `engine/trends/latest.md` and `engine/learn/latest.md` if they exist.
-2. **Hooks:** write about 12 openings for the idea into `samples/<dir>/hooks.txt`, run `hooks`, pick the top one unless a lower one is clearly funnier (say why).
-3. **Script:** `samples/<dir>/script.json` with `comp: "EngineEpisode"`, under 25 s, one `"twist": true` line near the middle, last line with `pause: 0` and no full stop so it runs into the hook, `engage` (question / choice / part2), `post`. Run `check` until it has no errors.
+2. **Hooks:** write about 12 offers (what Chewbert offers) into `samples/<dir>/hooks.txt`, run `hooks`, pick the top one unless a lower one is clearly funnier (say why).
+3. **Script:** `samples/<dir>/script.json` with `comp: "EngineEpisode"`, in the channel format above, under 25 s, one `"twist": true` line near the middle, last line with `pause: 0` and no full stop so it runs into the hook, `engage` (question / choice / part2), `post`. Run `check` until it has no errors.
 4. **Shots:** `plan <dir> --write`, read the plan, fix any line where the action doesn't fit, `check` again.
 5. Commit and hand the owner the one command below.
 
@@ -40,4 +50,4 @@ Weekly: `npm run engine -- scout` and `npm run engine -- learn`, then `npm run e
 - `src/components/three/scenes/EngineEpisode3D.tsx`, `src/compositions/EngineEpisode.tsx` — the renderer.
 - `tools/engine/lib.ts`, `tools/engine/cli.mts` — hook scoring, rules, planner, scout, learning.
 - `engine/playbook.json` — what the engine has learned (seeded with the owner's Studio numbers, Dec 8–10).
-- `samples/engine-demo/` — the example ("You get $10,000 every time you laugh").
+- `samples/engine-demo/` — the example (Chewbert's blink deal, "Goat: 52. You: 0.").

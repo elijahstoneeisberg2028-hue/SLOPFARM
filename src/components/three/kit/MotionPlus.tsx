@@ -460,7 +460,7 @@ export const headbutt = (frame: number, at: number): {lunge: number; headTilt: n
 };
 /** Draw Chewbert from a GoatMotion (the same Chewbert as every episode). */
 export const ChewbertActor: React.FC<{m: GoatMotion; frame: number; face?: GoatFace; chewing?: boolean; scale?: number; mouth?: React.ReactNode}> = ({m, frame, face, chewing = true, scale = 1, mouth}) => (
-	<group position={m.position} rotation={[0, m.facing, 0]} scale={scale}>
+	<group userData={{keepInView: true}} position={m.position} rotation={[0, m.facing, 0]} scale={scale}>
 		<group position={[0, -m.low, m.lunge]} scale={[1, 1 - m.low, 1]}>
 			<Chewbert frame={frame} face={face} chewing={chewing} walk={m.walk} headTilt={m.headTilt} headTurn={m.headTurn} mouth={mouth} />
 		</group>

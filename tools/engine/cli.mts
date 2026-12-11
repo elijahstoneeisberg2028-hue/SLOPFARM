@@ -11,11 +11,16 @@
  *                                  comments, shares, subscribers -> engine/learn/latest.md + playbook
  *   stayed <dir> <percent>         record "stayed to watch" % from YouTube Studio (not in the API) and re-learn hook weights
  *   status                         playbook summary
+ *   posted <dir>                   record that this episode went up, so the next one gets the next "Goat: N" (episode.py post does it)
+ *   goat [N]                       show the scoreboard count, or set it to N (the number on your latest posted Short)
+ *
+ * Channel format (docs/RETENTION_ENGINE.md): opener "Chewbert has a deal for you." + the offer; the reveal says
+ * "It's always the goat."; end card "Goat: N. You: 0."; description ends "Not financial advice. Goat advice."
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import {ENGINE_DIR, ROOT, autoPlan, checkScript, featuresOf, fitWeights, lineLosses, loadPlaybook, rankHooks, savePlaybook, timelineFor, updateEngageStats, updateLineStats, uploadsFromClaudeMd, type Curve, type Playbook, type VideoRecord} from './lib';
-import {estimateTimeline, type EngineScript} from '../../src/engine/plan';
+import {FORMAT, estimateTimeline, hasOpener, type EngineScript} from '../../src/engine/plan';
 
 const [cmd, ...args] = process.argv.slice(2);
 const flag = (name: string, d?: string) => {
@@ -101,7 +106,8 @@ async function scout() {
 function hooks() {
 	const dir = dirOf(args[0]);
 	const pb = loadPlaybook();
-	const list = fs.readFileSync(path.join(dir, 'hooks.txt'), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+	// hooks.txt holds offers; the opener is added in front of any line that lacks it, and only the offer is scored.
+	const list = fs.readFileSync(path.join(dir, 'hooks.txt'), 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')).map((l) => (hasOpener(l) ? l : `${FORMAT.opener} ${l}`));
 	const ranked = rankHooks(list, pb);
 	const md = [`# Hook lab: ${path.basename(dir)} (${today()})`, '', `Base ${pb.base}, keeper line ${pb.keeperLine}. Scores rank hooks against your past results; they are not a promise.`, '', ...ranked.map((h, i) => `${i + 1}. **${h.score}**  ${h.hook}\n   ${h.why.join('; ') || 'no strong signals'}`)].join('\n');
 	write(path.join(dir, 'hooks.ranked.md'), md + '\n');
@@ -119,7 +125,15 @@ function check() {
 
 function plan() {
 	const dir = dirOf(args[0]);
-	const {script, notes} = autoPlan(readScript(dir));
+	const pb = loadPlaybook();
+	const planned = autoPlan(readScript(dir));
+	const {notes} = planned;
+	let script = planned.script;
+	const next = (pb.goatCount ?? 0) + 1;
+	if (!script.scoreboard || script.scoreboard.goat < next) {
+		script = {...script, scoreboard: {goat: next, you: 0}};
+		notes.push(`end card "Goat: ${next}. You: 0." (your latest posted Short is ${pb.goatCount ?? 0}; change with: npm run engine -- goat <N>)`);
+	}
 	for (const sc of script.scenes) console.log(`  ${sc.id.padEnd(10)} ${[sc.shot!.set, sc.shot!.time, sc.shot!.cam, sc.shot!.act, sc.shot!.prop].filter(Boolean).join(' · ')}${sc.shot!.money !== undefined ? ` · $${sc.shot!.money.toLocaleString()}` : ''}${sc.shot!.slowmo ? ' · slow-mo' : ''}  hit "${sc.shot!.hit}"`);
 	for (const n of notes) console.log('  +', n);
 	if (args.includes('--write')) {
@@ -226,9 +240,31 @@ function status() {
 	console.log('weights', pb.weights);
 	console.log('trend words', pb.trendWords.join(', ') || '(run scout)');
 	console.log('endings', pb.engageStats);
+	console.log(`scoreboard: latest posted Goat ${pb.goatCount ?? 0}, next ${(pb.goatCount ?? 0) + 1}`);
 }
 
-const run: Record<string, () => unknown> = {scout, hooks, check, plan, props, learn, stayed, status};
+function posted() {
+	const dir = dirOf(args[0]);
+	const s = readScript(dir);
+	const pb = loadPlaybook();
+	if (!s.scoreboard) return console.log('No scoreboard on this script: nothing to record.');
+	pb.goatCount = Math.max(pb.goatCount ?? 0, s.scoreboard.goat);
+	savePlaybook(pb);
+	console.log(`Scoreboard now Goat: ${pb.goatCount}. The next Short gets ${pb.goatCount + 1}.`);
+}
+
+function goat() {
+	const pb = loadPlaybook();
+	if (args[0]) {
+		const n = parseInt(args[0], 10);
+		if (isNaN(n) || n < 0) throw new Error('Give a whole number, e.g. goat 51');
+		pb.goatCount = n;
+		savePlaybook(pb);
+	}
+	console.log(`Latest posted: Goat ${pb.goatCount ?? 0}. Next Short: "Goat: ${(pb.goatCount ?? 0) + 1}. You: 0."`);
+}
+
+const run: Record<string, () => unknown> = {scout, hooks, check, plan, props, learn, stayed, status, posted, goat};
 if (!cmd || !run[cmd]) {
 	console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('*/')[0]);
 	process.exit(cmd ? 1 : 0);

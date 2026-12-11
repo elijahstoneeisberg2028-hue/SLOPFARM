@@ -68,12 +68,35 @@ const EngageCard: React.FC<{script: EngineProps['script']; frame: number; from: 
 	);
 };
 
+/** The running end card "Goat: N. You: 0." during the last line (the channel's signature). */
+const Scoreboard: React.FC<{script: EngineProps['script']; frame: number; from: number}> = ({script, frame, from}) => {
+	const sb = script.scoreboard;
+	if (!sb || frame < from) return null;
+	const k = back((frame - from + 1) / 7);
+	const tick = Math.max(0, 1 - (frame - from - 8) / 10); // the goat's number lands with a bump
+	const cell = (label: string, n: number, c: string, bump: number) => (
+		<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', minWidth: 300}}>
+			<div style={{fontFamily: font.sans, fontWeight: 900, fontSize: 44, letterSpacing: '0.14em', color: '#FFFFFF'}}>{label}</div>
+			<div style={{fontFamily: font.mono, fontWeight: 900, fontSize: 132, lineHeight: 1, color: c, transform: `scale(${1 + 0.25 * bump})`}}>{n}</div>
+		</div>
+	);
+	return (
+		<div style={{position: 'absolute', left: 0, right: 0, top: 1500, display: 'flex', justifyContent: 'center', transform: `scale(${k})`, transformOrigin: 'center top'}}>
+			<div style={{display: 'flex', gap: 30, alignItems: 'center', background: '#111', border: '6px solid #FFD400', borderRadius: 24, padding: '16px 36px', boxShadow: '0 10px 0 #000'}}>
+				{cell('GOAT', sb.goat, YELLOW, frame >= from + 8 ? tick : 0)}
+				<div style={{width: 6, alignSelf: 'stretch', background: '#333', borderRadius: 3}} />
+				{cell('YOU', sb.you ?? 0, RED, 0)}
+			</div>
+		</div>
+	);
+};
+
 const Inner: React.FC<EngineProps> = ({script, timeline}) => {
 	const frame = useCurrentFrame();
 	const beats = React.useMemo(() => beatsOf(script, timeline), [script, timeline]);
 	const money = script.counter ? moneyAt(beats, frame) : null;
 	const b = beats.find((x) => frame >= x.start && frame < x.end) ?? beats[beats.length - 1]!;
-	const flash = beats.find((x) => (x.shot.act === 'smash' || x.shot.act === 'crash') && frame >= x.hitAt && frame < x.hitAt + 6);
+	const flash = beats.find((x) => (x.shot.act === 'smash' || x.shot.act === 'crash' || x.shot.act === 'goat-rich') && frame >= x.hitAt && frame < x.hitAt + 6);
 	const changed = beats.find((x) => x.shot.money !== undefined && frame >= x.hitAt && frame < x.hitAt + 14);
 	const kick = changed ? 1 + 0.15 * (1 - (frame - changed.hitAt) / 14) : 1;
 	const negative = money !== null && money <= 0 && beats.some((x) => x.shot.money !== undefined && x.shot.money > 0 && x.start < frame);
@@ -93,9 +116,10 @@ const Inner: React.FC<EngineProps> = ({script, timeline}) => {
 				<FreezeLabel key={x.id} frame={frame} at={x.hitAt + 8} dur={40} text={x.shot.freeze!} />
 			))}
 			<FlashWhite k={flash ? 0.5 * (1 - (frame - flash.hitAt) / 6) : 0} />
+			<Scoreboard script={script} frame={frame} from={beats[beats.length - 1]!.start} />
 			<Captions tl={timeline} frame={frame} />
 			<div style={{position: 'absolute', left: 60, top: 100, padding: '8px 20px', borderRadius: 12, background: YELLOW, fontFamily: font.sans, fontWeight: 900, fontSize: 34, letterSpacing: '0.06em', color: '#111', transform: 'rotate(-2deg)', boxShadow: '0 6px 0 #111'}}>MONEY MISTAKES</div>
-			<div style={{position: 'absolute', left: 0, right: 0, bottom: 70, textAlign: 'center', fontFamily: font.sans, fontWeight: 800, fontSize: 26, letterSpacing: '0.1em', color: 'rgba(255,255,255,0.75)', ...outline(4)}}>FICTION · NOT FINANCIAL ADVICE</div>
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 70, textAlign: 'center', fontFamily: font.sans, fontWeight: 800, fontSize: 26, letterSpacing: '0.1em', color: 'rgba(255,255,255,0.75)', ...outline(4)}}>FICTION · NOT FINANCIAL ADVICE. GOAT ADVICE.</div>
 			{timeline.estimated ? <div style={{position: 'absolute', right: 40, top: 110, fontFamily: font.mono, fontSize: 26, color: '#fff', background: 'rgba(0,0,0,0.6)', padding: '4px 10px', borderRadius: 8}}>ESTIMATED TIMING · {b.id}</div> : null}
 		</AbsoluteFill>
 	);

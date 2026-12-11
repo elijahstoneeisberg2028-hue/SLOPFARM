@@ -16,6 +16,7 @@ import {PiggySmash, CoinSpill, CoinPour, PaperFall, Confetti, CrashCar, pm} from
 import {doubleTake, withHead, runPlus, floppyFall, DizzyStars, goatTrot, ChewbertActor, goatStill, idle, headbutt, CrowdSim, holdFrame} from '../kit/MotionPlus';
 import {timeOfDay, TrashCan, Cone, Mailbox, Pigeons, hitFramesAlong, Rain, Snow, Suburb, Beach, Industrial} from '../kit/CityLife';
 import {chaseCam, crashZoom, skyDive, shakeFor, punchSlowmo, loopCam} from '../kit/CameraPlus';
+import {CashPile} from '../kit/Money3D';
 import {beatsOf, type Beat, type EngineProps, type SetKind} from '../../../engine/plan';
 
 const S = 0.14;
@@ -29,6 +30,11 @@ const ANCHOR: Record<SetKind, {hero: Vec3; facing: number; run: Vec3; goatFrom: 
 	industrial: {hero: [0, 0, -2], facing: 0.3, run: [1, 0, 0], goatFrom: [5, 0, -1.6], yaw: 0.3},
 };
 const add = (a: Vec3, b: Vec3, k = 1): Vec3 => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
+/** Camera side for a beat (alternates line to line so cuts read as cuts). */
+const camYaw = (b: Beat) => ANCHOR[b.shot.set].yaw * (b.index % 2 ? -1 : 1);
+/** Where Chewbert stands next to the hero (pitch, eat, lounge on the cash). */
+const besideOf = (set: SetKind) => add(ANCHOR[set].hero, [0.9, 0, 0.35]);
+const PILE_H = 0.55;
 
 const beatAt = (beats: Beat[], f: number) => beats.find((b) => f >= b.start && f < b.end) ?? (f < 0 ? beats[0]! : beats[beats.length - 1]!);
 
@@ -82,6 +88,19 @@ const heroAt = (b: Beat, f: number, seed: number): Cast => {
 		}
 		case 'sad':
 			return {...base, pose: POSES.worried, expression: 'worried'};
+		case 'goat-pitch': {
+			// Chewbert pitches to camera; the hero waits behind him, already tempted.
+			const g = besideOf(b.shot.set);
+			return {...base, facing: Math.atan2(g[0] - a.hero[0], g[2] - a.hero[2]), pose: after ? POSES.holdMoney : id.pose, expression: 'happy'};
+		}
+		case 'goat-rich': {
+			// The hero turns, sees Chewbert lounging on the money, and is furious.
+			const g = besideOf(b.shot.set);
+			const dt = doubleTake(f, b.hitAt - 6, 1);
+			const face = Math.atan2(g[0] - a.hero[0], g[2] - a.hero[2]);
+			const k = Math.min(1, Math.max(0, (f - b.start) / 10));
+			return {...base, facing: a.facing + (face - a.facing) * k, pose: withHead(after ? POSES.panic : POSES.worried, dt.turn), expression: after ? 'angry' : 'worried', squash: dt.squash};
+		}
 		default:
 			return {...base, expression: 'smug'};
 	}
@@ -99,6 +118,15 @@ const goatAt = (b: Beat, f: number) => {
 		}
 		case 'chase':
 			return goatTrot(goatRun(a), f, b.start, {speed: 3.4});
+		case 'goat-pitch': {
+			// Stares into the lens and talks (jaw moving), a small head nod on the offer.
+			const g = goatStill(beside, camYaw(b));
+			return {...g, headTilt: Math.sin(f * 0.35) * 0.06 + (f >= b.hitAt && f < b.hitAt + 10 ? 0.12 : 0)};
+		}
+		case 'goat-rich': {
+			const g = goatStill(add(beside, [0, PILE_H, 0]), camYaw(b) * 0.6);
+			return {...g, low: 0.3, headTilt: -0.15 + Math.sin(f * 0.08) * 0.04};
+		}
 		default:
 			return null;
 	}
@@ -109,6 +137,18 @@ const camFor = (b: Beat, f: number, seed: number): Cam => {
 	const lf = f - b.start;
 	const yaw = a.yaw * (b.index % 2 ? -1 : 1);
 	const subject = b.shot.act === 'chase' ? heroAt(b, f, seed).pos : a.hero;
+	if (b.shot.act === 'goat-pitch') {
+		// Close on Chewbert's face, slow push in: he is talking to the viewer.
+		const g = besideOf(b.shot.set);
+		const d = 2.1 - Math.min(0.5, lf * 0.006);
+		return {p: add(g, [Math.sin(yaw) * d, 0.62, Math.cos(yaw) * d]), t: add(g, [0, 0.5, 0]), fov: 42};
+	}
+	if (b.shot.act === 'goat-rich') {
+		// Crash zoom onto Chewbert on the pile, the hero in the foreground of the frame.
+		const g = add(besideOf(b.shot.set), [0, PILE_H, 0]);
+		const mid = add(a.hero, g, 1).map((v) => v / 2) as Vec3;
+		return crashZoom({p: add(mid, [Math.sin(yaw) * 4.4, 1.3, Math.cos(yaw) * 4.4]), t: add(g, [0, 0.45, 0]), fov: 44}, f, b.hitAt, {ratio: 0.5, push: 0.25});
+	}
 	switch (b.shot.cam) {
 		case 'crash':
 			return crashZoom({p: add(a.hero, [Math.sin(yaw) * 4.2, 1.6, Math.cos(yaw) * 4.2]), t: add(a.hero, [0.3, 1.0, 0]), fov: 46}, f, b.hitAt, {ratio: 0.55, push: 0.2});
@@ -211,6 +251,11 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 			{b.shot.act === 'pour' ? <CoinPour from={add(near, [0, 3, 0])} to={near} frame={f} at={b.start} dur={Math.max(20, b.hitAt - b.start + 20)} /> : null}
 			{b.shot.act === 'rain' ? <PaperFall center={add(a.hero, [0.4, 0, 0])} frame={f} at={b.start} n={40} colors={['#5DBB63', '#7BCB7F', '#4A9E50']} size={[0.16, 0.08]} ground={a.hero[1]} /> : null}
 			{b.shot.act === 'cheer' ? <Confetti center={add(a.hero, [0, 1.6, 0])} frame={f} at={b.hitAt} n={60} ground={a.hero[1]} /> : null}
+			{b.shot.act === 'goat-rich' ? (
+				<group position={besideOf(b.shot.set)} scale={[1.3, PILE_H / 0.9, 1.3]} userData={{keepInView: true}}>
+					<CashPile level={1} seed={7} showEmpty={false} />
+				</group>
+			) : null}
 			{b.shot.act === 'crash' ? <CrashCar from={add(a.hero, [-14, 0, 1.8])} to={add(a.hero, [1.6, 0, 1.2])} frame={f} at={b.hitAt} drive={30} /> : null}
 			<group position={h.pos} rotation={[0, h.facing, 0]}>
 				<group position={[0, 0.9, 0]} rotation={h.rot ?? [0, 0, 0]}>
@@ -222,8 +267,8 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 				<ChewbertActor
 					m={g}
 					frame={f}
-					face={ate ? 'chew' : b.shot.act === 'chase' ? 'smug' : 'neutral'}
-					chewing={ate}
+					face={ate ? 'chew' : b.shot.act === 'chase' || b.shot.act === 'goat-pitch' || b.shot.act === 'goat-rich' ? 'smug' : 'neutral'}
+					chewing={ate || b.shot.act === 'goat-pitch' || b.shot.act === 'goat-rich'}
 					mouth={ate && f < b.hitAt + 24 ? handProp(b.shot.prop) : undefined}
 				/>
 			) : null}
