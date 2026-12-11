@@ -21,12 +21,14 @@ script.json needs: comp (Remotion id), out (file stem), scenes/tempo/sfx as befo
 Takes are chosen per line: shortest take whose hearing check passes, else the shortest take. The hook is chosen on
 clarity first (passes, then UTMOS score when models/utmos is installed), then speed. "voice": "<name>" picks a
 voice from voices/qwen/voices.json (default us-deadpan-comedy); its ref_text is read from there.
+The voice engine is Chatterbox Turbo by default (owner, 11 Dec 2026); "tts": "qwen" in script.json uses Qwen3-TTS.
 Pronunciation and misheard words: tools/qwen-voice/pronounce.json (shared by every episode).
 """
 import json, os, re, subprocess, sys, glob, datetime, shutil, time
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 PY = os.path.join(ROOT, 'tools/qwen-voice/.venv/Scripts/python.exe')
+CB_PY = os.path.join(ROOT, '.venv-studio/Scripts/python.exe')  # Chatterbox (the standard voice)
 VOICES = os.path.join(ROOT, 'voices/qwen/voices.json')
 LOG = os.path.join(ROOT, 'docs/EPISODE_LOG.md')
 SH = dict(shell=True, cwd=ROOT)
@@ -63,7 +65,10 @@ def narrate(d, S, takes, only=None, offset=0, keep_all=True):
     if only:
         env['NARRATE_ONLY'] = ','.join(only)
     t0 = time.time() - 1
-    run(f'"{PY}" tools/qwen-voice/narrate.py {d}/script.json "{wav}" "{ref}" {d}/raw {takes} {">>" if offset else ">"} {d}/narrate.log 2>&1', env=env)
+    if S.get('tts', 'chatterbox') == 'chatterbox':  # standard voice since 11 Dec 2026 (owner's side-by-side pick)
+        run(f'"{CB_PY}" tools/qwen-voice/narrate_cb.py {d}/script.json "{wav}" "{ref}" {d}/raw {takes} {">>" if offset else ">"} {d}/narrate.log 2>&1', env=env)
+    else:  # "tts": "qwen" keeps the old Qwen3-TTS voice
+        run(f'"{PY}" tools/qwen-voice/narrate.py {d}/script.json "{wav}" "{ref}" {d}/raw {takes} {">>" if offset else ">"} {d}/narrate.log 2>&1', env=env)
     new = [f for f in glob.glob(f'{ROOT}/{d}/raw/*.wav') if os.path.getmtime(f) >= t0]
     for f in new:
         shutil.copy2(f, f'{ROOT}/{d}/takes/')
