@@ -24,7 +24,34 @@ Claude does the thinking in chat (steps 2–4); the owner runs two commands on t
 | Shot planner | `npm run engine -- plan <dir> --write` | Gives every line a set, time of day, camera move, action (smash, spill, chase, goat eats…), hit word, money counter and sound effect. Twist gets a crash zoom + slow motion; the last line copies the first shot so the loop is seamless. |
 | Renderer | `EngineEpisode` composition | Plays any engine script on the city kit with the usual hero and Chewbert. The camera never sits behind props: big blockers move the camera (`avoid`), small props between the camera and the hero are hidden for that frame (`clearView`). |
 | Learning loop | `npm run engine -- learn` (PC) | Pulls views, % viewed, likes, comments, shares, subscribers and the retention curve per video; ties each drop-off to the exact line; learns which endings bring comments and subscribers. Writes `engine/learn/latest.md` and updates `engine/playbook.json`. |
-| Stayed % | `npm run engine -- stayed <dir> <pct>` | "Stayed to watch" is only in YouTube Studio, not the API, so type it in; hook weights re-learn from it. |
+| Stayed % | `npm run engine -- stayed <dir> <pct> [--apv P] [--views N] [--at 24\|48]` | "Stayed to watch" is only in YouTube Studio, not the API, so type it in; hook weights re-learn from it. Studio is the source of truth: the API lagged at about a third of the views, so `learn` prefers these numbers. Every row also lands in `engine/scoreboard.csv`. |
+| Opener A/B | `npm run engine -- ab` | `abTest` in the playbook says which opener each Goat number gets: #52–53 "Chewbert has a deal for you", #54–55 "You get $X every time…". `plan` fills `opener` in; a "you" episode needs its hook rewritten to "You get $X every time…" (`plan` prints REWRITE). `learn` reports which opener won. The hook lab is a tiebreaker only until about 15 videos have a stayed %. |
+| Stills first | `npm run engine -- hits <dir>` | One frame per line on its hit word; `episode.py <dir> stills` uses it so you can look before a full render. |
+
+## Checks added after the engine demo review (Dec 2026)
+
+`check` now also looks at timing and known flops:
+- **Money by 1.5 s:** the first money word must land by 1.5 s (warning for the "deal" opener, error for "you"); the offer must be spoken by 2.5 s (error). A hook line over 3.2 s is a warning (the demo hook ran 3.86 s).
+- **Frame 0:** the money number is on screen from frame 0 (no label or chip); a wide hook camera is a warning.
+- **Re-hooks:** a gap of more than 3 s between events (hits, money changes, twist) is a warning.
+- **Flop patterns (warnings):** penny/pizza hooks, maths-lesson words and percentages, news echoes in the hook, fragment openers ("A million dollars.").
+- **Loop seam:** `episode.py render` compares the last frame with frame 0 (SSIM 0.8 or more counts as seamless).
+
+The planner also adds: seeded shot palettes (a different look per episode), a jump-scare close-up (`scare` cam) on scare words, speed ramps on money events, a contract prop for signing lines, `music: "tension"` for blink/breath/heart hooks (heartbeat, then silence before the goat line, then the music back on the last line), and `look` flags: `creep` (Chewbert creeps closer each line), `moneyPile` (cash piles up beside the hero), `coldAfterTwist` (cold blue light after the twist).
+
+The renderer keeps the captions and the money number inside the Shorts safe zone (top 12 %, bottom 20 %) and pulls the camera back when the hero would be cut off (auto-framing; skipped for the goat-pitch, goat-rich, chase, scare and skydive cameras).
+
+## Script switches (script.json)
+
+| Field | What it does |
+|---|---|
+| `opener` | `"deal"` or `"you"`; `plan` sets it from the A/B schedule. |
+| `say` (on a line) | The exact words sent to the voice, when the caption should read differently (e.g. `"Chew-bert"`). |
+| `hear` | Extra "heard -> script" words for the hearing check, e.g. `{"shoe bert": "chewbert"}`. Common ones (Schubert → Chewbert, Lamborghini → Lambo) are in `tools/qwen-voice/pronounce.json`. |
+| `beat` (on a scene) | `"Blink"` or `["Blink", 0.4]` puts a silence before that word. |
+| `music` | `"tension"` or the bouncy default. |
+| `look` | `{"creep": true, "moneyPile": true, "coldAfterTwist": true}`. |
+| `take` (on a line) | Pins that take so a rebuild never swaps it (`episode.py <dir> pin` writes these). |
 
 ## "Run the video engine" (what Claude does in chat)
 
@@ -41,9 +68,15 @@ python tools/episode.py samples/<dir> all
 ```
 Voice + timing + render → `samples/<out>.mp4`. Engine episodes pass their script as props automatically.
 
-After posting (`python tools/episode.py samples/<dir> post`) the tool prints the engagement comment command; pin that comment in YouTube Studio (the API can't pin).
+What `voice` does now: 3 takes a line (5 for the hook), a hearing check on every take, and up to 5 fresh takes for any line that still fails. It warns about lines that still fail and **stops** if the hook still fails. The hook take is picked on clarity first, then speed. After the mix is built, the final sped-up voice is heard again (`finalcheck.json`).
 
-Weekly: `npm run engine -- scout` and `npm run engine -- learn`, then `npm run engine -- stayed <dir> <pct>` for each new video's Studio number.
+Other steps: `pin` (freeze the picked takes), `stills` (one frame per hit word), `clean` (delete unpicked takes). `render` honours `RENDER_CONCURRENCY` (try 8) and `RENDER_GL` (angle, vulkan or egl), prints the render time, checks the loop seam and makes a preview under 30 MiB in `samples/<out>-preview.mp4` when the mp4 is bigger.
+
+After posting (`python tools/episode.py samples/<dir> post`) the tool logs the upload in `docs/EPISODE_LOG.md`, records the video for the scoreboard and the A/B test, and prints the engagement comment (no emoji) and its command for you to read first; pin that comment in YouTube Studio (the API can't pin). `post` refuses to upload an mp4 that is already in the log; `POST_AGAIN=1` overrides that.
+
+At 24 h and 48 h after each post: `npm run engine -- stayed <dir> <pct> --apv <avg % viewed> --views <views> --at 24` (then `--at 48`), from YouTube Studio.
+
+Weekly: `npm run engine -- scout` and `npm run engine -- learn`. The learn report shows which opener won, the five lines that lost the most viewers and the next three pitches.
 
 ## Files
 
@@ -51,4 +84,7 @@ Weekly: `npm run engine -- scout` and `npm run engine -- learn`, then `npm run e
 - `src/components/three/scenes/EngineEpisode3D.tsx`, `src/compositions/EngineEpisode.tsx` — the renderer.
 - `tools/engine/lib.ts`, `tools/engine/cli.mts` — hook scoring, rules, planner, scout, learning.
 - `engine/playbook.json` — what the engine has learned (seeded with the owner's Studio numbers, Dec 8–10).
+- `engine/scoreboard.csv` — one row per posted video: stayed %, avg % viewed, views at 24 h and 48 h, comments, opener.
+- `tools/qwen-voice/speech.py`, `pronounce.json` — how numbers, years and names are spoken and heard.
+- `docs/EPISODE_LOG.md` — every upload; `docs/KIT_NOTES.md` — kit notes moved out of CLAUDE.md.
 - `samples/engine-demo/` — the example (Chewbert's blink deal, "Goat: 52. You: 0.").

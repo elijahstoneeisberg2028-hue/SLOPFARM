@@ -33,3 +33,12 @@ tools/qwen-voice/.venv/
 
 # browser profile with cookies/session (never commit)
 samples/channel-report/prof/
+
+# videos and per-take scratch stay on the PC, not in git (added Dec 2026).
+# mp4s that were committed before this line stay tracked until you untrack them yourself.
+*.mp4
+samples/*/raw/
+samples/*/hs/
+samples/*/finalcheck.json
+samples/*/engine-props.json
+samples/*/seam_*.png
