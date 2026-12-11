@@ -115,3 +115,5 @@ Preset us-deadpan-comedy voice (no pitch shift, tempo 1.2), 34.4 s, 11 beats: Ch
 
 - You Get 1 Bitcoin Every Time Your Heart Beats. Only in 2010.: uploaded 2026-12-10 (2026-12-11T01:08:00Z) https://youtu.be/ug7yTsBEj6o — samples/money-mistakes-51-beatcoin.mp4
 - #51 Beatcoin made PUBLIC early on 10 Dec 2026 at the owner's request (schedule cleared); channel comment posted (owner pins it).
+
+- You Get $10,000 Every Time You Yawn: uploaded 2026-12-10 (now) https://youtu.be/rLClVgiTyrI — samples/money-mistakes-52-yawn.mp4
