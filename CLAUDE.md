@@ -24,7 +24,7 @@ When asked to make a new video/Short, do this without asking for permission at e
 9. Report time taken and roughly how much work it took; suggest committing (`git` branch `retention-engine`).
 Routine videos don't need multi-agent workflows beyond the step-4 fact-check subagent (keeps usage down).
 
-**Money Mistakes Shorts: "run the video engine" = docs/RETENTION_ENGINE.md** (hook lab, script rules, shot planner, `EngineEpisode` renderer, scout + learning loop; `npm run engine -- status`). Channel format for every Short: "Chewbert has a deal for you." + offer (A/B tested), reveal "It's always the goat.", tagline "Not financial advice. Goat advice." in the description. **On screen: captions and the bare money number only** (no channel label, cards, scoreboard, disclaimer line or white flash; owner, 10 Dec 2026).
+**Money Mistakes Shorts: "run the video engine" = docs/RETENTION_ENGINE.md** (hook lab, script rules, shot planner, `EngineEpisode` renderer, scout + learning loop; `npm run engine -- status`). Channel format for every Short: "Chewbert has a deal for you." + offer (A/B tested), reveal "It's always the goat.", tagline "Not financial advice. Goat advice." in the description. **On screen: captions only; the money is shown in 3D** (no money number, channel label, cards, scoreboard, disclaimer line or white flash; owner, 10 Dec 2026).
 
 ## Everyday commands
 - `npm run produce -- <id>` — validate → documents → story → narrate → subtitles → retention → render → thumbnail → package → QC
