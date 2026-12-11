@@ -105,7 +105,7 @@ export const CityMini3D: React.FC<{frame: number}> = ({frame}) => {
 	const hasTicket = f > BEATS.buy + 14 && f < BEATS.eat;
 	const ticket = <B p={[0, -0.08, 0.03]} s={[0.12, 0.07, 0.005]} c="#FFF4C2" />;
 	return (
-		<Stage3D width={1080} height={1920} {...roomStage('street', 'day')} polish={{...POLISH, motion: cameraBlur(camAt, frame)}} camera={toStage(c)} lowPoly>
+		<Stage3D width={1080} height={1920} {...roomStage('street', 'day')} polish={{...POLISH, motion: cameraBlur(camAt, frame)}} camera={toStage(c)} lowPoly avoid clearView>
 			<Street clear />
 			<LotteryKiosk p={KIOSK} r={[0, 0.5, 0]} frame={f} />
 			<NeonSign p={[-3.2, 3.2, -6.4]} text="LUCKY" color="#FFD23F" w={1.4} h={0.45} frame={f} on={0.7} />

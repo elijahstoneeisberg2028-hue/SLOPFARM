@@ -1,0 +1,159 @@
+{
+ "title": "Money Mistakes - You Get $10,000 Every Time You Laugh",
+ "note": "FICTIONAL comedy. Made-up characters; no brands.",
+ "comp": "EngineEpisode",
+ "out": "engine-demo",
+ "seed": 11,
+ "tempo": 1.2,
+ "musicStop": [
+  "twist",
+  "Then"
+ ],
+ "musicResume": [
+  "rich",
+  "You"
+ ],
+ "counter": {
+  "label": "YOUR MONEY",
+  "prefix": "$"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You get $10,000 every time you laugh. *Chewbert tells one joke.*",
+   "pause": 0.25,
+   "shot": {
+    "act": "goat-in",
+    "cam": "push",
+    "set": "street",
+    "time": "day",
+    "prop": "cash",
+    "hit": "Chewbert"
+   }
+  },
+  {
+   "id": "laugh",
+   "text": "You laugh so hard you *cry.* **$10,000.**",
+   "pause": 0.25,
+   "shot": {
+    "act": "cheer",
+    "cam": "orbit",
+    "money": 10000,
+    "hit": "$10,000"
+   }
+  },
+  {
+   "id": "again",
+   "text": "He tells it again. *$20,000.*",
+   "pause": 0.2,
+   "shot": {
+    "act": "stand",
+    "cam": "low",
+    "money": 20000,
+    "hit": "$20,000"
+   }
+  },
+  {
+   "id": "rich",
+   "text": "You laugh for an hour. You are **rich.**",
+   "pause": 0.3,
+   "shot": {
+    "act": "cheer",
+    "cam": "wide",
+    "hit": "rich"
+   }
+  },
+  {
+   "id": "twist",
+   "text": "Then the rule flips. *Every laugh costs* **$10,000.**",
+   "pause": 0.35,
+   "twist": true,
+   "shot": {
+    "act": "shock",
+    "cam": "crash",
+    "slowmo": true,
+    "hit": "$10,000"
+   }
+  },
+  {
+   "id": "chew",
+   "text": "Chewbert smiles. He *eats* your piggy bank.",
+   "pause": 0.25,
+   "shot": {
+    "act": "goat-eats",
+    "cam": "push",
+    "hit": "eats"
+   }
+  },
+  {
+   "id": "broke",
+   "text": "You don't laugh. *You're broke.* You still owe him.",
+   "pause": 0.25,
+   "shot": {
+    "act": "sad",
+    "cam": "whip",
+    "money": 0,
+    "hit": "You're"
+   }
+  },
+  {
+   "id": "loop",
+   "text": "So he tells you *one more joke,* because",
+   "pause": 0,
+   "shot": {
+    "act": "stand",
+    "cam": "push",
+    "hit": "one"
+   }
+  }
+ ],
+ "engage": {
+  "kind": "choice",
+  "text": "Would you take the deal?",
+  "options": [
+   "Take it",
+   "No way"
+  ]
+ },
+ "post": {
+  "title": "You Get $10,000 Every Time You Laugh 😂💰",
+  "description": "Chewbert tells one joke. What could go wrong?\n\nWould you take the deal? Take it or No way? 👇",
+  "tags": [
+   "money mistakes",
+   "shorts",
+   "animation",
+   "funny",
+   "chewbert"
+  ]
+ },
+ "sfx": [
+  [
+   "scratch",
+   "hook",
+   "Chewbert",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "laugh",
+   "$10,000",
+   0,
+   0.45
+  ],
+  [
+   "chaching",
+   "rich",
+   "rich",
+   0,
+   0.45
+  ],
+  [
+   "pop",
+   "chew",
+   "eats",
+   0,
+   0.6
+  ]
+ ]
+}

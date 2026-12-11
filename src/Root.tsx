@@ -68,6 +68,7 @@ import {Beatcoin, BEATCOIN_FRAMES} from './compositions/Beatcoin';
 import {KitchenBefore, KitchenAfter, KITCHEN_TEST_FRAMES} from './compositions/KitchenTest';
 import {CityShowcase, SHOWCASE_FRAMES} from './compositions/CityShowcase';
 import {CityMini, CITY_MINI_FRAMES} from './compositions/CityMini';
+import {EngineEpisode, ENGINE_DEFAULT_PROPS, calculateEngineMetadata} from './compositions/EngineEpisode';
 import {Face, FACE_FRAMES} from './compositions/Face';
 import {Revolving, REVOLVING_FRAMES} from './compositions/Revolving';
 import {RoomsShowcase, ROOMS_SHOWCASE_FRAMES} from './compositions/RoomsShowcase';
@@ -159,6 +160,7 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="KitchenAfter" component={KitchenAfter} width={1080} height={1920} fps={30} durationInFrames={KITCHEN_TEST_FRAMES} />
 			<Composition id="CityShowcase" component={CityShowcase} width={1080} height={1920} fps={30} durationInFrames={SHOWCASE_FRAMES} />
 			<Composition id="CityMini" component={CityMini} width={1080} height={1920} fps={30} durationInFrames={CITY_MINI_FRAMES} />
+			<Composition id="EngineEpisode" component={EngineEpisode} width={1080} height={1920} fps={30} durationInFrames={ENGINE_DEFAULT_PROPS.timeline.end} defaultProps={ENGINE_DEFAULT_PROPS} calculateMetadata={calculateEngineMetadata} />
 			<Composition id="Face" component={Face} width={1080} height={1920} fps={30} durationInFrames={FACE_FRAMES} />
 			<Composition id="MotionTest" component={MotionTest} width={1080} height={1920} fps={30} durationInFrames={90} />
 			<Composition id="PhysicsTest" component={PhysicsTest} width={1080} height={1920} fps={30} durationInFrames={90} />

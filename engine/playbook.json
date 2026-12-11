@@ -1,0 +1,161 @@
+{
+ "version": 1,
+ "note": "Retention engine playbook. Hook weights are learned from \"stayed to watch\" %; endings and line types from the YouTube API via `npm run engine -- learn`. Scores rank ideas against past results; they are not promises.",
+ "keeperLine": 58,
+ "base": 60,
+ "weights": {
+  "you_first": 1.1,
+  "money": 2.2,
+  "per_unit": 5.4,
+  "catch_rule": 2.8,
+  "time_travel": 5.1,
+  "crypto": 5.1,
+  "chewbert": -2.7,
+  "genius": 4.7,
+  "deal": 0.3,
+  "pun": -9,
+  "short": 0
+ },
+ "featureCounts": {
+  "you_first": 12,
+  "money": 7,
+  "per_unit": 3,
+  "catch_rule": 1,
+  "time_travel": 3,
+  "crypto": 3,
+  "chewbert": 1,
+  "genius": 3,
+  "deal": 3,
+  "question": 0,
+  "pun": 2,
+  "short": 7,
+  "long": 0
+ },
+ "scoutQueries": [
+  "money mistakes",
+  "if you got paid every time",
+  "you get a million dollars every",
+  "went back to 2010 bitcoin",
+  "3d animation comedy shorts",
+  "stick figure money",
+  "would you take the deal",
+  "what would you do with a million dollars"
+ ],
+ "trendWords": [],
+ "lessons": [
+  "Swipe is decided in the first 1-2 seconds: frame 0 already moving, close on you + the money, stakes readable at once (CLAUDE.md, Dec 8).",
+  "Pay-per-action rules (\"every time your heart skips a beat\", \"every second you hold your breath\") are the strongest hooks so far.",
+  "Owner-voice clones and pun premises flopped (#31, #32 haircut 15% stayed); use the preset us-deadpan-comedy voice.",
+  "A bigger city world did not lift stayed %, but lifted rewatches (Speed Bump ~180% avg viewed).",
+  "Seamless loop: the last line runs into the first (\"which is why\" -> hook).",
+  "Owner, Dec 11: about 30k views but only two new subscribers and few likes or comments; viewers watch passively, so every script now ends with an engagement ask."
+ ],
+ "videos": [
+  {
+   "dir": "tap-2010",
+   "title": "Money Mistakes - You Went Back to 2010 to Buy Bitcoin. You Forgot 2010 Money",
+   "hook": "You went back to 2010 to buy Bitcoin. You tap your phone to pay.",
+   "stayed": 75.2,
+   "source": "owner, Dec 10 chat",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "heartbeat",
+   "title": "You Get $50,000 Every Time Your Heart Skips a Beat",
+   "hook": "You get fifty grand every time your heart skips a beat. Genius.",
+   "stayed": 70.3,
+   "source": "owner, Dec 10 chat",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "spend30",
+   "title": "Money Mistakes - Thirty Seconds to Spend Ten Million",
+   "hook": "You have thirty seconds to spend ten million dollars. Starting now.",
+   "stayed": 56,
+   "source": "owner, Dec 10 chat",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "speedbump",
+   "title": "Money Mistakes - You Bought a Speed Bump to Charge a Toll",
+   "hook": "You buy a speed bump on the highway. To charge a toll. Genius.",
+   "stayed": 67.7,
+   "source": "owner, Dec 10 chat",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "broke-2010",
+   "title": "Money Mistakes #3 — Broke in 2010",
+   "hook": "You time-traveled to buy Bitcoin.",
+   "stayed": 65.6,
+   "source": "owner, Dec 10 chat",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "bank",
+   "title": "Money Mistakes #5 â€” You Bought a Bank With Its Own Loan",
+   "hook": "You borrow a billion dollars from a bank. To buy the bank.",
+   "stayed": 65,
+   "source": "owner, Dec 10 chat",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "blink2",
+   "title": "You Get $100,000 Every Time You Blink. Unless Someone Sees You.",
+   "hook": "You get a hundred thousand dollars every time you blink. Unless someone sees you.",
+   "stayed": 71,
+   "source": "owner Dec 10: \"over 70%\"",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "breath",
+   "title": "You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.",
+   "hook": "You get one hundred thousand dollars every second you hold your breath. Breathe, and you lose it all.",
+   "stayed": 71,
+   "source": "owner Dec 10: \"over 70%\"",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "backyard",
+   "title": "You Buried Bitcoin in Your Backyard in 2010. It's a Mall Now.",
+   "hook": "You went back to 2010 and buried Bitcoin in your backyard. Genius.",
+   "stayed": 70,
+   "source": "CLAUDE.md Dec 9",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "face",
+   "title": "You Sold Your Face for $1 Million. Chewbert Is Wearing It.",
+   "hook": "You sold your face for a million dollars. Chewbert is wearing it.",
+   "stayed": 49,
+   "source": "CLAUDE.md Dec 9",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "haircut",
+   "title": "Money Mistakes - Your Portfolio Needs a Haircut",
+   "hook": "Your advisor says your portfolio needs a haircut. So you go to a barber.",
+   "stayed": 15,
+   "source": "CLAUDE.md Dec 7",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "atmdouble",
+   "title": "Money Mistakes - The ATM That Doubles Your Money",
+   "hook": "An ATM doubles your money. You put in everything.",
+   "stayed": 44,
+   "source": "CLAUDE.md Dec 8",
+   "updated": "2026-12-11"
+  },
+  {
+   "dir": "pocket",
+   "title": "Money Mistakes - Money Burns a Hole in Your Pocket",
+   "hook": "You put a million dollars in your pocket. It burns a hole right through it.",
+   "stayed": 60,
+   "source": "CLAUDE.md",
+   "updated": "2026-12-11"
+  }
+ ],
+ "lineStats": {},
+ "engageStats": {}
+}

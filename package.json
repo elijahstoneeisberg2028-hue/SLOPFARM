@@ -17,7 +17,8 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "build:dashboard": "tsx dashboard/build.ts",
     "schema": "tsx pipeline/cli.ts schema",
-    "test": "tsx pipeline/cli.ts selftest"
+    "test": "tsx pipeline/cli.ts selftest",
+    "engine": "tsx tools/engine/cli.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.15.0",

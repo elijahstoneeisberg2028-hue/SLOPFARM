@@ -1,0 +1,174 @@
+/**
+ * RETENTION ENGINE: the shared shape of an engine episode (used by the Node tools in tools/engine/ and by the
+ * EngineEpisode composition). An engine script is a normal Money Mistakes script.json (scenes, tempo, sfx, post)
+ * plus a `shot` on each scene that says which set, camera move and action that line gets. The composition turns
+ * script + timeline into frames, so a new episode needs no new scene code.
+ */
+
+export const SETS = ['street', 'suburb', 'beach', 'industrial'] as const;
+export const TIMES = ['day', 'golden', 'night'] as const;
+export const CAMS = ['push', 'crash', 'orbit', 'chase', 'wide', 'low', 'skydive', 'whip'] as const;
+export const ACTS = ['stand', 'cheer', 'shock', 'goat-in', 'goat-eats', 'chase', 'trip', 'smash', 'spill', 'pour', 'rain', 'crash', 'walk', 'sad'] as const;
+export const PROPS = ['cash', 'ticket', 'phone', 'coin', 'card', 'none'] as const;
+
+export type SetKind = (typeof SETS)[number];
+export type TimeKind = (typeof TIMES)[number];
+export type CamKind = (typeof CAMS)[number];
+export type ActKind = (typeof ACTS)[number];
+export type PropKind = (typeof PROPS)[number];
+
+export type EngineShot = {
+	set?: SetKind;
+	time?: TimeKind;
+	cam?: CamKind;
+	act?: ActKind;
+	prop?: PropKind;
+	/** word in this line where the action lands (smash, crash, spill...); default: the line's first emphasised word */
+	hit?: string;
+	/** money counter value reached by the end of this line */
+	money?: number;
+	slowmo?: boolean;
+	/** freeze-frame label shown on this line's hit */
+	freeze?: string;
+	weather?: 'rain' | 'snow';
+	crowd?: 'stroll' | 'gather' | 'stare' | 'point' | 'flee';
+};
+
+export type EngineScene = {id: string; text: string; pause?: number; twist?: boolean; shot?: EngineShot; take?: string};
+
+export type EngineScript = {
+	title: string;
+	comp: string;
+	out: string;
+	seed?: number;
+	tempo?: number;
+	musicStop?: [string, string];
+	musicResume?: [string, string];
+	counter?: {label: string; prefix?: string; suffix?: string};
+	scenes: EngineScene[];
+	sfx?: Array<[string, string, string | null, number, number]>;
+	post?: {title: string; description: string; tags: string[]};
+	engine?: {idea?: string; hook?: {text: string; score: number}; notes?: string[]};
+	/**
+	 * ENGAGEMENT: what the viewer is asked to do. Shown as an on-screen card during the last line (so the spoken
+	 * loop stays seamless), added to the description, and posted as a comment by tools/post_comment.mts.
+	 * question: an opinion question ("Would you take the deal?"); choice: pick A or B in the comments;
+	 * part2: a series nudge ("Part 2 if this gets 1,000 comments").
+	 */
+	engage?: {kind: EngageKind; text: string; options?: [string, string]; series?: string};
+};
+export const ENGAGE_KINDS = ['question', 'choice', 'part2'] as const;
+export type EngageKind = (typeof ENGAGE_KINDS)[number];
+
+export type Emph = 'gold' | 'crimson' | null;
+export type Word = {scene: string; text: string; start: number; end: number; emphasis: Emph};
+export type Page = {start: number; end: number; words: Word[]};
+export type Timeline = {fps: number; end: number; scenes: Record<string, number>; words: Word[]; pages: Page[]; estimated?: boolean};
+
+export type EngineProps = {script: EngineScript; timeline: Timeline};
+
+/* ── shared helpers (pure) ── */
+
+export const norm = (w: string) => w.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9'$]/g, '');
+
+/** Words of a line with their caption emphasis (`*gold*`, `**red**`), as build_comedy reads them. */
+export const markedWords = (text: string): Array<{text: string; emphasis: Emph}> => {
+	const out: Array<{text: string; emphasis: Emph}> = [];
+	let mode: Emph = null;
+	for (const raw of text.split(/\s+/).filter(Boolean)) {
+		let t = raw;
+		let m: Emph = mode;
+		if (t.startsWith('**')) (m = 'crimson'), (t = t.slice(2));
+		else if (t.startsWith('*')) (m = 'gold'), (t = t.slice(1));
+		let close = false;
+		if (/\*\*[.,!?:;]*$/.test(t)) (close = true), (t = t.replace(/\*\*([.,!?:;]*)$/, '$1'));
+		else if (/\*[.,!?:;]*$/.test(t)) (close = true), (t = t.replace(/\*([.,!?:;]*)$/, '$1'));
+		out.push({text: t, emphasis: m});
+		mode = close ? null : m;
+	}
+	return out;
+};
+
+/** Caption chunks: the same rule as tools/episode.py `chunks` (break on punctuation, 3 words or 14 characters). */
+export const chunkWords = <T extends {text: string}>(ws: T[]): T[][] => {
+	const out: T[][] = [];
+	let cur: T[] = [];
+	for (const w of ws) {
+		cur.push(w);
+		if (/[.,!?:;—-]$/.test(w.text) || cur.length === 3 || cur.map((x) => x.text).join(' ').length >= 14) (out.push(cur), (cur = []));
+	}
+	if (cur.length) out.push(cur);
+	return out;
+};
+
+/**
+ * A timeline estimated from the script alone (no voice yet), so a plan can be previewed and timed. Speed matches
+ * the preset voice: about 3.5 words a second at tempo 1.2, plus each line's pause. The real timeline from
+ * `python tools/episode.py <dir> build` replaces it.
+ */
+export const estimateTimeline = (s: EngineScript, fps = 30): Timeline => {
+	const wps = 3.5 * ((s.tempo ?? 1.2) / 1.2);
+	let t = 0;
+	const words: Word[] = [];
+	const scenes: Record<string, number> = {};
+	for (const sc of s.scenes) {
+		scenes[sc.id] = Math.round(t * fps);
+		for (const w of markedWords(sc.text)) {
+			const dur = (0.55 + 0.45 * Math.min(2, w.text.replace(/[^a-z]/gi, '').length / 5)) / wps;
+			const extra = /[.,!?:;]$/.test(w.text) ? 0.12 : 0;
+			words.push({scene: sc.id, text: w.text, start: Math.round(t * fps), end: Math.round((t + dur) * fps), emphasis: w.emphasis});
+			t += dur + extra;
+		}
+		t += (sc.pause ?? 0.3) / ((s.tempo ?? 1.2) / 1.2);
+	}
+	const end = Math.max(1, Math.round(t * fps));
+	const pages: Page[] = chunkWords(words).map((g) => ({start: g[0]!.start, end: 0, words: g}));
+	pages.forEach((p, i) => (p.end = i + 1 < pages.length ? pages[i + 1]!.start : end));
+	if (pages[0]) pages[0].start = 0;
+	return {fps, end, scenes, words, pages, estimated: true};
+};
+
+export type Beat = {id: string; index: number; start: number; end: number; shot: Required<Pick<EngineShot, 'set' | 'time' | 'cam' | 'act' | 'prop'>> & EngineShot; hitAt: number; twist: boolean};
+
+/** Frame where `word` is spoken in scene `id` (first match), or the scene start. */
+export const cueFrame = (tl: Timeline, id: string, word?: string): number => {
+	const start = tl.scenes[id] ?? 0;
+	if (!word) return start;
+	const n = norm(word);
+	const w = tl.words.find((x) => x.scene === id && norm(x.text) === n);
+	return w ? w.start : start;
+};
+
+/** Every line as a beat with frames and a filled-in shot (missing fields inherit from the line before). */
+export const beatsOf = (s: EngineScript, tl: Timeline): Beat[] => {
+	let prev: Beat['shot'] = {set: 'street', time: 'day', cam: 'push', act: 'stand', prop: 'none'};
+	return s.scenes.map((sc, i) => {
+		const start = i === 0 ? 0 : tl.scenes[sc.id] ?? 0;
+		const next = s.scenes[i + 1];
+		const end = next ? tl.scenes[next.id] ?? tl.end : tl.end;
+		const sh = sc.shot ?? {};
+		const shot: Beat['shot'] = {...sh, set: sh.set ?? prev.set, time: sh.time ?? prev.time, cam: sh.cam ?? 'push', act: sh.act ?? 'stand', prop: sh.prop ?? (prev.act === 'goat-eats' ? 'none' : prev.prop)};
+		prev = shot;
+		const firstEmph = tl.words.find((w) => w.scene === sc.id && w.emphasis);
+		const hitAt = sh.hit ? cueFrame(tl, sc.id, sh.hit) : firstEmph ? firstEmph.start : Math.round(start + (end - start) * 0.4);
+		return {id: sc.id, index: i, start, end: Math.max(end, start + 1), shot, hitAt: Math.max(start, Math.min(end - 1, hitAt)), twist: !!sc.twist};
+	});
+};
+
+/** Money counter value at a frame: eases from the previous line's value to this line's by the hit word. */
+export const moneyAt = (beats: Beat[], frame: number): number | null => {
+	let last: number | null = null;
+	for (const b of beats) {
+		const v = b.shot.money;
+		if (frame < b.start) break;
+		if (v === undefined) continue;
+		const from = last ?? 0;
+		if (frame >= b.hitAt + 12 || frame >= b.end) last = v;
+		else if (frame >= b.hitAt) {
+			const k = (frame - b.hitAt) / 12;
+			const e = 1 - Math.pow(1 - k, 3);
+			return Math.abs(v) > 1000 && Math.abs(from) > 0 ? Math.exp(Math.log(Math.max(1, from)) + e * (Math.log(Math.max(1, v)) - Math.log(Math.max(1, from)))) : from + (v - from) * e;
+		} else return from;
+	}
+	return last;
+};

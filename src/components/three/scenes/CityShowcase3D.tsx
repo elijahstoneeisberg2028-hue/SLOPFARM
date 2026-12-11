@@ -554,7 +554,7 @@ export const CityShowcase3D: React.FC<{frame: number}> = ({frame}) => {
 	const c = handheld(camAt(f), frame, 0.35, 1);
 	const stage = s.stage ? s.stage(f) : STREET_STAGE;
 	return (
-		<Stage3D width={W} height={H} {...stage} camera={toStage(c)} polish={{...POLISH, ...((stage.polish as object) ?? {}), motion: cameraBlur(camAt, f)}} lowPoly>
+		<Stage3D width={W} height={H} {...stage} camera={toStage(c)} polish={{...POLISH, ...((stage.polish as object) ?? {}), motion: cameraBlur(camAt, f)}} lowPoly avoid clearView>
 			{s.body(f)}
 		</Stage3D>
 	);

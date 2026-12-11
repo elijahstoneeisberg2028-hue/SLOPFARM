@@ -60,17 +60,53 @@ const isBlocker = (h: THREE.Intersection): boolean => {
  * Sets the camera. With `avoid`, casts a ray camera → target and, if a wall / tree / building is in the way, moves
  * the camera along that line to just past the farthest blocker (game-camera style), so shots can never be blocked.
  */
-const CameraRig: React.FC<{ position: Vec3; target: Vec3; fov: number; avoid?: boolean }> = ({
+/** Props hidden last frame by `clearView` (shown again before every check). */
+const cleared = new Set<THREE.Object3D>();
+const _box = new THREE.Box3();
+const _aim = new THREE.Vector3();
+const _sph = new THREE.Sphere();
+/**
+ * The whole prop a hit mesh belongs to (lamp = pole + head): climb while the group stays small (< 2.2 m across)
+ * and does not contain the camera target (so the set, the hero or a group holding the hero is never hidden).
+ */
+const propOf = (o: THREE.Object3D, scene: THREE.Object3D, target: THREE.Vector3): THREE.Object3D => {
+  let cur = o;
+  while (cur.parent && cur.parent !== scene) {
+    _box.setFromObject(cur.parent);
+    if (_box.isEmpty() || _box.containsPoint(target) || _box.getBoundingSphere(_sph).radius > 2.2) break;
+    cur = cur.parent;
+  }
+  return cur;
+};
+/** Mid-size solid things (props, cars, lamps, people) between the camera and the subject: hidden for this frame. */
+const isClutter = (h: THREE.Intersection): boolean => {
+  const o = h.object as THREE.Mesh;
+  if (!(o as any).isMesh || (o as any).isInstancedMesh || !o.visible || o.userData?.noOcclude || o.userData?.keepInView) return false;
+  const m = (Array.isArray(o.material) ? o.material[0] : o.material) as THREE.Material | undefined;
+  if (!m || m.side === THREE.BackSide || (m.transparent && m.opacity < 0.6)) return false;
+  const g = o.geometry;
+  if (!g.boundingSphere) g.computeBoundingSphere();
+  o.getWorldScale(_s);
+  const r = (g.boundingSphere?.radius ?? 0) * Math.max(_s.x, _s.y, _s.z);
+  return r >= 0.1 && r < 1.4;
+};
+
+const CameraRig: React.FC<{ position: Vec3; target: Vec3; fov: number; avoid?: boolean; clearView?: boolean }> = ({
   position,
   target,
   fov,
   avoid,
+  clearView,
 }) => {
   const { camera, scene } = useThree();
   const apply = (check: boolean) => {
     _p.set(...position);
     _t.set(...target);
-    if (check) {
+    if (clearView) {
+      for (const o of cleared) o.visible = true;
+      cleared.clear();
+    }
+    if (check && avoid) {
       scene.updateMatrixWorld();
       _d.copy(_t).sub(_p);
       const dist = _d.length();
@@ -82,13 +118,34 @@ const CameraRig: React.FC<{ position: Vec3; target: Vec3; fov: number; avoid?: b
       for (const h of ray.intersectObjects(scene.children, true)) if (isBlocker(h)) block = h;
       if (block) _p.copy(block.point).addScaledVector(_d, 0.35);
     }
+    if (check && clearView) {
+      scene.updateMatrixWorld();
+      // three rays (subject's head, middle, feet) from the camera; anything mid-size more than 0.9 m in front of the
+      // subject is hidden for this frame, so props, cars and lamps never block the action
+      for (const dy of [0.45, 0, -0.75]) {
+        _aim.copy(_t).add(_v.set(0, dy, 0));
+        _d.copy(_aim).sub(_p);
+        const dist = _d.length();
+        ray.set(_p, _d.normalize());
+        ray.near = 0;
+        ray.far = Math.max(0, dist - 0.9);
+        for (const h of ray.intersectObjects(scene.children, true)) {
+          if (!isClutter(h)) continue;
+          const prop = propOf(h.object, scene, _t);
+          if (prop.visible) {
+            prop.visible = false;
+            cleared.add(prop);
+          }
+        }
+      }
+    }
     camera.position.copy(_p);
     (camera as THREE.PerspectiveCamera).fov = fov;
     camera.lookAt(_t);
     (camera as THREE.PerspectiveCamera).updateProjectionMatrix();
   };
   apply(false);
-  useLayoutEffect(() => apply(!!avoid));
+  useLayoutEffect(() => apply(!!avoid || !!clearView));
   return null;
 };
 
@@ -126,6 +183,9 @@ export type Stage3DProps = {
   focus?: number;
   /** Auto-unblock: if something solid sits between camera and target, move the camera in front of it. */
   avoid?: boolean;
+  /** Clear view: props, cars, lamps and passers-by between the camera and its target are hidden for that frame
+   *  (big walls/buildings are still handled by `avoid`). Mark a mesh `userData.keepInView` to keep it. */
+  clearView?: boolean;
   /** Key (sun) light override: colour, position (direction), intensity. Used by golden hour. */
   sun?: { color?: string; position?: Vec3; intensity?: number };
   /** Hemisphere (sky, ground, intensity) override for the 'day' look. */
@@ -167,6 +227,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
   focus,
   polish,
   avoid = false,
+  clearView = false,
   sun,
   hemi,
 }) => {
@@ -253,7 +314,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
         </mesh>
       ) : null}
       <ChunkyCtx.Provider value={lowPoly}>{children}</ChunkyCtx.Provider>
-      <CameraRig position={camera.position} target={camera.target} fov={camera.fov ?? 35} avoid={avoid} />
+      <CameraRig position={camera.position} target={camera.target} fov={camera.fov ?? 35} avoid={avoid} clearView={clearView} />
       {lowPoly ? <LowPolyPass /> : null}
       {polish ? <Polish opts={{ blur, ...polish }} focus={focusDist} /> : blur > 0 ? <DepthBlur focus={focusDist} amount={blur} /> : null}
     </ThreeCanvas>

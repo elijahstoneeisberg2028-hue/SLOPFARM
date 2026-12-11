@@ -7,6 +7,9 @@
   python tools/episode.py samples/<dir> post [now|ISO] # upload (public now, or scheduled) + log to CLAUDE.md
   python tools/episode.py samples/<dir> all            # voice + build + render
 
+Retention engine episodes (comp "EngineEpisode") pass their script + timeline to Remotion as props, so any
+samples/<dir> renders without touching Root.tsx. See docs/RETENTION_ENGINE.md.
+
 script.json needs: comp (Remotion id), out (file stem), scenes/tempo/sfx as before, and post {title, description, tags}.
 Takes are chosen per line: shortest take whose hearing check passes, else the shortest take.
 """
@@ -80,8 +83,16 @@ def build(d, S):
     print(f'  {len(pages)} caption pages, {t["end"]} frames = {t["end"] / 30:.1f}s; scenes {t["scenes"]}')
 
 
+def engine_props(d, S):
+    """EngineEpisode reads its script and timeline from a props file; returns the extra Remotion flag."""
+    if S.get('comp') != 'EngineEpisode':
+        return ''
+    run(f'npx tsx tools/engine/cli.mts props {d}')
+    return f' --props={d}/engine-props.json'
+
+
 def stills(d, S, frames):
-    run(f'node tools/stills.cjs {S["comp"]} {d}/st 0.4 {" ".join(frames)}')
+    run(f'node tools/stills.cjs {S["comp"]} {d}/st 0.4 {" ".join(frames)}{engine_props(d, S)}')
     ins = ' '.join(f'-i {d}/st_{f}.png' for f in frames)
     run(f'ffmpeg -y -loglevel error {ins} -filter_complex hstack={len(frames)} {d}/sheet.png')
     for f in frames:
@@ -90,7 +101,7 @@ def stills(d, S, frames):
 
 
 def render(d, S):
-    run(f'npx remotion render src/index.ts {S["comp"]} {d}/full.mp4 --muted --gl=angle --concurrency=4 --log=error')
+    run(f'npx remotion render src/index.ts {S["comp"]} {d}/full.mp4 --muted --gl=angle --concurrency=4 --log=error{engine_props(d, S)}')
     out = f'samples/{S["out"]}.mp4'
     run(f'ffmpeg -y -loglevel error -i {d}/full.mp4 -i {d}/mix/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -af apad -shortest -movflags +faststart {out}')
     run(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {out}')
@@ -104,6 +115,11 @@ def post(d, S, when):
     if m:
         with open(f'{ROOT}/CLAUDE.md', 'a', encoding='utf-8') as f:
             f.write(f'\n- {S["post"]["title"]}: uploaded {datetime.date.today()} ({when}) https://youtu.be/{m.group(1)} — samples/{S["out"]}.mp4\n')
+        e = S.get('engage')
+        if e:
+            q = e['text'] + (f' {e["options"][0]} or {e["options"][1]}?' if e.get('options') else '') + ' 👇'
+            print('\nEngagement comment (YouTube does not let tools pin comments; pin it in Studio after posting):')
+            print(f'  npx tsx tools/post_comment.mts {m.group(1)} "{q}"')
 
 
 if __name__ == '__main__':
