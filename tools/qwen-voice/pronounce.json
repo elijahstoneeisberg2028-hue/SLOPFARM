@@ -1,0 +1,19 @@
+{
+  "_note": "Shared pronunciation dictionary. 'say' rewrites a script word only in the text sent to the voice model (captions keep the script spelling). 'heard' maps what speech recognition writes back to the script word, so the hearing check stops failing good takes. Numbers, money and years are spelled out automatically (tools/qwen-voice/speech.py); add a line here only when a take keeps coming out wrong. Leave 'say' empty unless a word keeps being spoken wrong: a respelling changes how the voice reads it.",
+  "say": {},
+  "heard": {
+    "schubert": "chewbert",
+    "shubert": "chewbert",
+    "chubert": "chewbert",
+    "chewbird": "chewbert",
+    "chew bert": "chewbert",
+    "chew burt": "chewbert",
+    "lamb o": "lambo",
+    "lamborghini": "lambo",
+    "bit coin": "bitcoin",
+    "beat coin": "beatcoin"
+  },
+  "_say_example": {
+    "Chewbert": "Chew-bert"
+  }
+}

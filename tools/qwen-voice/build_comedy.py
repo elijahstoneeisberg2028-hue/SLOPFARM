@@ -66,7 +66,9 @@ def say_num(n):
 
 
 # names the recogniser swaps for a real word; a script can add more with "hear": {"heardword": "scriptword"}
-HEAR = {"schubert": "chewbert", "shubert": "chewbert", "chubert": "chewbert", **SCRIPT.get("hear", {})}
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
+import speech  # noqa: E402  (shared pronunciation dictionary)
+HEAR = {"schubert": "chewbert", "shubert": "chewbert", "chubert": "chewbert", **{k: v for k, v in speech.HEARD.items() if " " not in k}, **SCRIPT.get("hear", {})}
 
 
 def spoken(heard):
@@ -183,6 +185,18 @@ for sc in scenes:
             prev = next((timed[j][3] for j in range(i - 1, -1, -1) if timed[j][3] is not None), t)
             nxt = next((timed[j][2] for j in range(i + 1, len(timed)) if timed[j][2] is not None), t + dur)
             tw[2], tw[3] = prev, (prev + nxt) / 2
+    # "beat": ["Blink", 0.35] holds a short silence before that word (a pause before the punchline); timings shift with it
+    bt = sc.get("beat")
+    if bt:
+        word, gap_b = (bt, 0.3) if isinstance(bt, str) else (bt[0], float(bt[1]))
+        j = next((i for i, tw in enumerate(timed) if nm(tw[0]) == nm(word)), None)
+        if j is not None and j > 0:
+            cut = max(0, min(len(x), int((timed[j][2] - t - 0.02) * SR)))
+            x = np.concatenate([x[:cut], np.zeros(int(gap_b * SR), dtype=np.float32), x[cut:]])
+            for tw in timed[j:]:
+                tw[2] += gap_b
+                tw[3] += gap_b
+            dur = len(x) / SR
     cues[sc["id"]] = round(t * FPS)
     for tw in timed:  # captions star out bleeped words: fucking -> F***ING
         if nm(tw[0]) in sc.get("bleep", []):
@@ -222,24 +236,37 @@ sf.write(f"{out}/voice.wav", v, SR)
 
 
 def word_t(scene, match, nth=0):
-    ws = [w for w in words if w["scene"] == scene and re.sub(r"[^a-z0-9']", "", w["text"].lower().replace("’", "'")) == match]
-    return ws[nth]["start"] / FPS if len(ws) > nth else cues[scene] / FPS
+    ws = [w for w in words if w["scene"] == scene and re.sub(r"[^a-z0-9']", "", w["text"].lower().replace("’", "'")) == match.lower()]
+    if len(ws) > nth:
+        return ws[nth]["start"] / FPS
+    return cues[scene] / FPS if scene in cues else total  # an unknown scene: the cue never comes (music keeps playing)
 
 
 # ── mix ──
 n = len(v)
-music = load(f"{CA}/bouncy.wav")
+# "music": "bouncy" (default) or "tension" (heartbeat bed for Blink/Breath rules: silence before the reveal, then the lunge)
+MUSIC = SCRIPT.get("music", "bouncy")
+music = load(f"{CA}/{MUSIC}.wav" if __import__("os").path.exists(f"{CA}/{MUSIC}.wav") else f"{CA}/bouncy.wav")
 music = np.tile(music, int(np.ceil(n / len(music))) + 1)[:n]
 e = np.convolve(np.abs(v), np.ones(SR // 10) / (SR // 10), mode="same")
 speak = np.convolve((e > 0.01).astype(np.float32), np.ones(int(0.3 * SR)) / int(0.3 * SR), mode="same").clip(0, 1)
 mvol = 0.24 - 0.1 * speak
-ms = SCRIPT.get("musicStop", ["crash", "crashes"])
-crash = word_t(ms[0], ms[1])
+ms = SCRIPT.get("musicStop")
+mr = SCRIPT.get("musicResume")  # optional [scene, word]: the music comes back (with a short fade-in)
+if MUSIC == "tension" and not ms:
+    rv = next((sc for sc in scenes if sc.get("reveal") or "always the" in sc["text"].lower()), None) or next((sc for sc in scenes if sc.get("twist")), None)
+    if rv:
+        crash = max(0.0, word_t(rv["id"], "goat") - 0.6)  # dead silence for the last beat before the lunge
+        mr = mr or [scenes[-1]["id"], ""]
+    else:
+        crash = total
+else:
+    ms = ms or ["crash", "crashes"]
+    crash = word_t(ms[0], ms[1])
 k = int(crash * SR)
 mvol[k:] = 0  # the music dies with the market
-mr = SCRIPT.get("musicResume")  # optional [scene, word]: the music comes back (with a short fade-in)
 if mr:
-    r = int(word_t(mr[0], mr[1]) * SR)
+    r = min(n - 1, int(word_t(mr[0], mr[1]) * SR))
     ramp = np.clip(np.arange(n - r) / (0.25 * SR), 0, 1)
     mvol[r:] = (0.24 - 0.1 * speak[r:]) * ramp
 fade = np.clip(np.arange(n) / (0.05 * SR), 0, 1)
