@@ -1472,17 +1472,18 @@ export const trafficSim = (frame: number, o: {n: number; len: number; stopAt: nu
 	return hist[frame]!.map((c) => ({x: -o.len / 2 + c.s, v: c.v}));
 };
 /** Moving city traffic on one lane (6D 49), with brake lights when slowing. `stopAt` is the stop line measured along the direction of travel (x for dir 1, -x for dir -1). */
-export const StreetTraffic: React.FC<{frame: number; len?: number; z?: number; dir?: 1 | -1; n?: number; stopAt?: number; offset?: number; seed?: string; night?: boolean; colors?: string[]; mix?: VanKind[]}> = ({frame, len = 120, z = 1.6, dir = 1, n = 6, stopAt = 0, offset = 0, seed = 'tr', night = false, colors = ['#C0392B', '#3E7CB1', '#F2EEE6', '#2E3440', '#5B8C5A', '#D9B23A', '#8E5BA8'], mix = ['taxi', 'bus']}) => {
-	const cars = trafficSim(Math.max(0, Math.floor(frame)), {n, len, stopAt, offset, seed});
+export const StreetTraffic: React.FC<{frame: number; len?: number; z?: number; dir?: 1 | -1; n?: number; stopAt?: number; offset?: number; seed?: string; night?: boolean; colors?: string[]; mix?: VanKind[]; vmax?: number; lights?: boolean}> = ({frame, len = 120, z = 1.6, dir = 1, n = 6, stopAt = 0, offset = 0, seed = 'tr', night = false, colors = ['#C0392B', '#3E7CB1', '#F2EEE6', '#2E3440', '#5B8C5A', '#D9B23A', '#8E5BA8'], mix = ['taxi', 'bus'], vmax = 11, lights = true}) => {
+	const cars = trafficSim(Math.max(0, Math.floor(frame)), {n, len, stopAt: lights ? stopAt : 1e6, offset, seed, vmax});
 	return (
 		<group rotation={[0, dir === 1 ? 0 : Math.PI, 0]}>
 			{cars.map((c, i) => {
 				const edge = Math.min(c.x + len / 2, len / 2 - c.x);
-				if (edge < 1) return null;
+				const sink = 1 - smooth((edge - 1) / 8); // slides down out of sight at the loop ends, never pops
+				if (sink > 0.999) return null;
 				const kind = rnd(seed, i + 40) < 0.25 ? pick(mix, seed, i + 41) : null;
 				const spin = (c.x / 0.35) % (Math.PI * 2);
 				return (
-					<group key={i} position={[c.x, 0, z]}>
+					<group key={i} position={[c.x, -2.2 * sink, z]}>
 						{kind ? <Van kind={kind} frame={frame} night={night} wheelSpin={spin} /> : <Car p={[0, 0, 0]} c={pick(colors, seed, i)} />}
 						{night && !kind ? (
 							<>
@@ -1503,8 +1504,9 @@ export const StreetTraffic: React.FC<{frame: number; len?: number; z?: number; d
 export const DeliveryScooter: React.FC<{frame: number; z?: number; len?: number; speed?: number; dir?: 1 | -1; start?: number}> = ({frame, z = 3.6, len = 80, speed = 6, dir = 1, start = 0}) => {
 	const s = (((start + (speed * frame) / FPS) % len) + len) % len;
 	const x = dir * (-len / 2 + s);
+	const sink = 1 - smooth(Math.min(s, len - s) / 6);
 	return (
-		<group position={[x, 0, z]} rotation={[0, dir === 1 ? 0 : Math.PI, 0]}>
+		<group position={[x, -2.2 * sink, z]} rotation={[0, dir === 1 ? 0 : Math.PI, 0]}>
 			{[-0.55, 0.55].map((wx) => (
 				<mesh key={wx} position={[wx, 0.25, 0]} rotation={[Math.PI / 2, 0, 0]}>
 					<cylinderGeometry args={[0.25, 0.25, 0.12, 14]} />
@@ -1526,7 +1528,8 @@ export const Clouds: React.FC<{frame: number; n?: number; height?: number; sprea
 		{Array.from({length: n}, (_, i) => {
 			const x = ((((rnd(seed, i) * spread + (speed * frame) / FPS) % spread) + spread) % spread) - spread / 2;
 			const z = -60 - rnd(seed, i + 1) * 160;
-			const s = 6 + rnd(seed, i + 2) * 8;
+			const s = (6 + rnd(seed, i + 2) * 8) * smooth((spread / 2 - Math.abs(x)) / 30);
+			if (s < 0.01) return null;
 			return (
 				<group key={i} position={[x, height + rnd(seed, i + 3) * 30, z]} scale={s}>
 					{[0, 1, 2, 3].map((k) => (
@@ -1542,8 +1545,10 @@ export const Clouds: React.FC<{frame: number; n?: number; height?: number; sprea
 /** A plane high up crossing the sky (6D 51), with a short fading trail. */
 export const Plane: React.FC<{frame: number; y?: number; z?: number; speed?: number; span?: number; start?: number}> = ({frame, y = 120, z = -200, speed = 12, span = 400, start = 0}) => {
 	const x = ((((start + (speed * frame) / FPS) % span) + span) % span) - span / 2;
+	const k = smooth((span / 2 - Math.abs(x)) / 25);
+	if (k < 0.01) return null;
 	return (
-		<group position={[x, y, z]} scale={1.4}>
+		<group position={[x, y, z]} scale={1.4 * k}>
 			<B p={[0, 0, 0]} s={[4, 0.5, 0.5]} c="#F2F2F2" shadow={false} />
 			<B p={[0.2, 0, 0]} s={[0.8, 0.08, 4.4]} c="#E6E6E6" shadow={false} />
 			<B p={[-1.8, 0.5, 0]} s={[0.4, 0.8, 0.08]} c="#C0392B" shadow={false} />

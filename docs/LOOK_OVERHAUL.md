@@ -919,3 +919,19 @@ Showcase composition `StreetsShowcase` (11 cards, 3 s each, one street): midday,
 ```
 node tools/stills.cjs StreetsShowcase out/streets 0.4 45 135 225 315 405 495 585 675 765 855 945
 ```
+
+### Step 6: city areas, speed and presets (section 6E-6F, items 54-65) — built
+
+New file `src/components/three/kit/Areas3D.tsx`, all opt-in:
+
+- **Areas (6E):** `<Downtown>` (glass and concrete towers, a plaza with a fountain, benches and walkers, `BANK OF NOPE`, a `<StockExchange>` with a scrolling made-up ticker, steady traffic), `<OldTown>` (brick walk-ups with fire escapes both sides of a narrow two-lane street, wires zig-zagging overhead, corner shops, parked cars), `<SuburbPlus>` (the existing suburb plus driveways with cars, `<Sprinkler>`, `<BasketballHoop>`, `<GardenGnome>`), `<Park>` (paths, a duck pond with paddling ducks, `<Playground>` with a moving swing and seesaw, `<PicnicTable>`, `<HotDogStand>`, joggers looping the path, instanced trees), `<Waterfront>` (the existing beach, a seawall and promenade, a pier on piles with lamps, bobbing `<Boat>`s, a `<Lighthouse>` whose beam sweeps slowly at night), `<IndustrialPlus>` (the existing yard plus a moving `<Train>`, a `<GantryCrane>` lifting a container, `<ContainerStacks>`, a `<Junkyard>`), `<HighwayPlus>` (six lanes of fast traffic, an `<Overpass>` with its own traffic, an `<ExitSign>` gantry, a `<TollBooth>` with arms that lift smoothly), `<Landmarks>` (city hall with steps and a dome via `<ColumnHall>`, a `<Mall>` with a full car park, a `<TVStation>` with a lattice mast), `<Airport>` (runway, terminal, control tower, parked `<Jet>`s and one taking off on a loop; the stadium is already in Venues3D).
+- **Speed (6F 62-63):** `<Instanced>` (any number of boxes, cylinders, spheres or cones in one draw call, colour per copy), `<InstancedTrees>`, `<InstancedCars>`, `nearCam` and `<AutoLod>`; areas pass the camera so far towers switch to the cheap `far` version.
+- **No shimmer (6F 64):** wires are 3 cm tubes, railings 5 cm, lane lines and paths drawn wide; nothing thinner than a pixel at 20 m.
+- **No pops at loop ends:** cars, scooters and trains now slide down out of sight at the ends of their loops, clouds and the sky plane shrink away, the airport jet fades in and out; nothing appears or vanishes in one frame.
+- **Presets (6F 65):** `<CityBlock area="oldtown" time="night" frame={frame} cam={camPos} />` for `main`, `downtown`, `oldtown`, `suburb`, `park`, `waterfront`, `industrial`, `highway`, `landmarks`, `airport`; `AREA_CAMS[area]` gives a starting camera and `areaGrade(area, time)` the colour grade.
+
+Showcase composition `AreasShowcase` (10 cards, 3 s each, one `CityBlock` line each). Checks: `npx tsc --noEmit` clean; frame-by-frame script: airport jet at most 1.2 m a frame (36 m/s), toll arms 0.12 a frame, highway traffic 0.8 m a frame at 24 m/s, no jumps. No renders here; stills on the PC:
+
+```
+node tools/stills.cjs AreasShowcase out/areas 0.4 45 135 225 315 405 495 585 675 765 855
+```
