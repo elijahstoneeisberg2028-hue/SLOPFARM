@@ -50,10 +50,11 @@ export const KitchenBefore: React.FC = () => {
 export const KitchenAfter: React.FC = () => {
 	const frame = useCurrentFrame();
 	const {width, height} = useVideoConfig();
-	/* smooth shading (no low-poly pass), a touch more reflection for the steel and stone, the set brings its own lights */
+	/* identical stage, camera and characters to KitchenBefore: only the room changes (the set opts out of the low-poly
+	 * pass, so the hero and Chewbert keep their usual chunky look) */
 	return (
 		<AbsoluteFill>
-			<Stage3D width={width} height={height} camera={toStage(shot(frame))} {...roomStage('kitchen', MOOD)} lowPoly={false} envIntensity={0.42} dim={0.3} polish={{...POLISH, bloom: 0.28, vignette: 0.38, grade: 0.5, blur: 0.15}}>
+			<Stage3D width={width} height={height} camera={toStage(shot(frame))} {...roomStage('kitchen', MOOD)} polish={{...POLISH, bloom: 0.24, vignette: 0.4, grade: 0.45}}>
 				<KitchenHD mood={MOOD} frame={frame} />
 				<Cast frame={frame} />
 			</Stage3D>

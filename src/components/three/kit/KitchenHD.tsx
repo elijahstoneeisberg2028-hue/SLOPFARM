@@ -7,9 +7,10 @@
  *  - shaker cabinet doors, a recessed sink, gooseneck tap, range with hood, glass-front cabinet with plates
  *  - lived-in clutter: kettle, toaster, knife block, jars, cutting board + bread, fruit bowl, mugs, towel, plants
  *  - warm pendants over a round table, cool daylight through the window with a soft light shaft
- * Use with Stage3D lowPoly={false} (smooth shading) — see compositions/KitchenTest.tsx for the before/after shot.
+ * Safe inside <Stage3D lowPoly>: the set marks its own meshes keepSmooth, so the low-poly pass leaves the room smooth
+ * while the hero and Chewbert keep their usual chunky look. See compositions/KitchenTest.tsx for the before/after shot.
  */
-import React, {useMemo} from 'react';
+import React, {useLayoutEffect, useMemo, useRef} from 'react';
 import * as THREE from 'three';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {RoomShell, WallClock, speckTex, tileTex, tm, woodTex, type Mood} from './Rooms3D';
@@ -71,6 +72,17 @@ const Ball: React.FC<{p: Vec3; r: number; m: THREE.Material; s?: Vec3}> = ({p, r
 		<sphereGeometry args={[r, 24, 16]} />
 	</mesh>
 );
+
+/** Marks every mesh inside as keepSmooth so Stage3D's low-poly pass skips it (runs before the pass each frame). */
+const KeepSmooth: React.FC<{children: React.ReactNode}> = ({children}) => {
+	const ref = useRef<THREE.Group>(null);
+	useLayoutEffect(() => {
+		ref.current?.traverse((o) => {
+			o.userData.keepSmooth = true;
+		});
+	});
+	return <group ref={ref}>{children}</group>;
+};
 
 /* ───────── pieces ───────── */
 /** Shaker door: frame of four rails around a recessed panel, bar handle. Local front = +Z. */
@@ -342,7 +354,7 @@ export const KitchenHD: React.FC<{mood?: Mood; frame?: number}> = ({mood = 'even
 		return o;
 	}, [sinkX]);
 	return (
-		<group>
+		<KeepSmooth>
 			<RoomShell w={W} d={D} h={H} floor={tm('hd-floor', woodTex('#A87A52', 5, 4), 0.55)} wall={tm('hd-wall', speckTex('#EFE6D2', 0.03), 0.9)} trim="#F4F1EA" />
 			<CounterRun x0={-2.95} x1={1.35} mood={mood} />
 			<FridgeHD p={[1.92, 0, BACK + 0.4]} />
@@ -366,6 +378,6 @@ export const KitchenHD: React.FC<{mood?: Mood; frame?: number}> = ({mood = 'even
 			{/* room fill so faces aren't lost in shadow */}
 			<pointLight position={[0, 3.2, 1.6]} intensity={day ? 2.0 : 2.6} distance={12} decay={1.2} color="#FFE1BC" />
 			<hemisphereLight args={[day ? '#DDEBFF' : '#FFD8B0', '#5A4636', day ? 0.35 : 0.25]} />
-		</group>
+		</KeepSmooth>
 	);
 };
