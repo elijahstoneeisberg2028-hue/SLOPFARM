@@ -4,7 +4,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import {ACTS, CAMS, ENGAGE_KINDS, FORMAT, PROPS, SETS, TIMES, beatsOf, hasOpener, hasReveal, isMoneyWord, moneyIn, offerOf, openerOf, estimateTimeline, markedWords, norm, stakeOf, type EngineScene, type EngineScript, type EngineShot, type Timeline} from '../../src/engine/plan';
+import {ACTS, CAMS, ENGAGE_KINDS, FORMAT, PROPS, SETS, TIMES, beatsOf, hasOpener, hasReveal, hasSignature, isMoneyWord, moneyIn, offerOf, openerOf, estimateTimeline, markedWords, norm, stakeOf, type EngineScene, type EngineScript, type EngineShot, type Timeline} from '../../src/engine/plan';
 
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../..');
 export const ENGINE_DIR = path.join(ROOT, 'engine');
@@ -186,6 +186,15 @@ export const checkScript = (s: EngineScript, tl: Timeline, pb?: Playbook): Check
 	if (kind === 'deal' && !hasOpener(hook, 'deal')) err(`This episode uses the "deal" opener: the first line must start with "${FORMAT.opener}" and then the offer.`);
 	if (kind === 'you' && !hasOpener(hook, 'you')) err('This episode uses the "you" opener: the first line must start with "You" and the premise (no "Chewbert has a deal").');
 	ok(`Opener: ${kind}${s.opener ? '' : ' (default)'}.`);
+	if (kind === 'deal') warn(`Since 10 Dec the first line is "You + premise" and "${FORMAT.signature}" comes second (set "opener": "you").`);
+	// Signature line: "Don't worry. Chewbert has a deal for you." in every Short, landing by about 6 s (owner, 10 Dec 2026).
+	const sig = s.scenes.find((x, i) => i > 0 && hasSignature(x.text));
+	if (!sig && kind !== 'deal') err(`Missing the signature line "${FORMAT.signature}" (plan --write adds it as line 2).`);
+	else if (sig) {
+		const at = (tl.scenes[sig.id] ?? 0) / tl.fps;
+		if (at > FORMAT.signatureBy + 0.5) err(`The signature line starts at ${at.toFixed(1)} s${est}: it must land by about ${FORMAT.signatureBy} s (shorten the first line).`);
+		else ok(`Signature line "${sig.id}" at ${at.toFixed(1)} s.`);
+	}
 	for (const c of timingChecks(s, tl)) out.push(c);
 	for (const c of flopChecks(s)) out.push(c);
 	const offer = offerOf(hook);
@@ -383,6 +392,7 @@ export const autoPlan = (s: EngineScript): {script: EngineScript; notes: string[
 		let act: EngineShot['act'] | undefined;
 		const reveal = !!sc.reveal || hasReveal(sc.text);
 		if (i === 0 && kind === 'deal' && hasOpener(sc.text, 'deal')) act = 'goat-pitch';
+		else if (i > 0 && hasSignature(sc.text)) act = 'goat-pitch'; // Chewbert pitches the signature line to camera
 		else if (i === 0) act = 'cheer'; // "You get $X...": the hero with the money, from frame 0
 		else if (reveal) act = 'goat-rich';
 		else if (goat && has(/\b(eat|eats|ate|chew|chews|chewing|swallow|swallows)\b/)) act = 'goat-eats';

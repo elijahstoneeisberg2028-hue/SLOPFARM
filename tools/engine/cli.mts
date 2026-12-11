@@ -27,7 +27,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {ENGINE_DIR, ROOT, autoPlan, checkScript, featuresOf, fitProxy, fitWeights, lineLosses, loadPlaybook, openerFor, rankHooks, savePlaybook, scoreboardCsv, timelineFor, updateEngageStats, updateLineStats, uploadsFromClaudeMd, type Curve, type Playbook, type VideoRecord} from './lib';
-import {beatsOf, estimateTimeline, hasOpener, offerOf, openerOf, withOpener, type EngineScript} from '../../src/engine/plan';
+import {FORMAT, beatsOf, estimateTimeline, hasOpener, hasSignature, offerOf, openerOf, withOpener, type EngineScript} from '../../src/engine/plan';
 
 const [cmd, ...args] = process.argv.slice(2);
 const flag = (name: string, d?: string) => {
@@ -158,9 +158,13 @@ function plan() {
 			notes.push('added "Chewbert has a deal for you." in front of the hook');
 		} else notes.push(`REWRITE THE HOOK for the "you" opener: start with "You ..." and say the money by 1.5 s, e.g. "You get $1,000,000 every time you blink." (now: "${offerOf(hook.text)}")`);
 	}
+	if (openerOf(script) === 'you' && !script.scenes.some((x, i) => i > 0 && hasSignature(x.text))) {
+		script = {...script, scenes: [script.scenes[0]!, {id: 'deal', text: FORMAT.signature, shot: {set: script.scenes[0]!.shot!.set, time: script.scenes[0]!.shot!.time, act: 'goat-pitch', hit: 'Chewbert'}}, ...script.scenes.slice(1)]};
+		notes.push(`added the signature line "${FORMAT.signature}" as line 2 (record the voice after this)`);
+	}
 	if (!script.scoreboard || script.scoreboard.goat < next) {
 		script = {...script, scoreboard: {goat: next, you: 0}};
-		notes.push(`end card "Goat: ${next}. You: 0." (your latest posted Short is ${pb.goatCount ?? 0}; change with: npm run engine -- goat <N>)`);
+		notes.push(`scoreboard "GOAT ${next} - YOU 0" on the board in the reveal shot (your latest posted Short is ${pb.goatCount ?? 0}; change with: npm run engine -- goat <N>)`);
 	}
 	for (const sc of script.scenes) console.log(`  ${sc.id.padEnd(10)} ${[sc.shot!.set, sc.shot!.time, sc.shot!.cam, sc.shot!.act, sc.shot!.prop].filter(Boolean).join(' · ')}${sc.shot!.money !== undefined ? ` · $${sc.shot!.money.toLocaleString()}` : ''}${sc.shot!.slowmo ? ' · slow-mo' : ''}  hit "${sc.shot!.hit}"`);
 	for (const n of notes) console.log('  +', n);

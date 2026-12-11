@@ -10,6 +10,11 @@ Claude does the thinking in chat (steps 2–4); the owner runs two commands on t
 3. **Reveal:** one line lands on "It's always the goat." (the hero turns, Chewbert is lounging on the money). Put it in the last half, never as the last line.
 4. **Loop + engagement:** the last line runs back into "Chewbert has a deal for you."; the engagement question goes in the description and the pinned comment (never on screen); the description ends with "Not financial advice. Goat advice."
 
+**Every Short (owner, 10 Dec 2026):**
+1. First line: "You + the whole premise" with the money in it (e.g. "You get $1,000,000, but every time you blink, you lose $1,000.").
+2. Signature line by about 6 s: "Don't worry. Chewbert has a deal for you." Chewbert pitches it to camera. `plan --write` adds it as line 2; `check` fails without it or if it starts after 6.5 s. (The opener A/B test is over.)
+3. Reveal: "It's always the goat." The reveal shot has the scoreboard, a real board standing in the set reading YOU 0 | GOAT N; the goat's number ticks up by one early in the shot. N comes from `scoreboard.goat` (plan sets it to the latest posted number + 1).
+
 **Overlays (owner, Dec 2026): captions only.** No money counter (10 Dec: Semigenius shows none; money goes in the words or as an in-world sign), no "MONEY MISTAKES" label, no cards (comment / question / freeze labels), no "Goat: N. You: 0." scoreboard, no disclaimer line, no white flash. On-screen cards read as AI-made. This applies to every new video, engine or hand-built. The goat count is still tracked in `engine/playbook.json`.
 
 `npm run engine -- check <dir>` refuses a script that breaks 1 or 3.

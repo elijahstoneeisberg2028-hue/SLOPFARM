@@ -163,14 +163,9 @@
  "goatCount": 51,
  "abTest": {
   "name": "opener",
-  "note": "Owner's review, Dec 11: hits open with 'You + premise' and show money by 1.5 s. Goat 52 and 53 open with 'Chewbert has a deal for you.'; Goat 54 and 55 open with 'You get $X every time...'. learn compares stayed %, average % viewed and views at 24 h and 48 h. The hook lab score is a tiebreaker only until about 15 videos have a stayed %.",
-  "schedule": {
-   "52": "deal",
-   "53": "deal",
-   "54": "you",
-   "55": "you"
-  },
-  "after": "deal"
+  "note": "Ended 10 Dec 2026: owner chose the \"You + premise\" first line, then the signature line \"Don't worry. Chewbert has a deal for you.\" by ~6 s.",
+  "schedule": {},
+  "after": "you"
  },
  "stayedProxy": {
   "n": 7,

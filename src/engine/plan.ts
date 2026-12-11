@@ -15,7 +15,13 @@ export const ACTS = ['stand', 'cheer', 'shock', 'goat-in', 'goat-eats', 'goat-pi
  * then the offer), the reveal lands on "It's always the goat." (Chewbert lounging on the money), and the last line shows
  * the running scoreboard "Goat: N. You: 0." where N goes up by one every episode.
  */
-export const FORMAT = {opener: 'Chewbert has a deal for you.', reveal: "It's always the goat.", tagline: 'Not financial advice. Goat advice.'} as const;
+/**
+ * SIGNATURE LINE (owner, 10 Dec 2026): every Short opens "You + premise", then by about 6 s says
+ * "Don't worry. Chewbert has a deal for you." (our "So you, being a semigenius..."). Chewbert pitches to camera on it.
+ */
+export const FORMAT = {opener: 'Chewbert has a deal for you.', signature: "Don't worry. Chewbert has a deal for you.", signatureBy: 6, reveal: "It's always the goat.", tagline: 'Not financial advice. Goat advice.'} as const;
+/** True for the signature line (any line after the first that says "Chewbert has a deal for you"). */
+export const hasSignature = (text: string) => /chewbert has a deal for you/i.test(text.replace(/\*/g, ''));
 /**
  * OPENER A/B TEST (owner's review, Dec 11): his 60%+ hits open with "You + premise" and show money by about 1.5 s.
  * 'deal' = "Chewbert has a deal for you." + the offer; 'you' = the offer itself, starting "You get $X every time...".
@@ -23,7 +29,7 @@ export const FORMAT = {opener: 'Chewbert has a deal for you.', reveal: "It's alw
  */
 export const OPENERS = ['deal', 'you'] as const;
 export type OpenerKind = (typeof OPENERS)[number];
-export const openerOf = (s: {opener?: OpenerKind}): OpenerKind => s.opener ?? 'deal';
+export const openerOf = (s: {opener?: OpenerKind}): OpenerKind => s.opener ?? 'you'; // 'you' since 10 Dec 2026 (signature line carries Chewbert)
 /** The offer that follows the opener (what the hook lab scores). */
 export const offerOf = (hook: string) => hook.replace(/\*/g, '').replace(/^\s*chewbert has a deal for you[.!:,]?\s*/i, '').trim();
 const startsDeal = (hook: string) => /^\s*chewbert has a deal for you\b/i.test(hook.replace(/\*/g, ''));

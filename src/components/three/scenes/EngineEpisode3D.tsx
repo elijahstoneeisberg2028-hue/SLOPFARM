@@ -15,6 +15,7 @@ import {walkPath} from '../kit/Motion3D';
 import {PiggySmash, CoinSpill, CoinPour, PaperFall, Confetti, CrashCar, pm} from '../kit/PhysicsPlus';
 import {doubleTake, withHead, runPlus, floppyFall, DizzyStars, goatTrot, ChewbertActor, goatStill, idle, headbutt, CrowdSim, holdFrame} from '../kit/MotionPlus';
 import {timeOfDay, TrashCan, Cone, Mailbox, Pigeons, hitFramesAlong, Rain, Snow, Suburb, Beach, Industrial} from '../kit/CityLife';
+import {Scoreboard3D} from '../kit/Scoreboard3D';
 import {chaseCam, crashZoom, skyDive, shakeFor, punchSlowmo, loopCam} from '../kit/CameraPlus';
 import {CashPile} from '../kit/Money3D';
 import {beatsOf, moneyAt, type Beat, type EngineProps, type SetKind} from '../../../engine/plan';
@@ -348,6 +349,17 @@ export const EngineEpisode3D: React.FC<EngineProps & {frame: number}> = ({script
 					<CashPile level={1} seed={7} showEmpty={false} />
 				</group>
 			) : null}
+			{b.shot.act === 'goat-rich' && script.scoreboard ? (() => {
+				// The scoreboard stands behind Chewbert and the hero, facing the reveal camera; the goat's number ticks up early in the shot, while it is still wide (the crash zoom crops it later).
+				const g = add(besideOf(b.shot.set), [0, PILE_H, 0]);
+				const mid = add(a.hero, g, 1).map((v) => v / 2) as Vec3;
+				const yaw = camYaw(b);
+				return (
+					<group position={[mid[0] - Math.sin(yaw) * 3.4 + Math.cos(yaw) * 0.8, a.hero[1] - 0.75, mid[2] - Math.cos(yaw) * 3.4 - Math.sin(yaw) * 0.8]} rotation={[0, yaw, 0]} scale={0.8}>
+						<Scoreboard3D goat={script.scoreboard.goat} you={script.scoreboard.you ?? 0} lit={Math.max(0, Math.min(1, (f - b.start - 14) / 10))} />
+					</group>
+				);
+			})() : null}
 			{b.shot.act === 'crash' ? <CrashCar from={add(a.hero, [-14, 0, 1.8])} to={add(a.hero, [1.6, 0, 1.2])} frame={f} at={b.hitAt} drive={30} /> : null}
 			{creep ? <ChewbertActor m={goatStill(creep, Math.atan2(a.hero[0] - creep[0], a.hero[2] - creep[2]))} frame={f} face="smug" chewing /> : null}
 			{pile > 0 && b.shot.act !== 'goat-rich' ? (
