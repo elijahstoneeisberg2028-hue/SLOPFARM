@@ -285,6 +285,20 @@ const camFor = (b: Beat, f: number, seed: number): Cam => {
 	return frameSubject(c, [h.pos, add(h.pos, [0, h.down ? 0.5 : 1.95, 0])], {top: 0.12, bottom: 0.06, side: 0.9});
 };
 
+/**
+ * SLOW DRIFT (owner, 11 Dec 2026: "a ton of flickering"). The kit's push and orbit openers start far away (2.4x the
+ * distance, often outside the room) and rush in over a few frames with motion blur, which flickered on almost every
+ * line. Lines now open already framed and drift in 8 % (and swing at most `swing` radians) over the whole line.
+ */
+const drift = (subject: Vec3, lf: number, o: {yaw: number; dist: number; height: number; dur: number; swing?: number; look?: number; fov?: number}): Cam => {
+	const u = Math.min(1, Math.max(0, lf / Math.max(1, o.dur * 2)));
+	const k = u * u * (3 - 2 * u);
+	const d = o.dist * (1.08 - 0.08 * k);
+	const y = o.yaw + (o.swing ?? 0) * (1 - k);
+	const look = o.look ?? 1.1;
+	return {p: [subject[0] + Math.sin(y) * d, subject[1] + look + o.height, subject[2] + Math.cos(y) * d], t: [subject[0], subject[1] + look, subject[2]], fov: o.fov ?? 45};
+};
+
 const rawCam = (b: Beat, f: number, seed: number): Cam => {
 	const a = ANCHOR[setOf(b)];
 	const lf = f - b.start;
@@ -317,9 +331,9 @@ const rawCam = (b: Beat, f: number, seed: number): Cam => {
 		case 'skydive':
 			return skyDive(subject, f, b.start, {dur: Math.min(40, b.end - b.start), yaw, dist: 3.4});
 		case 'orbit':
-			return opener('orbit', subject, lf, {yaw, dist: 3.6, height: 0.4, dur: Math.max(20, b.end - b.start)});
+			return drift(subject, lf, {yaw, dist: 3.6, height: 0.4, dur: Math.max(20, b.end - b.start), swing: 0.3});
 		case 'whip':
-			return opener('whip', subject, lf, {yaw, dist: 3.2, height: 0.3, dur: 14});
+			return b.twist ? opener('whip', subject, lf, {yaw, dist: 3.2, height: 0.3, dur: 14}) : drift(subject, lf, {yaw, dist: 3.2, height: 0.3, dur: 22, swing: 0.25}); // whip only on the one big beat
 		case 'worm':
 			// worm's-eye: from the ground, looking up past the hero at the sky (makes things look huge)
 			return {p: add(subject, [Math.sin(yaw) * (2.4 - lf * 0.004), 0.14, Math.cos(yaw) * (2.4 - lf * 0.004)]), t: add(subject, [0, 2.3, 0]), fov: 62};
@@ -330,13 +344,13 @@ const rawCam = (b: Beat, f: number, seed: number): Cam => {
 		}
 		case 'scare': {
 			// Jump-scare close-up: a calm medium shot, then a snap to the hero's face on the hit word.
-			if (f < b.hitAt) return opener('push', subject, lf, {yaw, dist: 3.6, height: 0.35, dur: 22});
+			if (f < b.hitAt) return drift(subject, lf, {yaw, dist: 3.6, height: 0.35, dur: 22});
 			const k = Math.min(1, (f - b.hitAt) / 2);
 			const d = 3.6 - 2.6 * k;
 			return {p: add(subject, [Math.sin(yaw) * d, 1.55, Math.cos(yaw) * d]), t: add(subject, [0, 1.6, 0]), fov: 45 + 15 * k};
 		}
 		default:
-			return opener('push', subject, lf, {yaw, dist: 3.4, height: 0.35, dur: 22});
+			return drift(subject, lf, {yaw, dist: 3.4, height: 0.35, dur: 22});
 	}
 };
 
@@ -488,6 +502,9 @@ const pileAt = (s: EngineProps['script'], beats: Beat[], frame: number): number 
  */
 export const PUNCH_FRAMES = 6;
 const punchIn = (beats: Beat[], b: Beat, x: number, c: Cam): Cam => {
+	// Off (owner, 11 Dec 2026: "a ton of flickering"): the 6-frame zoom showed the empty space outside the set and
+	// read as a flash on every cut. A change of place is now a plain hard cut, like the reference channel.
+	if (PUNCH_FRAMES <= 6) return c;
 	const prev = beats[b.index - 1];
 	if (!prev || setOf(prev) === setOf(b)) return c;
 	const u = x - b.start;
