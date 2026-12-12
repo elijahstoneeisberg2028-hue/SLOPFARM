@@ -117,3 +117,5 @@ Preset us-deadpan-comedy voice (no pitch shift, tempo 1.2), 34.4 s, 11 beats: Ch
 - #51 Beatcoin made PUBLIC early on 10 Dec 2026 at the owner's request (schedule cleared); channel comment posted (owner pins it).
 
 - You Get $10,000 Every Time You Yawn: uploaded 2026-12-10 (now) https://youtu.be/rLClVgiTyrI — samples/money-mistakes-52-yawn.mp4
+
+- You Get $50,000 Every Time You Hiccup: uploaded 2026-12-11 (now) https://youtu.be/gFYQSA8IJkM — samples/money-mistakes-53-hiccup.mp4
