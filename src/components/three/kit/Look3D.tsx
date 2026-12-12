@@ -88,7 +88,9 @@ export const GRADES: Record<GradeName, Grade> = {
 	office: {key: ['#EAF2FF', 2.1], fill: ['#7FA0D8', 0.65], rim: ['#CFE3FF', 1.2], hemi: ['#E1ECF7', '#55607A', 0.5], haze: '#C7D6E4', sky: '#D6E4EE', post: {shadows: [0.92, 0.98, 1.08], highlights: [0.98, 1.01, 1.04], sat: 0.98, whiteCap: 0.7, contrast: 1.05}, env: 0.35, exposure: 0.95},
 	night: {key: ['#FFB062', 2.0], fill: ['#3E5BC8', 0.7], rim: ['#FF5FD2', 1.6], hemi: ['#2A3570', '#1A1430', 0.35], haze: '#1B2246', sky: '#141B33', post: {shadows: [0.88, 0.92, 1.18], highlights: [1.08, 0.98, 1.04], sat: 1.3, whiteCap: 0.8, contrast: 1.1}, env: 0.2, exposure: 1.0},
 	flashback: {key: ['#FFD48A', 2.3], fill: ['#C9A27A', 0.5], rim: ['#FFE2A6', 1.4], hemi: ['#FFE7B8', '#7A5A44', 0.5], haze: '#E8C98E', sky: '#EED6A6', post: {shadows: [1.04, 0.96, 0.84], highlights: [1.1, 1.0, 0.82], sat: 0.85, whiteCap: 0.8, contrast: 1.0}, env: 0.25, exposure: 0.98},
-	club: {key: ['#B266FF', 2.2], fill: ['#2FD6FF', 0.9], rim: ['#FF3FA8', 2.0], hemi: ['#3A2368', '#120A22', 0.3], haze: '#2A1446', sky: '#120A22', post: {shadows: [0.94, 0.86, 1.2], highlights: [1.06, 0.96, 1.1], sat: 1.35, whiteCap: 0.8, contrast: 1.12}, env: 0.2, exposure: 1.0},
+	/** Club (fix 6.1): a near-white warm key keeps skin natural; the colour lives in the cyan fill, the magenta rim
+	 *  and the set's own coloured lights, and the post shift is gentler. */
+	club: {key: ['#FFE6D6', 1.7], fill: ['#2FD6FF', 0.75], rim: ['#FF3FA8', 2.2], hemi: ['#3A2368', '#120A22', 0.3], haze: '#2A1446', sky: '#120A22', post: {shadows: [0.95, 0.9, 1.14], highlights: [1.02, 0.99, 1.02], sat: 1.22, whiteCap: 0.8, contrast: 1.1}, env: 0.2, exposure: 1.0},
 	tv: {key: ['#7FB2FF', 1.7], fill: ['#2B3A6E', 0.5], rim: ['#9CC8FF', 1.2], hemi: ['#28345C', '#120E1E', 0.3], haze: '#18203A', sky: '#101628', post: {shadows: [0.88, 0.94, 1.16], highlights: [0.96, 1.0, 1.08], sat: 1.1, whiteCap: 0.8, contrast: 1.1}, env: 0.2, exposure: 1.0},
 	morning: {key: ['#FFC9A8', 2.1], fill: ['#A7B8F0', 0.55], rim: ['#FFD9C2', 1.0], hemi: ['#FFE0D2', '#7B6C92', 0.55], haze: '#F4D3C4', sky: '#F6CDB8', post: {shadows: [0.96, 0.94, 1.06], highlights: [1.06, 0.99, 0.95], sat: 1.06, whiteCap: 0.6, contrast: 1.03}, env: 0.3, exposure: 0.95},
 	midday: {key: ['#FFF0D0', 2.5], fill: ['#9BB6F2', 0.55], rim: ['#FFFFFF', 0.9], hemi: ['#DDEEFF', '#6E6A96', 0.6], haze: '#C4DDF0', sky: '#4A9BE8', post: {shadows: [0.93, 0.95, 1.08], highlights: [1.03, 1.0, 0.96], sat: 1.26, whiteCap: 0.6, contrast: 1.09}, env: 0.3, exposure: 0.95},
@@ -231,15 +233,16 @@ export const ClubLights: React.FC<{frame: number; center?: Vec3; radius?: number
 		<group>
 			{colors.map((c, i) => {
 				const a = frame * 0.03 + (i / colors.length) * Math.PI * 2;
-				const tx = center[0] + Math.cos(a) * radius * 0.6;
-				const tz = center[2] + Math.sin(a * 1.3) * radius * 0.6;
+				// fix 6.1: the beams sweep a ring round the subject (on the floor and the set), not across their face
+				const tx = center[0] + Math.cos(a) * radius * 0.75;
+				const tz = center[2] + Math.sin(a) * radius * 0.75;
 				targets[i]!.position.set(tx, center[1], tz);
 				const px = center[0] + Math.cos((i / colors.length) * Math.PI * 2) * radius;
 				const pz = center[2] + Math.sin((i / colors.length) * Math.PI * 2) * radius;
 				return (
 					<group key={i}>
 						<primitive object={targets[i]!} />
-						<spotLight position={[px, center[1] + height, pz]} target={targets[i]} color={c} intensity={intensity} distance={14} angle={0.45} penumbra={0.6} decay={1.4} />
+						<spotLight position={[px, center[1] + height, pz]} target={targets[i]} color={c} intensity={intensity} distance={14} angle={0.32} penumbra={0.6} decay={1.4} />
 					</group>
 				);
 			})}

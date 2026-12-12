@@ -1290,7 +1290,8 @@ export const NewsStudio: React.FC<{frame: number; headline?: string; ticker?: st
 			{/* cameras, teleprompter, boom mic */}
 			<StudioCamera p={[-3.2, 0, 1.4]} r={0.2} live={onAir} />
 			<StudioCamera p={[0.6, 0, 1.6]} r={-0.15} />
-			<group position={[-1.4, 0, 0.4]}>
+			{/* teleprompter, off to the side so it never covers the desk sign (fix 6.4) */}
+			<group position={[-3.0, 0, 0.1]}>
 				<Cyl p={[0, 0.6, 0]} rt={0.05} h={1.2} c="#3A3F46" />
 				<B p={[0, 1.35, 0]} s={[0.5, 0.35, 0.05]} r={[-0.6, 0, 0]} m={lit('#EAF2FF', 0.4)} />
 				<Sign p={[0, 1.36, 0.03]} r={[-0.6, 0, 0]} w={0.45} h={0.2} text="SMILE. SAY NUMBERS." opts={{fg: '#1A1A1A', face: 'sans', weight: 800}} />
@@ -1362,7 +1363,9 @@ export const INTERIORS: Record<InteriorKind, {spot: Vec3; facing: number; sky: s
 	hospital: {spot: [1.2, 0, 0.8], facing: -0.2, sky: '#DDEFEA', wide: [{p: [2, 2.4, 12], t: [0, 1.4, -2], fov: 50}, {p: [1.4, 2.2, 10.5], t: [0, 1.4, -2], fov: 50}], close: [{p: [1.8, 1.6, 3.2], t: [1.2, 1.5, 0.8], fov: 40}, {p: [1.7, 1.6, 2.9], t: [1.2, 1.5, 0.8], fov: 40}]},
 	casino: {spot: [0.4, 0, 1.0], facing: 0.1, sky: '#2A1020', wide: [{p: [-2, 2.6, 12], t: [0, 1.4, -2], fov: 50}, {p: [-1.4, 2.4, 10.5], t: [0, 1.4, -2], fov: 50}], close: [{p: [0.9, 1.6, 3.4], t: [0.4, 1.5, 1.0], fov: 40}, {p: [0.8, 1.6, 3.1], t: [0.4, 1.5, 1.0], fov: 40}]},
 	fastfood: {spot: [-0.6, 0, -1.0], facing: 0, sky: '#FFF1D0', wide: [{p: [1.5, 2.4, 12], t: [0, 1.6, -2], fov: 50}, {p: [1.0, 2.2, 10.5], t: [0, 1.6, -2], fov: 50}], close: [{p: [-0.2, 1.6, 1.4], t: [-0.6, 1.5, -1.0], fov: 40}, {p: [-0.25, 1.6, 1.1], t: [-0.6, 1.5, -1.0], fov: 40}]},
-	gym: {spot: [1.0, 0, 0.4], facing: -0.3, sky: '#DDE0E4', wide: [{p: [-1.5, 2.4, 12], t: [0, 1.4, -2], fov: 50}, {p: [-1.0, 2.2, 10.5], t: [0, 1.4, -2], fov: 50}], close: [{p: [1.6, 1.6, 2.8], t: [1.0, 1.5, 0.4], fov: 40}, {p: [1.5, 1.6, 2.5], t: [1.0, 1.5, 0.4], fov: 40}]},
+	// fix 6.3: the wide shot starts nearer, so the hero stands in the middle distance (about a third of the frame)
+	gym: {spot: [1.0, 0, 0.4], facing: -0.3, sky: '#DDE0E4', wide: [{p: [-0.4, 2.0, 6.6], t: [0.5, 1.25, -1.2], fov: 48}, {p: [-0.2, 1.9, 5.8], t: [0.5, 1.25, -1.2], fov: 48}], close: [{p: [1.6, 1.6, 2.8], t: [1.0, 1.5, 0.4], fov: 40}, {p: [1.5, 1.6, 2.5], t: [1.0, 1.5, 0.4], fov: 40}]},
 	terminal: {spot: [2.0, 0, 0.9], facing: -0.4, sky: '#BFE0F4', wide: [{p: [0, 2.8, 12.5], t: [0, 1.8, -3], fov: 52}, {p: [0.6, 2.6, 11], t: [0, 1.8, -3], fov: 52}], close: [{p: [2.4, 1.6, 3.3], t: [2.0, 1.5, 0.9], fov: 40}, {p: [2.3, 1.6, 3.0], t: [2.0, 1.5, 0.9], fov: 40}]},
-	news: {spot: [2.6, 0, -0.4], facing: -0.4, sky: '#101420', wide: [{p: [0, 2.2, 11], t: [-1, 1.6, -3], fov: 50}, {p: [-0.6, 2.1, 9.6], t: [-1, 1.6, -3], fov: 50}], close: [{p: [-1.6, 1.4, 0.2], t: [-1.6, 1.25, -3.6], fov: 38}, {p: [-1.6, 1.4, -0.2], t: [-1.6, 1.25, -3.6], fov: 38}]},
+	// fix 6.4: higher and centred on the desk, wide enough for both wall screens and the whole GOAT NEWS desk sign
+	news: {spot: [1.0, 0, -1.0], facing: -0.3, sky: '#101420', wide: [{p: [-0.9, 3.0, 9.4], t: [-1.2, 1.7, -4], fov: 54}, {p: [-1.0, 2.9, 8.6], t: [-1.2, 1.7, -4], fov: 54}], close: [{p: [-1.6, 1.4, 0.2], t: [-1.6, 1.25, -3.6], fov: 38}, {p: [-1.6, 1.4, -0.2], t: [-1.6, 1.25, -3.6], fov: 38}]},
 };

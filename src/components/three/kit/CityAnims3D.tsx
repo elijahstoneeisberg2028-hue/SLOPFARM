@@ -14,6 +14,8 @@ import {B, mc} from './Rooms3D';
 import {Sign} from './Buildings3D';
 import {Chewbert} from './Vending3D';
 import {Helicopter, Van} from './Streets3D';
+import {Character, HERO} from './Characters3D';
+import {reaction} from './Moves3D';
 import type {Cam} from './CameraFX';
 import {clamp01, type Vec3} from './materials';
 import {
@@ -424,7 +426,9 @@ const priceBoards: CityAnimSpec = {
 	title: 'PRICES UP',
 	len: 120,
 	light: () => DAY,
-	cam: push(cam([6, 3, H[2] - 4], [-6, 2.4, H[2] - 26], 50), cam([4, 2.8, H[2] - 8], [-6, 2.4, H[2] - 26], 48)),
+	// fix 6.5: lower and nearer, over a group of shoppers on the hero block's corner who watch the boards climb
+	cam: push(cam([6, 2.2, H[2] - 3.5], [-6, 2.2, H[2] - 26], 50), cam([4.2, 2.0, H[2] - 7], [-6, 2.2, H[2] - 26], 48)),
+	layers: (frame, f) => <PriceWatchers f={f} />,
 	fx: {
 		key: 'prices',
 		prices: (b, fr) => {
@@ -434,6 +438,30 @@ const priceBoards: CityAnimSpec = {
 		},
 	},
 };
+/** Shoppers near the camera for PRICES UP (fix 6.5): they watch the boards, then, as the prices run away, turn
+ *  round to the camera one after another with a shocked reaction (each turn eases over 10 frames). */
+const WATCHERS: Array<{p: Vec3; top: string; hair: 'short' | 'bob' | 'side' | 'curly'}> = [
+	{p: [1.2, 0.12, H[2] - 12.4], top: '#3E7CB1', hair: 'bob'},
+	{p: [-0.4, 0.12, H[2] - 13.2], top: '#C0533A', hair: 'short'},
+	{p: [2.6, 0.12, H[2] - 13.6], top: '#5B8C5A', hair: 'side'},
+	{p: [-1.6, 0.12, H[2] - 12.2], top: '#8E5BA8', hair: 'curly'},
+	{p: [0.6, 0.12, H[2] - 14.2], top: '#E0A93B', hair: 'short'},
+];
+const PriceWatchers: React.FC<{f: number}> = ({f}) => (
+	<>
+		{WATCHERS.map((w, i) => {
+			const toBoard = Math.atan2(-6 - w.p[0], H[2] - 26 - w.p[2]);
+			const toCam = Math.atan2(4.2 - w.p[0], H[2] - 7 - w.p[2]);
+			const at = 48 + i * 7;
+			const k = smooth((f - at) / 10);
+			let d = toCam - toBoard;
+			while (d > Math.PI) d -= Math.PI * 2;
+			while (d < -Math.PI) d += Math.PI * 2;
+			const r = reaction('shocked', f, at + 4);
+			return <Character key={i} {...HERO} top={w.top} hair={w.hair} position={[w.p[0], w.p[1] + r.lift, w.p[2]]} facing={toBoard + d * k} pose={r.pose} expression={r.expression} squash={r.squash} blink={r.blink} />;
+		})}
+	</>
+);
 const SHOCK: Vec3 = [0, 0, -20];
 const shockAt = 15;
 const shockSpeed = 90;
