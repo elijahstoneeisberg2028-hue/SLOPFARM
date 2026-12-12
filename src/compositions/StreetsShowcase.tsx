@@ -66,7 +66,7 @@ import {useFontsReady} from '../design/fonts';
 import {font} from '../design/tokens';
 
 const PER = 90;
-const SKY_FOG: Record<CityTime, string> = {morning: '#E9CFC4', midday: '#BFDDF2', golden: '#EFC08E', night: '#1A2244'};
+const SKY_FOG: Record<CityTime, string> = {morning: '#E9CFC4', midday: '#BFDDF2', golden: '#F2D2B0', night: '#1A2244'};
 
 /** One street: far side buildings and sidewalk, road with traffic, near sidewalk with furniture and trees. */
 const Street: React.FC<{time: CityTime; frame: number; tFrame?: number; moment?: {mode: StreetMode; at: number; src?: Vec3}; nearLife?: boolean}> = ({time, frame, tFrame, moment, nearLife}) => {

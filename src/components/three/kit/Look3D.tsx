@@ -56,6 +56,7 @@ export type GradeName =
 	| 'morning'
 	| 'midday'
 	| 'golden'
+	| 'oldtown'
 	| 'cityNight'
 	| 'lair';
 
@@ -90,8 +91,11 @@ export const GRADES: Record<GradeName, Grade> = {
 	club: {key: ['#B266FF', 2.2], fill: ['#2FD6FF', 0.9], rim: ['#FF3FA8', 2.0], hemi: ['#3A2368', '#120A22', 0.3], haze: '#2A1446', sky: '#120A22', post: {shadows: [0.94, 0.86, 1.2], highlights: [1.06, 0.96, 1.1], sat: 1.35, whiteCap: 0.8, contrast: 1.12}, env: 0.2, exposure: 1.0},
 	tv: {key: ['#7FB2FF', 1.7], fill: ['#2B3A6E', 0.5], rim: ['#9CC8FF', 1.2], hemi: ['#28345C', '#120E1E', 0.3], haze: '#18203A', sky: '#101628', post: {shadows: [0.88, 0.94, 1.16], highlights: [0.96, 1.0, 1.08], sat: 1.1, whiteCap: 0.8, contrast: 1.1}, env: 0.2, exposure: 1.0},
 	morning: {key: ['#FFC9A8', 2.1], fill: ['#A7B8F0', 0.55], rim: ['#FFD9C2', 1.0], hemi: ['#FFE0D2', '#7B6C92', 0.55], haze: '#F4D3C4', sky: '#F6CDB8', post: {shadows: [0.96, 0.94, 1.06], highlights: [1.06, 0.99, 0.95], sat: 1.06, whiteCap: 0.6, contrast: 1.03}, env: 0.3, exposure: 0.95},
-	midday: {key: ['#FFF0D0', 2.5], fill: ['#9BB6F2', 0.55], rim: ['#FFFFFF', 0.9], hemi: ['#DDEEFF', '#6E6A96', 0.6], haze: '#CFE8F7', sky: '#4A9BE8', post: {shadows: [0.93, 0.95, 1.08], highlights: [1.02, 1.0, 0.97], sat: 1.15, whiteCap: 0.6, contrast: 1.05}, env: 0.3, exposure: 0.95},
-	golden: {key: ['#FFB46B', 2.4], fill: ['#7D8FD8', 0.55], rim: ['#FFC98A', 1.6], hemi: ['#FFD9B0', '#6A4F7A', 0.45], haze: '#F2C9A0', sky: '#F2C9A0', post: {shadows: [0.94, 0.9, 1.08], highlights: [1.1, 0.99, 0.86], sat: 1.15, whiteCap: 0.7, contrast: 1.06}, env: 0.25, exposure: 0.95},
+	midday: {key: ['#FFF0D0', 2.5], fill: ['#9BB6F2', 0.55], rim: ['#FFFFFF', 0.9], hemi: ['#DDEEFF', '#6E6A96', 0.6], haze: '#C4DDF0', sky: '#4A9BE8', post: {shadows: [0.93, 0.95, 1.08], highlights: [1.03, 1.0, 0.96], sat: 1.26, whiteCap: 0.6, contrast: 1.09}, env: 0.3, exposure: 0.95},
+	/** Golden hour at half the old strength (fix 4.3): warm, but skin and walls keep their own colours. */
+	golden: {key: ['#FFD2A4', 2.3], fill: ['#8DA1E0', 0.55], rim: ['#FFE4C4', 1.35], hemi: ['#F2E3D4', '#6C5981', 0.5], haze: '#DDD0C3', sky: '#EED5B8', post: {shadows: [0.95, 0.935, 1.065], highlights: [1.06, 0.995, 0.915], sat: 1.15, whiteCap: 0.65, contrast: 1.06}, env: 0.28, exposure: 0.95},
+	/** The Old Town midday look the owner signed off (the original golden grade, kept as is). */
+	oldtown: {key: ['#FFB46B', 2.4], fill: ['#7D8FD8', 0.55], rim: ['#FFC98A', 1.6], hemi: ['#FFD9B0', '#6A4F7A', 0.45], haze: '#F2C9A0', sky: '#F2C9A0', post: {shadows: [0.94, 0.9, 1.08], highlights: [1.1, 0.99, 0.86], sat: 1.15, whiteCap: 0.7, contrast: 1.06}, env: 0.25, exposure: 0.95},
 	cityNight: {key: ['#FFA350', 1.2], fill: ['#2E4CB8', 0.6], rim: ['#FF4FC0', 1.2], hemi: ['#223060', '#0E0C20', 0.35], haze: '#141B33', sky: '#141B33', post: {shadows: [0.86, 0.92, 1.2], highlights: [1.08, 0.98, 0.98], sat: 1.3, whiteCap: 0.8, contrast: 1.1}, env: 0.2, exposure: 1.0},
 	lair: {key: ['#FFC24A', 2.2], fill: ['#7A2E9E', 0.8], rim: ['#FF4A3A', 1.8], hemi: ['#5A3A20', '#1A0E22', 0.3], haze: '#2A1A14', sky: '#120B10', post: {shadows: [0.95, 0.86, 1.08], highlights: [1.1, 1.0, 0.82], sat: 1.2, whiteCap: 0.8, contrast: 1.12}, env: 0.5, exposure: 1.0},
 };
@@ -481,7 +485,7 @@ export const GradientSky: React.FC<{top?: string; horizon?: string; bottom?: str
 export const SKY: Record<'morning' | 'midday' | 'golden' | 'night', {top: string; horizon: string}> = {
 	morning: {top: '#7FA8E8', horizon: '#F8C9B0'},
 	midday: {top: '#4A9BE8', horizon: '#CFE8F7'},
-	golden: {top: '#5A7FC8', horizon: '#F6B37A'},
+	golden: {top: '#5A86CC', horizon: '#F2CDA4'},
 	night: {top: '#0B1026', horizon: '#26305E'},
 };
 /** A sun disc in the sky (direction from the origin, ~35° up by default), unlit, capped below pure white. */
@@ -520,7 +524,7 @@ export const SunGlint: React.FC<{position: Vec3; size?: number; k?: number}> = (
 		</sprite>
 	);
 /** Distance haze (item 28): exponential fog in the grade's haze colour. Put inside Stage3D (overrides its fog). */
-export const DistanceHaze: React.FC<{color: string; density?: number}> = ({color, density = 0.006}) => <fogExp2 attach="fog" args={[color, density]} />;
+export const DistanceHaze: React.FC<{color: string; density?: number}> = ({color, density = 0.005}) => <fogExp2 attach="fog" args={[color, density]} />;
 
 let beamTex: THREE.CanvasTexture | null = null;
 const beam = () => {

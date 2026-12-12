@@ -954,7 +954,7 @@ export const AREA_CAMS: Record<AreaName, Cam> = {
 	airport: {p: [-20, 3, 30], t: [20, 6, -10], fov: 55},
 };
 /** The colour grade to use for an area and time: the time decides, with old town warmer and waterfront brighter. */
-export const areaGrade = (area: AreaName, time: CityTime): GradeName => (time === 'night' ? 'cityNight' : area === 'oldtown' && time === 'midday' ? 'golden' : cityGrade(time));
+export const areaGrade = (area: AreaName, time: CityTime): GradeName => (time === 'night' ? 'cityNight' : area === 'oldtown' && time === 'midday' ? 'oldtown' : cityGrade(time));
 /**
  * One line per area (6F 65): <CityBlock area="oldtown" time="night" frame={frame} cam={camPos} />.
  * Draws sky, sun, clouds and the area. 'main' is the Streets3D showcase street. Pass the camera position so far

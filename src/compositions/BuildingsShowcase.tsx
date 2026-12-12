@@ -44,7 +44,7 @@ const CARDS: Card[] = [
 export const BUILDINGS_SHOWCASE_FRAMES = PER * CARDS.length;
 
 const lerp = (a: Vec3, b: Vec3, t: number) => a.map((v, i) => v + (b[i]! - v) * t) as Vec3;
-const FOG: Record<CityTime, string> = {morning: '#E9CFC4', midday: '#BFDDF2', golden: '#EFC08E', night: '#1A2244'};
+const FOG: Record<CityTime, string> = {morning: '#E9CFC4', midday: '#BFDDF2', golden: '#F2D2B0', night: '#1A2244'};
 
 const Inner: React.FC = () => {
 	const frame = useCurrentFrame();

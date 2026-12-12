@@ -217,7 +217,8 @@ export type Stage3DProps = {
   keySide?: "left" | "right";
   /** Where the shot lights aim (default: the camera target). */
   lightTarget?: Vec3;
-  /** Distance haze 0..1 in the grade's haze colour (replaces the linear fog). */
+  /** Distance haze 0..1 in the grade's haze colour (replaces the linear fog). Capped (fix 4.1): at most 25% haze at
+   *  100 m (reached at haze 0.35 and above), fully hazed only at 400 m and beyond; less from far-off cameras. */
   haze?: number;
 };
 
@@ -235,6 +236,18 @@ const dayFloorMat = (c: string) => {
   return dayFloor.get(c)!;
 };
 
+/**
+ * Linear haze range for `haze` (0..1) (fix 4.1). At haze 0.35 and above: clear to 20 m, 25% of the haze colour at
+ * 100 m, fully hazed only at 400 m and beyond. Lower haze stretches the range. Wide shots seen from far off (an
+ * aerial at 300 m) get proportionally less haze, so the city under them never washes out: `dist` is the camera's
+ * distance to its target, and past 120 m the haze scales down by 120 / dist. Continuous in its inputs, so a moving
+ * camera never makes the haze jump.
+ */
+const hazeRange = (haze: number, dist: number): [number, number] => {
+  const h = Math.max(0, haze) * Math.min(1, 120 / Math.max(1, dist));
+  const s = Math.max(0.002, Math.min(1, h / 0.35));
+  return [20, 20 + 380 / s];
+};
 export const Stage3D: React.FC<Stage3DProps> = ({
   width,
   height,
@@ -305,7 +318,7 @@ export const Stage3D: React.FC<Stage3DProps> = ({
       <Environment intensity={G && envIntensity === 1 ? G.env : envIntensity} />
       {day ? <color attach="background" args={[sky]} /> : null}
       {haze !== undefined && haze > 0 ? (
-        <fogExp2 attach="fog" args={[G ? G.haze : day ? sky : color.charcoal, 0.004 + 0.05 * haze * (40 / Math.max(10, fogFar))]} />
+        <fog attach="fog" args={[G ? G.haze : day ? sky : color.charcoal, ...hazeRange(haze, Math.hypot(camera.position[0] - camera.target[0], camera.position[1] - camera.target[1], camera.position[2] - camera.target[2]))]} />
       ) : (
         <fog attach="fog" args={[day ? sky : G ? G.haze : color.charcoal, fogNear, fogFar]} />
       )}

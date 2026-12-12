@@ -68,7 +68,7 @@ const RoomCard: React.FC<{c: Card; f: number; frame: number}> = ({c, f, frame}) 
 const CityCard: React.FC<{f: number; frame: number}> = ({f, frame}) => {
 	const k = f / PER;
 	return (
-		<Stage3D width={1080} height={1920} camera={{position: [6 - k * 2, 2.2, 12], target: [0, 4, 0], fov: 42}} look="day" lowPoly floor={0} grade="midday" haze={0.5} far={4000} lighting="shot" keySide="left">
+		<Stage3D width={1080} height={1920} camera={{position: [1.0 - k * 0.8, 1.35, 8.7], target: [0, 1.05, 4], fov: 42}} look="day" lowPoly floor={0} grade="midday" haze={0.5} far={4000} lighting="shot" keySide="left">
 			<GradientSky {...SKY.midday} />
 			<SunDisc />
 			<mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>

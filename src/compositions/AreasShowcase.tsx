@@ -16,7 +16,7 @@ import {useFontsReady} from '../design/fonts';
 import {font} from '../design/tokens';
 
 const PER = 90;
-const FOG: Record<CityTime, string> = {morning: '#E9CFC4', midday: '#BFDDF2', golden: '#EFC08E', night: '#1A2244'};
+const FOG: Record<CityTime, string> = {morning: '#E9CFC4', midday: '#BFDDF2', golden: '#F2D2B0', night: '#1A2244'};
 const CARDS: Array<{label: string; area: AreaName; time: CityTime; cam?: Cam}> = [
 	{label: 'DOWNTOWN', area: 'downtown', time: 'midday'},
 	{label: 'OLD TOWN', area: 'oldtown', time: 'midday', cam: {p: [-18, 1.8, 0.6], t: [10, 5, -1], fov: 55}},
