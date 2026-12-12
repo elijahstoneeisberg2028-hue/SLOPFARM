@@ -11,7 +11,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Stage3D} from '../components/three/kit/Stage3D';
-import {Character, HERO} from '../components/three/kit/Characters3D';
+import {Character, HERO, mixPose, POSES} from '../components/three/kit/Characters3D';
 import {Actor} from '../components/three/kit/Motion3D';
 import {ChewbertActor} from '../components/three/kit/MotionPlus';
 import {Chewbert} from '../components/three/kit/Vending3D';
@@ -89,6 +89,12 @@ const carDrive = (f: number) => drive([-12, 0, ROAD_Z], [2, 0, ROAD_Z], f, 10, {
 const REACTS: ReactionKind[] = ['shocked', 'defeated', 'smug', 'panic', 'disbelief'];
 const GESTS: GestureName[] = ['shrug', 'thumbsUp', 'facepalm', 'fingerGuns', 'slowClap'];
 const EACH = 30;
+/** Which one-at-a-time slot frame f is in, and a 0..1 ease. */
+const slot = (f: number, n: number) => Math.max(0, Math.min(n - 1, Math.floor((f - 10) / EACH)));
+const smoothstep = (x: number) => {
+	const t = Math.max(0, Math.min(1, x));
+	return t * t * (3 - 2 * t);
+};
 
 const CARDS: Card[] = [
 	{
@@ -152,9 +158,12 @@ const CARDS: Card[] = [
 		half: 0.95,
 		yaw: 0.15,
 		scene: (f) => {
-			const k = Math.max(0, Math.min(REACTS.length - 1, Math.floor((f - 10) / EACH)));
+			const k = slot(f, REACTS.length);
 			const r = reaction(REACTS[k]!, f - (10 + k * EACH), 4);
-			return <Character {...HERO} position={[0, r.lift, 0]} facing={0} pose={r.pose} expression={r.expression} squash={r.squash} blink={r.blink} />;
+			// ease out of the last reaction's end pose over 6 frames, so a new one never snaps from it in one frame
+			const prev = k > 0 ? reaction(REACTS[k - 1]!, EACH - 1, 4).pose : r.pose;
+			const pose = mixPose(prev, r.pose, smoothstep((f - (10 + k * EACH)) / 6));
+			return <Character {...HERO} position={[0, r.lift, 0]} facing={0} pose={pose} expression={r.expression} squash={r.squash} blink={r.blink} />;
 		},
 	},
 	{
@@ -164,9 +173,11 @@ const CARDS: Card[] = [
 		half: 1.05,
 		yaw: 0.15,
 		scene: (f) => {
-			const k = Math.max(0, Math.min(GESTS.length - 1, Math.floor((f - 10) / EACH)));
+			const k = slot(f, GESTS.length);
 			const g = GESTS[k]!;
-			return <Character {...HERO} position={[0, 0, 0]} facing={0} pose={gesture(g, f - (10 + k * EACH), 3)} expression={g === 'facepalm' ? 'deadpan' : 'happy'} />;
+			const prev = k > 0 ? gesture(GESTS[k - 1]!, EACH - 1, 3) : POSES.stand;
+			const pose = mixPose(prev, gesture(g, f - (10 + k * EACH), 3), smoothstep((f - (10 + k * EACH)) / 6));
+			return <Character {...HERO} position={[0, 0, 0]} facing={0} pose={pose} expression={g === 'facepalm' ? 'deadpan' : 'happy'} />;
 		},
 	},
 	{

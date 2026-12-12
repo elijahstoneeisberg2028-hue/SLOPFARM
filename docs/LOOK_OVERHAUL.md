@@ -869,7 +869,7 @@ All new looks are opt-in: Yawn, Breath and EngineEpisode keep their old look unl
 - Chewbert HD (`hd` on `Goat` / `Chewbert`): off-white fur with chunky fur clumps, darker muzzle, eyes 15% bigger with catchlights and lids (the sideways pupil stays), a beard tuft, new `yawn` and `shout` faces with teeth and tongue, seeded blinks. Same silhouette and bow tie, so he stays Chewbert.
 - The hero keeps his look: yellow tee, navy legs, short hair. The kit only adds the face and detail.
 - Showcase: `FacesShowcase` (old vs new hero talking, the acting face through 10 moods, hair + faces line-up, uniforms line-up, Chewbert old vs HD).
-- Stills on the PC: `node tools/stills.cjs FacesShowcase out/faces 0.4 40 100 130 160 190 265 340 380 415 440`
+- Stills on the PC: `node tools/stills.cjs FacesShowcase out/faces 0.4 40 91 139 163 235 283 375 450 490 520`
 - Checked: `npx tsc --noEmit` clean. Not rendered in the cloud, so the face proportions (lid caps, mouth sizes, paint placement) want one look on the PC before scenes adopt them.
 
 ### Step 3: room props (section 4, rooms 4.1-4.12) — built
@@ -902,7 +902,7 @@ New file `src/components/three/kit/Moves3D.tsx`, all opt-in and all pure functio
 Showcase composition `MovesShowcase` (16 cards, 2.5 s each). Checks: `npx tsc --noEmit` clean; a frame-by-frame script over the main moves found no one-frame jumps (a car's nose pitch jump at the brake was found and fixed). No renders here; stills on the PC:
 
 ```
-node tools/stills.cjs MovesShowcase out/moves 0.4 40 115 190 265 340 415 490 565 640 715 790 865 940 1015 1090 1165
+node tools/stills.cjs MovesShowcase out/moves 0.4 41 116 200 328 488 601 676 760 841 925 1015 1096 1171 1246 1321 1396 1471 1560
 ```
 
 ### Step 5: streets and city life (section 6A-6D, items 24-53) — built
@@ -997,5 +997,58 @@ node tools/stills.cjs BuildingsShowcase out/buildings 0.4 45 135 225 315 405 495
 Stills on the PC (one frame two-thirds into each card):
 
 ```
+node tools/stills.cjs CityAnimsShowcase out/cityanims 0.4 79 199 319 439 559 679 799 919 1039 1159 1279 1399 1539 1669 1789 1909 2029 2149 2269 2389 2529 2659 2799 2949 3099 3229 3349 3469 3602 3769
+```
+
+### Overhaul fixes (docs/OVERHAUL_FIXES.md, after the first PC render) — built 12 Dec 2026
+
+One commit per group on `look-overhaul`. Each commit message says what the frames should now show.
+
+- **0. Sky crash:** GradientSky's fragment shader had `#include <colorspace_fragment>` on the same line as code; it is on
+  its own line now. No other new ShaderMaterial uses an include.
+- **1.1-1.3 Chewbert HD:** the two goats stood outside the portrait frame; now old and HD stand side by side at the same
+  scale, full body, about 60% of the frame height, same horns, ears, proportions and green bow tie.
+- **2.1 Old vs New:** both heroes side by side with about 10% margins, framed from the knees up (waist-up would cut them
+  at the sides in a 9:16 frame).
+- **2.2 Acting face:** the 10 moods each held 0.8 s (24 frames), easing into each over 5 frames.
+- **2.3 Line-ups:** hair and uniform line-ups stand on raised risers (back rows 0.42 m and 0.84 m higher) with the
+  camera pulled back, so no row hides another.
+- **3.1-3.9 Moves:** every card plays on a still Old Town street set (plaza, shopfronts, road, benches, lamps, trees); a
+  follow camera keeps the subject at about half the frame height; each move is timed anticipation 0-0.5 s, move
+  0.5-1.8 s, settle after; the launch arc is followed; reactions and gestures are one hero, one at a time, held 1 s
+  and eased into each other; effects split into FIRE + STEAM and SPARKS + CLANG; breakage split into WOOD BREAK and
+  SCREEN CRACK, each centred; the villain walk shows Chewbert alone (no overlap); the car is filmed from the side at a
+  3/4 angle doing speed-up, nose-dip brake and stop rock; the crowd stands in rows going back. 18 cards.
+- **4.1 Haze:** `haze` is now a linear range: clear to 20 m, at most 25% at 100 m, fully hazed only at 400 m and beyond;
+  cameras far from their subject get less haze (scaled by 120 / distance past 120 m), so aerials stay clear.
+- **4.2 Midday:** saturation 1.15 -> 1.26, contrast 1.05 -> 1.09.
+- **4.3 Golden hour:** about half the old strength; the Old Town midday card keeps the old look as grade `oldtown`.
+- **4.4 CityAnims 2010 TO 2026 and RISING:** clear under the new haze.
+- **4.5 CITY MIDDAY:** the hero fills about half the frame height in front of the buildings.
+- **5.1 LIFT:** filmed from inside the car, with a ceiling light; hero by the button panel, floor display over the door.
+- **5.2 CLASSROOM:** camera raised to 2.9 m; the hero stands beside the board.
+- **5.3 CITY VEHICLES and SKY LIFE:** camera between two poles and two lamps, in front of the pole line.
+- **5.4 LANDMARK:** floodlit from below on every face, lit windows, glowing upper ledges and spire.
+- **5.5 THE MOUNTAIN and THE DIVE:** moonlit blue rim and fill, 18 lit windows on the slopes, a glow along the mouth door.
+- **6.1 CLUB:** near-white key so skin stays natural; colour in the fill, rim and beams, which sweep round the subject.
+- **6.2 CHURCH and FIRE STATION:** covered by 4.3.
+- **6.3 GYM:** the wide shot starts at 6.6 m, so the hero is in the middle distance.
+- **6.4 NEWSROOM:** higher, centred camera that holds both screens and the whole GOAT NEWS sign; teleprompter moved aside.
+- **6.5 PRICES UP:** five shoppers near the camera who watch the boards and turn to camera, shocked, as prices run away.
+- **6.6 Captions:** drawn only inside the showcase compositions; no episode imports a showcase.
+- **7. Checks:** `tsc` clean. Yawn, Breath and EngineEpisode pass neither `haze` nor `grade` and use none of the changed
+  kits (Look3D grades, Areas3D, CityAnims3D, Exteriors3D, Interiors3D, Lair3D, LairZones3D), so they render as before;
+  Stage3D's only change is inside the `haze` branch. Every new change eases over 3 or more frames.
+
+Stills for the changed showcases on the PC:
+```
+node tools/stills.cjs FacesShowcase out/faces 0.4 40 91 139 163 235 283 375 450 490 520
+node tools/stills.cjs MovesShowcase out/moves 0.4 41 116 200 328 488 601 676 760 841 925 1015 1096 1171 1246 1321 1396 1471 1560
+node tools/stills.cjs LookShowcase out/look 0.4 40 115 190 265 340 415 490
+node tools/stills.cjs DressedRoomsShowcase out/rooms 0.4 40 100 160 220 280 340 400 460 520 580 640 700
+node tools/stills.cjs StreetsShowcase out/streets 0.4 45 135 225 315 405 495 585 675 765 855 945
+node tools/stills.cjs AreasShowcase out/areas 0.4 45 135 225 315 405 495 585 675 765 855
+node tools/stills.cjs BuildingsShowcase out/buildings 0.4 45 135 225 315 405 495 585 675 765 855 945 1035 1125 1215 1305 1395 1485 1575 1665
+node tools/stills.cjs LairShowcase out/lair 0.4 60 200 280 330 390 480 600 720 830 990 1100 1200 1320 1450 1600
 node tools/stills.cjs CityAnimsShowcase out/cityanims 0.4 79 199 319 439 559 679 799 919 1039 1159 1279 1399 1539 1669 1789 1909 2029 2149 2269 2389 2529 2659 2799 2949 3099 3229 3349 3469 3602 3769
 ```
