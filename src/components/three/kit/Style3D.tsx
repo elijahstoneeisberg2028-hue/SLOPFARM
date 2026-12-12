@@ -146,14 +146,16 @@ export type PolishOpts = {
 	grade?: number;
 	/** screen-space motion blur: dir = pixels of smear this frame [x, y] (from cameraBlur), zoom = radial smear. */
 	motion?: {dx: number; dy: number; zoom: number};
+	/** Per-scene colour grade (Look3D GRADES[..].post): shadow/highlight tints, saturation, soft white cap, contrast. Neutral when unset. */
+	look?: {shadows: [number, number, number]; highlights: [number, number, number]; sat: number; whiteCap: number; contrast: number};
 };
 export const POLISH: PolishOpts = {bloom: 0.3, vignette: 0.3, grain: 0.2, grade: 0.45};
 
 const FinishShader = {
-	uniforms: {tDiffuse: {value: null}, res: {value: new THREE.Vector2(1080, 1920)}, dir: {value: new THREE.Vector2()}, zoom: {value: 0}, vig: {value: 0}, grain: {value: 0}, grade: {value: 0}, seed: {value: 0}},
+	uniforms: {tDiffuse: {value: null}, res: {value: new THREE.Vector2(1080, 1920)}, dir: {value: new THREE.Vector2()}, zoom: {value: 0}, vig: {value: 0}, grain: {value: 0}, grade: {value: 0}, seed: {value: 0}, lsh: {value: new THREE.Vector3(1, 1, 1)}, lhi: {value: new THREE.Vector3(1, 1, 1)}, lsat: {value: 1}, lcap: {value: 0}, lcon: {value: 1}},
 	vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
 	fragmentShader: `
-uniform sampler2D tDiffuse; uniform vec2 res; uniform vec2 dir; uniform float zoom; uniform float vig; uniform float grain; uniform float grade; uniform float seed;
+uniform sampler2D tDiffuse; uniform vec2 res; uniform vec2 dir; uniform float zoom; uniform float vig; uniform float grain; uniform float grade; uniform float seed; uniform vec3 lsh; uniform vec3 lhi; uniform float lsat; uniform float lcap; uniform float lcon;
 varying vec2 vUv;
 float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + seed) * 43758.5453); }
 void main(){
@@ -173,6 +175,13 @@ void main(){
   col = mix(col, col * mix(vec3(0.92, 1.0, 1.06), vec3(1.07, 1.0, 0.9), smoothstep(0.2, 0.8, l)), grade);
   col = mix(vec3(l), col, 1.0 + 0.12 * grade);
   col = (col - 0.5) * (1.0 + 0.12 * grade) + 0.5;
+  float ll = dot(col, vec3(0.299, 0.587, 0.114));
+  col *= mix(lsh, lhi, smoothstep(0.15, 0.75, ll));
+  col = mix(vec3(dot(col, vec3(0.299, 0.587, 0.114))), col, lsat);
+  col = (col - 0.5) * lcon + 0.5;
+  // soft white cap: highlights roll off towards ~0.92 instead of clipping to pure white
+  vec3 over = max(col - 0.78, 0.0);
+  col = mix(col, col - over + over / (1.0 + over * 4.0), lcap);
   float v = smoothstep(0.85, 0.25, length((uv - 0.5) * vec2(0.9, 1.1)));
   col *= mix(1.0, v, vig);
   col += (h(uv * res) - 0.5) * 0.06 * grain;
@@ -221,6 +230,12 @@ export const Polish: React.FC<{opts: PolishOpts; focus: number}> = ({opts, focus
 	fu.grain!.value = opts.grain ?? 0;
 	fu.grade!.value = opts.grade ?? 0;
 	fu.seed!.value = (frame % 97) * 0.731;
+	const lk = opts.look;
+	(fu.lsh!.value as THREE.Vector3).set(...(lk?.shadows ?? [1, 1, 1]));
+	(fu.lhi!.value as THREE.Vector3).set(...(lk?.highlights ?? [1, 1, 1]));
+	fu.lsat!.value = lk?.sat ?? 1;
+	fu.lcap!.value = lk?.whiteCap ?? 0;
+	fu.lcon!.value = lk?.contrast ?? 1;
 	useFrame(() => {
 		fx.composer.render();
 	}, 1);

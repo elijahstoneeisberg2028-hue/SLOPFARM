@@ -10,6 +10,8 @@ import * as THREE from 'three';
 import {random} from 'remotion';
 import type {Vec3} from './materials';
 import {Sign} from './Buildings3D';
+// Look overhaul step 3: opt-in room dressing (RoomSet `dressed`). The import cycle is safe: both sides only use each other at render time.
+import {RoomDressing} from './RoomProps3D';
 
 export type RoomKind = 'bedroom' | 'kitchen' | 'living' | 'office' | 'shop' | 'street';
 export type Mood = 'day' | 'evening' | 'night';
@@ -841,7 +843,14 @@ export const Street: React.FC<{mood?: Mood; clear?: boolean; signs?: string[]}> 
 };
 
 /** One component for every set. */
-export const RoomSet: React.FC<{kind: RoomKind; mood?: Mood; frame?: number; clear?: boolean; board?: string}> = ({kind, mood, frame = 0, clear, board}) => {
+export const RoomSet: React.FC<{kind: RoomKind; mood?: Mood; frame?: number; clear?: boolean; board?: string; dressed?: boolean}> = ({kind, mood, frame = 0, clear, board, dressed}) => {
+	if (dressed)
+		return (
+			<group>
+				<RoomSet kind={kind} mood={mood} frame={frame} clear={clear} board={board} />
+				<RoomDressing kind={kind} frame={frame} mood={mood} />
+			</group>
+		);
 	switch (kind) {
 		case 'bedroom':
 			return <Bedroom mood={mood} frame={frame} />;

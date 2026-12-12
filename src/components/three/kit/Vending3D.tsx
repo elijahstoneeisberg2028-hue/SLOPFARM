@@ -6,7 +6,8 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {random} from 'remotion';
-import {Goat, type GoatFace} from './BuyLow3D';
+import {Goat, type GoatFace, type GoatHD} from './BuyLow3D';
+import {blinkAt} from './Faces3D';
 import {Sign} from './Buildings3D';
 import type {Vec3} from './materials';
 
@@ -98,9 +99,9 @@ export const VendingMachine: React.FC<{lit?: number; empty?: boolean; soldOut?: 
 );
 
 /** Chewbert: the channel's goat, always in his green bow tie. Faces +Z, about 0.95 m tall. */
-export const Chewbert: React.FC<{frame?: number; face?: GoatFace; chewing?: boolean; headTurn?: number; headTilt?: number; mouth?: React.ReactNode; walk?: number}> = ({frame = 0, face, chewing = true, headTurn = 0, headTilt = 0, mouth, walk = 0}) => (
+export const Chewbert: React.FC<{frame?: number; face?: GoatFace; chewing?: boolean; headTurn?: number; headTilt?: number; mouth?: React.ReactNode; walk?: number; hd?: boolean | GoatHD}> = ({frame = 0, face, chewing = true, headTurn = 0, headTilt = 0, mouth, walk = 0, hd}) => (
 	<group>
-		<Goat frame={frame} face={face ?? (chewing ? 'chew' : 'neutral')} headTurn={headTurn} headTilt={headTilt} mouth={mouth} walk={walk} blink={frame % 72 < 3} />
+		<Goat frame={frame} face={face ?? (chewing ? 'chew' : 'neutral')} headTurn={headTurn} headTilt={headTilt} mouth={mouth} walk={walk} blink={hd ? blinkAt(frame, 'chewbert') > 0.6 : frame % 72 < 3} hd={hd} />
 		<group position={[0, 0.63, 0.4]} rotation={[0.55, 0, 0]}>
 			{[-1, 1].map((s) => (
 				<mesh key={s} position={[s * 0.045, 0, 0]} rotation={[0, 0, s * Math.PI / 2]} material={VM.bow} castShadow>

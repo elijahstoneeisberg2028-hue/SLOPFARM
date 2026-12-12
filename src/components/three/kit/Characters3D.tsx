@@ -14,6 +14,7 @@ import {random} from 'remotion';
 import {color} from '../../../design/tokens';
 import {MAT, lerp, type Vec3} from './materials';
 import type {GalleryItem} from './gallery';
+import {ActingFace, ClothesDetail, FacePaint, SculptedHair, ShoeDetail, Thumb, VolumeBeard, creaseSkin, moodOf, paintFor, rigFor, uniformLook, type CharacterKit, type FaceRig} from './Faces3D';
 
 /* ------------------------------------------------------------------ pose model */
 /** `twist` turns the upper arm about its own axis, steering the elbow bend: +π/2 bends the forearm inwards/upwards. */
@@ -211,7 +212,19 @@ const Seg: React.FC<{len: number; r: number; material: THREE.Material; r2?: numb
 };
 
 /* ------------------------------------------------------------------ face */
-const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean; nose?: THREE.Material; talk?: number}> = ({expression, glasses, blink, nose, talk = 0}) => {
+/** Acting-face rig for a Character: the kit's rig, or one built from the expression, with talking mapped to the mouth. */
+const faceRigOf = (f: FaceRig | true, expression: Expression, talk: number): FaceRig => {
+	const base = f === true ? rigFor(moodOf(expression)) : f;
+	return talk > 0.05 ? {...base, mouth: 'talk', open: talk} : base;
+};
+
+const Face: React.FC<{expression: Expression; glasses?: boolean; blink?: boolean; nose?: THREE.Material; talk?: number; noFace?: boolean}> = ({expression, glasses, blink, nose, talk = 0, noFace}) => {
+	if (noFace)
+		return nose ? (
+			<mesh position={[0, -0.018, D.headR * 0.93 + 0.012]} rotation={[-0.25, Math.PI / 4, 0]} material={nose} castShadow>
+				<coneGeometry args={[0.024, 0.055, 4]} />
+			</mesh>
+		) : null;
 	const R = D.headR;
 	const z = R * 0.93;
 	const eyeY = 0.012;
@@ -492,6 +505,11 @@ export type CharacterProps = {
 	talk?: number;
 	/** Squash & stretch: + stretches tall/thin, - squashes short/wide (volume kept). Use react() for a pop. */
 	squash?: number;
+	/** LOOK OVERHAUL (opt-in): acting face, painted face, sculpted hair, volume beard, uniform, clothes detail and
+	 *  sturdier proportions. See Faces3D. Leave unset and the figure is drawn exactly as before. */
+	kit?: CharacterKit;
+	/** Extra props worn on the torso (torso space: waist at origin, front = +Z), e.g. a badge or a vest. */
+	torsoProp?: React.ReactNode;
 };
 
 /** Glossy black leather (moto jacket). */
@@ -570,22 +588,28 @@ export const Character: React.FC<CharacterProps> = ({
 	hatColor = '#C0392B',
 	talk = 0,
 	squash = 0,
+	kit,
+	torsoProp,
 }) => {
 	const o = OUTFITS[outfit];
+	const uni = kit?.uniform ? uniformLook(kit.uniform) : undefined;
+	const topIn = uni ? uni.top : top;
+	const legsIn = uni ? uni.legs : legs;
+	const detail = !!kit?.detail;
 	const hairM = useMemo(() => (hairColor ? mat(hairColor, 0.85) : CLOTH.hair), [hairColor]);
 	const q = Math.round(opacity * 20) / 20; // quantise to limit material clones
 	const chunkyNow = useChunky();
 	// chunky look: warm tan skin and a plain white tee unless the scene says otherwise
 	const skinC = skin ?? (chunkyNow ? CHUNKY_SKIN : undefined);
-	const topC = top ?? (chunkyNow && !o.jacket && !o.vest ? CHUNKY_TEE : undefined);
+	const topC = topIn ?? (chunkyNow && !o.jacket && !o.vest ? CHUNKY_TEE : undefined);
 	const skinM = useFaded(MAT.clay, q, skinC);
 	const jacketBase = useFaded(o.jacket ?? o.vest ?? MAT.clay, q, o.jacket || o.vest ? undefined : (topC ?? skinC));
 	const jacketM = useMemo(() => (leather ? LEATHER : jacketBase), [leather, jacketBase]);
-	const trouserM = useFaded(o.trousers ?? MAT.clay, q, legs ?? (o.trousers ? undefined : chunkyNow ? CHUNKY_PANTS : skinC));
+	const trouserM = useFaded(o.trousers ?? MAT.clay, q, legsIn ?? (o.trousers ? undefined : chunkyNow ? CHUNKY_PANTS : skinC));
 	const shoeM = useFaded(o.shoes, q);
 	const tieM = accent === 'gold' ? MAT.gold : accent === 'crimson' ? MAT.crimson : accent === 'cream' ? MAT.paper : o.tie;
 	const sleeveM = o.jacket || topC ? jacketM : skinM;
-	const hairStyle = hair ?? o.hair;
+	const hairStyle = kit?.sculpt || uni?.hair === 'none' ? 'none' : (hair ?? o.hair);
 	const chunky = useChunky();
 	// chunky T-shirt figures: short sleeves, bare forearms
 	const forearmM = chunky && topC && !o.jacket ? skinM : sleeveM;
@@ -598,9 +622,12 @@ export const Character: React.FC<CharacterProps> = ({
 				<group position={[0, -D.upperArm + 0.02, 0]} rotation={[-l.bend, 0, 0]}>
 					<Seg len={D.forearm} r={D.limbR - 0.004} material={forearmM} />
 					<group position={[0, -D.forearm, 0]}>
-						<mesh castShadow material={skinM} position={chunky ? [0, -0.03, 0] : [0, 0, 0]} scale={chunky ? [1, 1, 1] : [0.95, 1.15, 0.8]}>
-							{chunky ? <boxGeometry args={[0.085, 0.12, 0.065]} /> : <sphereGeometry args={[0.056, 14, 12]} />}
-						</mesh>
+						<group scale={detail ? 1.15 : 1}>
+							<mesh castShadow material={skinM} position={chunky ? [0, -0.03, 0] : [0, 0, 0]} scale={chunky ? [1, 1, 1] : [0.95, 1.15, 0.8]}>
+								{chunky ? <boxGeometry args={[0.085, 0.12, 0.065]} /> : <sphereGeometry args={[0.056, 14, 12]} />}
+							</mesh>
+							{detail ? <Thumb skin={skinM} side={side} /> : null}
+						</group>
 						{children ? <group position={[0, -0.06, 0.02]}>{children}</group> : null}
 					</group>
 				</group>
@@ -617,6 +644,7 @@ export const Character: React.FC<CharacterProps> = ({
 					<mesh castShadow receiveShadow material={shoeM}>
 						<boxGeometry args={[0.1, 0.07, 0.21]} />
 					</mesh>
+					{detail ? <ShoeDetail /> : null}
 				</group>
 			</group>
 		</group>
@@ -639,6 +667,9 @@ export const Character: React.FC<CharacterProps> = ({
 						{chunky ? <cylinderGeometry args={[0.21, 0.17, 0.52, 6]} /> : <capsuleGeometry args={[0.165, 0.2, 8, 18]} />}
 					</mesh>
 					{leather ? <LeatherDetails /> : null}
+					{detail ? <ClothesDetail top={jacketM} legs={trouserM} collar={o.jacket || leather ? 'none' : 'crew'} belt={!uni?.torso} /> : null}
+					{uni?.torso}
+					{torsoProp}
 					{o.shirt ? (
 						<group position={[0, 0.36, 0.118]}>
 							<mesh rotation={[0.18, 0, Math.PI]} material={MAT.paper}>
@@ -658,7 +689,7 @@ export const Character: React.FC<CharacterProps> = ({
 					) : null}
 					{/* shoulders + arms */}
 					<group position={[0, D.shoulderY - D.hipY - 0.05, 0]}>
-						<mesh castShadow material={o.jacket || topC ? jacketM : skinM} scale={[1.55, 0.45, 0.62]}>
+						<mesh castShadow material={o.jacket || topC ? jacketM : skinM} scale={detail ? [1.68, 0.48, 0.66] : [1.55, 0.45, 0.62]}>
 							<sphereGeometry args={[0.15, 18, 12]} />
 						</mesh>
 						{missing.lArm ? null : (
@@ -673,14 +704,25 @@ export const Character: React.FC<CharacterProps> = ({
 						)}
 					</group>
 					{/* neck + head */}
-					<mesh position={[0, D.headY - D.hipY - 0.19, 0]} castShadow material={skinM}>
+					<mesh position={[0, D.headY - D.hipY - 0.19, 0]} castShadow material={detail ? creaseSkin(skinM) : skinM} scale={detail ? [1.22, 1, 1.18] : [1, 1, 1]}>
 						{chunky ? <cylinderGeometry args={[0.055, 0.062, 0.12, 6]} /> : <cylinderGeometry args={[0.045, 0.055, 0.1, 12]} />}
 					</mesh>
-					<group position={[0, D.headY - D.hipY - 0.05, 0]} rotation={[p.head.tilt, p.head.turn, 0]} scale={[1 / BUILD_W[build], 1, 1 / BUILD_W[build]]}>
+					<group position={[0, D.headY - D.hipY - 0.05, 0]} rotation={[p.head.tilt, p.head.turn, 0]} scale={[1 / BUILD_W[build] / (1 + (kit?.stretch ?? 0) * 0.5), 1 + (kit?.stretch ?? 0), 1 / BUILD_W[build] / (1 + (kit?.stretch ?? 0) * 0.5)]}>
 						<mesh castShadow receiveShadow material={skinM} scale={HEAD_SCALE[headShape]}>
 							<sphereGeometry args={[D.headR, 28, 22]} />
 						</mesh>
-						<Face expression={expression} glasses={glasses ?? o.glasses} blink={blink} nose={chunky && !missing.nose ? skinM : undefined} talk={talk} />
+						{kit?.paint ? <FacePaint opts={kit.paint === true ? paintFor(kit.seed ?? 'p') : kit.paint} scale={HEAD_SCALE[headShape]} /> : null}
+						{kit?.face ? (
+							<group>
+								<ActingFace rig={faceRigOf(kit.face, expression, talk)} skin={skinM} hair={hairM} blink={blink ? 1 : (kit.blink ?? 0)} glasses={glasses ?? o.glasses} />
+								{chunky && !missing.nose ? <Face expression="neutral" nose={skinM} noFace /> : null}
+							</group>
+						) : (
+							<Face expression={expression} glasses={glasses ?? o.glasses} blink={blink} nose={chunky && !missing.nose ? skinM : undefined} talk={talk} />
+						)}
+						{kit?.sculpt ? <SculptedHair style={kit.sculpt} color={hairColor ?? '#1E1A18'} seed={kit.seed} /> : null}
+						{kit?.beard ? <VolumeBeard kind={kit.beard} color={hairColor ?? '#1E1A18'} seed={kit.seed} /> : null}
+						{uni?.hat}
 						{headProp}
 						{hairStyle === 'short' ? (
 							<mesh position={[0, 0.035, -0.012]} rotation={[-0.35, 0, 0]} material={hairM} scale={[0.99, 0.82, 1]}>
@@ -688,7 +730,7 @@ export const Character: React.FC<CharacterProps> = ({
 							</mesh>
 						) : null}
 						<HairExtra style={hairStyle} m={hairM} hat={hatColor} />
-						<FacialHair kind={facial} m={hairM} />
+						<FacialHair kind={kit?.beard ? 'none' : facial} m={hairM} />
 						{hairStyle === 'bun' ? (
 							<group>
 								<mesh position={[0, 0.03, -0.015]} rotation={[-0.45, 0, 0]} material={hairM} scale={[1, 0.85, 1]}>

@@ -836,3 +836,219 @@ Everything below is measured at **30 fps**, with **1 unit = 1 m**. A hero is 1.8
 - **Showcase reel per step:** each area at day, golden hour and night, plus the overhead, rooftop and street-corner shots.
 - **Flicker scan:** one-frame pops (`flick.py`), loop seam SSIM ≥ 0.9, and the frame check (no wall or empty frames).
 - **Side-by-side:** stills next to reference frames, sent to the owner before any change goes into a posted Short.
+
+---
+
+## Build status (branch `look-overhaul`, built 11 Dec 2026)
+
+Built in the cloud without a GPU or a render browser, so no stills were rendered there. Every step passes
+`npx tsc --noEmit`. Each step lists the still commands to run on the PC (render with `--gl=angle`).
+All new looks are opt-in: Yawn, Breath and EngineEpisode keep their old look unless a scene passes the new props.
+
+### Step 1: colour, light and haze (items 11-16, 24-31) — built
+- **kit/Look3D.tsx:** `GRADES` (neutral, home, office, night, flashback, club, tv, morning, midday, golden, cityNight, lair)
+  with blue-purple shadow tints and a soft white cap; `ShotLights` (warm key from one side, cool fill, rim);
+  `ColorLight`, `TvGlow`, `LampGlow`, `ClubLights`, `softFlicker` (no one-frame pops); `ContactShadow`, `FeetShadows`;
+  `OFF_WHITE` (#E8E0D2), `offWhite()`, `tame()`; `GlowPanel` + `screenPicture()`, `NeonTube`, `LedWall`;
+  `GradientSky` + `SKY` (morning/midday/golden/night), `SunDisc`, `SunGlint`, `DistanceHaze`, `LightBeam`, `DustMotes`,
+  `CeilingHaze`; night city `LampPool`, `CarLights`.
+- **Stage3D (opt-in props):** `grade`, `lighting="shot"`, `keySide`, `lightTarget`, `haze`. A grade also turns on the
+  Polish post stack with the grade's colour (new `look` option in `PolishOpts`; neutral when unset).
+- **Showcase:** `LookShowcase` (home, office, TV glow, club, flashback, neon night, city midday).
+- **Stills (PC):** `node tools/stills.cjs LookShowcase out/look 0.4 40 115 190 265 340 415 490`
+
+### Step 2: faces and characters (items 1-10, 75, 77-78, 8M) — built
+
+- New `kit/Faces3D.tsx`. All of it is opt-in through the new `kit` prop on `Character`; without it every figure draws exactly as before.
+- Acting face (`kit.face`): eyeballs with pupils that look and dart, catchlights, real upper and lower lids (deadpan 50%, smug 40%, tired 65%, shock 0% with dot pupils), thick brows with height, angle and a single raised brow, and mouths (closed, small, O, talk, shout, yawn, grin, grimace, smirk, frown) with a dark inside, top teeth and a tongue. Puffed cheeks and a red flush for holding breath. `rigFor(mood)`, `mixRig(a, b, t)`.
+- Face timing helpers: `blinkAt` (seeded blinks every 2-6 s, 4 frames, never inside a stare range, optional double blink), `dartAt`, `takeAt` (big take: head stretch + eye pop, 3 up and 6 settle), `faceSquashAt` (15% squash on a slap with cheek wobble), `lipSyncRig` (jaw opens one frame before each stressed syllable).
+- Painted face (`kit.paint`): eye sockets, blush, freckles, stubble, lip line, nose-to-mouth creases and a warm crease under the chin. `paintFor('hero' | 'clean' | 'rough' | 'freckled' | seed)`.
+- 8 sculpted chunky hairstyles with a real hairline (`kit.sculpt`: quiff, swoop, afro, crop, waves, mohawk, mullet, topknot) and volume facial hair (`kit.beard`: full, chin, handlebar, scruff).
+- 10 uniforms (`kit.uniform`): SWAT, cop, nurse, doctor, chef, security, judge, pilot, construction, delivery. New `torsoProp` on `Character` for anything worn on the body.
+- Clothes and body detail (`kit.detail`): collar, belt with buckle, pocket lines, soft wrinkles, shoe soles and laces, broader shoulders, a thicker neck in a warmer crease tone, hands 15% bigger with a thumb.
+- Chewbert HD (`hd` on `Goat` / `Chewbert`): off-white fur with chunky fur clumps, darker muzzle, eyes 15% bigger with catchlights and lids (the sideways pupil stays), a beard tuft, new `yawn` and `shout` faces with teeth and tongue, seeded blinks. Same silhouette and bow tie, so he stays Chewbert.
+- The hero keeps his look: yellow tee, navy legs, short hair. The kit only adds the face and detail.
+- Showcase: `FacesShowcase` (old vs new hero talking, the acting face through 10 moods, hair + faces line-up, uniforms line-up, Chewbert old vs HD).
+- Stills on the PC: `node tools/stills.cjs FacesShowcase out/faces 0.4 40 91 139 163 235 283 375 450 490 520`
+- Checked: `npx tsc --noEmit` clean. Not rendered in the cloud, so the face proportions (lid caps, mouth sizes, paint placement) want one look on the PC before scenes adopt them.
+
+### Step 3: room props (section 4, rooms 4.1-4.12) — built
+
+- New `src/components/three/kit/RoomProps3D.tsx`: about 150 small generic props (metres, standing on y = 0, facing +Z), every moving part a pure function of frame, every sign made up (no brands, no real money or seals).
+- Bedroom, kitchen, living room, office, shop: one dressing group each, placed around the walls so the hero's spot and the ready camera moves stay clear. Opt-in: `<RoomSet kind="bedroom" ... dressed />`. Without `dressed` every existing scene renders exactly as before.
+- Bank hall, laundromat, museum (RoomsPlus) and courtroom (Tuesday3D): add `<BankDressing />`, `<LaundromatDressing />`, `<MuseumDressing />` or `<CourtroomDressing />` beside the set; each is fitted to that set's walls and furniture.
+- Classroom, bus and lift live inside episodes #52 and #50, which stay untouched, so they come as standalone kits for new scenes: `<ClassroomKit board="..." />`, `<BusKit route="..." stop />` (city scrolls past the windows, handles sway), `<LiftKit doors={0..1} floor="7" lit={[7]} />`.
+- See-through materials are shared, never rebuilt per frame. Blinking lights (router, CCTV, lasers) change on slow steady rhythms, never for a single frame.
+- Showcase: `DressedRoomsShowcase` (12 sets, 2 s each). Not rendered here; prop placement is checked in code only, so a few pieces may need nudging once seen.
+- Stills on the PC: `node tools/stills.cjs DressedRoomsShowcase out/rooms 0.4 40 100 160 220 280 340 400 460 520 580 640 700`
+
+### Step 4: movement basics (section 8, items 66-125 and the motion bible 8J-8X) — built
+
+New file `src/components/three/kit/Moves3D.tsx`, all opt-in and all pure functions of the frame with fixed seeds:
+
+- **Timing (8K):** `spring`, `wobble`, `snap` (1 frame anticipation, 2 frames to the pose, overshoot settle), `snapPose`, `beats` (hold-then-snap keys), `breathe` (moving holds), `beatBefore`, `reactDelay`, `rippleDelay`, `comedyThird`.
+- **Bodies (8L):** `gait` (walk, run, sprint, carry, sneak with arm swing opposite the legs, lean and bob), `walkLine` (distance-driven cycle so feet don't slide, two-step speed-up and slow-down), `skidStop`, `sitDown` (look back, chair slides 3 cm, cushion squash), `standUp`, `leadTurn` (eyes, then head, then body), `stepTurn`, `pickUp`, `carryHeavy`, `runBreath`.
+- **Reactions (75):** `reaction('shocked' | 'defeated' | 'smug' | 'panic' | 'disbelief' | 'faint')`.
+- **Hands (8N):** `GESTURES` and `gesture()`: stop, thumbs up, shrug, facepalm, count, finger guns, chef's kiss, slow clap, phone, cup.
+- **Big gags (8O):** `plankFall` (90° in 14 frames, one bounce), `slip`, `wallSplat` (hold 8, slide 1.5 m), `launchArc` (1.3x gravity, slow spin, trailing limbs, squash landing) and `landFrame`.
+- **Chewbert (8P):** `goatWalk4` (24-frame four-beat walk), `villainWalk` (0.5 m/s, head level), `hindStand` + `<GoatStand>`, `lensStare`, `chewAt`, `earFlick`, `goatEat`.
+- **Secondary (8T):** `follow` (spring lag, damping 0.6) and `<Dangle>`.
+- **Effects (8C, 8R, 8U):** `<Puffs>` (grow in 4 frames, fade over 12), `<DustRing>`, `<SpeedLines>`, `<SoundWord>`, `<Steam>`, `<CartoonFire>`, `<Sparks>`, `<ScreenCrack>`, `<WoodBreak>`, `<SkidMarks>`, `<FlutterBills>` (1.2 m/s, rock ±30°, bent in two, slide on landing, generic green notes), `<BouncingCoins>` (45 % bounce, roll and spiral flat).
+- **Vehicles (8S):** `drive` (speed-up, cruise, brake, nose lift and dip blended over 6 frames, stop rock, wheel spin), `turnLean`, `<Suspended>`.
+- **Crowds (8V):** `crowdCue` (distance ripple plus scatter), `crowdPose` (cheer, clap, point, phones, flinch, faint), `idlePose` (never statue-still).
+- **Camera (8W):** `kick` (2-3 % push, eased back over 6 frames), `bigShake` (low frequency, decays).
+- **Physics tables (8J):** `MASS`, `BOUNCE`, `FRICTION`, `transfer`, `asleep`.
+
+Showcase composition `MovesShowcase` (16 cards, 2.5 s each). Checks: `npx tsc --noEmit` clean; a frame-by-frame script over the main moves found no one-frame jumps (a car's nose pitch jump at the brake was found and fixed). No renders here; stills on the PC:
+
+```
+node tools/stills.cjs MovesShowcase out/moves 0.4 41 116 200 328 488 601 676 760 841 925 1015 1096 1171 1246 1321 1396 1471 1560
+```
+
+### Step 5: streets and city life (section 6A-6D, items 24-53) — built
+
+New file `src/components/three/kit/Streets3D.tsx`, all opt-in, pure functions of the frame with fixed seeds. A street runs along X with the road on z = 0 and building fronts facing +Z.
+
+- **6A light:** `<CitySky time>` (blue-to-pale gradient dome for morning, midday, golden, night), `<SunDisc>`, `<GlassGlint>` (swells and fades over 40 frames), `<LightPool>` (lamp, headlight and shop-window light on the ground without extra real lights), `cityGrade(time)` picks the matching colour grade.
+- **6B buildings:** `FACADE_COLORS` (12 colours), `JOKE_SHOPS` (LOANS 4 GOATS, BROKE BURGER, BANK OF NOPE and more), `facadeTexture` (brick, concrete, glass or plaster with a window grid; by day curtains, blinds, plants and the odd person; at night about 40 % of windows lit warm or cool), `<Storefront>` (striped awning, sign, glass, stocked shelves, door, OPEN sign), `<RoofKit>` (AC units with turning fans, vents, antenna, dish, roof door, thick railings, optional solar, helipad, pigeons), `<FireEscape>`, `<Balcony>`, `<WindowAC>`, `<Drainpipe>`, `<StreetBuilding>` (all of it in one line, with a cheap `far` version) and `<BuildingRow>`.
+- **6C streets:** `<Road>` (grain, patches, double yellow, lane dashes, bike lanes, manholes, kerb drains), `<LaneArrow>` with stop line, `<Crosswalk>`, `<Sidewalk>` (raised kerb, tiles, cracks, gum, ramps with yellow tactile pads), `lightPhase` + `<TrafficLight>` (lamps fade over 3 frames), `<WalkSignal>`, `<StopSign>`, `<StreetNameSign>`, `<StreetBench>`, `<RecycleBin>`, `<NewspaperBox>`, `<Hydrant>`, `<BikeRack>` with bikes, `<ParkingMeter>`, `<Bollard>`, `<PhoneBooth>`, `<BusStop>` with an ad, `<PlanterTree>` (3 shapes, 2 greens, gentle sway), `<Bush>`, `<FlowerBox>`, `<GrassStrip>`, `<PolesAndWires>` (thick sagging wires that won't shimmer), `<ParkedCars>`, `<StreetLight>`, `<Leaves>`, `<PaperCup>`, `<HoleBarrier>`, `<Scaffolding>`.
+- **6D life:** `<SidewalkLife>` (walkers both ways on phones, with bags, dogs on leads, joggers, kids; each fades in and out over 3 m at the loop ends so nobody pops), `trafficSim` + `<StreetTraffic>` (cars speed up, keep their gap, stop at amber or red and go on green; simulated from frame 0 so it never jumps; brake lights when slow), `<Van kind>` (delivery, food truck, police, ambulance, fire truck, garbage truck, ice cream truck, bus, taxi; siren bars alternate smoothly, never strobe), `<DeliveryScooter>`, `<Clouds>`, `<Plane>`, `<Helicopter>` (soft rotor disc, slow blades), `<Blimp>`, `<SpinningSign>`, `<ManholeSteam>`, `<VendorFlip>`, `StreetFlag`, and `streetMoment` (the whole street freezes, stares, runs, cheers or turns together, cued by distance with scatter; pass `moment` to `SidewalkLife`).
+
+Showcase composition `StreetsShowcase` (11 cards, 3 s each, one street): midday, golden hour, night, storefronts, rooftops, red means stop, city vehicles, sky life, street furniture, everyone runs, everyone stares. Checks: `npx tsc --noEmit` clean; a frame-by-frame script found no jumps in traffic (largest step 0.37 m at 11 m/s), no car crossing the stop line on red, walkers moving at most 0.1 m a frame with fades of at most 0.05 a frame, and traffic lamps changing over 3 frames (the red lamp popped off at the end of its cycle; fixed). No renders here; stills on the PC:
+
+```
+node tools/stills.cjs StreetsShowcase out/streets 0.4 45 135 225 315 405 495 585 675 765 855 945
+```
+
+### Step 6: city areas, speed and presets (section 6E-6F, items 54-65) — built
+
+New file `src/components/three/kit/Areas3D.tsx`, all opt-in:
+
+- **Areas (6E):** `<Downtown>` (glass and concrete towers, a plaza with a fountain, benches and walkers, `BANK OF NOPE`, a `<StockExchange>` with a scrolling made-up ticker, steady traffic), `<OldTown>` (brick walk-ups with fire escapes both sides of a narrow two-lane street, wires zig-zagging overhead, corner shops, parked cars), `<SuburbPlus>` (the existing suburb plus driveways with cars, `<Sprinkler>`, `<BasketballHoop>`, `<GardenGnome>`), `<Park>` (paths, a duck pond with paddling ducks, `<Playground>` with a moving swing and seesaw, `<PicnicTable>`, `<HotDogStand>`, joggers looping the path, instanced trees), `<Waterfront>` (the existing beach, a seawall and promenade, a pier on piles with lamps, bobbing `<Boat>`s, a `<Lighthouse>` whose beam sweeps slowly at night), `<IndustrialPlus>` (the existing yard plus a moving `<Train>`, a `<GantryCrane>` lifting a container, `<ContainerStacks>`, a `<Junkyard>`), `<HighwayPlus>` (six lanes of fast traffic, an `<Overpass>` with its own traffic, an `<ExitSign>` gantry, a `<TollBooth>` with arms that lift smoothly), `<Landmarks>` (city hall with steps and a dome via `<ColumnHall>`, a `<Mall>` with a full car park, a `<TVStation>` with a lattice mast), `<Airport>` (runway, terminal, control tower, parked `<Jet>`s and one taking off on a loop; the stadium is already in Venues3D).
+- **Speed (6F 62-63):** `<Instanced>` (any number of boxes, cylinders, spheres or cones in one draw call, colour per copy), `<InstancedTrees>`, `<InstancedCars>`, `nearCam` and `<AutoLod>`; areas pass the camera so far towers switch to the cheap `far` version.
+- **No shimmer (6F 64):** wires are 3 cm tubes, railings 5 cm, lane lines and paths drawn wide; nothing thinner than a pixel at 20 m.
+- **No pops at loop ends:** cars, scooters and trains now slide down out of sight at the ends of their loops, clouds and the sky plane shrink away, the airport jet fades in and out; nothing appears or vanishes in one frame.
+- **Presets (6F 65):** `<CityBlock area="oldtown" time="night" frame={frame} cam={camPos} />` for `main`, `downtown`, `oldtown`, `suburb`, `park`, `waterfront`, `industrial`, `highway`, `landmarks`, `airport`; `AREA_CAMS[area]` gives a starting camera and `areaGrade(area, time)` the colour grade.
+
+Showcase composition `AreasShowcase` (10 cards, 3 s each, one `CityBlock` line each). Checks: `npx tsc --noEmit` clean; frame-by-frame script: airport jet at most 1.2 m a frame (36 m/s), toll arms 0.12 a frame, highway traffic 0.8 m a frame at 24 m/s, no jumps. No renders here; stills on the PC:
+
+```
+node tools/stills.cjs AreasShowcase out/areas 0.4 45 135 225 315 405 495 585 675 765 855
+```
+
+### Step 7: new buildings (section 5.1-5.6 and 6B item 37) — built
+
+New files `src/components/three/kit/Interiors3D.tsx` and `src/components/three/kit/Exteriors3D.tsx`, all opt-in:
+
+- **Interiors (5.1-5.6):** six open-front sets at human scale (16 x 12 x 4.5 m, camera from +Z), one line each: `<Interior kind="casino" frame={frame} />`. `INTERIORS[kind]` gives the hero's spot and facing, a backdrop colour and two camera moves (wide, close).
+  - `<Hospital>`: ward beds with patients, `<HeartMonitor>` with a sweeping trace (and a `flatline` frame), IV stands, swaying curtains, gurney, crash cart, wheelchairs, lit X-ray box, a GET WELL balloon, nurses' station, TAKE A NUMBER with NOW SERVING counting up, waiting chairs, vending machine, QUIET PLEASE, numbered doors, sanitiser and the clipboard bill.
+  - `<Casino>`: rows of `<SlotMachine>`s (chase lights, reels that stop one by one, a lever), `<RouletteTable>` (the wheel spins, the ball circles, drops and rides the wheel with no jump), poker and blackjack `<CardTable>`s with a dealer in a vest, cashier cage, a JACKPOT number rolling up, bar, VIP rope, patterned red carpet, chandeliers, mirrored pillars, a gold statue, dome camera, NO CLOCKS.
+  - `<FastFood>`: tills with staff, lit menu board, kiosk, ORDER number screen, bell and bags, NOW HIRING, `<Fryer>` with bubbling oil and a basket that lifts, grill with smoke, soda fountain, trays, sauces, drive-through window with a headset, booths, ball pit, burger mascot, THANK YOU bin with a swinging flap, wet-floor sign, checker floor.
+  - `<Gym>`: `<Treadmill>`s (one with a runner dripping sweat), bench press, squat rack, pull-up bar, swinging punching bag, turning fan, dumbbell rack, plates, kettlebells, mats, mirror wall, rubber floor, NO PAIN NO GAIN poster, speaker, sports TV, front desk with a card scanner that glows, towels, lockers, fountain, protein bar.
+  - `<Terminal>`: check-in desks with belts, a `<DeparturesBoard>` whose rows flip one at a time, trolleys, security belt and arch, a `<Carousel>` with suitcases going round, LOST BAGGAGE, gate desk and joined seats, charging post, duty-free, coffee, a moving walkway, windows onto parked jets, a pilot, crew and a cleaner walking loops.
+  - `<NewsStudio>`: curved news desk with GOAT NEWS, two anchors, headline screens, a seamless scrolling ticker, weather map, green screen, `<StudioCamera>`s with tally lights, teleprompter, light grid, boom mic, cables, ON AIR light, control room behind glass with a director in headphones, makeup mirror, a `<WallClock>` with moving hands.
+  - Patterned floors are drawn once and cached: `floorMat('lino' | 'checker' | 'carpet' | 'rubber' | 'terrazzo' | 'tile' | 'studio')`.
+- **Exteriors (6B 37):** street-scale buildings that drop into `CityBlock` / `MainStreet`: `<GlassTower tint="blue" | "green">`, `<LandmarkTower>` (stepped, with a spire, lit ledges and a slow red light at night), `<OfficeBlock logo="NOPE CORP">` (revolving door, planters), `<WalkUps>`, `<HospitalBuilding>` (red cross, EMERGENCY bay, ambulance), `<PoliceStation>` (blue lamps, patrol cars, flag), `<FireStation>` (bay doors that roll up with `open`, a truck that rolls out with `rollOut`), `<School>` (clock, flag, fence, bus, kids), `<Church>` (steeple, bell that swings with `ring`, round coloured window), `<ParkingGarage>` (decks with cars, ramp, barrier arm, price sign), `<DriveThru>` (a queue of cars that creeps forward a car length at a time, glowing speaker box, OPEN LATE pole sign), `<GasStation>` (canopy lights, pumps, a customer, a price board that creeps up). One line each: `<Exterior kind="fire" frame={frame} night />`; `EXTERIOR_CAMS[kind]` gives a street-height camera. Windows use the shared cached facade textures (`facadeMat` is now exported from Streets3D; nothing else there changed).
+- **No pops:** blinking things fade over several frames (beacons, chase lights, card scanner, bin flap); the departures board changes a row's words at the thinnest point of its flip; cars leaving the drive-through queue slide down out of sight; grill smoke grows and shrinks to nothing.
+
+Showcase composition `BuildingsShowcase` (19 cards, 3 s each: six interiors with the hero standing in each, then 13 exteriors, the last three at night). Checks: `npx tsc --noEmit` clean; frame-by-frame script: roulette ball at most 0.07 m a frame, drive-through cars at most 0.24 m a frame with no jumps above ground, departures board text only changes while a row is folded. No renders here; stills on the PC:
+
+```
+node tools/stills.cjs BuildingsShowcase out/buildings 0.4 45 135 225 315 405 495 585 675 765 855 945 1035 1125 1215 1305 1395 1485 1575 1665
+```
+
+### Step 8: THE GOAT VAULT lair (section 5.7, items 1-46) — built
+
+- `kit/Lair3D.tsx`: lair materials (gold-vein rock texture, black marble, gold, velvet, hay), inside-facing room boxes
+  with an open front, `Gilded` (turns any prop to gold), henchgoats (hard hat, headset, lab coat, typing, cheering on
+  their hind legs), the outside (`GoatMountain`: carved goat head with glowing eyes and a hangar-door mouth, a goat on
+  the peak against the moon; `PettingZoo`: FREE HUGS sign, trough that lifts to show the slide), zone 1 `GrandHall`
+  (Hay Throne of gold bars with coin steps and Chewbert in a tilted crown, Money Mountain with sliding notes and the
+  money chute, chained YOU 0 | GOAT N flip-digit scoreboard with sweeping beams, six banners, gold statues, gold-coin
+  moat with drawbridge, gold under-light, purple-red torches, white spot on the throne, dust and ceiling haze), zone 2
+  `DealRoom` (glossy desk, banker's lamp, contracts, unrolling scroll, chained pen, two-way mirror with goats behind,
+  trophy case, red button and the trap door the hero falls through), zone 3 `ControlRoom` (30 CCTV screens with
+  TARGET: YOU, city map table with goat markers and the YOU: $0 tablet, headset goats typing, lab-coat goat, the two
+  levers, spinning alarm and CHA-CHING sign) and the easter eggs 33-39 (dartboard, PAYDAY calendar, cash vending
+  machine, RULE 1 sign, portrait wall, monocle painting, hamster wheel that powers a bulb).
+- `kit/LairZones3D.tsx`: zone 4 `MoneyFactory` (conveyor into a goat-mouth shredder, GOAT BUCKS presses, coin sorters,
+  forklift goats, catwalk patrol, pipes, steam and MAX GREED gauges), zone 5 `VaultZone` (building-size round door with
+  a goat-horn handle and lock rings that unlock and swing open, coin pool with a diving board and a splash, YOU / ALSO
+  YOU / YOU AGAIN safe walls, swaying red laser grid), zone 6 `Hangar` (Goat Mobile, Goat Copter with hay net, Goat
+  Rocket TO THE MOON that launches through a sliding roof, chasing runway lights), the arrival dive (`ArrivalDive` set
+  plus `diveCam(u)` camera path through the mouth, down the tunnel and the shaft of falling bills into the hall),
+  `LAIR_CAMS` (outside, entrance, throne wide, throne close, deal desk, control wall, factory, vault door, hangar),
+  `LAIR_SKY`, and the one-liner `<GoatVault zone=... frame=... />` with event props `turnAt`, `tickAt`, `cheerAt`,
+  `moneyAt`, `lightsAt`, `trapAt`, `alarmAt`, `unlockAt`, `diveAt`, `launchAt`.
+- Animations 40-46 are all start-frame events with eased motion; loops (conveyor bills, press sheets, coins, steam,
+  shaft bills, sliding notes) fade before they restart. Checked in code for single-frame jumps (diver, forklift turns,
+  rocket rumble, bundle drop, bill fades). Existing episodes are unchanged; everything here is opt-in.
+- Showcase: `LairShowcase` (13 cards, 55 s). Stills on the PC:
+  `node tools/stills.cjs LairShowcase out/lair 0.4 60 200 280 330 390 480 600 720 830 990 1100 1200 1320 1450 1600`
+
+### Step 9: the 30 city animations (section 7) — built
+
+- **Shared tools** (`kit/CityFX3D.tsx`): a 7×7-block city (`cityLayout`, hero's house in the block south of centre) drawn by `<FxCity>` with instanced window shells, roofs, signs, lamps, trees, people, cars, birds and rooftop billboards. Everything is driven by a `CityFx` rule set: per-building windows/signs/height/tilt, per-lamp light, per-person look-up/turn/run/cheer/yawn/goat, per-lane traffic speed, billboards flipping to a poster. Walking and traffic speeds are integrated (`cumul`), so a freeze or a jam never makes anyone jump. Ripples use `wave(distance, frame, at, speed, soft)`. Sky layers: `MoneyRain`, `CoinFlood`, `Fireworks`, `Weather` (rain/snow).
+- **The thirty** (`kit/CityAnims3D.tsx`, `CITY_ANIMS` 1-30, `<CityAnim id frame start>`, `cityAnimCam`, `cityAnimLight`): blackout (hero's window last), lights on, power surge, everyone looks up (a giant gold coin), everyone turns to the hero, freeze, stampede, city applause (windows pulse), everyone yawns, goat takeover, traffic jam ripple, all-red/all-green, evacuation (police, ambulance, fire, buses with sirens), helicopter swarm with searchlights, money rain, money flood (cars and people float), bank run queues, prices ticking up, windows exploding outward with a shock ring, earthquake (sway grows with height, dust), sinking, the hero's house rising 160 m, tornado (car, cash and a cow in orbit), giant Chewbert eating the top off a tower in three bites, fireworks, billboard takeover, instant snow (roofs and streets whiten), day to night in two seconds, 2010 to 2026 time-lapse (in-world year sign, buildings go up, a few knocked down and rebuilt, trees grow), and the zoom-out from the street to the whole Earth with a beacon on the house.
+- **No pops**: every change is a ramp, a wave or a smooth oscillation. Code check of all 30 per frame: windows/lamps/signs change at most 0.25 per frame (0.41 in the power-surge flutter, a smooth sine), crowd poses at most 0.19, building heights at most 0.24, cameras smooth, the zoom-out grows by at most 9.4% distance per frame. Nobody vanishes (the tornado makes people run; cars stop). Fireworks add soft coloured light, never white flashes. The freeze stops walkers and cars over three frames on purpose.
+- **Sound**: the traffic jam's honks, sirens, applause and the bites are left to the sound pass.
+- **Opt-in**: nothing existing changed; showcase `CityAnimsShowcase` (30 cards, 3830 frames).
+
+Stills on the PC (one frame two-thirds into each card):
+
+```
+node tools/stills.cjs CityAnimsShowcase out/cityanims 0.4 79 199 319 439 559 679 799 919 1039 1159 1279 1399 1539 1669 1789 1909 2029 2149 2269 2389 2529 2659 2799 2949 3099 3229 3349 3469 3602 3769
+```
+
+### Overhaul fixes (docs/OVERHAUL_FIXES.md, after the first PC render) — built 12 Dec 2026
+
+One commit per group on `look-overhaul`. Each commit message says what the frames should now show.
+
+- **0. Sky crash:** GradientSky's fragment shader had `#include <colorspace_fragment>` on the same line as code; it is on
+  its own line now. No other new ShaderMaterial uses an include.
+- **1.1-1.3 Chewbert HD:** the two goats stood outside the portrait frame; now old and HD stand side by side at the same
+  scale, full body, about 60% of the frame height, same horns, ears, proportions and green bow tie.
+- **2.1 Old vs New:** both heroes side by side with about 10% margins, framed from the knees up (waist-up would cut them
+  at the sides in a 9:16 frame).
+- **2.2 Acting face:** the 10 moods each held 0.8 s (24 frames), easing into each over 5 frames.
+- **2.3 Line-ups:** hair and uniform line-ups stand on raised risers (back rows 0.42 m and 0.84 m higher) with the
+  camera pulled back, so no row hides another.
+- **3.1-3.9 Moves:** every card plays on a still Old Town street set (plaza, shopfronts, road, benches, lamps, trees); a
+  follow camera keeps the subject at about half the frame height; each move is timed anticipation 0-0.5 s, move
+  0.5-1.8 s, settle after; the launch arc is followed; reactions and gestures are one hero, one at a time, held 1 s
+  and eased into each other; effects split into FIRE + STEAM and SPARKS + CLANG; breakage split into WOOD BREAK and
+  SCREEN CRACK, each centred; the villain walk shows Chewbert alone (no overlap); the car is filmed from the side at a
+  3/4 angle doing speed-up, nose-dip brake and stop rock; the crowd stands in rows going back. 18 cards.
+- **4.1 Haze:** `haze` is now a linear range: clear to 20 m, at most 25% at 100 m, fully hazed only at 400 m and beyond;
+  cameras far from their subject get less haze (scaled by 120 / distance past 120 m), so aerials stay clear.
+- **4.2 Midday:** saturation 1.15 -> 1.26, contrast 1.05 -> 1.09.
+- **4.3 Golden hour:** about half the old strength; the Old Town midday card keeps the old look as grade `oldtown`.
+- **4.4 CityAnims 2010 TO 2026 and RISING:** clear under the new haze.
+- **4.5 CITY MIDDAY:** the hero fills about half the frame height in front of the buildings.
+- **5.1 LIFT:** filmed from inside the car, with a ceiling light; hero by the button panel, floor display over the door.
+- **5.2 CLASSROOM:** camera raised to 2.9 m; the hero stands beside the board.
+- **5.3 CITY VEHICLES and SKY LIFE:** camera between two poles and two lamps, in front of the pole line.
+- **5.4 LANDMARK:** floodlit from below on every face, lit windows, glowing upper ledges and spire.
+- **5.5 THE MOUNTAIN and THE DIVE:** moonlit blue rim and fill, 18 lit windows on the slopes, a glow along the mouth door.
+- **6.1 CLUB:** near-white key so skin stays natural; colour in the fill, rim and beams, which sweep round the subject.
+- **6.2 CHURCH and FIRE STATION:** covered by 4.3.
+- **6.3 GYM:** the wide shot starts at 6.6 m, so the hero is in the middle distance.
+- **6.4 NEWSROOM:** higher, centred camera that holds both screens and the whole GOAT NEWS sign; teleprompter moved aside.
+- **6.5 PRICES UP:** five shoppers near the camera who watch the boards and turn to camera, shocked, as prices run away.
+- **6.6 Captions:** drawn only inside the showcase compositions; no episode imports a showcase.
+- **7. Checks:** `tsc` clean. Yawn, Breath and EngineEpisode pass neither `haze` nor `grade` and use none of the changed
+  kits (Look3D grades, Areas3D, CityAnims3D, Exteriors3D, Interiors3D, Lair3D, LairZones3D), so they render as before;
+  Stage3D's only change is inside the `haze` branch. Every new change eases over 3 or more frames.
+
+Stills for the changed showcases on the PC:
+```
+node tools/stills.cjs FacesShowcase out/faces 0.4 40 91 139 163 235 283 375 450 490 520
+node tools/stills.cjs MovesShowcase out/moves 0.4 41 116 200 328 488 601 676 760 841 925 1015 1096 1171 1246 1321 1396 1471 1560
+node tools/stills.cjs LookShowcase out/look 0.4 40 115 190 265 340 415 490
+node tools/stills.cjs DressedRoomsShowcase out/rooms 0.4 40 100 160 220 280 340 400 460 520 580 640 700
+node tools/stills.cjs StreetsShowcase out/streets 0.4 45 135 225 315 405 495 585 675 765 855 945
+node tools/stills.cjs AreasShowcase out/areas 0.4 45 135 225 315 405 495 585 675 765 855
+node tools/stills.cjs BuildingsShowcase out/buildings 0.4 45 135 225 315 405 495 585 675 765 855 945 1035 1125 1215 1305 1395 1485 1575 1665
+node tools/stills.cjs LairShowcase out/lair 0.4 60 200 280 330 390 480 600 720 830 990 1100 1200 1320 1450 1600
+node tools/stills.cjs CityAnimsShowcase out/cityanims 0.4 79 199 319 439 559 679 799 919 1039 1159 1279 1399 1539 1669 1789 1909 2029 2149 2269 2389 2529 2659 2799 2949 3099 3229 3349 3469 3602 3769
+```

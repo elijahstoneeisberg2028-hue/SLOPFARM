@@ -96,8 +96,29 @@ export const Leaf: React.FC = () => (
 );
 
 /* ───────────── the goat (≈ 0.85 m to the top of the horns, faces +Z) ───────────── */
-export type GoatFace = 'neutral' | 'smug' | 'shocked' | 'chew' | 'deadpan';
-export const Goat: React.FC<{frame?: number; face?: GoatFace; headTurn?: number; headTilt?: number; mouth?: React.ReactNode; helmet?: boolean; walk?: number; blink?: boolean}> = ({frame = 0, face = 'neutral', headTurn = 0, headTilt = 0, mouth, helmet = false, walk = 0, blink = false}) => {
+export type GoatFace = 'neutral' | 'smug' | 'shocked' | 'chew' | 'deadpan' | 'yawn' | 'shout';
+/** LOOK OVERHAUL (item 10, opt-in): Chewbert in HD. Off-white fur with chunky fur clumps, a darker muzzle, eyes 15%
+ *  bigger with real lids and catchlights (the sideways pupil stays), a beard tuft, and open yawn/shout mouths.
+ *  `look` points the pupils (-1..1). Same goat, same silhouette: identity kept. */
+export type GoatHD = {look?: [number, number]; lid?: number};
+const HD = {
+	fur: new THREE.MeshStandardMaterial({color: new THREE.Color('#E8E0D2'), roughness: 0.92, flatShading: true}),
+	furShade: new THREE.MeshStandardMaterial({color: new THREE.Color('#CFC5B3'), roughness: 0.95, flatShading: true}),
+	muzzle: new THREE.MeshStandardMaterial({color: new THREE.Color('#D3C6B4'), roughness: 0.8}),
+	inside: new THREE.MeshStandardMaterial({color: new THREE.Color('#3A1218'), roughness: 0.8}),
+	tongue: new THREE.MeshStandardMaterial({color: new THREE.Color('#C8505A'), roughness: 0.6}),
+	teeth: new THREE.MeshStandardMaterial({color: new THREE.Color('#E3D9C2'), roughness: 0.4}),
+	shine: new THREE.MeshBasicMaterial({color: new THREE.Color('#FFFFFF')}),
+};
+const FurClump: React.FC<{p: Vec3; s: number; r?: Vec3; shade?: boolean}> = ({p, s, r = [0, 0, 0], shade}) => (
+	<mesh position={p} rotation={r} scale={[s, s * 0.7, s * 1.2]} material={shade ? HD.furShade : HD.fur} castShadow>
+		<icosahedronGeometry args={[1, 0]} />
+	</mesh>
+);
+export const Goat: React.FC<{frame?: number; face?: GoatFace; headTurn?: number; headTilt?: number; mouth?: React.ReactNode; helmet?: boolean; walk?: number; blink?: boolean; hd?: boolean | GoatHD}> = ({frame = 0, face = 'neutral', headTurn = 0, headTilt = 0, mouth, helmet = false, walk = 0, blink = false, hd}) => {
+	const H: GoatHD | undefined = hd === true ? {} : hd || undefined;
+	const bodyM = H ? HD.fur : BL.goat;
+	const open = face === 'yawn' ? 1 : face === 'shout' ? 0.8 : 0;
 	const legs: Array<[number, number, number]> = [
 		[-0.11, 0.22, 0],
 		[0.11, 0.22, Math.PI],
@@ -119,41 +140,88 @@ export const Goat: React.FC<{frame?: number; face?: GoatFace; headTurn?: number;
 				</group>
 			))}
 			{/* body */}
-			<mesh position={[0, 0.52, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 1, 0.9]} material={BL.goat} castShadow receiveShadow>
+			<mesh position={[0, 0.52, 0]} rotation={[Math.PI / 2, 0, 0]} scale={[1, 1, 0.9]} material={bodyM} castShadow receiveShadow>
 				<capsuleGeometry args={[0.16, 0.36, 8, 16]} />
 			</mesh>
 			{/* tail */}
-			<mesh position={[0, 0.62, -0.36]} rotation={[-0.9, 0, 0]} material={BL.goat}>
+			{H ? (
+				<group>
+					{Array.from({length: 9}, (_, i) => (
+						<FurClump key={i} p={[((i % 3) - 1) * 0.09, 0.66 - (i % 2) * 0.03, -0.26 + Math.floor(i / 3) * 0.2]} s={0.06} r={[i * 0.7, i, 0]} />
+					))}
+					{[-1, 0, 1].map((k) => (
+						<FurClump key={`c${k}`} p={[k * 0.05, 0.47, 0.33]} s={0.05} r={[k, 0.5, 0]} shade />
+					))}
+				</group>
+			) : null}
+			<mesh position={[0, 0.62, -0.36]} rotation={[-0.9, 0, 0]} material={bodyM}>
 				<coneGeometry args={[0.04, 0.12, 8]} />
 			</mesh>
 			{/* neck + head */}
-			<mesh position={[0, 0.7, 0.3]} rotation={[0.55, 0, 0]} material={BL.goat} castShadow>
+			<mesh position={[0, 0.7, 0.3]} rotation={[0.55, 0, 0]} material={bodyM} castShadow>
 				<cylinderGeometry args={[0.07, 0.09, 0.24, 10]} />
 			</mesh>
 			<group position={[0, 0.84, 0.36]} rotation={[headTilt, headTurn, 0]}>
-				<mesh position={[0, 0, 0.04]} rotation={[0.35, 0, 0]} scale={[0.85, 0.9, 1.35]} material={BL.goat} castShadow>
+				<mesh position={[0, 0, 0.04]} rotation={[0.35, 0, 0]} scale={[0.85, 0.9, 1.35]} material={bodyM} castShadow>
 					<sphereGeometry args={[0.1, 16, 12]} />
 				</mesh>
 				{/* muzzle */}
-				<mesh position={[0, -0.05 + chew, 0.15]} scale={[0.8, 0.7, 1]} material={BL.goat}>
+				<mesh position={[0, -0.05 + chew - open * 0.03, 0.15]} scale={[0.8, 0.7, 1]} material={H ? HD.muzzle : BL.goat}>
 					<sphereGeometry args={[0.065, 14, 10]} />
 				</mesh>
+				{H && open > 0 ? (
+					<group position={[0, -0.075, 0.19]} rotation={[0.3, 0, 0]}>
+						<mesh scale={[0.034, 0.02 + 0.03 * open, 0.02]} material={HD.inside}>
+							<sphereGeometry args={[1, 14, 10]} />
+						</mesh>
+						<mesh position={[0, 0.016 + 0.01 * open, 0.006]} scale={[0.026, 0.006, 0.01]} material={HD.teeth}>
+							<boxGeometry args={[2, 2, 1]} />
+						</mesh>
+						<mesh position={[0, -0.012 - 0.01 * open, 0.008]} scale={[0.022, 0.012, 0.012]} material={HD.tongue}>
+							<sphereGeometry args={[1, 10, 8]} />
+						</mesh>
+					</group>
+				) : null}
 				<mesh position={[0, -0.03, 0.205]} material={BL.nose}>
 					<sphereGeometry args={[0.018, 8, 6]} />
 				</mesh>
 				{/* beard */}
-				<mesh position={[0, -0.14 + chew, 0.13]} rotation={[Math.PI - 0.2, 0, 0]} material={BL.goatShade}>
+				<mesh position={[0, -0.14 + chew - open * 0.03, 0.13]} rotation={[Math.PI - 0.2, 0, 0]} material={H ? HD.furShade : BL.goatShade}>
 					<coneGeometry args={[0.03, 0.12, 8]} />
 				</mesh>
+				{H ? (
+					<group position={[0, -0.18 + chew - open * 0.03, 0.12]}>
+						<FurClump p={[0, 0, 0]} s={0.022} shade />
+						<FurClump p={[0.012, -0.025, 0.004]} s={0.016} r={[0.5, 0.3, 0]} shade />
+						<FurClump p={[-0.01, -0.04, 0]} s={0.013} r={[0.2, 1, 0]} shade />
+					</group>
+				) : null}
+				{H ? (
+					<group>
+						<FurClump p={[0, 0.085, 0.03]} s={0.045} r={[0.3, 0.4, 0]} />
+						<FurClump p={[0.035, 0.07, 0.07]} s={0.03} r={[0.8, 0.1, 0]} />
+						<FurClump p={[-0.035, 0.07, 0.07]} s={0.03} r={[0.1, 0.9, 0]} />
+					</group>
+				) : null}
 				{/* eyes: yellow with the famous sideways pupil */}
 				{[-1, 1].map((s) => (
-					<group key={s} position={[s * 0.068, 0.035, 0.085]} rotation={[0, s * 0.5, 0]} scale={eyeS}>
+					<group key={s} position={[s * 0.068, 0.035, 0.085]} rotation={[0, s * 0.5, 0]} scale={H ? [eyeS[0] * 1.15, eyeS[1] * 1.15, eyeS[2] * 1.15] : eyeS}>
 						<mesh material={BL.eyeY}>
-							<sphereGeometry args={[0.026, 12, 10]} />
+							<sphereGeometry args={[0.026, H ? 16 : 12, H ? 12 : 10]} />
 						</mesh>
-						<mesh position={[0, 0, 0.02]} material={BL.pupil}>
-							<boxGeometry args={[0.032, 0.008, 0.012]} />
+						<mesh position={H ? [(H.look?.[0] ?? 0) * 0.008, (H.look?.[1] ?? 0) * 0.006, 0.021] : [0, 0, 0.02]} material={BL.pupil}>
+							<boxGeometry args={[0.032, H && face === 'shocked' ? 0.005 : 0.008, 0.012]} />
 						</mesh>
+						{H ? (
+							<mesh position={[0.008, 0.009, 0.025]} material={HD.shine}>
+								<sphereGeometry args={[0.0045, 6, 5]} />
+							</mesh>
+						) : null}
+						{H && (H.lid ?? 0) > 0.02 && !blink ? (
+							<mesh rotation={[-0.2, 0, 0]} material={HD.furShade}>
+								<sphereGeometry args={[0.0275, 12, 8, 0, Math.PI * 2, 0, Math.PI * Math.min(0.95, H.lid ?? 0)]} />
+							</mesh>
+						) : null}
 					</group>
 				))}
 				{/* ears stick out sideways */}
