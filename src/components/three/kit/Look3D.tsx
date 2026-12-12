@@ -467,7 +467,7 @@ export const GradientSky: React.FC<{top?: string; horizon?: string; bottom?: str
 			uniforms: {top: {value: new THREE.Color(top)}, hor: {value: new THREE.Color(horizon)}, bot: {value: new THREE.Color(bottom ?? horizon)}},
 			vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
 			fragmentShader:
-				'uniform vec3 top; uniform vec3 hor; uniform vec3 bot; varying vec3 vP; void main(){ float y = vP.y; vec3 c = y > 0.0 ? mix(hor, top, pow(smoothstep(0.0, 0.6, y), 0.8)) : mix(hor, bot, smoothstep(0.0, -0.2, y)); gl_FragColor = vec4(c, 1.0); #include <colorspace_fragment>\n }',
+				'uniform vec3 top; uniform vec3 hor; uniform vec3 bot; varying vec3 vP; void main(){ float y = vP.y; vec3 c = y > 0.0 ? mix(hor, top, pow(smoothstep(0.0, 0.6, y), 0.8)) : mix(hor, bot, smoothstep(0.0, -0.2, y)); gl_FragColor = vec4(c, 1.0);\n#include <colorspace_fragment>\n}',
 		});
 		skyMats.set(k, m);
 	}
