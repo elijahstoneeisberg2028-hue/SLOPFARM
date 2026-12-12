@@ -164,7 +164,8 @@ const CARDS: Card[] = [
 	{
 		label: 'CITY VEHICLES',
 		time: 'midday',
-		cam: {p: [0, 1.6, 15], t: [0, 2, 0], fov: 55},
+		// fix 5.3: between two poles and two lamps, in front of the pole line, so nothing near the lens crosses the frame
+		cam: {p: [7.5, 1.6, 8.4], t: [6, 2, 0], fov: 55},
 		scene: (f, frame) => {
 			const kinds: VanKind[] = ['police', 'ambulance', 'fire', 'garbage', 'icecream', 'bus', 'food', 'delivery', 'taxi'];
 			return (
@@ -181,7 +182,8 @@ const CARDS: Card[] = [
 	{
 		label: 'SKY LIFE',
 		time: 'midday',
-		cam: {p: [0, 1.8, 14], t: [6, 34, -40], fov: 55},
+		// fix 5.3: same clear spot between the poles and lamps
+		cam: {p: [7.5, 1.8, 8.4], t: [13.5, 34, -40], fov: 55},
 		scene: (_f, frame) => (
 			<>
 				<Street time="midday" frame={frame} />

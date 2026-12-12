@@ -2,7 +2,7 @@
  * LOOK OVERHAUL step 3 showcase: every room dressed with its prop list (docs/LOOK_OVERHAUL.md section 4).
  * 12 cards, 2 s each, a slow push-in on each set with the hero standing in it:
  *   bedroom, kitchen, living room, office, shop (Rooms3D, `dressed`), bank, laundromat, museum (RoomsPlus + dressing),
- *   courtroom (Tuesday3D + dressing), classroom, bus, lift (standalone kits).
+ *   courtroom (Tuesday3D + dressing), classroom (hero at the board), bus, lift (filmed from inside the car).
  * Stills on the PC: node tools/stills.cjs DressedRoomsShowcase out/rooms 0.4 40 100 160 220 280 340 400 460 520 580 640 700
  */
 import React from 'react';
@@ -32,7 +32,7 @@ const room = (kind: RoomKind, mood: Mood, label: string): Card => ({
 });
 const cam = (position: Vec3, target: Vec3, fov = 48): Cam => ({position, target, fov});
 const push = (c: Cam, k = 0.85): Cam => ({...c, position: c.position.map((v, i) => c.target[i]! + (v - c.target[i]!) * k) as Vec3});
-const wideCard = (label: string, mood: Mood, c: Cam, spot: Vec3, set: Card['set']): Card => ({label, mood, stage: 'office', spot, facing: 0, from: c, to: push(c), set});
+const wideCard = (label: string, mood: Mood, c: Cam, spot: Vec3, set: Card['set'], facing = 0): Card => ({label, mood, stage: 'office', spot, facing, from: c, to: push(c), set});
 
 const CARDS: Card[] = [
 	room('bedroom', 'evening', 'BEDROOM'),
@@ -64,9 +64,24 @@ const CARDS: Card[] = [
 			<CourtroomDressing frame={f} />
 		</>
 	)),
-	wideCard('CLASSROOM', 'day', cam([0.6, 2.2, 6.6], [0, 1.0, -1.4]), [-1.6, 0, -2.0], (f) => <ClassroomKit frame={f} board="MONEY 101" />),
+	// fix 5.2: the hero stands at the front by the board, the camera is raised to look over the desks
+	wideCard('CLASSROOM', 'day', cam([0.8, 2.9, 5.8], [0.6, 1.2, -2.2], 40), [1.95, 0, -2.4], (f) => <ClassroomKit frame={f} board="MONEY 101" />, -0.1),
 	wideCard('BUS', 'day', cam([0.0, 1.65, 3.4], [-0.2, 1.3, -3.0], 56), [0.0, 0, 0.9], (f) => <BusKit frame={f} route="NEXT: BANK ST" stop={f % 60 > 30} />),
-	wideCard('LIFT', 'evening', cam([0.0, 1.45, 3.0], [0.0, 1.25, -0.4], 56), [0.0, 0, -0.1], (f) => <LiftKit frame={f} doors={0.85} floor="7" lit={[1, 7]} />),
+	// fix 5.1: the camera is inside the car, in the back corner, looking at the hero by the buttons with the floor
+	// display over the door; a ceiling light inside, since the shot's key light can't reach through the walls
+	wideCard(
+		'LIFT',
+		'evening',
+		cam([-0.6, 1.7, -0.58], [0.4, 1.55, 0.6], 80),
+		[0.3, 0, 0.22],
+		(f) => (
+			<>
+				<LiftKit frame={f} doors={0} floor="7" lit={[1, 7]} />
+				<pointLight position={[0, 2.2, 0]} color="#F4F7FF" intensity={7} distance={4} decay={1.5} />
+			</>
+		),
+		-2.3,
+	),
 ];
 export const DRESSED_ROOMS_SHOWCASE_FRAMES = PER * CARDS.length;
 

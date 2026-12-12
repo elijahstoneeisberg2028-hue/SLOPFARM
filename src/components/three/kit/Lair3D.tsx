@@ -282,6 +282,7 @@ export const GoatMountain: React.FC<{p?: Vec3; frame: number; night?: boolean; d
 						</mesh>
 					))}
 					{d > 0.05 ? <B p={[0, 0, -0.4]} s={[24, 9 * d, 0.2]} m={glow('#FFC24A', 0.8 * d)} shadow={false} /> : null}
+					{night ? <B p={[0, 0, 0.5]} s={[24, 0.5 + 0.3 * d, 0.2]} m={glow('#FFC24A', 0.9)} shadow={false} /> : null}
 				</group>
 				{/* beard of rock */}
 				<mesh position={[0, 34, faceZ(34) + 4]} rotation={[0, 0, Math.PI]} castShadow material={mc('#8A7A6A')}>
@@ -312,9 +313,28 @@ export const GoatMountain: React.FC<{p?: Vec3; frame: number; night?: boolean; d
 					<circleGeometry args={[42, 48]} />
 				</mesh>
 			) : null}
+			{night ? (
+				<>
+					{/* fix 5.5: a cold moonlit rim from behind and a soft blue fill on the face, so the mountain reads as a shape */}
+					<directionalLight position={[80, Hm + 160, -320]} color="#B4C8FF" intensity={2.2} />
+					<directionalLight position={[-60, Hm + 60, 260]} color="#7F93D8" intensity={0.45} />
+					{/* lit lair windows on the slopes either side of the head */}
+					{MTN_WINDOWS.map((w, k) => (
+						<group key={k} position={[Math.sin(w.a) * (faceZ(w.y) + 0.6), w.y, Math.cos(w.a) * (faceZ(w.y) + 0.6)]} rotation={[0, w.a, 0]}>
+							<B p={[0, 0, 0]} s={[w.w, w.w * 0.7, 0.4]} m={glow('#FFC86A', 0.75 + 0.25 * flicker(frame + k * 13))} shadow={false} />
+						</group>
+					))}
+					<pointLight position={[0, 46, faceZ(46) + 26]} color="#FFC24A" intensity={30 + 60 * d} distance={90} decay={1.4} />
+				</>
+			) : null}
 		</group>
 	);
 };
+/** Window spots on the mountain (angle round the cone, height, size), kept off the carved head. */
+const MTN_WINDOWS: Array<{a: number; y: number; w: number}> = Array.from({length: 18}, (_, k) => {
+	const side = k % 2 ? 1 : -1;
+	return {a: side * (0.6 + rnd('mtnw', k) * 0.5), y: 14 + rnd('mtnw', k + 40) * 46, w: 2.2 + rnd('mtnw', k + 80) * 1.6};
+});
 /** The hidden entrance: an ordinary petting zoo with a FREE HUGS sign; at `liftAt` the feeding trough lifts to show a slide down. */
 export const PettingZoo: React.FC<{p?: Vec3; frame: number; liftAt?: number}> = ({p = [0, 0, 0], frame, liftAt}) => {
 	const lift = liftAt === undefined ? 0 : smooth((frame - liftAt) / 24);

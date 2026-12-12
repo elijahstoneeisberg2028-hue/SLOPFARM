@@ -84,7 +84,8 @@ export const GlassTower: React.FC<{p?: Vec3; r?: number; w?: number; d?: number;
 		</group>
 	);
 };
-/** The landmark tower (37, tall): a stepped stone-and-glass tower that narrows into a long spire, lit at night. */
+/** The landmark tower (37, tall): a stepped stone-and-glass tower that narrows into a long spire. At night: floodlit
+ *  from below, lit windows, glowing upper ledges and spire (fix 5.4). */
 export const LandmarkTower: React.FC<{p?: Vec3; r?: number; night?: boolean; frame?: number; scale?: number}> = ({p = [0, 0, 0], r = 0, night = false, frame = 0, scale = 1}) => {
 	const steps = [
 		{w: 30, h: 60},
@@ -103,13 +104,27 @@ export const LandmarkTower: React.FC<{p?: Vec3; r?: number; night?: boolean; fra
 					<group key={k}>
 						<FacadeBox p={[0, y0, 0]} w={st.w} d={st.w} h={st.h} wall={k < 2 ? 'concrete' : 'glass'} color={k < 2 ? '#D9D0BE' : '#7FA6C4'} glass="#7FA6C4" night={night} seed={`lm${k}`} />
 						{/* stone setback ledge with a lit edge at night */}
-						<B p={[0, y, 0]} s={[st.w + 0.6, 0.6, st.w + 0.6]} m={night ? lit('#FFE2A8', 0.4) : mc('#E8E0D0')} />
+						<B p={[0, y, 0]} s={[st.w + 0.6, 0.6, st.w + 0.6]} m={night ? lit('#FFE2A8', k >= 3 ? 1 : 0.6) : mc('#E8E0D0')} />
 					</group>
 				);
 			})}
-			<Cyl p={[0, y + 22, 0]} rt={0.25} rb={2.2} h={44} m={mc('#C9CDD2', 0.25, night ? '#FFF2D0' : '#000000', night ? 0.3 : 0)} seg={8} />
+			<Cyl p={[0, y + 22, 0]} rt={0.25} rb={2.2} h={44} m={mc('#C9CDD2', 0.25, night ? '#FFF2D0' : '#000000', night ? 0.9 : 0)} seg={8} />
 			<Beacon p={[0, y + 44.4, 0]} frame={frame} />
-			{night ? <pointLight position={[0, y + 10, 0]} color="#FFE2A8" intensity={40} distance={80} decay={1.5} /> : null}
+			{night ? <pointLight position={[0, y + 10, 0]} color="#FFE2A8" intensity={80} distance={120} decay={1.4} /> : null}
+			{/* fix 5.4: warm floodlights at the foot of each face, washing the stone up the first two steps */}
+			{night
+				? [0, 1, 2, 3].map((q) => {
+						const a = (q * Math.PI) / 2;
+						const out = steps[0]!.w / 2 + 5;
+						return (
+							<group key={q} rotation={[0, a, 0]}>
+								<B p={[0, 0.4, out - 1.5]} s={[steps[0]!.w * 0.8, 0.8, 0.6]} m={lit('#FFE7B8', 1)} shadow={false} />
+								<pointLight position={[0, 2, out]} color="#FFDCA0" intensity={140} distance={110} decay={1.3} />
+								<pointLight position={[0, 62, steps[1]!.w / 2 + 6]} color="#FFE2B0" intensity={70} distance={70} decay={1.4} />
+							</group>
+						);
+					})
+				: null}
 		</group>
 	);
 };
