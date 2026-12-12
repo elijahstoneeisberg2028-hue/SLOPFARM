@@ -1,0 +1,155 @@
+{
+ "title": "Money Mistakes - You Get Paid Every Time You Hiccup",
+ "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+ "comp": "Hiccup",
+ "out": "money-mistakes-53-hiccup",
+ "seed": 53,
+ "tempo": 1.2,
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You get fifty thousand dollars every time you hiccup. But you *never* get hiccups.",
+   "pause": 0.3
+  },
+  {
+   "id": "deal",
+   "text": "Don't worry. *Chewbert* has a deal for you.",
+   "pause": 0.3
+  },
+  {
+   "id": "catch",
+   "text": "Now you hiccup every time you get *scared.*",
+   "pause": 0.3
+  },
+  {
+   "id": "movie",
+   "text": "So you watch a horror movie. One jump scare. *Fifty grand.*",
+   "pause": 0.3
+  },
+  {
+   "id": "house",
+   "text": "A haunted house? *Two million.*",
+   "pause": 0.3
+  },
+  {
+   "id": "bed",
+   "text": "Then something moves under your bed. *Ten million.*",
+   "pause": 0.4
+  },
+  {
+   "id": "balance",
+   "text": "You check your balance. **Zero.**",
+   "pause": 0.4
+  },
+  {
+   "id": "first",
+   "text": "The money goes to whoever *scared* you.",
+   "pause": 0.5
+  },
+  {
+   "id": "reveal",
+   "text": "It's always the **goat.**",
+   "pause": 0.3
+  },
+  {
+   "id": "loop",
+   "text": "And he's right behind *you.*",
+   "pause": 0.45
+  }
+ ],
+ "sfx": [
+  [
+   "horror",
+   "movie",
+   "jump",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "movie",
+   "fifty",
+   0,
+   0.3
+  ],
+  [
+   "creak",
+   "house",
+   "haunted",
+   0,
+   0.35
+  ],
+  [
+   "chaching",
+   "house",
+   "two",
+   0,
+   0.35
+  ],
+  [
+   "creak",
+   "bed",
+   "something",
+   0,
+   0.4
+  ],
+  [
+   "chaching",
+   "bed",
+   "ten",
+   0,
+   0.35
+  ],
+  [
+   "sadtrombone",
+   "balance",
+   "zero",
+   0,
+   0.35
+  ],
+  [
+   "tension",
+   "first",
+   "the",
+   0,
+   0.4
+  ],
+  [
+   "boom",
+   "reveal",
+   "goat",
+   0,
+   0.4
+  ],
+  [
+   "horror2",
+   "loop",
+   "behind",
+   0,
+   0.3
+  ]
+ ],
+ "hear": {
+  "chewbird": "chewbert",
+  "schubert": "chewbert",
+  "chewburt": "chewbert",
+  "hiccups": "hiccups",
+  "hiccough": "hiccup"
+ },
+ "post": {
+  "title": "You Get $50,000 Every Time You Hiccup",
+  "description": "Getting scared pays. Just not you. Fictional 3D comedy sketch with made-up characters. Not financial advice. Goat advice. #shorts #comedy #chewbert",
+  "tags": [
+   "shorts",
+   "comedy",
+   "funny",
+   "animation",
+   "3d",
+   "chewbert",
+   "money",
+   "goat",
+   "skit",
+   "hiccup"
+  ]
+ }
+}

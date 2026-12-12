@@ -1,0 +1,1262 @@
+{
+ "fps": 30,
+ "end": 557,
+ "scenes": {
+  "hook": 0,
+  "deal": 107,
+  "catch": 159,
+  "movie": 217,
+  "house": 283,
+  "bed": 326,
+  "balance": 389,
+  "first": 431,
+  "reveal": 486,
+  "loop": 522
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 4,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "get",
+   "start": 4,
+   "end": 8,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "fifty",
+   "start": 8,
+   "end": 38,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "thousand",
+   "start": 15,
+   "end": 38,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "dollars",
+   "start": 27,
+   "end": 38,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "every",
+   "start": 38,
+   "end": 46,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "time",
+   "start": 46,
+   "end": 53,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 53,
+   "end": 58,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "hiccup.",
+   "start": 58,
+   "end": 65,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "But",
+   "start": 67,
+   "end": 67,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "you",
+   "start": 67,
+   "end": 70,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "never",
+   "start": 70,
+   "end": 79,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "hook",
+   "text": "get",
+   "start": 79,
+   "end": 85,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "hiccups.",
+   "start": 85,
+   "end": 95,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "Don't",
+   "start": 107,
+   "end": 115,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "worry.",
+   "start": 115,
+   "end": 119,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "Chewbert",
+   "start": 122,
+   "end": 128,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "has",
+   "start": 128,
+   "end": 134,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "a",
+   "start": 134,
+   "end": 138,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "deal",
+   "start": 138,
+   "end": 142,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "for",
+   "start": 142,
+   "end": 148,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "you.",
+   "start": 148,
+   "end": 149,
+   "emphasis": null
+  },
+  {
+   "scene": "catch",
+   "text": "Now",
+   "start": 159,
+   "end": 165,
+   "emphasis": null
+  },
+  {
+   "scene": "catch",
+   "text": "you",
+   "start": 165,
+   "end": 169,
+   "emphasis": null
+  },
+  {
+   "scene": "catch",
+   "text": "hiccup",
+   "start": 169,
+   "end": 177,
+   "emphasis": null
+  },
+  {
+   "scene": "catch",
+   "text": "every",
+   "start": 177,
+   "end": 184,
+   "emphasis": null
+  },
+  {
+   "scene": "catch",
+   "text": "time",
+   "start": 184,
+   "end": 190,
+   "emphasis": null
+  },
+  {
+   "scene": "catch",
+   "text": "you",
+   "start": 190,
+   "end": 194,
+   "emphasis": null
+  },
+  {
+   "scene": "catch",
+   "text": "get",
+   "start": 194,
+   "end": 198,
+   "emphasis": null
+  },
+  {
+   "scene": "catch",
+   "text": "scared.",
+   "start": 198,
+   "end": 207,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "movie",
+   "text": "So",
+   "start": 217,
+   "end": 220,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "you",
+   "start": 220,
+   "end": 223,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "watch",
+   "start": 223,
+   "end": 229,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "a",
+   "start": 229,
+   "end": 232,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "horror",
+   "start": 232,
+   "end": 236,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "movie.",
+   "start": 236,
+   "end": 242,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "One",
+   "start": 244,
+   "end": 247,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "jump",
+   "start": 247,
+   "end": 252,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "scare.",
+   "start": 252,
+   "end": 259,
+   "emphasis": null
+  },
+  {
+   "scene": "movie",
+   "text": "Fifty",
+   "start": 260,
+   "end": 265,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "movie",
+   "text": "grand.",
+   "start": 265,
+   "end": 273,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "house",
+   "text": "A",
+   "start": 283,
+   "end": 286,
+   "emphasis": null
+  },
+  {
+   "scene": "house",
+   "text": "haunted",
+   "start": 286,
+   "end": 292,
+   "emphasis": null
+  },
+  {
+   "scene": "house",
+   "text": "house?",
+   "start": 292,
+   "end": 303,
+   "emphasis": null
+  },
+  {
+   "scene": "house",
+   "text": "Two",
+   "start": 306,
+   "end": 308,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "house",
+   "text": "million.",
+   "start": 308,
+   "end": 314,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bed",
+   "text": "Then",
+   "start": 326,
+   "end": 330,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "something",
+   "start": 330,
+   "end": 337,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "moves",
+   "start": 337,
+   "end": 345,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "under",
+   "start": 345,
+   "end": 351,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "your",
+   "start": 351,
+   "end": 356,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "bed.",
+   "start": 356,
+   "end": 362,
+   "emphasis": null
+  },
+  {
+   "scene": "bed",
+   "text": "Ten",
+   "start": 365,
+   "end": 368,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "bed",
+   "text": "million.",
+   "start": 368,
+   "end": 373,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "balance",
+   "text": "You",
+   "start": 389,
+   "end": 391,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "check",
+   "start": 391,
+   "end": 397,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "your",
+   "start": 397,
+   "end": 401,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "balance.",
+   "start": 401,
+   "end": 408,
+   "emphasis": null
+  },
+  {
+   "scene": "balance",
+   "text": "Zero.",
+   "start": 412,
+   "end": 416,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "first",
+   "text": "The",
+   "start": 431,
+   "end": 436,
+   "emphasis": null
+  },
+  {
+   "scene": "first",
+   "text": "money",
+   "start": 436,
+   "end": 442,
+   "emphasis": null
+  },
+  {
+   "scene": "first",
+   "text": "goes",
+   "start": 442,
+   "end": 448,
+   "emphasis": null
+  },
+  {
+   "scene": "first",
+   "text": "to",
+   "start": 448,
+   "end": 452,
+   "emphasis": null
+  },
+  {
+   "scene": "first",
+   "text": "whoever",
+   "start": 452,
+   "end": 458,
+   "emphasis": null
+  },
+  {
+   "scene": "first",
+   "text": "scared",
+   "start": 458,
+   "end": 467,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "first",
+   "text": "you.",
+   "start": 467,
+   "end": 470,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "It's",
+   "start": 486,
+   "end": 494,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "always",
+   "start": 494,
+   "end": 503,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "the",
+   "start": 503,
+   "end": 508,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "goat.",
+   "start": 508,
+   "end": 512,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "loop",
+   "text": "And",
+   "start": 522,
+   "end": 525,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "he's",
+   "start": 525,
+   "end": 529,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "right",
+   "start": 529,
+   "end": 532,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "behind",
+   "start": 532,
+   "end": 539,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you.",
+   "start": 539,
+   "end": 543,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 15,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 4,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "get",
+     "start": 4,
+     "end": 8,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "fifty",
+     "start": 8,
+     "end": 38,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 15,
+   "end": 38,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "thousand",
+     "start": 15,
+     "end": 38,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "dollars",
+     "start": 27,
+     "end": 38,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 38,
+   "end": 58,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "every",
+     "start": 38,
+     "end": 46,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "time",
+     "start": 46,
+     "end": 53,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "you",
+     "start": 53,
+     "end": 58,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 58,
+   "end": 67,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "hiccup.",
+     "start": 58,
+     "end": 65,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 67,
+   "end": 79,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "But",
+     "start": 67,
+     "end": 67,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "you",
+     "start": 67,
+     "end": 70,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "never",
+     "start": 70,
+     "end": 79,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 79,
+   "end": 107,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "get",
+     "start": 79,
+     "end": 85,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "hiccups.",
+     "start": 85,
+     "end": 95,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 107,
+   "end": 122,
+   "words": [
+    {
+     "scene": "deal",
+     "text": "Don't",
+     "start": 107,
+     "end": 115,
+     "emphasis": null
+    },
+    {
+     "scene": "deal",
+     "text": "worry.",
+     "start": 115,
+     "end": 119,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 122,
+   "end": 138,
+   "words": [
+    {
+     "scene": "deal",
+     "text": "Chewbert",
+     "start": 122,
+     "end": 128,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "deal",
+     "text": "has",
+     "start": 128,
+     "end": 134,
+     "emphasis": null
+    },
+    {
+     "scene": "deal",
+     "text": "a",
+     "start": 134,
+     "end": 138,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 138,
+   "end": 159,
+   "words": [
+    {
+     "scene": "deal",
+     "text": "deal",
+     "start": 138,
+     "end": 142,
+     "emphasis": null
+    },
+    {
+     "scene": "deal",
+     "text": "for",
+     "start": 142,
+     "end": 148,
+     "emphasis": null
+    },
+    {
+     "scene": "deal",
+     "text": "you.",
+     "start": 148,
+     "end": 149,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 159,
+   "end": 177,
+   "words": [
+    {
+     "scene": "catch",
+     "text": "Now",
+     "start": 159,
+     "end": 165,
+     "emphasis": null
+    },
+    {
+     "scene": "catch",
+     "text": "you",
+     "start": 165,
+     "end": 169,
+     "emphasis": null
+    },
+    {
+     "scene": "catch",
+     "text": "hiccup",
+     "start": 169,
+     "end": 177,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 177,
+   "end": 194,
+   "words": [
+    {
+     "scene": "catch",
+     "text": "every",
+     "start": 177,
+     "end": 184,
+     "emphasis": null
+    },
+    {
+     "scene": "catch",
+     "text": "time",
+     "start": 184,
+     "end": 190,
+     "emphasis": null
+    },
+    {
+     "scene": "catch",
+     "text": "you",
+     "start": 190,
+     "end": 194,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 194,
+   "end": 217,
+   "words": [
+    {
+     "scene": "catch",
+     "text": "get",
+     "start": 194,
+     "end": 198,
+     "emphasis": null
+    },
+    {
+     "scene": "catch",
+     "text": "scared.",
+     "start": 198,
+     "end": 207,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 217,
+   "end": 229,
+   "words": [
+    {
+     "scene": "movie",
+     "text": "So",
+     "start": 217,
+     "end": 220,
+     "emphasis": null
+    },
+    {
+     "scene": "movie",
+     "text": "you",
+     "start": 220,
+     "end": 223,
+     "emphasis": null
+    },
+    {
+     "scene": "movie",
+     "text": "watch",
+     "start": 223,
+     "end": 229,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 229,
+   "end": 244,
+   "words": [
+    {
+     "scene": "movie",
+     "text": "a",
+     "start": 229,
+     "end": 232,
+     "emphasis": null
+    },
+    {
+     "scene": "movie",
+     "text": "horror",
+     "start": 232,
+     "end": 236,
+     "emphasis": null
+    },
+    {
+     "scene": "movie",
+     "text": "movie.",
+     "start": 236,
+     "end": 242,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 244,
+   "end": 260,
+   "words": [
+    {
+     "scene": "movie",
+     "text": "One",
+     "start": 244,
+     "end": 247,
+     "emphasis": null
+    },
+    {
+     "scene": "movie",
+     "text": "jump",
+     "start": 247,
+     "end": 252,
+     "emphasis": null
+    },
+    {
+     "scene": "movie",
+     "text": "scare.",
+     "start": 252,
+     "end": 259,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 260,
+   "end": 283,
+   "words": [
+    {
+     "scene": "movie",
+     "text": "Fifty",
+     "start": 260,
+     "end": 265,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "movie",
+     "text": "grand.",
+     "start": 265,
+     "end": 273,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 283,
+   "end": 306,
+   "words": [
+    {
+     "scene": "house",
+     "text": "A",
+     "start": 283,
+     "end": 286,
+     "emphasis": null
+    },
+    {
+     "scene": "house",
+     "text": "haunted",
+     "start": 286,
+     "end": 292,
+     "emphasis": null
+    },
+    {
+     "scene": "house",
+     "text": "house?",
+     "start": 292,
+     "end": 303,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 306,
+   "end": 326,
+   "words": [
+    {
+     "scene": "house",
+     "text": "Two",
+     "start": 306,
+     "end": 308,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "house",
+     "text": "million.",
+     "start": 308,
+     "end": 314,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 326,
+   "end": 337,
+   "words": [
+    {
+     "scene": "bed",
+     "text": "Then",
+     "start": 326,
+     "end": 330,
+     "emphasis": null
+    },
+    {
+     "scene": "bed",
+     "text": "something",
+     "start": 330,
+     "end": 337,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 337,
+   "end": 356,
+   "words": [
+    {
+     "scene": "bed",
+     "text": "moves",
+     "start": 337,
+     "end": 345,
+     "emphasis": null
+    },
+    {
+     "scene": "bed",
+     "text": "under",
+     "start": 345,
+     "end": 351,
+     "emphasis": null
+    },
+    {
+     "scene": "bed",
+     "text": "your",
+     "start": 351,
+     "end": 356,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 356,
+   "end": 365,
+   "words": [
+    {
+     "scene": "bed",
+     "text": "bed.",
+     "start": 356,
+     "end": 362,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 365,
+   "end": 389,
+   "words": [
+    {
+     "scene": "bed",
+     "text": "Ten",
+     "start": 365,
+     "end": 368,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "bed",
+     "text": "million.",
+     "start": 368,
+     "end": 373,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 389,
+   "end": 401,
+   "words": [
+    {
+     "scene": "balance",
+     "text": "You",
+     "start": 389,
+     "end": 391,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "check",
+     "start": 391,
+     "end": 397,
+     "emphasis": null
+    },
+    {
+     "scene": "balance",
+     "text": "your",
+     "start": 397,
+     "end": 401,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 401,
+   "end": 412,
+   "words": [
+    {
+     "scene": "balance",
+     "text": "balance.",
+     "start": 401,
+     "end": 408,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 412,
+   "end": 431,
+   "words": [
+    {
+     "scene": "balance",
+     "text": "Zero.",
+     "start": 412,
+     "end": 416,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 431,
+   "end": 448,
+   "words": [
+    {
+     "scene": "first",
+     "text": "The",
+     "start": 431,
+     "end": 436,
+     "emphasis": null
+    },
+    {
+     "scene": "first",
+     "text": "money",
+     "start": 436,
+     "end": 442,
+     "emphasis": null
+    },
+    {
+     "scene": "first",
+     "text": "goes",
+     "start": 442,
+     "end": 448,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 448,
+   "end": 467,
+   "words": [
+    {
+     "scene": "first",
+     "text": "to",
+     "start": 448,
+     "end": 452,
+     "emphasis": null
+    },
+    {
+     "scene": "first",
+     "text": "whoever",
+     "start": 452,
+     "end": 458,
+     "emphasis": null
+    },
+    {
+     "scene": "first",
+     "text": "scared",
+     "start": 458,
+     "end": 467,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 467,
+   "end": 486,
+   "words": [
+    {
+     "scene": "first",
+     "text": "you.",
+     "start": 467,
+     "end": 470,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 486,
+   "end": 508,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "It's",
+     "start": 486,
+     "end": 494,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "always",
+     "start": 494,
+     "end": 503,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "the",
+     "start": 503,
+     "end": 508,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 508,
+   "end": 522,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "goat.",
+     "start": 508,
+     "end": 512,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 522,
+   "end": 532,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "And",
+     "start": 522,
+     "end": 525,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "he's",
+     "start": 525,
+     "end": 529,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "right",
+     "start": 529,
+     "end": 532,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 532,
+   "end": 557,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "behind",
+     "start": 532,
+     "end": 539,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "you.",
+     "start": 539,
+     "end": 543,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}
