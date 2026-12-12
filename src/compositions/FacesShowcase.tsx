@@ -100,15 +100,15 @@ const Card: React.FC<{i: number; f: number; frame: number}> = ({i, f, frame}) =>
 	// Chewbert: old (left) and HD (right), the HD one yawns in the middle of the card
 	const yawn = f > 25 && f < 55;
 	return (
-		<Studio cam={[0, 0.9, 2.4]} target={[0, 0.7, 0]} fov={32}>
-			<group position={[-0.55, 0, 0]} rotation={[0, 0.35, 0]}>
+		<Studio cam={[0, 0.75, 3.25]} target={[0, 0.6, 0]} fov={30}>
+			<group position={[-0.24, 0, 0]} rotation={[0, 0.2, 0]}>
 				<Chewbert frame={frame} />
 			</group>
-			<group position={[0.55, 0, 0]} rotation={[0, -0.35, 0]}>
+			<group position={[0.24, 0, 0]} rotation={[0, -0.2, 0]}>
 				<Chewbert frame={frame} face={yawn ? 'yawn' : 'smug'} chewing={false} hd={{look: [f % 40 < 20 ? -0.6 : 0.2, 0], lid: yawn ? 0.6 : 0.35}} />
 			</group>
-			<FeetShadows position={[-0.55, 0, 0]} facing={0} />
-			<FeetShadows position={[0.55, 0, 0]} facing={0} />
+			<FeetShadows position={[-0.24, 0, 0]} facing={0} />
+			<FeetShadows position={[0.24, 0, 0]} facing={0} />
 		</Studio>
 	);
 };
