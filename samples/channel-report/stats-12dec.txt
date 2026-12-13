@@ -1,0 +1,80 @@
+CHANNEL {"viewCount":"208112","subscriberCount":"94","hiddenSubscriberCount":false,"videoCount":"30"}
+12-13 | p |   1173 |        | apv- | dur- | L15 | C0 | S- | 0b65ytDqrTM | You Get $50,000 Every Time You Sneeze
+12-12 | p |   8685 |        | apv- | dur- | L20 | C0 | S- | gFYQSA8IJkM | You Get $50,000 Every Time You Hiccup
+12-11 | p |  10219 |      1 | apv99 | dur19 | L105 | C0 | S0 | rLClVgiTyrI | You Get $10,000 Every Time You Yawn
+12-10 | p |   7630 |   6782 | apv97 | dur20 | L38 | C3 | S2 | DFnxaYIoxz4 | You Get $100,000 Every Second You Hold Your Brea
+12-10 | p |   5547 |   2476 | apv95 | dur20 | L29 | C1 | S0 | ug7yTsBEj6o | You Get 1 Bitcoin Every Time Your Heart Beats. O
+12-10 | u |   1052 |   1050 | apv78 | dur11 | L10 | C1 | S1 | CmJ2HeO8Kls | You Sold Your Face for $1 Million. Chewbert Is W
+12-09 | p |  29526 |  25220 | apv102 | dur18 | L151 | C6 | S16 | 25NwNdPBBo4 | You Get $100,000 Every Time You Blink. Unless So
+12-09 | p |  22704 |  21864 | apv95 | dur20 | L227 | C7 | S2 | jNqYiCrAHFY | You Buried Bitcoin in Your Backyard in 2010. It'
+12-09 | p |   2089 |   2034 | apv79 | dur15 | L29 | C2 | S0 | rA4s0RuPg1U | You Paid Your 2010 Rent in Bitcoin. Your Landlor
+12-09 | u |   1139 |   1142 | apv114 | dur23 | L15 | C2 | S0 | 7t3_HIBn40Q | Why Do Prices Always End in 99?
+12-09 | u |   1122 |   1130 | apv109 | dur15 | L21 | C0 | S1 | goKoxNdzY9k | You Tipped the Pizza Guy Your Bitcoin
+12-09 | p |      0 |        | apv- | dur- | L0 | C0 | S- | C1J-4hvhXqY | Would You Press It? $1,000,000,000 vs. The Goat
+12-08 | p |  22391 |  22423 | apv99 | dur17 | L137 | C0 | S6 | MOKSTc_pZlo | You Get $50,000 Every Time Your Heart Skips a Be
+12-08 | p |  10208 |  10139 | apv103 | dur22 | L75 | C0 | S1 | OKMDGrkAwQQ | You Went Back to 2016 With $10,000. You Bought t
+12-08 | p |   7086 |   7045 | apv116 | dur23 | L55 | C0 | S4 | nKPm6apOAok | You Bought a Speed Bump to Charge a Toll
+12-08 | p |   1513 |   1369 | apv88 | dur22 | L16 | C0 | S0 | nPgh6n9GTQQ | You Bought a Red Light and Never Turned It Green
+12-08 | u |   1010 |   1010 | apv69 | dur24 | L17 | C0 | S0 | jleyI1qif6s | You Bought Bitcoin in 2012. Chewbert Bought the 
+12-08 | u |    352 |    352 | apv93 | dur15 | L8 | C0 | S0 | OBZURCvzSsM | You Sold Your Gravity for $50,000
+12-08 | u |    254 |    256 | apv75 | dur14 | L1 | C0 | S0 | NsqFV4VYMdE | You Charge $10 to Catapult Commuters Over Traffi
+12-08 | u |    244 |    244 | apv74 | dur14 | L7 | C0 | S1 | UBFoCu4vZwk | You Charged Marathon Runners 25¢ to Start
+12-08 | p |    124 |    124 | apv62 | dur11 | L0 | C0 | S0 | lMX3duGPvBY | Your Portfolio Needs a Haircut
+12-08 | p |     91 |     91 | apv106 | dur18 | L2 | C0 | S0 | zedfrHceh-4 | This ATM Doubles Your Money. Don't Press Green.
+12-07 | p |  30386 |  30367 | apv108 | dur24 | L110 | C0 | S5 | y9O6N3hvjos | You Went Back to 2010 to Buy Bitcoin. You Forgot
+12-07 | p |  18044 |  17997 | apv100 | dur21 | L46 | C0 | S2 | kIA6trsHOjQ | You Have 30 Seconds to Spend $10 Million
+12-07 | p |   2890 |   2882 | apv76 | dur15 | L29 | C0 | S1 | nrYVBGfmea0 | Money Burns a Hole in Your Pocket
+12-07 | p |   2878 |   2867 | apv71 | dur19 | L32 | C0 | S1 | ZACb7FJb_DY | You Went Back to 2010 and Bought Bitcoin. Then t
+12-07 | p |   1614 |   1614 | apv73 | dur19 | L20 | C0 | S0 | 9L4CtCRnouE | Your Bitcoin Password Is Tattooed on a Goat
+12-07 | p |   1510 |   1510 | apv86 | dur18 | L33 | C0 | S0 | VQ1yyRcsbm8 | Your New Phone Cost an Arm and a Leg
+12-07 | p |   1432 |   1432 | apv64 | dur16 | L46 | C0 | S1 | HMu6ybaQbkY | Your ATM Gave You $1 Billion. Then It Asked for 
+12-07 | u |    932 |    932 | apv64 | dur12 | L9 | C0 | S2 | 4Z7pHryLMqk | Your Piggy Bank Went Into Labor
+12-07 | p |    337 |    337 | apv75 | dur23 | L7 | C0 | S0 | OKQeAvug6d8 | You Went Back to 2010 With One Dollar
+12-07 | p |     93 |     93 | apv53 | dur13 | L5 | C0 | S0 | I2KO7dRrogA | The Store Offered Cash Back. Very Fast Cash Back
+12-07 | p |      2 |      2 | apv99 | dur19 | L1 | C0 | S0 | 4zhI6D87A3U | Your Money Ran Away
+12-07 | p |      2 |      2 | apv105 | dur20 | L1 | C0 | S0 | MuhnDgroE1E | Your Assets Are Liquid
+12-06 | p |   1974 |   1960 | apv79 | dur25 | L28 | C0 | S0 | qqcFFM2FGfc | Buy Low, Sell High (Literally)
+12-06 | p |   1510 |   1509 | apv80 | dur19 | L21 | C1 | S0 | VIf_6Vg2n-g | You Borrowed a Billion Dollars From Future You
+12-06 | u |   1366 |   1366 | apv77 | dur21 | L20 | C0 | S0 | cLv2yhRnIRo | Should You Split the Bill?
+12-06 | p |   1323 |   1323 | apv69 | dur19 | L20 | C0 | S0 | LLND0Lp_5W4 | Chewbert Ate Your Credit Card
+12-06 | p |   1212 |   1211 | apv71 | dur19 | L17 | C0 | S1 | PSPHg136IhY | Your Money Got a Job
+12-06 | p |   1118 |   1117 | apv272 | dur73 | L17 | C0 | S0 | OOqJ4OOZBqQ | You Sold Tuesday for $1 Million
+12-06 | p |    541 |    541 | apv54 | dur15 | L13 | C0 | S0 | ZIlV9dHXJSQ | This Vending Machine Sells Vending Machines
+12-06 | p |      0 |        | apv- | dur- | L0 | C0 | S- | DQ9vA8OAVhU | Should You Split the Bill?
+12-06 | p |      0 |        | apv- | dur- | L0 | C0 | S- | S6IcgDGeJZ0 | Buy Low, Sell High (Literally)
+12-05 | p |   4015 |   4010 | apv104 | dur30 | L35 | C2 | S0 | NqkUJz0g36M | You Went Back to 2010 to Buy Bitcoin… But You're
+12-05 | p |   3289 |   3269 | apv86 | dur25 | L51 | C0 | S0 | ONDOCxWND1Y | You Bought a Bank… With the Bank's Own Loan | Mo
+12-05 | p |   2068 |   2059 | apv81 | dur23 | L17 | C0 | S0 | dLqk27w8HgI | Autocorrect Bought You a Yacht | Money Mistakes 
+12-05 | u |   1999 |   1999 | apv95 | dur31 | L15 | C0 | S2 | Zgx7ZFxrOHo | You Skipped 50 Million Birthdays… Grandma Was Wa
+12-05 | p |   1710 |   1710 | apv115 | dur33 | L30 | C0 | S1 | 5nt_p3DpQk4 | Your Bitcoin Password Was on a Banana | Money Mi
+12-05 | p |   1470 |   1470 | apv113 | dur33 | L26 | C1 | S0 | jlvk4Fhq-lw | You Bought a Mansion… With a Credit Card | Money
+12-05 | u |   1213 |   1213 | apv81 | dur19 | L14 | C0 | S0 | l5CDH7CDLb0 | You Gave AI Your Life Savings | Money Mistakes #
+12-05 | p |    947 |    947 | apv210 | dur41 | L5 | C0 | S1 | J_CetYKN1Q4 | Santa Under Oath | Money Mistakes #11
+12-05 | p |    319 |    319 | apv98 | dur27 | L3 | C0 | S0 | -ongz1GoBZE | $1 Million Now or a Penny Doubled Every Day? | M
+12-05 | p |    160 |    160 | apv68 | dur18 | L0 | C0 | S0 | jM3JToBGUvA | Your Friend Charged You $100 for Being Broke | M
+12-04 | p |   2814 |   2812 | apv81 | dur21 | L14 | C0 | S3 | vDGtpLISqeM | You Won $1 Million. Then You Met a Crypto “Exper
+12-04 | p |    398 |    398 | apv50 | dur20 | L4 | C0 | S0 | boNVbsAvTJ4 | Adidas Sold €1.4 Billion of Kanye’s Leftover Yee
+12-03 | p |    145 |    145 | apv57 | dur26 | L4 | C0 | S0 | wiyZ2gLvn00 | Nvidia’s CEO Under Oath: “Do You Think Elvis Is 
+12-03 | p |    135 |    135 | apv61 | dur21 | L3 | C0 | S0 | vINgWacRFh8 | Nine Tesla Shares vs Elon Musk’s $56 Billion Pay
+12-03 | p |     28 |     28 | apv54 | dur17 | L1 | C0 | S0 | t9w4UOU1hQw | Nadhim Zahawi’s Nearly £5m Tax Bill
+12-03 | p |      3 |      3 | apv12 | dur5 | L1 | C0 | S0 | WRufcpKi3EI | Saudi Arabia’s $2 Billion Bet on Jared Kushner
+12-02 | p |    678 |    678 | apv101 | dur38 | L18 | C0 | S0 | 3LvEr65isAM | The $400 Million Jet Qatar Offered Trump
+12-02 | p |    321 |    321 | apv63 | dur28 | L2 | C0 | S0 | SFwgR48Mglw | OpenAI Fired Sam Altman. Then 700 Staff Revolted
+12-02 | p |    294 |    294 | apv62 | dur29 | L12 | C0 | S1 | TyyMiX6CcS4 | The Prime Minister’s $681 Million
+12-02 | p |    269 |    269 | apv47 | dur18 | L7 | C0 | S0 | FtVrvtFFnOE | The Real Wolf of Wall Street Owed $110 Million
+12-02 | p |    211 |    211 | apv60 | dur24 | L1 | C0 | S2 | wIjeA2eKmZY | This Website Gave Away 5 Free Bitcoin
+12-02 | p |     92 |     92 | apv80 | dur28 | L3 | C0 | S0 | AUeEefLhluY | Senator Richard Burr Sold Up to $1.7M Before the
+12-02 | p |     34 |     34 | apv47 | dur19 | L1 | C0 | S0 | ZhND9qucXgw | He Paid 10,000 Bitcoin for Two Pizzas
+12-01 | p |    106 |    106 | apv70 | dur42 | L4 | C0 | S0 | E7OpZ1AqrnE | Barings lost £827 million. Then ING bought it fo
+12-01 | p |     58 |     58 | apv49 | dur29 | L2 | C0 | S1 | QS8AvLIVVak | The $2.3 Billion Secret at UBS
+12-01 | p |     11 |     11 | apv43 | dur17 | L1 | C0 | S0 | uk0K-JYE114 | The Theft of the Century
+10-10 | p |     47 |        | apv- | dur- | L3 | C0 | S- | JW-E_hyoq64 | Bank robbery part 1
+10-10 | p |     26 |        | apv- | dur- | L1 | C0 | S- | kwmQVwVJAqw | Bank robbery trailer
+07-23 | p |     99 |        | apv- | dur- | L5 | C0 | S- | AdRxcHB-wkM | #kraber
+07-22 | p |    124 |      1 | apv98 | dur28 | L8 | C0 | S0 | JGejhrBnq14 | 50 sub special *link to vid in comments*
+07-22 | p |     97 |        | apv- | dur- | L7 | C0 | S- | mfUg6od3LiQ | mirage.exe
+07-22 | p |     17 |      1 | apv13 | dur53 | L5 | C0 | S0 | ghNNH25OPY4 | 50 Subscriber Special
+07-21 | p |    122 |        | apv- | dur- | L9 | C0 | S- | l43K5tkfF00 | Gaming stereotypes
+07-21 | p |     37 |        | apv- | dur- | L7 | C0 | S- | 8CTpjhDQCBc | Gaming stereotypes part 2
+07-21 | p |     17 |      1 | apv97 | dur213 | L3 | C0 | S0 | _QiTdCpYtMc | Gaming stereotypes
+02-16 | p |   1077 |      2 | apv98 | dur23 | L16 | C0 | S0 | TunNYKQ00a0 | 49.99 Damascus Steel 🤨

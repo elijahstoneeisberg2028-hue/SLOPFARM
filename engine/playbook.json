@@ -41,7 +41,16 @@
   "would you take the deal",
   "what would you do with a million dollars"
  ],
- "trendWords": [],
+ "trendWords": [
+  "shorts",
+  "comedy",
+  "animation",
+  "funny",
+  "meme",
+  "anim",
+  "money",
+  "mistakes"
+ ],
  "lessons": [
   "Swipe is decided in the first 1-2 seconds: frame 0 already moving, close on you + the money, stakes readable at once (CLAUDE.md, Dec 8).",
   "Pay-per-action rules (\"every time your heart skips a beat\", \"every second you hold your breath\") are the strongest hooks so far.",
@@ -241,7 +250,7 @@
  ],
  "lineStats": {},
  "engageStats": {},
- "goatCount": 54,
+ "goatCount": 55,
  "abTest": {
   "name": "opener",
   "note": "Ended 10 Dec 2026: owner chose the \"You + premise\" first line, then the signature line \"Don't worry. Chewbert has a deal for you.\" by ~6 s.",

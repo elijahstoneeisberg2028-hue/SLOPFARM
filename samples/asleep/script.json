@@ -1,0 +1,44 @@
+{
+ "title": "Money Mistakes - You Get Paid Every Time You Fall Asleep",
+ "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+ "comp": "Asleep",
+ "out": "money-mistakes-55-asleep",
+ "seed": 55,
+ "tempo": 1.2,
+ "scenes": [
+  {"id": "hook", "text": "You get a million dollars every time you fall asleep. But you *can't* sleep.", "pause": 0.3},
+  {"id": "deal", "text": "Don't worry. *Chewbert* has a deal for you.", "pause": 0.3},
+  {"id": "catch", "text": "Now you fall asleep every time a goat *yells.*", "pause": 0.3},
+  {"id": "class", "text": "In class? He yells. You're out. *One million.*", "pause": 0.3},
+  {"id": "dinner", "text": "At dinner. Face in the soup. *Five million.*", "pause": 0.3},
+  {"id": "party", "text": "Your own birthday. Face in the cake. *Twenty million.*", "pause": 0.4},
+  {"id": "balance", "text": "You wake up. Balance: **zero.**", "pause": 0.4, "twist": true},
+  {"id": "shop", "text": "Every time you sleep, someone goes *shopping.*", "pause": 0.35},
+  {"id": "reveal", "text": "It's always the **goat.**", "pause": 0.3},
+  {"id": "loop", "text": "So you guard it all night. Which is *why*", "pause": 0}
+ ],
+ "sfx": [
+  ["chaching", "hook", "million", 0, 0.28],
+  ["goatyell", "catch", "yells", 0, 0.5],
+  ["snore", "catch", "yells", 0.6, 0.35],
+  ["goatyell", "class", "he", 0, 0.5],
+  ["chaching", "class", "one", 0, 0.3],
+  ["goatyell", "dinner", "at", 0, 0.45],
+  ["splash", "dinner", "face", 0.15, 0.35],
+  ["chaching", "dinner", "five", 0, 0.3],
+  ["party", "party", "your", 0, 0.25],
+  ["goatyell", "party", "face", -0.2, 0.45],
+  ["chaching", "party", "twenty", 0, 0.35],
+  ["sadtrombone", "balance", "zero", 0, 0.35],
+  ["chaching", "shop", "shopping", 0, 0.3],
+  ["boom", "reveal", "goat", 0, 0.4],
+  ["tension", "loop", "so", 0, 0.3]
+ ],
+ "engage": {"kind": "question", "text": "Would you take Chewbert's deal?"},
+ "hear": {"chewbird": "chewbert", "schubert": "chewbert", "chewburt": "chewbert", "yelled": "yells", "yell": "yells"},
+ "post": {
+  "title": "You Get $1,000,000 Every Time You Fall Asleep",
+  "description": "Every nap pays. Just not you. Would you take Chewbert's deal? Fictional 3D comedy sketch with made-up characters. Not financial advice. Goat advice. #shorts #comedy #chewbert",
+  "tags": ["shorts", "comedy", "funny", "animation", "3d", "chewbert", "money", "goat", "skit", "sleep"]
+ }
+}
