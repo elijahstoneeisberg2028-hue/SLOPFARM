@@ -1,0 +1,37 @@
+{
+ "title": "Money Mistakes - You Get Paid Every Time You Sneeze",
+ "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+ "comp": "Sneeze",
+ "out": "money-mistakes-54-sneeze",
+ "seed": 54,
+ "tempo": 1.2,
+ "scenes": [
+  {"id": "hook", "text": "You get fifty thousand dollars every time you sneeze. But you *never* sneeze.", "pause": 0.3},
+  {"id": "deal", "text": "Don't worry. *Chewbert* has a deal for you.", "pause": 0.3},
+  {"id": "catch", "text": "Now you sneeze every time you see *money.*", "pause": 0.3},
+  {"id": "chain", "text": "So you sneeze. Fifty grand. You *see* it. You sneeze *again.*", "pause": 0.3},
+  {"id": "storm", "text": "You can't stop. *Ten million.*", "pause": 0.4},
+  {"id": "balance", "text": "You check your balance. **Zero.**", "pause": 0.4},
+  {"id": "window", "text": "Every sneeze blows the money out the *window.*", "pause": 0.4},
+  {"id": "reveal", "text": "It's always the **goat.**", "pause": 0.3},
+  {"id": "loop", "text": "He just says, bless *you.*", "pause": 0.45}
+ ],
+ "sfx": [
+  ["chaching", "hook", "sneeze", 0, 0.3],
+  ["chaching", "catch", "money", 0.25, 0.3],
+  ["chaching", "chain", "fifty", 0, 0.3],
+  ["chaching", "chain", "again", 0.1, 0.3],
+  ["coinpour", "storm", "stop", 0, 0.35],
+  ["chaching", "storm", "ten", 0, 0.35],
+  ["sadtrombone", "balance", "zero", 0, 0.35],
+  ["wind", "window", "blows", 0, 0.35],
+  ["boom", "reveal", "goat", 0, 0.4],
+  ["pop", "loop", "bless", 0, 0.3]
+ ],
+ "hear": {"chewbird": "chewbert", "schubert": "chewbert", "chewburt": "chewbert", "sneezes": "sneeze"},
+ "post": {
+  "title": "You Get $50,000 Every Time You Sneeze",
+  "description": "Every sneeze pays. Just not you. Fictional 3D comedy sketch with made-up characters. Not financial advice. Goat advice. #shorts #comedy #chewbert",
+  "tags": ["shorts", "comedy", "funny", "animation", "3d", "chewbert", "money", "goat", "skit", "sneeze"]
+ }
+}
