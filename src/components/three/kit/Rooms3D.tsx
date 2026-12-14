@@ -12,6 +12,7 @@ import type {Vec3} from './materials';
 import {Sign} from './Buildings3D';
 // Look overhaul step 3: opt-in room dressing (RoomSet `dressed`). The import cycle is safe: both sides only use each other at render time.
 import {RoomDressing} from './RoomProps3D';
+import {FacadeDetails, RoofDetails} from './CityDetails3D';
 
 export type RoomKind = 'bedroom' | 'kitchen' | 'living' | 'office' | 'shop' | 'street';
 export type Mood = 'day' | 'evening' | 'night';
@@ -666,6 +667,11 @@ export const StoreRow: React.FC<{p: Vec3; r?: Vec3; count?: number; mood?: Mood;
 						<B p={[1.05, 1.05, 0.02]} s={[0.8, 2.1, 0.04]} c="#3A2A1C" />
 						{/* awning */}
 						<B p={[0, 2.45, 0.45]} s={[w - 0.2, 0.08, 1.0]} c={i % 2 ? '#F4F1EA' : shade(c, 0.6)} r={[0.35, 0, 0]} />
+						{/* small details: lamps, number, camera, meter, flower boxes, blade sign; roof dish / antenna / chimney */}
+						<FacadeDetails w={w - 0.1} h={h} base={3.05} floors={Math.floor((h - 3.6) / 1.3)} floorH={1.3} seed={`sr${i}`} night={lit} door={1.05} lampGap={0.5} meter={false} blade={false} shutters={false} />
+						<group position={[0, h + 0.2, -0.6]}>
+							<RoofDetails w={w - 0.2} d={1.2} seed={`srr${i}`} night={lit} />
+						</group>
 						<Sign p={[0, 2.95, 0.02]} w={2.2} h={0.4} text={signs[i % signs.length]} lit={lit} opts={{fg: '#FFFFFF', bg: shade(c, 0.55), face: 'sans', weight: 900}} />
 						{/* upper windows */}
 						{Array.from({length: Math.floor((h - 3.6) / 1.3)}, (_, k) =>

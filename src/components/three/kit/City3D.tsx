@@ -12,6 +12,7 @@ import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {Sign} from './Buildings3D';
 import {POLISH} from './Style3D';
 import type {Vec3} from './materials';
+import {blockProps, buildingDetails, lotFill, newSink, parkDetails} from './CityDetails3D';
 
 export const CITY_STAGE = {look: 'day' as const, sky: '#CFE6F5', floor: 0, lowPoly: true, fogNear: 160, fogFar: 1250, far: 6000, dim: 1, envIntensity: 0.6, polish: POLISH, avoid: true};
 /** Night: dark sky + fog, dimmer key light. Pass night to <City> so windows / lamps glow. */
@@ -171,7 +172,7 @@ const solid = (g: THREE.BufferGeometry, color: string, x: number, y: number, z: 
 };
 const AWN = ['#C0533A', '#3E7CB1', '#E0A93B', '#5B8C5A', '#8E5BA8', '#D98A6C', '#2E7D5B'];
 
-type CityBuild = {buildings: THREE.BufferGeometry; props: THREE.BufferGeometry; heads: THREE.BufferGeometry; walks: THREE.BufferGeometry; paint: THREE.BufferGeometry; yellow: THREE.BufferGeometry; trees: Vec3[]; blocks: [number, number][]};
+type CityBuild = {buildings: THREE.BufferGeometry; props: THREE.BufferGeometry; heads: THREE.BufferGeometry; walks: THREE.BufferGeometry; paint: THREE.BufferGeometry; yellow: THREE.BufferGeometry; trees: Vec3[]; blocks: [number, number][]; beacons: THREE.BufferGeometry | null; parked: Vec3[]};
 let CACHE: CityBuild | null = null;
 const flat = (gs: THREE.BufferGeometry[]) => mergeGeometries(gs.map((g) => (g.index ? g.toNonIndexed() : g)))!;
 const build = (): CityBuild => {
@@ -184,6 +185,9 @@ const build = (): CityBuild => {
 	const yellow: THREE.BufferGeometry[] = [];
 	const trees: Vec3[] = [];
 	const blocks: [number, number][] = [];
+	/* city details (CityDetails3D): new props, lot fills and per-building details all merge into props / heads */
+	const sink = newSink();
+	const parked: Vec3[] = [];
 	const lamp = (x: number, z: number, ry: number) => {
 		props.push(solid(new THREE.CylinderGeometry(0.09, 0.13, 7, 6), '#2B3038', x, 3.5, z));
 		const arm = new THREE.BoxGeometry(1.6, 0.12, 0.12);
@@ -201,12 +205,15 @@ const build = (): CityBuild => {
 			const park = (i === 2 && j === 1) || (i === -3 && j === -2);
 			ws.push(solid(new THREE.BoxGeometry(BLOCK, 0.18, BLOCK), park ? '#6FA85A' : '#C8C3B8', cx, 0.09, cz));
 			if (Math.abs(i) <= 3 && Math.abs(j) <= 3 && !park) blocks.push([cx, cz]);
+			const nearTown = Math.abs(cx) < 260 && Math.abs(cz) < 260;
 			if (park) {
+				parkDetails(sink, cx, cz, BLOCK);
 				for (let k = 0; k < 14; k++) trees.push([cx + (r(`pt${i}${j}${k}x`) - 0.5) * 34, 0.18, cz + (r(`pt${i}${j}${k}z`) - 0.5) * 34]);
 				continue;
 			}
 			/* corner lamps + crosswalks near the middle of town */
-			if (Math.abs(cx) < 260 && Math.abs(cz) < 260) {
+			if (nearTown) blockProps(sink, cx, cz, BLOCK, `${i},${j}`);
+			if (nearTown) {
 				lamp(cx + 19, cz + 19, -Math.PI / 4);
 				lamp(cx - 19, cz - 19, (3 * Math.PI) / 4);
 				const ix = cx + PITCH / 2;
@@ -231,9 +238,12 @@ const build = (): CityBuild => {
 			for (let a = 0; a < 2; a++)
 				for (let b = 0; b < 2; b++) {
 					const key = `${i},${j},${a},${b}`;
-					if (r(`skip${key}`) < 0.06) continue;
 					const lx = cx + (a - 0.5) * 19;
 					const lz = cz + (b - 0.5) * 19;
+					if (r(`skip${key}`) < 0.06) {
+						parked.push(...lotFill(sink, lx, lz, 16, 16, key));
+						continue;
+					}
 					const w = 13 + r(`w${key}`) * 4;
 					const dd = 13 + r(`d${key}`) * 4;
 					const tall = Math.exp(-d / 140);
@@ -253,6 +263,7 @@ const build = (): CityBuild => {
 					}
 					bs.push(bldgBox(w, h - (y0 - 0.18), dd, lx, y0, lz, tint));
 					const top = 0.18 + h;
+					buildingDetails(sink, {x: lx, z: lz, w, d: dd, top, shop, glass, sx: a === 0 ? -1 : 1, sz: b === 0 ? -1 : 1, tint: `#${tint.getHexString()}`, key}, Math.hypot(cx, cz) < 420);
 					bs.push(bldgBox(w + 0.5, 0.7, dd + 0.5, lx, top, lz, tint.clone().multiplyScalar(0.78), true));
 					if (h > 45) bs.push(bldgBox(w * 0.65, h * 0.18, dd * 0.65, lx, top, lz, tint.clone().multiplyScalar(0.92)));
 					if (h > 90) bs.push(bldgBox(1.2, 14, 1.2, lx, top + h * 0.18, lz, new THREE.Color('#8A8F96'), true));
@@ -288,7 +299,9 @@ const build = (): CityBuild => {
 		gs.forEach((g) => g.deleteAttribute('uv'));
 		return flat(gs);
 	};
-	CACHE = {buildings: flat(bs), props: flat(props), heads: flat(heads), walks: flat(ws), paint: clean(paint), yellow: clean(yellow), trees, blocks};
+	props.push(...sink.props);
+	heads.push(...sink.heads);
+	CACHE = {beacons: sink.beacons.length ? flat(sink.beacons) : null, parked, buildings: flat(bs), props: flat(props), heads: flat(heads), walks: flat(ws), paint: clean(paint), yellow: clean(yellow), trees, blocks};
 	return CACHE;
 };
 
@@ -395,6 +408,25 @@ export const Traffic: React.FC<{dist: number; jam?: number; gap?: [number, numbe
 		if (ref.current!.instanceColor) ref.current!.instanceColor.needsUpdate = true;
 	});
 	return <instancedMesh ref={ref} args={[geo, CAR_MAT, max]} castShadow receiveShadow />;
+};
+
+/** Parked cars in the lots that CityDetails3D fills (static, one draw call). */
+const ParkedCars: React.FC<{spots: Vec3[]}> = ({spots}) => {
+	const ref = useRef<THREE.InstancedMesh>(null);
+	const geo = useMemo(() => carGeo(), []);
+	useLayoutEffect(() => {
+		if (!ref.current || !spots.length) return;
+		const m = new THREE.Matrix4();
+		const col = new THREE.Color();
+		spots.forEach((p, i) => {
+			m.makeRotationY(Math.PI / 2 + (r(`pk${i}`) < 0.5 ? 0 : Math.PI)).setPosition(p[0], p[1], p[2]);
+			ref.current!.setMatrixAt(i, m);
+			ref.current!.setColorAt(i, col.set(CAR_COLS[Math.floor(r(`pkc${i}`) * CAR_COLS.length)]!));
+		});
+		ref.current.instanceMatrix.needsUpdate = true;
+		if (ref.current.instanceColor) ref.current.instanceColor.needsUpdate = true;
+	}, [spots]);
+	return spots.length ? <instancedMesh ref={ref} args={[geo, CAR_MAT, spots.length]} castShadow receiveShadow /> : null;
 };
 
 /* ───────── people walking round the downtown blocks ───────── */
@@ -506,6 +538,8 @@ const Billboard: React.FC<{p: Vec3; text: string; bg: string; fg?: string; rot?:
 /** The whole city + highway + sky. Add <Traffic> separately (it changes per frame). */
 export const City: React.FC<{billboards?: boolean; frame?: number; night?: boolean; people?: boolean; golden?: boolean}> = ({billboards = true, frame = 0, night = false, people = true, golden = false}) => {
 	const c = build();
+	const beaconMat = useMemo(() => new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.5, emissive: new THREE.Color('#FF2A1F'), emissiveIntensity: 0}), []);
+	beaconMat.emissiveIntensity = (night ? 2.2 : 0.6) * (Math.sin(frame * 0.21) > 0.2 ? 1 : 0.15);
 	const bm = useMemo(() => new THREE.MeshStandardMaterial({map: winTex('day'), vertexColors: true, roughness: 0.7, emissiveMap: winTex('night'), emissive: new THREE.Color('#FFFFFF'), emissiveIntensity: 0}), []);
 	bm.emissiveIntensity = night ? 2.4 : 0;
 	bm.color.set(night ? '#3A4052' : golden ? '#FFE9D2' : '#FFFFFF');
@@ -544,6 +578,8 @@ export const City: React.FC<{billboards?: boolean; frame?: number; night?: boole
 			<mesh geometry={c.buildings} material={bm} receiveShadow />
 			<mesh geometry={c.props} material={MATS.verts} receiveShadow />
 			<mesh geometry={c.heads} material={hm} />
+			{c.beacons ? <mesh geometry={c.beacons} material={beaconMat} /> : null}
+			<ParkedCars spots={c.parked} />
 			<Trees pts={c.trees} />
 			{people ? <Pedestrians blocks={c.blocks} frame={frame} /> : null}
 			{billboards ? (
