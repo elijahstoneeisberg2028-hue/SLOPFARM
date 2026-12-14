@@ -25,6 +25,7 @@ import {Sign} from './Buildings3D';
 import {Character, mixPose, POSES, type Hair, type Pose} from './Characters3D';
 import {Pigeons} from './CityLife';
 import {Flag} from './PhysicsPlus';
+import {FacadeDetails, RoofDetails} from './CityDetails3D';
 import {crowdPose, gait, GESTURES, idlePose, Steam} from './Moves3D';
 import type {GradeName} from './Look3D';
 import {clamp01, type Vec3} from './materials';
@@ -539,6 +540,9 @@ export type StreetBuildingProps = {
 	balconies?: boolean;
 	acBoxes?: boolean;
 	roof?: {solar?: boolean; helipad?: boolean; pigeons?: boolean} | false;
+	/** Small details (CityDetails3D): wall lamps, house number, camera, meter box, flower boxes, shutters, blade sign,
+	 *  dish, antenna, chimney, vents. On by default; false gives the older plain look. */
+	details?: boolean;
 	/** Draw a simple box instead (for far away, 6F 62). */
 	far?: boolean;
 };
@@ -548,7 +552,7 @@ const FLOOR_H = 3.2;
  * (day curtains and blinds, 40 % lit at night), ledges between floors, a shop on the ground floor, a fire escape,
  * balconies, window AC boxes, a drainpipe and roof clutter. Front = +Z, origin at the middle of the front at pavement level.
  */
-export const StreetBuilding: React.FC<StreetBuildingProps> = ({p = [0, 0, 0], r = 0, w = 8, d = 10, floors = 5, wall = 'brick', color = FACADE_COLORS.brick, glass, shop = 'SHOP', awning = '#C0533A', night = false, frame = 0, seed = 'sb', fireEscape, balconies, acBoxes = true, roof = {}, far = false}) => {
+export const StreetBuilding: React.FC<StreetBuildingProps> = ({p = [0, 0, 0], r = 0, w = 8, d = 10, floors = 5, wall = 'brick', color = FACADE_COLORS.brick, glass, shop = 'SHOP', awning = '#C0533A', night = false, frame = 0, seed = 'sb', fireEscape, balconies, acBoxes = true, roof = {}, far = false, details = true}) => {
 	const shopH = shop ? 4.2 : 0;
 	const upper = floors - (shop ? 1 : 0);
 	const h = shopH + upper * FLOOR_H;
@@ -601,6 +605,16 @@ export const StreetBuilding: React.FC<StreetBuildingProps> = ({p = [0, 0, 0], r 
 					)
 				: null}
 			{wall !== 'glass' ? <Drainpipe p={[w / 2 - 0.15, 0, 0.1]} h={h} /> : null}
+			{details ? (
+				<group position={[0, 0, 0.02]}>
+					<FacadeDetails w={w} h={h} base={shopH} floors={wall === 'glass' ? 0 : upper} floorH={FLOOR_H} seed={`${seed}fd`} night={night} frame={frame} blade={shop ? undefined : false} door={shop ? w * 0.3 : 0} />
+				</group>
+			) : null}
+			{details && roof ? (
+				<group position={[0, h + 0.24, -d / 2]}>
+					<RoofDetails w={w} d={d} seed={`${seed}rd`} frame={frame} night={night} />
+				</group>
+			) : null}
 			{roof ? (
 				<group position={[0, h, -d / 2]}>
 					<RoofKit w={w} d={d} frame={frame} seed={seed} solar={roof.solar} helipad={roof.helipad} pigeons={roof.pigeons} />
