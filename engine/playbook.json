@@ -44,11 +44,11 @@
  "trendWords": [
   "shorts",
   "comedy",
-  "animation",
   "funny",
-  "meme",
-  "anim",
+  "3danimation",
   "money",
+  "sheru",
+  "part",
   "mistakes"
  ],
  "lessons": [
@@ -63,50 +63,10 @@
  ],
  "videos": [
   {
-   "dir": "tap-2010",
-   "title": "Money Mistakes - You Went Back to 2010 to Buy Bitcoin. You Forgot 2010 Money",
-   "hook": "You went back to 2010 to buy Bitcoin. You tap your phone to pay.",
-   "stayed": 75.2,
-   "source": "owner, Dec 10 chat",
-   "updated": "2026-12-11"
-  },
-  {
-   "dir": "heartbeat",
-   "title": "You Get $50,000 Every Time Your Heart Skips a Beat",
-   "hook": "You get fifty grand every time your heart skips a beat. Genius.",
-   "stayed": 70.3,
-   "source": "owner, Dec 10 chat",
-   "updated": "2026-12-11"
-  },
-  {
-   "dir": "spend30",
-   "title": "Money Mistakes - Thirty Seconds to Spend Ten Million",
-   "hook": "You have thirty seconds to spend ten million dollars. Starting now.",
-   "stayed": 56,
-   "source": "owner, Dec 10 chat",
-   "updated": "2026-12-11"
-  },
-  {
    "dir": "speedbump",
    "title": "Money Mistakes - You Bought a Speed Bump to Charge a Toll",
    "hook": "You buy a speed bump on the highway. To charge a toll. Genius.",
    "stayed": 67.7,
-   "source": "owner, Dec 10 chat",
-   "updated": "2026-12-11"
-  },
-  {
-   "dir": "broke-2010",
-   "title": "Money Mistakes #3 — Broke in 2010",
-   "hook": "You time-traveled to buy Bitcoin.",
-   "stayed": 65.6,
-   "source": "owner, Dec 10 chat",
-   "updated": "2026-12-11"
-  },
-  {
-   "dir": "bank",
-   "title": "Money Mistakes #5 â€” You Bought a Bank With Its Own Loan",
-   "hook": "You borrow a billion dollars from a bank. To buy the bank.",
-   "stayed": 65,
    "source": "owner, Dec 10 chat",
    "updated": "2026-12-11"
   },
@@ -127,130 +87,4061 @@
    "updated": "2026-12-11"
   },
   {
+   "dir": "ai-trader",
+   "videoId": "l5CDH7CDLb0",
+   "title": "You Gave AI Your Life Savings | Money Mistakes #2",
+   "hook": "You see a reel. An AI that never loses. It has sunglasses. Must be legit.",
+   "views": 1213,
+   "apv": 81.05,
+   "opener": "you",
+   "likes": 14,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 24,
+   "engagedPct": 34.8,
+   "lines": [
+    {
+     "id": "reel",
+     "text": "You see a reel. An AI that never loses. It has sunglasses. Must be legit.",
+     "act": "stand",
+     "startRatio": 0.041666666666666664,
+     "endRatio": 0.14722222222222223,
+     "lossPerSec": 0.068
+    },
+    {
+     "id": "decide",
+     "text": "So you give it your entire savings. Every dollar. Even the emergency fund. Genius!",
+     "act": "stand",
+     "startRatio": 0.14722222222222223,
+     "endRatio": 0.30277777777777776,
+     "lossPerSec": 0.078
+    },
+    {
+     "id": "up",
+     "text": "Day one? Up twenty-seven percent. You start shopping for yachts.",
+     "act": "stand",
+     "startRatio": 0.30277777777777776,
+     "endRatio": 0.41250000000000003,
+     "lossPerSec": 0.039
+    },
+    {
+     "id": "sure",
+     "text": "The AI says it's one hundred percent confident.",
+     "act": "stand",
+     "startRatio": 0.41250000000000003,
+     "endRatio": 0.5013888888888889,
+     "lossPerSec": 0.035
+    },
+    {
+     "id": "dip",
+     "text": "Then the market dips. One percent. The AI panics.",
+     "act": "stand",
+     "startRatio": 0.5013888888888889,
+     "endRatio": 0.6124999999999999,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "sell",
+     "text": "It sells everything. At the bottom.",
+     "act": "stand",
+     "startRatio": 0.6124999999999999,
+     "endRatio": 0.6791666666666667,
+     "lossPerSec": 0.012
+    },
+    {
+     "id": "gone",
+     "text": "Your savings? Gone. You complain. The AI replies:",
+     "act": "stand",
+     "startRatio": 0.6791666666666667,
+     "endRatio": 0.7791666666666667,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "reply",
+     "text": "You're absolutely right! I apologize for the confusion. Want me to invest your rent?",
+     "act": "stand",
+     "startRatio": 0.7791666666666667,
+     "endRatio": 0.9819444444444444,
+     "lossPerSec": 0.011
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "broke-2010",
+   "title": "You Went Back to 2010 to Buy Bitcoin… But You're Broke | Money Mistakes #3",
+   "hook": "You time-traveled to buy Bitcoin.",
+   "stayed": 65.6,
+   "source": "owner, Dec 10 chat; API 2026-12-14",
+   "updated": "2026-12-14",
+   "videoId": "NqkUJz0g36M",
+   "views": 4015,
+   "apv": 104,
+   "opener": "you",
+   "likes": 35,
+   "comments": 1,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 29,
+   "engagedPct": 51.8,
+   "lines": [
+    {
+     "id": "plan",
+     "text": "You time-traveled to buy Bitcoin.",
+     "act": "stand",
+     "startRatio": 0.034482758620689655,
+     "endRatio": 0.05057471264367816,
+     "lossPerSec": 0.166
+    },
+    {
+     "id": "cheap",
+     "text": "It costs eight cents. You're gonna be a billionaire!",
+     "act": "stand",
+     "startRatio": 0.05057471264367816,
+     "endRatio": 0.1206896551724138,
+     "lossPerSec": 0.059
+    },
+    {
+     "id": "broke",
+     "text": "You check your pockets. Zero. You were broke in the future too.",
+     "act": "stand",
+     "startRatio": 0.1206896551724138,
+     "endRatio": 0.21379310344827587,
+     "lossPerSec": 0.038
+    },
+    {
+     "id": "fuel",
+     "text": "You spent your last forty bucks on the time machine. It's a washing machine.",
+     "act": "stand",
+     "startRatio": 0.21379310344827587,
+     "endRatio": 0.3160919540229885,
+     "lossPerSec": 0.034
+    },
+    {
+     "id": "biz",
+     "text": "So you start a lemonade stand. Sorry. An early-stage startup.",
+     "act": "stand",
+     "startRatio": 0.3160919540229885,
+     "endRatio": 0.4091954022988506,
+     "lossPerSec": 0.022
+    },
+    {
+     "id": "pitch",
+     "text": "Your pitch deck is one slide. It says, lemons.",
+     "act": "stand",
+     "startRatio": 0.4091954022988506,
+     "endRatio": 0.4839080459770115,
+     "lossPerSec": 0.022
+    },
+    {
+     "id": "cust",
+     "text": "Your first customer wants two lemonades.",
+     "act": "stand",
+     "startRatio": 0.4839080459770115,
+     "endRatio": 0.5471264367816092,
+     "lossPerSec": 0.019
+    },
+    {
+     "id": "ask",
+     "text": "Can I pay in Bitcoin? Ten thousand?",
+     "act": "stand",
+     "startRatio": 0.5471264367816092,
+     "endRatio": 0.603448275862069,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "think",
+     "text": "You think about it.",
+     "act": "stand",
+     "startRatio": 0.603448275862069,
+     "endRatio": 0.6379310344827587,
+     "lossPerSec": 0.005
+    },
+    {
+     "id": "cash",
+     "text": "Cash only!",
+     "act": "stand",
+     "startRatio": 0.6379310344827587,
+     "endRatio": 0.6724137931034483,
+     "lossPerSec": 0.005
+    },
+    {
+     "id": "series",
+     "text": "He pays four dollars and leaves. You call it a Series A.",
+     "act": "stand",
+     "startRatio": 0.6724137931034483,
+     "endRatio": 0.7632183908045976,
+     "lossPerSec": 0.014
+    },
+    {
+     "id": "back",
+     "text": "Back in the present, ten thousand Bitcoin is worth hundreds of millions.",
+     "act": "stand",
+     "startRatio": 0.7632183908045976,
+     "endRatio": 0.8632183908045977,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "end",
+     "text": "But hey. The startup survived.",
+     "act": "stand",
+     "startRatio": 0.8632183908045977,
+     "endRatio": 0.9701149425287356,
+     "lossPerSec": 0.106
+    }
+   ]
+  },
+  {
+   "dir": "penny",
+   "videoId": "-ongz1GoBZE",
+   "title": "$1 Million Now or a Penny Doubled Every Day? | Money Mistakes #4",
+   "hook": "You're offered a million dollars. Or one penny that doubles every day for a month.",
+   "views": 319,
+   "apv": 97.59,
+   "opener": "you",
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 28,
+   "engagedPct": 33.9,
+   "lines": [
+    {
+     "id": "offer",
+     "text": "You're offered a million dollars. Or one penny that doubles every day for a month.",
+     "act": "stand",
+     "startRatio": 0.03571428571428571,
+     "endRatio": 0.10476190476190475,
+     "lossPerSec": 0.107
+    },
+    {
+     "id": "take",
+     "text": "You take the million. Obviously.",
+     "act": "stand",
+     "startRatio": 0.10476190476190475,
+     "endRatio": 0.15238095238095237,
+     "lossPerSec": 0.045
+    },
+    {
+     "id": "friend",
+     "text": "Your friend takes the penny. He keeps it in a tiny safe.",
+     "act": "stand",
+     "startRatio": 0.15238095238095237,
+     "endRatio": 0.23333333333333334,
+     "lossPerSec": 0.059
+    },
+    {
+     "id": "d1",
+     "text": "Day one. One cent. You laugh so hard you pull a muscle.",
+     "act": "stand",
+     "startRatio": 0.23333333333333334,
+     "endRatio": 0.3261904761904762,
+     "lossPerSec": 0.037
+    },
+    {
+     "id": "d10",
+     "text": "Day ten. Five dollars. You buy a jet ski.",
+     "act": "stand",
+     "startRatio": 0.3261904761904762,
+     "endRatio": 0.3988095238095238,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "d20",
+     "text": "Day twenty. He has five thousand. You buy a second jet ski.",
+     "act": "stand",
+     "startRatio": 0.3988095238095238,
+     "endRatio": 0.4880952380952381,
+     "lossPerSec": 0.029
+    },
+    {
+     "id": "safe",
+     "text": "He upgrades to a medium safe.",
+     "act": "stand",
+     "startRatio": 0.4880952380952381,
+     "endRatio": 0.5369047619047619,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "d27",
+     "text": "Day twenty-seven. Six hundred thousand. Still winning. You name your jet skis.",
+     "act": "stand",
+     "startRatio": 0.5369047619047619,
+     "endRatio": 0.6535714285714286,
+     "lossPerSec": 0.005
+    },
+    {
+     "id": "d28",
+     "text": "Day twenty-eight.",
+     "act": "stand",
+     "startRatio": 0.6535714285714286,
+     "endRatio": 0.6952380952380952,
+     "lossPerSec": 0.01
+    },
+    {
+     "id": "pass",
+     "text": "One point three million.",
+     "act": "stand",
+     "startRatio": 0.6952380952380952,
+     "endRatio": 0.7369047619047618,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "d31",
+     "text": "Day thirty-one. Turns out it's a long month. Ten point seven million dollars.",
+     "act": "stand",
+     "startRatio": 0.7369047619047618,
+     "endRatio": 0.85,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "what",
+     "text": "What?!",
+     "act": "stand",
+     "startRatio": 0.85,
+     "endRatio": 0.8738095238095237,
+     "lossPerSec": 0.019
+    },
+    {
+     "id": "end",
+     "text": "He buys both your jet skis.",
+     "act": "stand",
+     "startRatio": 0.8738095238095237,
+     "endRatio": 0.9833333333333334,
+     "lossPerSec": 0.018
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "bank",
+   "title": "You Bought a Bank… With the Bank's Own Loan | Money Mistakes #5",
+   "hook": "You borrow a billion dollars from a bank. To buy the bank.",
+   "stayed": 65,
+   "source": "owner, Dec 10 chat; API 2026-12-14",
+   "updated": "2026-12-14",
+   "videoId": "ONDOCxWND1Y",
+   "views": 3276,
+   "apv": 86.44,
+   "opener": "you",
+   "likes": 51,
+   "comments": 0,
+   "shares": 1,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 29,
+   "engagedPct": 55.3,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You borrow a billion dollars from a bank. To buy the bank.",
+     "act": "stand",
+     "startRatio": 0.034482758620689655,
+     "endRatio": 0.0793103448275862,
+     "lossPerSec": 0.067
+    },
+    {
+     "id": "yes",
+     "text": "The loan officer says yes. You fire him. You're his boss now.",
+     "act": "stand",
+     "startRatio": 0.0793103448275862,
+     "endRatio": 0.17586206896551723,
+     "lossPerSec": 0.021
+    },
+    {
+     "id": "owe",
+     "text": "Now you owe the bank a billion dollars. You are the bank.",
+     "act": "stand",
+     "startRatio": 0.17586206896551723,
+     "endRatio": 0.2563218390804598,
+     "lossPerSec": 0.037
+    },
+    {
+     "id": "call",
+     "text": "So you call yourself to ask for more time.",
+     "act": "stand",
+     "startRatio": 0.2563218390804598,
+     "endRatio": 0.31494252873563217,
+     "lossPerSec": 0.016
+    },
+    {
+     "id": "no",
+     "text": "You say no. You're very strict.",
+     "act": "stand",
+     "startRatio": 0.31494252873563217,
+     "endRatio": 0.3632183908045977,
+     "lossPerSec": 0.013
+    },
+    {
+     "id": "fee",
+     "text": "You charge yourself a late fee. Then pay it to yourself. Profit!",
+     "act": "stand",
+     "startRatio": 0.3632183908045977,
+     "endRatio": 0.4517241379310345,
+     "lossPerSec": 0.019
+    },
+    {
+     "id": "emp",
+     "text": "You make yourself employee of the month.",
+     "act": "stand",
+     "startRatio": 0.4517241379310345,
+     "endRatio": 0.5011494252873563,
+     "lossPerSec": 0.016
+    },
+    {
+     "id": "cow",
+     "text": "Your coworkers are thrilled. You are your coworkers.",
+     "act": "stand",
+     "startRatio": 0.5011494252873563,
+     "endRatio": 0.5735632183908046,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "run",
+     "text": "Then the customers want their money back.",
+     "act": "stand",
+     "startRatio": 0.5735632183908046,
+     "endRatio": 0.6252873563218391,
+     "lossPerSec": 0.022
+    },
+    {
+     "id": "none",
+     "text": "There is no money. You spent it buying the bank.",
+     "act": "stand",
+     "startRatio": 0.6252873563218391,
+     "endRatio": 0.6942528735632184,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "real",
+     "text": "Here's the scary part. Buying a company with debt the company has to pay back? That's real.",
+     "act": "stand",
+     "startRatio": 0.6942528735632184,
+     "endRatio": 0.8080459770114943,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "lbo",
+     "text": "It's called a leveraged buyout.",
+     "act": "stand",
+     "startRatio": 0.8080459770114943,
+     "endRatio": 0.8597701149425288,
+     "lossPerSec": 0.018
+    },
+    {
+     "id": "loop",
+     "text": "Anyway. You'd like a loan. To buy the bank across the street.",
+     "act": "stand",
+     "startRatio": 0.8597701149425288,
+     "endRatio": 0.9885057471264368,
+     "lossPerSec": 0.061
+    }
+   ]
+  },
+  {
+   "dir": "mansion",
+   "videoId": "jlvk4Fhq-lw",
+   "title": "You Bought a Mansion… With a Credit Card | Money Mistakes #6",
+   "hook": "You buy a mansion. On a credit card.",
+   "views": 1470,
+   "apv": 113.1,
+   "opener": "you",
+   "likes": 26,
+   "comments": 1,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 30,
+   "engagedPct": 49.5,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You buy a mansion. On a credit card.",
+     "act": "stand",
+     "startRatio": 0.03333333333333333,
+     "endRatio": 0.04666666666666666,
+     "lossPerSec": 0.158
+    },
+    {
+     "id": "bill",
+     "text": "Bill's due. You pay it. With another card.",
+     "act": "stand",
+     "startRatio": 0.04666666666666666,
+     "endRatio": 0.10222222222222223,
+     "lossPerSec": 0.049
+    },
+    {
+     "id": "chain",
+     "text": "Card two's due. Card three pays it. Card four pays that.",
+     "act": "stand",
+     "startRatio": 0.10222222222222223,
+     "endRatio": 0.18666666666666665,
+     "lossPerSec": 0.061
+    },
+    {
+     "id": "wallet",
+     "text": "Your wallet gets thicker. Then a briefcase. Then a filing cabinet.",
+     "act": "stand",
+     "startRatio": 0.18666666666666665,
+     "endRatio": 0.2711111111111111,
+     "lossPerSec": 0.044
+    },
+    {
+     "id": "asst",
+     "text": "You hire an assistant to keep track. You pay him with card nine.",
+     "act": "stand",
+     "startRatio": 0.2711111111111111,
+     "endRatio": 0.3555555555555555,
+     "lossPerSec": 0.038
+    },
+    {
+     "id": "fav",
+     "text": "You have a favourite card. It's card seven. Don't tell the others.",
+     "act": "stand",
+     "startRatio": 0.3555555555555555,
+     "endRatio": 0.43666666666666665,
+     "lossPerSec": 0.021
+    },
+    {
+     "id": "note",
+     "text": "Card twenty sends you a thank-you note.",
+     "act": "stand",
+     "startRatio": 0.43666666666666665,
+     "endRatio": 0.48666666666666664,
+     "lossPerSec": 0.011
+    },
+    {
+     "id": "c47",
+     "text": "Card forty-seven.",
+     "act": "stand",
+     "startRatio": 0.48666666666666664,
+     "endRatio": 0.5277777777777778,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "room",
+     "text": "The filing cabinet gets its own room. Then its own garage.",
+     "act": "stand",
+     "startRatio": 0.5277777777777778,
+     "endRatio": 0.6122222222222222,
+     "lossPerSec": 0.029
+    },
+    {
+     "id": "ware",
+     "text": "You rent a warehouse. It's full by Tuesday.",
+     "act": "stand",
+     "startRatio": 0.6122222222222222,
+     "endRatio": 0.6722222222222223,
+     "lossPerSec": 0.025
+    },
+    {
+     "id": "cm",
+     "text": "So the cards get their own mansion.",
+     "act": "stand",
+     "startRatio": 0.6722222222222223,
+     "endRatio": 0.7155555555555555,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "nicer",
+     "text": "Their mansion is nicer than yours.",
+     "act": "stand",
+     "startRatio": 0.7155555555555555,
+     "endRatio": 0.7644444444444445,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "ship",
+     "text": "Then a cruise ship. The cards are on vacation.",
+     "act": "stand",
+     "startRatio": 0.7644444444444445,
+     "endRatio": 0.8244444444444444,
+     "lossPerSec": 0.013
+    },
+    {
+     "id": "loop",
+     "text": "Anyway. The cruise ship needs a mansion. So you buy one. On a credit card.",
+     "act": "stand",
+     "startRatio": 0.8244444444444444,
+     "endRatio": 0.9666666666666667,
+     "lossPerSec": 0.022
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "grandma",
+   "videoId": "Zgx7ZFxrOHo",
+   "title": "You Skipped 50 Million Birthdays… Grandma Was Waiting | Money Mistakes #7",
+   "hook": "You time travel. For five billion dollars.",
+   "views": 1999,
+   "apv": 94.52,
+   "opener": "you",
+   "likes": 15,
+   "comments": 0,
+   "shares": 0,
+   "subs": 2,
+   "engage": "none",
+   "durationS": 33,
+   "engagedPct": 41.8,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You time travel. For five billion dollars.",
+     "act": "stand",
+     "startRatio": 0.030303030303030304,
+     "endRatio": 0.05353535353535353,
+     "lossPerSec": 0.105
+    },
+    {
+     "id": "math",
+     "text": "Grandma gives you a hundred bucks every birthday. So you skip fifty million of them.",
+     "act": "stand",
+     "startRatio": 0.05353535353535353,
+     "endRatio": 0.1484848484848485,
+     "lossPerSec": 0.035
+    },
+    {
+     "id": "mail",
+     "text": "The mail truck line wraps around the planet. Twice.",
+     "act": "stand",
+     "startRatio": 0.1484848484848485,
+     "endRatio": 0.21313131313131312,
+     "lossPerSec": 0.068
+    },
+    {
+     "id": "cards",
+     "text": "Every card says buy yourself something nice.",
+     "act": "stand",
+     "startRatio": 0.21313131313131312,
+     "endRatio": 0.27878787878787875,
+     "lossPerSec": 0.036
+    },
+    {
+     "id": "alive",
+     "text": "But grandma's still alive.",
+     "act": "stand",
+     "startRatio": 0.27878787878787875,
+     "endRatio": 0.33636363636363636,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "wait",
+     "text": "She's been waiting.",
+     "act": "stand",
+     "startRatio": 0.33636363636363636,
+     "endRatio": 0.3797979797979798,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "owe",
+     "text": "And you owe her fifty million cheek pinches.",
+     "act": "stand",
+     "startRatio": 0.3797979797979798,
+     "endRatio": 0.43434343434343436,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "crack",
+     "text": "She cracks her knuckles.",
+     "act": "stand",
+     "startRatio": 0.43434343434343436,
+     "endRatio": 0.4676767676767677,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "p1",
+     "text": "Pinch one. Adorable.",
+     "act": "stand",
+     "startRatio": 0.4676767676767677,
+     "endRatio": 0.495959595959596,
+     "lossPerSec": 0.014
+    },
+    {
+     "id": "p2",
+     "text": "Pinch one million. Your cheek reaches your shoulder.",
+     "act": "stand",
+     "startRatio": 0.495959595959596,
+     "endRatio": 0.5505050505050505,
+     "lossPerSec": 0.005
+    },
+    {
+     "id": "p3",
+     "text": "Pinch ten million. She calls in backup grandmas.",
+     "act": "stand",
+     "startRatio": 0.5505050505050505,
+     "endRatio": 0.6131313131313132,
+     "lossPerSec": 0.017
+    },
+    {
+     "id": "p4",
+     "text": "Pinch forty million. Your cheek gets its own zip code.",
+     "act": "stand",
+     "startRatio": 0.6131313131313132,
+     "endRatio": 0.6797979797979798,
+     "lossPerSec": 0.016
+    },
+    {
+     "id": "p5",
+     "text": "Pinch fifty million. A satellite names it a moon.",
+     "act": "stand",
+     "startRatio": 0.6797979797979798,
+     "endRatio": 0.7545454545454545,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "surg",
+     "text": "So you buy a new cheek.",
+     "act": "stand",
+     "startRatio": 0.7545454545454545,
+     "endRatio": 0.7898989898989899,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "face",
+     "text": "Grandma sees your new face.",
+     "act": "stand",
+     "startRatio": 0.7898989898989899,
+     "endRatio": 0.8464646464646465,
+     "lossPerSec": 0.003
+    },
+    {
+     "id": "loop",
+     "text": "Anyway. She gives you a hundred dollars. So you get back in the time machine.",
+     "act": "stand",
+     "startRatio": 0.8464646464646465,
+     "endRatio": 0.9777777777777777,
+     "lossPerSec": 0.02
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "banana",
+   "videoId": "5nt_p3DpQk4",
+   "title": "Your Bitcoin Password Was on a Banana | Money Mistakes #8",
+   "hook": "Your Bitcoin password is worth four billion dollars. You wrote it on a banana.",
+   "views": 1710,
+   "apv": 115.14,
+   "opener": "you",
+   "likes": 30,
+   "comments": 0,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 29,
+   "engagedPct": 61.5,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "Your Bitcoin password is worth four billion dollars. You wrote it on a banana.",
+     "act": "stand",
+     "startRatio": 0.034482758620689655,
+     "endRatio": 0.11149425287356322,
+     "lossPerSec": 0.052
+    },
+    {
+     "id": "eat",
+     "text": "A monkey eats the banana.",
+     "act": "stand",
+     "startRatio": 0.11149425287356322,
+     "endRatio": 0.16436781609195403,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "buy",
+     "text": "So you buy the monkey. Two million dollars.",
+     "act": "stand",
+     "startRatio": 0.16436781609195403,
+     "endRatio": 0.22298850574712645,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "talk",
+     "text": "The monkey won't talk. So you hire a monkey translator.",
+     "act": "stand",
+     "startRatio": 0.22298850574712645,
+     "endRatio": 0.29770114942528736,
+     "lossPerSec": 0.028
+    },
+    {
+     "id": "lawyer",
+     "text": "The translator says the monkey wants a lawyer.",
+     "act": "stand",
+     "startRatio": 0.29770114942528736,
+     "endRatio": 0.36091954022988504,
+     "lossPerSec": 0.021
+    },
+    {
+     "id": "bill",
+     "text": "The lawyer is also a monkey. He bills by the banana.",
+     "act": "stand",
+     "startRatio": 0.36091954022988504,
+     "endRatio": 0.435632183908046,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "owe",
+     "text": "You now owe nine thousand bananas.",
+     "act": "stand",
+     "startRatio": 0.435632183908046,
+     "endRatio": 0.5045977011494253,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "dark",
+     "text": "Then, at three a.m., the monkey starts typing.",
+     "act": "stand",
+     "startRatio": 0.5045977011494253,
+     "endRatio": 0.6195402298850574,
+     "lossPerSec": 0.023
+    },
+    {
+     "id": "buys",
+     "text": "He remembers the password. He buys bananas.",
+     "act": "stand",
+     "startRatio": 0.6195402298850574,
+     "endRatio": 0.6862068965517241,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "every",
+     "text": "Every banana on Earth.",
+     "act": "stand",
+     "startRatio": 0.6862068965517241,
+     "endRatio": 0.7264367816091954,
+     "lossPerSec": 0.011
+    },
+    {
+     "id": "fact",
+     "text": "Real fact: millions of Bitcoin are lost forever. Usually not to monkeys.",
+     "act": "stand",
+     "startRatio": 0.7264367816091954,
+     "endRatio": 0.8436781609195402,
+     "lossPerSec": 0.027
+    },
+    {
+     "id": "loop",
+     "text": "Anyway. You make a new password. And write it on a banana.",
+     "act": "stand",
+     "startRatio": 0.8436781609195402,
+     "endRatio": 0.9735632183908046,
+     "lossPerSec": 0.151
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "autocorrect",
+   "videoId": "dLqk27w8HgI",
+   "title": "Autocorrect Bought You a Yacht | Money Mistakes #10",
+   "hook": "You text your bank: yes. Autocorrect sends: yacht. Forty million dollars.",
+   "views": 2063,
+   "apv": 80.7,
+   "opener": "you",
+   "likes": 17,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 29,
+   "engagedPct": 52.3,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You text your bank: yes. Autocorrect sends: yacht. Forty million dollars.",
+     "act": "stand",
+     "startRatio": 0.034482758620689655,
+     "endRatio": 0.11379310344827585,
+     "lossPerSec": 0.07
+    },
+    {
+     "id": "now",
+     "text": "You type: no. It sends: now. Second yacht.",
+     "act": "stand",
+     "startRatio": 0.11379310344827585,
+     "endRatio": 0.19310344827586207,
+     "lossPerSec": 0.034
+    },
+    {
+     "id": "camel",
+     "text": "You type: cancel. It sends: camel.",
+     "act": "stand",
+     "startRatio": 0.19310344827586207,
+     "endRatio": 0.2471264367816092,
+     "lossPerSec": 0.036
+    },
+    {
+     "id": "sick",
+     "text": "He's seasick.",
+     "act": "stand",
+     "startRatio": 0.2471264367816092,
+     "endRatio": 0.27471264367816095,
+     "lossPerSec": 0.031
+    },
+    {
+     "id": "heli",
+     "text": "You type: help. It sends: helicopter.",
+     "act": "stand",
+     "startRatio": 0.27471264367816095,
+     "endRatio": 0.33563218390804594,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "orca",
+     "text": "You type: okay. It sends: orca. It's in the pool.",
+     "act": "stand",
+     "startRatio": 0.33563218390804594,
+     "endRatio": 0.41954022988505746,
+     "lossPerSec": 0.039
+    },
+    {
+     "id": "waiter",
+     "text": "You type: wait. It sends: waiter. He's also seasick.",
+     "act": "stand",
+     "startRatio": 0.41954022988505746,
+     "endRatio": 0.49885057471264366,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "moon",
+     "text": "You type: mom. It sends: moon. You own the moon.",
+     "act": "stand",
+     "startRatio": 0.49885057471264366,
+     "endRatio": 0.5862068965517241,
+     "lossPerSec": 0.018
+    },
+    {
+     "id": "police",
+     "text": "You type: please. It sends: police. They arrive. On a yacht. You paid for it.",
+     "act": "stand",
+     "startRatio": 0.5862068965517241,
+     "endRatio": 0.7000000000000001,
+     "lossPerSec": 0.016
+    },
+    {
+     "id": "dark",
+     "text": "Then, at three a.m., the bank texts back.",
+     "act": "stand",
+     "startRatio": 0.7000000000000001,
+     "endRatio": 0.7873563218390804,
+     "lossPerSec": 0.01
+    },
+    {
+     "id": "ask",
+     "text": "Was this a mistake?",
+     "act": "stand",
+     "startRatio": 0.7873563218390804,
+     "endRatio": 0.8356321839080461,
+     "lossPerSec": 0.001
+    },
+    {
+     "id": "yes",
+     "text": "You type: yes.",
+     "act": "stand",
+     "startRatio": 0.8356321839080461,
+     "endRatio": 0.8804597701149426,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "loop",
+     "text": "Autocorrect sends: yacht.",
+     "act": "stand",
+     "startRatio": 0.8804597701149426,
+     "endRatio": 0.9735632183908046,
+     "lossPerSec": 0.044
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "santa",
+   "videoId": "J_CetYKN1Q4",
+   "title": "Santa Under Oath | Money Mistakes #11",
+   "hook": "You're Santa. You told your date how the sleigh flies. She works for the Easter Bunny.",
+   "views": 947,
+   "apv": 209.97,
+   "opener": "you",
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 20,
+   "engagedPct": 46.3,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You're Santa. You told your date how the sleigh flies. She works for the Easter Bunny.",
+     "act": "stand",
+     "startRatio": 0.05,
+     "endRatio": 0.15666666666666668,
+     "lossPerSec": 0.043
+    },
+    {
+     "id": "island",
+     "text": "Now Easter Island has sleighs.",
+     "act": "stand",
+     "startRatio": 0.15666666666666668,
+     "endRatio": 0.22999999999999998,
+     "lossPerSec": 0.053
+    },
+    {
+     "id": "swear",
+     "text": "You swear you told her nothing.",
+     "act": "stand",
+     "startRatio": 0.22999999999999998,
+     "endRatio": 0.305,
+     "lossPerSec": 0.134
+    },
+    {
+     "id": "quit",
+     "text": "You quit. You put yourself on the naughty list.",
+     "act": "stand",
+     "startRatio": 0.305,
+     "endRatio": 0.40166666666666667,
+     "lossPerSec": 0.105
+    },
+    {
+     "id": "riot",
+     "text": "The elves riot.",
+     "act": "stand",
+     "startRatio": 0.40166666666666667,
+     "endRatio": 0.48,
+     "lossPerSec": 0.056
+    },
+    {
+     "id": "back",
+     "text": "Eleven days later, you're back.",
+     "act": "stand",
+     "startRatio": 0.48,
+     "endRatio": 0.5583333333333333,
+     "lossPerSec": 0.042
+    },
+    {
+     "id": "oath",
+     "text": "Now you're under oath.",
+     "act": "stand",
+     "startRatio": 0.5583333333333333,
+     "endRatio": 0.6316666666666666,
+     "lossPerSec": 0.014
+    },
+    {
+     "id": "list",
+     "text": "You make a list. You check it twice.",
+     "act": "stand",
+     "startRatio": 0.6316666666666666,
+     "endRatio": 0.71,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "her",
+     "text": "Did you check her twice?",
+     "act": "stand",
+     "startRatio": 0.71,
+     "endRatio": 0.82,
+     "lossPerSec": 0.021
+    },
+    {
+     "id": "once",
+     "text": "Once.",
+     "act": "stand",
+     "startRatio": 0.82,
+     "endRatio": 0.8866666666666667,
+     "lossPerSec": 0.038
+    },
+    {
+     "id": "loop",
+     "text": "So you call your date.",
+     "act": "stand",
+     "startRatio": 0.8866666666666667,
+     "endRatio": 0.9966666666666667,
+     "lossPerSec": 0.016
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "tuesday",
+   "videoId": "OOqJ4OOZBqQ",
+   "title": "You Sold Tuesday for $1 Million",
+   "hook": "You sell next Tuesday for a million dollars. Genius!",
+   "views": 1117,
+   "apv": 271.72,
+   "opener": "you",
+   "likes": 17,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 27,
+   "engagedPct": 41.1,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You sell next Tuesday for a million dollars. Genius!",
+     "act": "stand",
+     "startRatio": 0.037037037037037035,
+     "endRatio": 0.07407407407407407,
+     "lossPerSec": 0.09
+    },
+    {
+     "id": "skip",
+     "text": "Earth skips Tuesday.",
+     "act": "stand",
+     "startRatio": 0.07407407407407407,
+     "endRatio": 0.10740740740740741,
+     "lossPerSec": 0.042
+    },
+    {
+     "id": "trash",
+     "text": "Tuesday was trash day.",
+     "act": "stand",
+     "startRatio": 0.10740740740740741,
+     "endRatio": 0.13950617283950617,
+     "lossPerSec": 0.031
+    },
+    {
+     "id": "pile",
+     "text": "The trash piles up.",
+     "act": "stand",
+     "startRatio": 0.13950617283950617,
+     "endRatio": 0.17037037037037037,
+     "lossPerSec": 0.096
+    },
+    {
+     "id": "moon",
+     "text": "It reaches the moon.",
+     "act": "stand",
+     "startRatio": 0.17037037037037037,
+     "endRatio": 0.1987654320987654,
+     "lossPerSec": 0.086
+    },
+    {
+     "id": "sue",
+     "text": "The moon sues you.",
+     "act": "stand",
+     "startRatio": 0.1987654320987654,
+     "endRatio": 0.22839506172839508,
+     "lossPerSec": 0.098
+    },
+    {
+     "id": "hours",
+     "text": "Its lawyer bills by the hour. So you buy every hour.",
+     "act": "stand",
+     "startRatio": 0.22839506172839508,
+     "endRatio": 0.30617283950617286,
+     "lossPerSec": 0.081
+    },
+    {
+     "id": "win",
+     "text": "No hours. No bill. You win.",
+     "act": "stand",
+     "startRatio": 0.30617283950617286,
+     "endRatio": 0.362962962962963,
+     "lossPerSec": 0.044
+    },
+    {
+     "id": "cheese",
+     "text": "The moon pays in cheese. Ten billion tons.",
+     "act": "stand",
+     "startRatio": 0.362962962962963,
+     "endRatio": 0.42962962962962964,
+     "lossPerSec": 0.038
+    },
+    {
+     "id": "crash",
+     "text": "Cheese prices crash.",
+     "act": "stand",
+     "startRatio": 0.42962962962962964,
+     "endRatio": 0.4679012345679012,
+     "lossPerSec": 0.031
+    },
+    {
+     "id": "cows",
+     "text": "The cows lose their jobs.",
+     "act": "stand",
+     "startRatio": 0.4679012345679012,
+     "endRatio": 0.5061728395061729,
+     "lossPerSec": 0.028
+    },
+    {
+     "id": "milk",
+     "text": "No cows, no milk.",
+     "act": "stand",
+     "startRatio": 0.5061728395061729,
+     "endRatio": 0.5419753086419753,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "latte",
+     "text": "No milk, no lattes.",
+     "act": "stand",
+     "startRatio": 0.5419753086419753,
+     "endRatio": 0.5839506172839507,
+     "lossPerSec": 0.028
+    },
+    {
+     "id": "office",
+     "text": "Every office falls asleep.",
+     "act": "stand",
+     "startRatio": 0.5839506172839507,
+     "endRatio": 0.6234567901234568,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "econ",
+     "text": "The economy stops.",
+     "act": "stand",
+     "startRatio": 0.6234567901234568,
+     "endRatio": 0.6604938271604938,
+     "lossPerSec": 0.027
+    },
+    {
+     "id": "restart",
+     "text": "To restart it, the world needs one hour. You own every hour.",
+     "act": "stand",
+     "startRatio": 0.6604938271604938,
+     "endRatio": 0.7481481481481481,
+     "lossPerSec": 0.016
+    },
+    {
+     "id": "paid",
+     "text": "They pay you a billion dollars. Genius!",
+     "act": "stand",
+     "startRatio": 0.7481481481481481,
+     "endRatio": 0.8209876543209877,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "dark",
+     "text": "Three a.m. The lawyer bills you.",
+     "act": "stand",
+     "startRatio": 0.8209876543209877,
+     "endRatio": 0.8925925925925926,
+     "lossPerSec": 0.023
+    },
+    {
+     "id": "bill",
+     "text": "For his time. Exactly everything you have.",
+     "act": "stand",
+     "startRatio": 0.8925925925925926,
+     "endRatio": 0.9592592592592593,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "loop",
+     "text": "So",
+     "act": "stand",
+     "startRatio": 0.9592592592592593,
+     "endRatio": 0.971604938271605,
+     "lossPerSec": 0.062
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "vending",
+   "videoId": "ZIlV9dHXJSQ",
+   "title": "This Vending Machine Sells Vending Machines",
+   "hook": "You put one dollar in a vending machine. It gives you... a vending machine. Genius!",
+   "views": 541,
+   "apv": 54.11,
+   "opener": "you",
+   "likes": 13,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 28,
+   "engagedPct": 40.1,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You put one dollar in a vending machine. It gives you... a vending machine. Genius!",
+     "act": "stand",
+     "startRatio": 0.03571428571428571,
+     "endRatio": 0.10595238095238095,
+     "lossPerSec": 0.051
+    },
+    {
+     "id": "chew",
+     "text": "Chewbert chews. That's a yes.",
+     "act": "stand",
+     "startRatio": 0.10595238095238095,
+     "endRatio": 0.15238095238095237,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "both",
+     "text": "You put a dollar in both. Four machines.",
+     "act": "stand",
+     "startRatio": 0.15238095238095237,
+     "endRatio": 0.20357142857142857,
+     "lossPerSec": 0.236
+    },
+    {
+     "id": "lunch",
+     "text": "Sixty-four. By lunch, a million.",
+     "act": "stand",
+     "startRatio": 0.20357142857142857,
+     "endRatio": 0.2571428571428572,
+     "lossPerSec": 0.057
+    },
+    {
+     "id": "street",
+     "text": "They fill your street.",
+     "act": "stand",
+     "startRatio": 0.2571428571428572,
+     "endRatio": 0.2833333333333333,
+     "lossPerSec": 0.029
+    },
+    {
+     "id": "gum",
+     "text": "Your neighbor wanted gum. He got a vending machine.",
+     "act": "stand",
+     "startRatio": 0.2833333333333333,
+     "endRatio": 0.34523809523809523,
+     "lossPerSec": 0.029
+    },
+    {
+     "id": "city",
+     "text": "They fill the city.",
+     "act": "stand",
+     "startRatio": 0.34523809523809523,
+     "endRatio": 0.3678571428571429,
+     "lossPerSec": 0.044
+    },
+    {
+     "id": "power",
+     "text": "They all need power. The city goes dark.",
+     "act": "stand",
+     "startRatio": 0.3678571428571429,
+     "endRatio": 0.4226190476190476,
+     "lossPerSec": 0.057
+    },
+    {
+     "id": "space",
+     "text": "From space, Earth glows like a snack.",
+     "act": "stand",
+     "startRatio": 0.4226190476190476,
+     "endRatio": 0.4761904761904762,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "aliens",
+     "text": "Aliens stop for chips.",
+     "act": "stand",
+     "startRatio": 0.4761904761904762,
+     "endRatio": 0.5142857142857143,
+     "lossPerSec": 0.034
+    },
+    {
+     "id": "alienpay",
+     "text": "One dollar. They get a vending machine.",
+     "act": "stand",
+     "startRatio": 0.5142857142857143,
+     "endRatio": 0.5619047619047619,
+     "lossPerSec": 0.005
+    },
+    {
+     "id": "galaxy",
+     "text": "Now the galaxy is vending machines.",
+     "act": "stand",
+     "startRatio": 0.5619047619047619,
+     "endRatio": 0.6095238095238095,
+     "lossPerSec": 0.014
+    },
+    {
+     "id": "stars",
+     "text": "Chewbert eats one. Five stars.",
+     "act": "stand",
+     "startRatio": 0.6095238095238095,
+     "endRatio": 0.6583333333333333,
+     "lossPerSec": 0.016
+    },
+    {
+     "id": "eat",
+     "text": "The whole galaxy eats chips.",
+     "act": "stand",
+     "startRatio": 0.6583333333333333,
+     "endRatio": 0.7047619047619048,
+     "lossPerSec": 0.035
+    },
+    {
+     "id": "dark",
+     "text": "Three a.m. Chewbert stops chewing.",
+     "act": "stand",
+     "startRatio": 0.7047619047619048,
+     "endRatio": 0.7702380952380953,
+     "lossPerSec": 0.017
+    },
+    {
+     "id": "empty",
+     "text": "Every machine is empty. You own them all.",
+     "act": "stand",
+     "startRatio": 0.7702380952380953,
+     "endRatio": 0.8250000000000001,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "restock",
+     "text": "Restocking: one dollar each.",
+     "act": "stand",
+     "startRatio": 0.8250000000000001,
+     "endRatio": 0.8714285714285713,
+     "lossPerSec": 0
+    },
+    {
+     "id": "owe",
+     "text": "You owe eight quadrillion dollars.",
+     "act": "stand",
+     "startRatio": 0.8714285714285713,
+     "endRatio": 0.9238095238095239,
+     "lossPerSec": 0
+    },
+    {
+     "id": "last",
+     "text": "You have one dollar left.",
+     "act": "stand",
+     "startRatio": 0.9238095238095239,
+     "endRatio": 0.9571428571428572,
+     "lossPerSec": 0.013
+    },
+    {
+     "id": "loop",
+     "text": "So",
+     "act": "stand",
+     "startRatio": 0.9571428571428572,
+     "endRatio": 0.9678571428571429,
+     "lossPerSec": 0.004
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "money-job",
+   "videoId": "PSPHg136IhY",
+   "title": "Your Money Got a Job",
+   "hook": "You make your money work for you. Your dollar gets a job. Genius!",
+   "views": 1212,
+   "apv": 70.61,
+   "opener": "you",
+   "likes": 17,
+   "comments": 0,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 28,
+   "engagedPct": 49.1,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You make your money work for you. Your dollar gets a job. Genius!",
+     "act": "stand",
+     "startRatio": 0.03571428571428571,
+     "endRatio": 0.10238095238095238,
+     "lossPerSec": 0.059
+    },
+    {
+     "id": "chew",
+     "text": "Chewbert chews. That's a yes.",
+     "act": "stand",
+     "startRatio": 0.10238095238095238,
+     "endRatio": 0.1488095238095238,
+     "lossPerSec": 0.03
+    },
+    {
+     "id": "hired",
+     "text": "It gets hired at your office.",
+     "act": "stand",
+     "startRatio": 0.1488095238095238,
+     "endRatio": 0.19166666666666665,
+     "lossPerSec": 0.175
+    },
+    {
+     "id": "promo",
+     "text": "Day two: promoted.",
+     "act": "stand",
+     "startRatio": 0.19166666666666665,
+     "endRatio": 0.22380952380952382,
+     "lossPerSec": 0.187
+    },
+    {
+     "id": "boss",
+     "text": "Day three: it's your boss.",
+     "act": "stand",
+     "startRatio": 0.22380952380952382,
+     "endRatio": 0.2642857142857143,
+     "lossPerSec": 0.063
+    },
+    {
+     "id": "meeting",
+     "text": "It calls a meeting. About you.",
+     "act": "stand",
+     "startRatio": 0.2642857142857143,
+     "endRatio": 0.31071428571428567,
+     "lossPerSec": 0.031
+    },
+    {
+     "id": "fired",
+     "text": "You're fired. It keeps your chair.",
+     "act": "stand",
+     "startRatio": 0.31071428571428567,
+     "endRatio": 0.36547619047619045,
+     "lossPerSec": 0.03
+    },
+    {
+     "id": "home",
+     "text": "You go home. It bought your building.",
+     "act": "stand",
+     "startRatio": 0.36547619047619045,
+     "endRatio": 0.4178571428571428,
+     "lossPerSec": 0.028
+    },
+    {
+     "id": "rent",
+     "text": "Rent is due. To your dollar.",
+     "act": "stand",
+     "startRatio": 0.4178571428571428,
+     "endRatio": 0.455952380952381,
+     "lossPerSec": 0.028
+    },
+    {
+     "id": "mayor",
+     "text": "It runs for mayor. Its face is already on every bill.",
+     "act": "stand",
+     "startRatio": 0.455952380952381,
+     "endRatio": 0.5404761904761904,
+     "lossPerSec": 0.022
+    },
+    {
+     "id": "print",
+     "text": "It prints more of itself.",
+     "act": "stand",
+     "startRatio": 0.5404761904761904,
+     "endRatio": 0.5845238095238096,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "trillion",
+     "text": "Now there are a trillion of it. Every one has a job.",
+     "act": "stand",
+     "startRatio": 0.5845238095238096,
+     "endRatio": 0.6607142857142857,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "coffee",
+     "text": "A coffee costs a million dollars.",
+     "act": "stand",
+     "startRatio": 0.6607142857142857,
+     "endRatio": 0.725,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "goat",
+     "text": "Chewbert works for it too. He eats his paycheck.",
+     "act": "stand",
+     "startRatio": 0.725,
+     "endRatio": 0.8011904761904762,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "broke",
+     "text": "You're broke. You need a loan.",
+     "act": "stand",
+     "startRatio": 0.8011904761904762,
+     "endRatio": 0.8595238095238095,
+     "lossPerSec": 0.022
+    },
+    {
+     "id": "ask",
+     "text": "You ask your dollar.",
+     "act": "stand",
+     "startRatio": 0.8595238095238095,
+     "endRatio": 0.8880952380952382,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "last",
+     "text": "It looks at you and says: get a job.",
+     "act": "stand",
+     "startRatio": 0.8880952380952382,
+     "endRatio": 0.9523809523809524,
+     "lossPerSec": 0.013
+    },
+    {
+     "id": "loop",
+     "text": "So",
+     "act": "stand",
+     "startRatio": 0.9523809523809524,
+     "endRatio": 0.9666666666666667,
+     "lossPerSec": 0.106
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "credit-card",
+   "videoId": "LLND0Lp_5W4",
+   "title": "Chewbert Ate Your Credit Card",
+   "hook": "Your new credit card arrives. Chewbert eats it.",
+   "views": 1323,
+   "apv": 68.52,
+   "opener": "you",
+   "likes": 20,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 29,
+   "engagedPct": 52.5,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "Your new credit card arrives. Chewbert eats it.",
+     "act": "stand",
+     "startRatio": 0.034482758620689655,
+     "endRatio": 0.07126436781609197,
+     "lossPerSec": 0.082
+    },
+    {
+     "id": "rule",
+     "text": "Now every chew goes on your card. Gum. Four dollars.",
+     "act": "stand",
+     "startRatio": 0.07126436781609197,
+     "endRatio": 0.1586206896551724,
+     "lossPerSec": 0.042
+    },
+    {
+     "id": "pizza",
+     "text": "Gum makes him hungry. Pizza.",
+     "act": "stand",
+     "startRatio": 0.1586206896551724,
+     "endRatio": 0.21149425287356324,
+     "lossPerSec": 0.097
+    },
+    {
+     "id": "park",
+     "text": "Pizza makes him thirsty. A water park.",
+     "act": "stand",
+     "startRatio": 0.21149425287356324,
+     "endRatio": 0.27816091954022987,
+     "lossPerSec": 0.068
+    },
+    {
+     "id": "hire",
+     "text": "The water park needs a lifeguard. He hires you.",
+     "act": "stand",
+     "startRatio": 0.27816091954022987,
+     "endRatio": 0.35172413793103446,
+     "lossPerSec": 0.049
+    },
+    {
+     "id": "night",
+     "text": "Lifeguards need a boat. Three in the morning. Chew. Chew. Chew.",
+     "act": "stand",
+     "startRatio": 0.35172413793103446,
+     "endRatio": 0.45862068965517244,
+     "lossPerSec": 0.033
+    },
+    {
+     "id": "ship",
+     "text": "A cruise ship.",
+     "act": "stand",
+     "startRatio": 0.45862068965517244,
+     "endRatio": 0.4931034482758621,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "phone",
+     "text": "The bank calls. Suspicious activity. Chewbert eats the phone.",
+     "act": "stand",
+     "startRatio": 0.4931034482758621,
+     "endRatio": 0.6,
+     "lossPerSec": 0.023
+    },
+    {
+     "id": "bank",
+     "text": "Then he buys the bank.",
+     "act": "stand",
+     "startRatio": 0.6,
+     "endRatio": 0.6448275862068965,
+     "lossPerSec": 0.016
+    },
+    {
+     "id": "owe",
+     "text": "Now you owe the bank. The bank is a goat.",
+     "act": "stand",
+     "startRatio": 0.6448275862068965,
+     "endRatio": 0.7149425287356322,
+     "lossPerSec": 0.013
+    },
+    {
+     "id": "bill",
+     "text": "Your bill: nine billion dollars. Interest: about twenty percent. That part's real.",
+     "act": "stand",
+     "startRatio": 0.7149425287356322,
+     "endRatio": 0.8275862068965517,
+     "lossPerSec": 0.012
+    },
+    {
+     "id": "eat",
+     "text": "Chewbert eats the bill. Approved.",
+     "act": "stand",
+     "startRatio": 0.8275862068965517,
+     "endRatio": 0.8919540229885058,
+     "lossPerSec": 0.019
+    },
+    {
+     "id": "mail",
+     "text": "His bank feels bad. It mails you a new card.",
+     "act": "stand",
+     "startRatio": 0.8919540229885058,
+     "endRatio": 0.9770114942528735,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "loop",
+     "text": "So",
+     "act": "stand",
+     "startRatio": 0.9770114942528735,
+     "endRatio": 0.9919540229885058,
+     "lossPerSec": 0.002
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "tattoo-goat",
+   "videoId": "9L4CtCRnouE",
+   "title": "Your Bitcoin Password Is Tattooed on a Goat",
+   "hook": "Your Bitcoin password is tattooed on a goat. He won't hold still.",
+   "views": 1614,
+   "apv": 72.76,
+   "opener": "you",
+   "likes": 20,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 27,
+   "engagedPct": 56.7,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "Your Bitcoin password is tattooed on a goat. He won't hold still.",
+     "act": "stand",
+     "startRatio": 0.037037037037037035,
+     "endRatio": 0.11234567901234567,
+     "lossPerSec": 0.045
+    },
+    {
+     "id": "side",
+     "text": "You start typing. He turns. It says: wrong side.",
+     "act": "stand",
+     "startRatio": 0.11234567901234567,
+     "endRatio": 0.20493827160493827,
+     "lossPerSec": 0.04
+    },
+    {
+     "id": "roof",
+     "text": "He jumps on the counter. Then the roof.",
+     "act": "stand",
+     "startRatio": 0.20493827160493827,
+     "endRatio": 0.26666666666666666,
+     "lossPerSec": 0.069
+    },
+    {
+     "id": "photo",
+     "text": "You take a photo. Chewbert eats the phone.",
+     "act": "stand",
+     "startRatio": 0.26666666666666666,
+     "endRatio": 0.3419753086419753,
+     "lossPerSec": 0.095
+    },
+    {
+     "id": "catcher",
+     "text": "You hire a goat catcher. The goat catches him.",
+     "act": "stand",
+     "startRatio": 0.3419753086419753,
+     "endRatio": 0.41728395061728396,
+     "lossPerSec": 0.05
+    },
+    {
+     "id": "shop",
+     "text": "The tattoo shop copies the design. Goats line up.",
+     "act": "stand",
+     "startRatio": 0.41728395061728396,
+     "endRatio": 0.5135802469135803,
+     "lossPerSec": 0.034
+    },
+    {
+     "id": "town",
+     "text": "Now every goat in town has your password.",
+     "act": "stand",
+     "startRatio": 0.5135802469135803,
+     "endRatio": 0.5888888888888889,
+     "lossPerSec": 0.013
+    },
+    {
+     "id": "login",
+     "text": "Three hundred goats log in. They buy hay.",
+     "act": "stand",
+     "startRatio": 0.5888888888888889,
+     "endRatio": 0.671604938271605,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "fact",
+     "text": "Real fact: millions of Bitcoins are probably lost forever. Yours became hay.",
+     "act": "stand",
+     "startRatio": 0.671604938271605,
+     "endRatio": 0.8037037037037037,
+     "lossPerSec": 0.028
+    },
+    {
+     "id": "sell",
+     "text": "Who sold them the hay? Chewbert. He gives it back.",
+     "act": "stand",
+     "startRatio": 0.8037037037037037,
+     "endRatio": 0.8864197530864197,
+     "lossPerSec": 0.046
+    },
+    {
+     "id": "new",
+     "text": "You make a new password.",
+     "act": "stand",
+     "startRatio": 0.8864197530864197,
+     "endRatio": 0.9234567901234568,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "loop",
+     "text": "This time, Chewbert holds still. For the tattoo.",
+     "act": "stand",
+     "startRatio": 0.9234567901234568,
+     "endRatio": 0.9987654320987653,
+     "lossPerSec": 0.009
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "dollar-2010",
+   "videoId": "OKQeAvug6d8",
+   "title": "You Went Back to 2010 With One Dollar",
+   "hook": "You went back to 2010 with one dollar. Chewbert followed you.",
+   "views": 337,
+   "apv": 74.69,
+   "opener": "you",
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 32,
+   "engagedPct": 39.5,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You went back to 2010 with one dollar. Chewbert followed you.",
+     "act": "stand",
+     "startRatio": 0.03125,
+     "endRatio": 0.09895833333333333,
+     "lossPerSec": 0.072
+    },
+    {
+     "id": "plan",
+     "text": "Bitcoin costs eight cents. One dollar buys twelve.",
+     "act": "stand",
+     "startRatio": 0.09895833333333333,
+     "endRatio": 0.18125,
+     "lossPerSec": 0.098
+    },
+    {
+     "id": "eat",
+     "text": "Then Chewbert eats the dollar. And your wallet.",
+     "act": "stand",
+     "startRatio": 0.18125,
+     "endRatio": 0.24375,
+     "lossPerSec": 0.043
+    },
+    {
+     "id": "broke",
+     "text": "You're stuck in 2010. Broke. Again.",
+     "act": "stand",
+     "startRatio": 0.24375,
+     "endRatio": 0.309375,
+     "lossPerSec": 0.04
+    },
+    {
+     "id": "job",
+     "text": "So you get a job at an internet café.",
+     "act": "stand",
+     "startRatio": 0.309375,
+     "endRatio": 0.365625,
+     "lossPerSec": 0.023
+    },
+    {
+     "id": "chew",
+     "text": "On day one, Chewbert chews a keyboard. It types: buy.",
+     "act": "stand",
+     "startRatio": 0.365625,
+     "endRatio": 0.45729166666666665,
+     "lossPerSec": 0.019
+    },
+    {
+     "id": "spend",
+     "text": "The café's whole bank account becomes Bitcoin. In his name.",
+     "act": "stand",
+     "startRatio": 0.45729166666666665,
+     "endRatio": 0.5479166666666667,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "fired",
+     "text": "You get fired. He gets promoted.",
+     "act": "stand",
+     "startRatio": 0.5479166666666667,
+     "endRatio": 0.5989583333333334,
+     "lossPerSec": 0.007
+    },
+    {
+     "id": "fact",
+     "text": "Real fact: in 2010, people mined Bitcoin on regular computers. Like the café's.",
+     "act": "stand",
+     "startRatio": 0.5989583333333334,
+     "endRatio": 0.734375,
+     "lossPerSec": 0.017
+    },
+    {
+     "id": "home",
+     "text": "You both go back to today. Chewbert is a billionaire. You are not.",
+     "act": "stand",
+     "startRatio": 0.734375,
+     "endRatio": 0.8270833333333333,
+     "lossPerSec": 0.013
+    },
+    {
+     "id": "lend",
+     "text": "He lends you one dollar. At twenty percent interest.",
+     "act": "stand",
+     "startRatio": 0.8270833333333333,
+     "endRatio": 0.8979166666666667,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "loop",
+     "text": "So you go back to 2010 to try again. This time, alone.",
+     "act": "stand",
+     "startRatio": 0.8979166666666667,
+     "endRatio": 0.9822916666666667,
+     "lossPerSec": 0.017
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "cash-back",
+   "videoId": "I2KO7dRrogA",
+   "title": "The Store Offered Cash Back. Very Fast Cash Back.",
+   "hook": "The store offered cash back. Very fast cash back.",
+   "views": 93,
+   "apv": 52.65,
+   "opener": "you",
+   "likes": 5,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 26,
+   "engagedPct": 47.3,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "The store offered cash back. Very fast cash back.",
+     "act": "stand",
+     "startRatio": 0.038461538461538464,
+     "endRatio": 0.1,
+     "lossPerSec": 0.045
+    },
+    {
+     "id": "fountain",
+     "text": "You land in the fountain. Next to your change.",
+     "act": "stand",
+     "startRatio": 0.1,
+     "endRatio": 0.18076923076923077,
+     "lossPerSec": 0.055
+    },
+    {
+     "id": "receipt",
+     "text": "You ask for a receipt. It prints for six miles.",
+     "act": "stand",
+     "startRatio": 0.18076923076923077,
+     "endRatio": 0.26666666666666666,
+     "lossPerSec": 0.091
+    },
+    {
+     "id": "eat",
+     "text": "Then Chewbert eats the receipt. All six miles.",
+     "act": "stand",
+     "startRatio": 0.26666666666666666,
+     "endRatio": 0.3756410256410257,
+     "lossPerSec": 0.096
+    },
+    {
+     "id": "customer",
+     "text": "Now the store thinks he's the customer.",
+     "act": "stand",
+     "startRatio": 0.3756410256410257,
+     "endRatio": 0.4371794871794872,
+     "lossPerSec": 0.014
+    },
+    {
+     "id": "ask",
+     "text": "He asks for cash back. Everything.",
+     "act": "stand",
+     "startRatio": 0.4371794871794872,
+     "endRatio": 0.5076923076923077,
+     "lossPerSec": 0
+    },
+    {
+     "id": "fires",
+     "text": "The register fires at him. He doesn't move. Goats are heavy.",
+     "act": "stand",
+     "startRatio": 0.5076923076923077,
+     "endRatio": 0.6166666666666667,
+     "lossPerSec": 0
+    },
+    {
+     "id": "flies",
+     "text": "It flies across town. Into the bank.",
+     "act": "stand",
+     "startRatio": 0.6166666666666667,
+     "endRatio": 0.6897435897435897,
+     "lossPerSec": 0.06
+    },
+    {
+     "id": "deposit",
+     "text": "The bank calls it a deposit.",
+     "act": "stand",
+     "startRatio": 0.6897435897435897,
+     "endRatio": 0.7538461538461539,
+     "lossPerSec": 0.041
+    },
+    {
+     "id": "fact",
+     "text": "Real fact: cash back is just your own money, from your own account.",
+     "act": "stand",
+     "startRatio": 0.7538461538461539,
+     "endRatio": 0.8551282051282052,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "back",
+     "text": "So you go back to the store. To complain.",
+     "act": "stand",
+     "startRatio": 0.8551282051282052,
+     "endRatio": 0.9205128205128206,
+     "lossPerSec": 0
+    },
+    {
+     "id": "loop",
+     "text": "And ask for cash back. Slower, please.",
+     "act": "stand",
+     "startRatio": 0.9205128205128206,
+     "endRatio": 0.9858974358974358,
+     "lossPerSec": 0.013
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "atm-tip",
+   "videoId": "HMu6ybaQbkY",
+   "title": "Your ATM Gave You $1 Billion. Then It Asked for a Tip.",
+   "hook": "Your ATM gave you one billion dollars. Then it asked for a tip.",
+   "views": 1432,
+   "apv": 64.38,
+   "opener": "you",
+   "likes": 46,
+   "comments": 0,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 25,
+   "engagedPct": 43.5,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "Your ATM gave you one billion dollars. Then it asked for a tip.",
+     "act": "stand",
+     "startRatio": 0.04,
+     "endRatio": 0.12266666666666667,
+     "lossPerSec": 0.049
+    },
+    {
+     "id": "no",
+     "text": "You press 'no tip.' The ATM sighs.",
+     "act": "stand",
+     "startRatio": 0.12266666666666667,
+     "endRatio": 0.20800000000000002,
+     "lossPerSec": 0.033
+    },
+    {
+     "id": "home",
+     "text": "Then it follows you home. On tiny legs.",
+     "act": "stand",
+     "startRatio": 0.20800000000000002,
+     "endRatio": 0.284,
+     "lossPerSec": 0.066
+    },
+    {
+     "id": "reveal",
+     "text": "It opens. It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.284,
+     "endRatio": 0.33466666666666667,
+     "lossPerSec": 0.073
+    },
+    {
+     "id": "couch",
+     "text": "He moves in. Bathroom fee: one million dollars.",
+     "act": "stand",
+     "startRatio": 0.33466666666666667,
+     "endRatio": 0.43733333333333335,
+     "lossPerSec": 0.105
+    },
+    {
+     "id": "doorbell",
+     "text": "Ringing your own doorbell? Two million.",
+     "act": "stand",
+     "startRatio": 0.43733333333333335,
+     "endRatio": 0.5093333333333333,
+     "lossPerSec": 0.029
+    },
+    {
+     "id": "dog",
+     "text": "The ATM still has tiny legs. He walks it like a dog.",
+     "act": "stand",
+     "startRatio": 0.5093333333333333,
+     "endRatio": 0.6186666666666667,
+     "lossPerSec": 0.031
+    },
+    {
+     "id": "fridge",
+     "text": "Your fridge has a PIN now. He ate the fridge.",
+     "act": "stand",
+     "startRatio": 0.6186666666666667,
+     "endRatio": 0.7013333333333334,
+     "lossPerSec": 0.027
+    },
+    {
+     "id": "bed",
+     "text": "He puts a coin slot on your bed. Naps cost extra.",
+     "act": "stand",
+     "startRatio": 0.7013333333333334,
+     "endRatio": 0.7986666666666666,
+     "lossPerSec": 0.021
+    },
+    {
+     "id": "rent",
+     "text": "Rent's due. He offers a loan. At nine hundred percent.",
+     "act": "stand",
+     "startRatio": 0.7986666666666666,
+     "endRatio": 0.888,
+     "lossPerSec": 0.016
+    },
+    {
+     "id": "loop",
+     "text": "So you try a new ATM. It gives you one billion dollars.",
+     "act": "stand",
+     "startRatio": 0.888,
+     "endRatio": 0.992,
+     "lossPerSec": 0.008
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "arm-leg",
+   "videoId": "VQ1yyRcsbm8",
+   "title": "Your New Phone Cost an Arm and a Leg",
+   "hook": "Your new phone cost an arm and a leg. Worth it.",
+   "views": 1510,
+   "apv": 85.92,
+   "opener": "you",
+   "likes": 33,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 21,
+   "engagedPct": 46.4,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "Your new phone cost an arm and a leg. Worth it.",
+     "act": "stand",
+     "startRatio": 0.047619047619047616,
+     "endRatio": 0.11587301587301586,
+     "lossPerSec": 0.149
+    },
+    {
+     "id": "case",
+     "text": "The cashier is Chewbert. He wants your other arm. For the case.",
+     "act": "stand",
+     "startRatio": 0.11587301587301586,
+     "endRatio": 0.2634920634920635,
+     "lossPerSec": 0.106
+    },
+    {
+     "id": "genius1",
+     "text": "You pay. Now you can't hold the phone. Genius.",
+     "act": "stand",
+     "startRatio": 0.2634920634920635,
+     "endRatio": 0.392063492063492,
+     "lossPerSec": 0.046
+    },
+    {
+     "id": "insurance",
+     "text": "He says the screen will break. Insurance is one leg.",
+     "act": "stand",
+     "startRatio": 0.392063492063492,
+     "endRatio": 0.526984126984127,
+     "lossPerSec": 0.042
+    },
+    {
+     "id": "genius2",
+     "text": "You can't walk. You can't fall. You can't break it. Genius.",
+     "act": "stand",
+     "startRatio": 0.526984126984127,
+     "endRatio": 0.6793650793650794,
+     "lossPerSec": 0.028
+    },
+    {
+     "id": "face",
+     "text": "Then the phone locks. It needs your face.",
+     "act": "stand",
+     "startRatio": 0.6793650793650794,
+     "endRatio": 0.7888888888888889,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "deal",
+     "text": "He offers a deal. Trade in your face for the new model.",
+     "act": "stand",
+     "startRatio": 0.7888888888888889,
+     "endRatio": 0.9253968253968254,
+     "lossPerSec": 0.004
+    },
+    {
+     "id": "loop",
+     "text": "You say yes. Worth it.",
+     "act": "stand",
+     "startRatio": 0.9253968253968254,
+     "endRatio": 0.9873015873015873,
+     "lossPerSec": 0.002
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "tap-2010",
+   "title": "You Went Back to 2010 to Buy Bitcoin. You Forgot 2010 Money.",
+   "hook": "You went back to 2010 to buy Bitcoin. You tap your phone to pay.",
+   "stayed": 75.2,
+   "source": "owner, Dec 10 chat; API 2026-12-14",
+   "updated": "2026-12-14",
+   "videoId": "y9O6N3hvjos",
+   "views": 30367,
+   "apv": 107.73000000000002,
+   "opener": "you",
+   "likes": 110,
+   "comments": 1,
+   "shares": 0,
+   "subs": 5,
+   "engage": "none",
+   "durationS": 23,
+   "engagedPct": 49.7,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You went back to 2010 to buy Bitcoin. You tap your phone to pay.",
+     "act": "stand",
+     "startRatio": 0.043478260869565216,
+     "endRatio": 0.1391304347826087,
+     "lossPerSec": 0.105
+    },
+    {
+     "id": "stare",
+     "text": "Nothing happens. It's 2010.",
+     "act": "stand",
+     "startRatio": 0.1391304347826087,
+     "endRatio": 0.23043478260869565,
+     "lossPerSec": 0.131
+    },
+    {
+     "id": "card",
+     "text": "You try your card. Your bank doesn't exist yet.",
+     "act": "stand",
+     "startRatio": 0.23043478260869565,
+     "endRatio": 0.32028985507246377,
+     "lossPerSec": 0.076
+    },
+    {
+     "id": "cash",
+     "text": "You try cash. Your bills are from the future.",
+     "act": "stand",
+     "startRatio": 0.32028985507246377,
+     "endRatio": 0.41159420289855075,
+     "lossPerSec": 0.036
+    },
+    {
+     "id": "fake",
+     "text": "He calls it fake money. You get arrested.",
+     "act": "stand",
+     "startRatio": 0.41159420289855075,
+     "endRatio": 0.4956521739130435,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "jail",
+     "text": "Your cellmate is Chewbert. He has one real dollar.",
+     "act": "stand",
+     "startRatio": 0.4956521739130435,
+     "endRatio": 0.6086956521739131,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "genius",
+     "text": "You trade him your phone for it. Genius.",
+     "act": "stand",
+     "startRatio": 0.6086956521739131,
+     "endRatio": 0.7043478260869565,
+     "lossPerSec": 0.011
+    },
+    {
+     "id": "eats",
+     "text": "He eats the phone. Then the dollar.",
+     "act": "stand",
+     "startRatio": 0.7043478260869565,
+     "endRatio": 0.782608695652174,
+     "lossPerSec": 0.015
+    },
+    {
+     "id": "today",
+     "text": "Today, that dollar would be twelve million. He's still chewing.",
+     "act": "stand",
+     "startRatio": 0.782608695652174,
+     "endRatio": 0.908695652173913,
+     "lossPerSec": 0.017
+    },
+    {
+     "id": "loop",
+     "text": "So you go back again. This time with your watch.",
+     "act": "stand",
+     "startRatio": 0.908695652173913,
+     "endRatio": 0.9971014492753624,
+     "lossPerSec": 0.019
+    }
+   ]
+  },
+  {
    "dir": "pocket",
-   "title": "Money Mistakes - Money Burns a Hole in Your Pocket",
+   "title": "Money Burns a Hole in Your Pocket",
    "hook": "You put a million dollars in your pocket. It burns a hole right through it.",
    "stayed": 60,
-   "source": "CLAUDE.md",
-   "updated": "2026-12-11"
+   "source": "CLAUDE.md; API 2026-12-14",
+   "updated": "2026-12-14",
+   "videoId": "nrYVBGfmea0",
+   "views": 2888,
+   "apv": 75.55,
+   "opener": "you",
+   "likes": 29,
+   "comments": 0,
+   "shares": 0,
+   "subs": 2,
+   "engage": "none",
+   "durationS": 21,
+   "engagedPct": 55,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You put a million dollars in your pocket. It burns a hole right through it.",
+     "act": "stand",
+     "startRatio": 0.047619047619047616,
+     "endRatio": 0.16666666666666666,
+     "lossPerSec": 0.079
+    },
+    {
+     "id": "fall",
+     "text": "The money falls out. The hole keeps growing.",
+     "act": "stand",
+     "startRatio": 0.16666666666666666,
+     "endRatio": 0.27301587301587305,
+     "lossPerSec": 0.066
+    },
+    {
+     "id": "legs",
+     "text": "It burns through your pants. Then your shoes.",
+     "act": "stand",
+     "startRatio": 0.27301587301587305,
+     "endRatio": 0.3841269841269841,
+     "lossPerSec": 0.094
+    },
+    {
+     "id": "tailor",
+     "text": "You call a tailor. He's Chewbert. He charges a million.",
+     "act": "stand",
+     "startRatio": 0.3841269841269841,
+     "endRatio": 0.5158730158730159,
+     "lossPerSec": 0.059
+    },
+    {
+     "id": "genius",
+     "text": "You pay him in cash. Genius.",
+     "act": "stand",
+     "startRatio": 0.5158730158730159,
+     "endRatio": 0.6174603174603175,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "eat",
+     "text": "He eats the cash. It burns a hole through him.",
+     "act": "stand",
+     "startRatio": 0.6174603174603175,
+     "endRatio": 0.7444444444444445,
+     "lossPerSec": 0.018
+    },
+    {
+     "id": "see",
+     "text": "Now you can see right through him. He's still chewing.",
+     "act": "stand",
+     "startRatio": 0.7444444444444445,
+     "endRatio": 0.8650793650793651,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "loop",
+     "text": "So you get another million. You put it in your pocket.",
+     "act": "stand",
+     "startRatio": 0.8650793650793651,
+     "endRatio": 0.9666666666666667,
+     "lossPerSec": 0.023
+    }
+   ]
   },
   {
-   "source": "owner (YouTube Studio)",
-   "dir": "beatcoin",
-   "hook": "You get one Bitcoin every time your heart beats. But only in 2010.",
-   "stayed": 68.4,
+   "dir": "spend30",
+   "title": "You Have 30 Seconds to Spend $10 Million",
+   "hook": "You have thirty seconds to spend ten million dollars. Starting now.",
+   "stayed": 56,
+   "source": "owner, Dec 10 chat; API 2026-12-14",
+   "updated": "2026-12-14",
+   "videoId": "kIA6trsHOjQ",
+   "views": 18028,
+   "apv": 100.17,
    "opener": "you",
-   "updated": "2026-12-11",
+   "likes": 46,
+   "comments": 0,
+   "shares": 0,
+   "subs": 2,
+   "engage": "none",
+   "durationS": 21,
+   "engagedPct": 51.7,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You have thirty seconds to spend ten million dollars. Starting now.",
+     "act": "stand",
+     "startRatio": 0.047619047619047616,
+     "endRatio": 0.17777777777777778,
+     "lossPerSec": 0.133
+    },
+    {
+     "id": "mansion",
+     "text": "You buy a mansion. It costs one dollar.",
+     "act": "stand",
+     "startRatio": 0.17777777777777778,
+     "endRatio": 0.2857142857142857,
+     "lossPerSec": 0.072
+    },
+    {
+     "id": "yacht",
+     "text": "You buy a yacht. One dollar.",
+     "act": "stand",
+     "startRatio": 0.2857142857142857,
+     "endRatio": 0.3682539682539683,
+     "lossPerSec": 0.037
+    },
+    {
+     "id": "island",
+     "text": "You buy an island. One dollar.",
+     "act": "stand",
+     "startRatio": 0.3682539682539683,
+     "endRatio": 0.45396825396825397,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "goat",
+     "text": "Everything costs one dollar. Except the goat.",
+     "act": "stand",
+     "startRatio": 0.45396825396825397,
+     "endRatio": 0.5936507936507937,
+     "lossPerSec": 0.012
+    },
+    {
+     "id": "genius",
+     "text": "The goat costs ten million. You buy him. Genius.",
+     "act": "stand",
+     "startRatio": 0.5936507936507937,
+     "endRatio": 0.765079365079365,
+     "lossPerSec": 0.005
+    },
+    {
+     "id": "eat",
+     "text": "He eats the money. Time is up.",
+     "act": "stand",
+     "startRatio": 0.765079365079365,
+     "endRatio": 0.8603174603174603,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "loop",
+     "text": "So you win ten million again. You have thirty seconds.",
+     "act": "stand",
+     "startRatio": 0.8603174603174603,
+     "endRatio": 0.992063492063492,
+     "lossPerSec": 0.009
+    }
+   ]
+  },
+  {
+   "dir": "liquid",
+   "videoId": "MuhnDgroE1E",
+   "title": "Your Assets Are Liquid",
+   "hook": "Your assets are liquid. Your house is a puddle.",
+   "views": 2,
+   "apv": 104.95000000000002,
+   "opener": "you",
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 20,
+   "engagedPct": 50,
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "runaway",
+   "videoId": "4zhI6D87A3U",
+   "title": "Your Money Ran Away",
+   "hook": "Your money ran away. You chase it down the street.",
+   "views": 2,
+   "apv": 98.55,
+   "opener": "you",
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 20,
+   "engagedPct": 50,
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "gravity",
+   "videoId": "OBZURCvzSsM",
+   "title": "You Sold Your Gravity for $50,000",
+   "hook": "You sold your gravity for fifty thousand dollars. Genius.",
+   "views": 352,
+   "apv": 92.78,
+   "opener": "you",
+   "likes": 8,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 17,
+   "engagedPct": 43.2,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You sold your gravity for fifty thousand dollars. Genius.",
+     "act": "stand",
+     "startRatio": 0.058823529411764705,
+     "endRatio": 0.16666666666666669,
+     "lossPerSec": 0.119
+    },
+    {
+     "id": "tape",
+     "text": "You tape bowling balls to your feet. Just to stay down.",
+     "act": "stand",
+     "startRatio": 0.16666666666666669,
+     "endRatio": 0.307843137254902,
+     "lossPerSec": 0.073
+    },
+    {
+     "id": "hustle",
+     "text": "The space agency pays you ten grand a minute. To test space food.",
+     "act": "stand",
+     "startRatio": 0.307843137254902,
+     "endRatio": 0.4901960784313726,
+     "lossPerSec": 0.061
+    },
+    {
+     "id": "repo",
+     "text": "Then you miss one payment. The repo agent is Chewbert.",
+     "act": "stand",
+     "startRatio": 0.4901960784313726,
+     "endRatio": 0.6274509803921569,
+     "lossPerSec": 0.025
+    },
+    {
+     "id": "snip",
+     "text": "He cuts the tape. You shoot through the roof.",
+     "act": "stand",
+     "startRatio": 0.6274509803921569,
+     "endRatio": 0.7294117647058824,
+     "lossPerSec": 0.023
+    },
+    {
+     "id": "orbit",
+     "text": "Your briefcase floats off into space. You're broke.",
+     "act": "stand",
+     "startRatio": 0.7294117647058824,
+     "endRatio": 0.8588235294117647,
+     "lossPerSec": 0.059
+    },
+    {
+     "id": "loop",
+     "text": "You drift back home through the hole, which is why",
+     "act": "stand",
+     "startRatio": 0.8588235294117647,
+     "endRatio": 0.9607843137254901,
+     "lossPerSec": 0.038
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "heartbeat",
+   "title": "You Get $50,000 Every Time Your Heart Skips a Beat",
+   "hook": "You get fifty grand every time your heart skips a beat. Genius.",
+   "stayed": 70.3,
+   "source": "owner, Dec 10 chat; API 2026-12-14",
+   "updated": "2026-12-14",
+   "videoId": "MOKSTc_pZlo",
+   "views": 22388,
+   "apv": 99.29,
+   "opener": "you",
+   "likes": 137,
+   "comments": 0,
+   "shares": 0,
+   "subs": 6,
+   "engage": "none",
+   "durationS": 18,
+   "engagedPct": 47.5,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You get fifty grand every time your heart skips a beat. Genius.",
+     "act": "stand",
+     "startRatio": 0.05555555555555555,
+     "endRatio": 0.15185185185185185,
+     "lossPerSec": 0.234
+    },
+    {
+     "id": "movies",
+     "text": "So you watch horror movies. All day.",
+     "act": "stand",
+     "startRatio": 0.15185185185185185,
+     "endRatio": 0.23888888888888887,
+     "lossPerSec": 0.047
+    },
+    {
+     "id": "scares",
+     "text": "Jumpscare. Fifty grand. Jumpscare. Fifty grand.",
+     "act": "stand",
+     "startRatio": 0.23888888888888887,
+     "endRatio": 0.37222222222222223,
+     "lossPerSec": 0.051
+    },
+    {
+     "id": "agent",
+     "text": "Then the insurance agent shows up. It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.37222222222222223,
+     "endRatio": 0.48888888888888893,
+     "lossPerSec": 0.031
+    },
+    {
+     "id": "coaster",
+     "text": "He takes you on a ten story roller coaster. Your heart doesn't skip.",
+     "act": "stand",
+     "startRatio": 0.48888888888888893,
+     "endRatio": 0.6537037037037038,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "bill",
+     "text": "At the top, he hands you a bill. A medical bill. Ninety million dollars.",
+     "act": "stand",
+     "startRatio": 0.6537037037037038,
+     "endRatio": 0.8407407407407407,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "attack",
+     "text": "You practically have a heart attack.",
+     "act": "stand",
+     "startRatio": 0.8407407407407407,
+     "endRatio": 0.925925925925926,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "loop",
+     "text": "Your heart skips a beat, which is why",
+     "act": "stand",
+     "startRatio": 0.925925925925926,
+     "endRatio": 0.998148148148148,
+     "lossPerSec": 0.008
+    }
+   ]
+  },
+  {
+   "dir": "revolving",
+   "videoId": "UBFoCu4vZwk",
+   "title": "You Charged Marathon Runners 25¢ to Start",
+   "hook": "You put a toll revolving door at the start of a marathon. Genius.",
+   "views": 244,
+   "apv": 74.16,
+   "opener": "you",
+   "likes": 7,
+   "comments": 0,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 20,
+   "engagedPct": 38.9,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You put a toll revolving door at the start of a marathon. Genius.",
+     "act": "stand",
+     "startRatio": 0.05,
+     "endRatio": 0.13666666666666666,
+     "lossPerSec": 0.077
+    },
+    {
+     "id": "runners",
+     "text": "Ten thousand runners. Twenty five cents each.",
+     "act": "stand",
+     "startRatio": 0.13666666666666666,
+     "endRatio": 0.24333333333333332,
+     "lossPerSec": 0.049
+    },
+    {
+     "id": "power",
+     "text": "They spin it so fast it powers the whole city. The city pays you millions.",
+     "act": "stand",
+     "startRatio": 0.24333333333333332,
+     "endRatio": 0.4133333333333334,
+     "lossPerSec": 0.082
+    },
+    {
+     "id": "agent",
+     "text": "Then the grid inspector shows up. It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.4133333333333334,
+     "endRatio": 0.5216666666666667,
+     "lossPerSec": 0.039
+    },
+    {
+     "id": "broom",
+     "text": "He jams a broom in the door. Bad idea.",
+     "act": "stand",
+     "startRatio": 0.5216666666666667,
+     "endRatio": 0.625,
+     "lossPerSec": 0
+    },
+    {
+     "id": "launch",
+     "text": "It takes off like a helicopter. With your money inside.",
+     "act": "stand",
+     "startRatio": 0.625,
+     "endRatio": 0.7483333333333333,
+     "lossPerSec": 0.059
+    },
+    {
+     "id": "lawn",
+     "text": "Your cash rains onto the goat's lawn. You're broke.",
+     "act": "stand",
+     "startRatio": 0.7483333333333333,
+     "endRatio": 0.8583333333333334,
+     "lossPerSec": 0.029
+    },
+    {
+     "id": "loop",
+     "text": "The door lands back at the starting line, which is why",
+     "act": "stand",
+     "startRatio": 0.8583333333333334,
+     "endRatio": 0.9616666666666667,
+     "lossPerSec": 0.037
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "catapult",
+   "videoId": "NsqFV4VYMdE",
+   "title": "You Charge $10 to Catapult Commuters Over Traffic",
+   "hook": "Ten bucks. You catapult commuters over traffic. Genius.",
+   "views": 254,
+   "apv": 74.53,
+   "opener": "you",
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 19,
+   "engagedPct": 33.9,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "Ten bucks. You catapult commuters over traffic. Genius.",
+     "act": "stand",
+     "startRatio": 0.05263157894736842,
+     "endRatio": 0.15263157894736842,
+     "lossPerSec": 0.113
+    },
+    {
+     "id": "work",
+     "text": "One launch, and they're at work.",
+     "act": "stand",
+     "startRatio": 0.15263157894736842,
+     "endRatio": 0.22982456140350874,
+     "lossPerSec": 0.029
+    },
+    {
+     "id": "boss",
+     "text": "Your boss wants a ride. He lands on the roof.",
+     "act": "stand",
+     "startRatio": 0.22982456140350874,
+     "endRatio": 0.3350877192982456,
+     "lossPerSec": 0.055
+    },
+    {
+     "id": "bus",
+     "text": "Then a whole bus. Exact change only.",
+     "act": "stand",
+     "startRatio": 0.3350877192982456,
+     "endRatio": 0.4456140350877193,
+     "lossPerSec": 0.045
+    },
+    {
+     "id": "million",
+     "text": "A million dollars a day. Zero traffic.",
+     "act": "stand",
+     "startRatio": 0.4456140350877193,
+     "endRatio": 0.5561403508771929,
+     "lossPerSec": 0.099
+    },
+    {
+     "id": "chewbert",
+     "text": "Then air traffic control shows up. It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.5561403508771929,
+     "endRatio": 0.6789473684210526,
+     "lossPerSec": 0.048
+    },
+    {
+     "id": "license",
+     "text": "You don't have a pilot's license. So he aims it at you.",
+     "act": "stand",
+     "startRatio": 0.6789473684210526,
+     "endRatio": 0.7964912280701754,
+     "lossPerSec": 0.021
+    },
+    {
+     "id": "lever",
+     "text": "He launches you across the city. You land back in the seat.",
+     "act": "stand",
+     "startRatio": 0.7964912280701754,
+     "endRatio": 0.9333333333333333,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "loop",
+     "text": "And he charges you",
+     "act": "stand",
+     "startRatio": 0.9333333333333333,
+     "endRatio": 0.9719298245614034,
+     "lossPerSec": 0.026
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "redlight",
+   "videoId": "nPgh6n9GTQQ",
+   "title": "You Bought a Red Light and Never Turned It Green",
+   "hook": "One dollar. You bought a red light. It never turns green.",
+   "views": 1510,
+   "apv": 87.29,
+   "opener": "you",
+   "likes": 16,
+   "comments": 0,
+   "shares": 1,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 25,
+   "engagedPct": 52.7,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "One dollar. You bought a red light. It never turns green.",
+     "act": "stand",
+     "startRatio": 0.04,
+     "endRatio": 0.096,
+     "lossPerSec": 0.115
+    },
+    {
+     "id": "stop",
+     "text": "The cars stop. The cars behind them stop. Forty miles of cars.",
+     "act": "stand",
+     "startRatio": 0.096,
+     "endRatio": 0.21866666666666668,
+     "lossPerSec": 0.072
+    },
+    {
+     "id": "hotdog",
+     "text": "You sell hot dogs to the jam. A hundred bucks each.",
+     "act": "stand",
+     "startRatio": 0.21866666666666668,
+     "endRatio": 0.32266666666666666,
+     "lossPerSec": 0.064
+    },
+    {
+     "id": "ring",
+     "text": "A guy proposes in lane two. You charge for the ring.",
+     "act": "stand",
+     "startRatio": 0.32266666666666666,
+     "endRatio": 0.4186666666666667,
+     "lossPerSec": 0.034
+    },
+    {
+     "id": "houses",
+     "text": "Day three, people build houses on their cars. You charge rent.",
+     "act": "stand",
+     "startRatio": 0.4186666666666667,
+     "endRatio": 0.5346666666666667,
+     "lossPerSec": 0.035
+    },
+    {
+     "id": "mayor",
+     "text": "Ten million dollars. The jam elects a mayor. It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.5346666666666667,
+     "endRatio": 0.6453333333333333,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "eat",
+     "text": "His first law: lights are snacks. He eats the red one.",
+     "act": "stand",
+     "startRatio": 0.6453333333333333,
+     "endRatio": 0.7493333333333334,
+     "lossPerSec": 0.019
+    },
+    {
+     "id": "green",
+     "text": "Green. Forty miles of cars floor it at once. You don't.",
+     "act": "stand",
+     "startRatio": 0.7493333333333334,
+     "endRatio": 0.8586666666666666,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "fly",
+     "text": "You fly across the city. You land on a light.",
+     "act": "stand",
+     "startRatio": 0.8586666666666666,
+     "endRatio": 0.94,
+     "lossPerSec": 0.011
+    },
+    {
+     "id": "loop",
+     "text": "The light company sells it to you for",
+     "act": "stand",
+     "startRatio": 0.94,
+     "endRatio": 0.9933333333333333,
+     "lossPerSec": 0.008
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "source": "owner (YouTube Studio); API 2026-12-14",
+   "dir": "brick2016",
+   "hook": "2016. Ten thousand dollars. You're buying Bitcoin. Genius.",
+   "stayed": 65.3,
+   "opener": "you",
+   "updated": "2026-12-14",
    "studio": {
-    "apv": 94.8,
-    "views": 2400,
+    "views": 10100,
     "date": "2026-12-11"
-   }
+   },
+   "videoId": "OKMDGrkAwQQ",
+   "title": "You Went Back to 2016 With $10,000. You Bought the Wrong Coin.",
+   "views": 10203,
+   "apv": 103.29000000000002,
+   "likes": 75,
+   "comments": 0,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 22,
+   "engagedPct": 44.8,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "2016. Ten thousand dollars. You're buying Bitcoin. Genius.",
+     "act": "stand",
+     "startRatio": 0.045454545454545456,
+     "endRatio": 0.1393939393939394,
+     "lossPerSec": 0.175
+    },
+    {
+     "id": "type",
+     "text": "You start typing Bitcoin. Then you celebrate early.",
+     "act": "stand",
+     "startRatio": 0.1393939393939394,
+     "endRatio": 0.23333333333333336,
+     "lossPerSec": 0.06
+    },
+    {
+     "id": "click",
+     "text": "You click the wrong coin. Brick Coin.",
+     "act": "stand",
+     "startRatio": 0.23333333333333336,
+     "endRatio": 0.3121212121212121,
+     "lossPerSec": 0.035
+    },
+    {
+     "id": "gift",
+     "text": "Brick Coin sends you a thank-you gift. A ton of bricks.",
+     "act": "stand",
+     "startRatio": 0.3121212121212121,
+     "endRatio": 0.42424242424242425,
+     "lossPerSec": 0.044
+    },
+    {
+     "id": "years",
+     "text": "Every year it sends more. By 2020, your house is brick.",
+     "act": "stand",
+     "startRatio": 0.42424242424242425,
+     "endRatio": 0.5499999999999999,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "now",
+     "text": "2026. Bitcoin is a fortune. Brick Coin is worth one brick.",
+     "act": "stand",
+     "startRatio": 0.5499999999999999,
+     "endRatio": 0.693939393939394,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "chewbert",
+     "text": "Then the founder of Brick Coin knocks. It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.693939393939394,
+     "endRatio": 0.8075757575757575,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "buy",
+     "text": "He buys back every brick for ten grand. And eats the house.",
+     "act": "stand",
+     "startRatio": 0.8075757575757575,
+     "endRatio": 0.9318181818181818,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "loop",
+     "text": "You grab the cash and dive back to",
+     "act": "stand",
+     "startRatio": 0.9318181818181818,
+     "endRatio": 0.993939393939394,
+     "lossPerSec": 0.004
+    }
+   ]
   },
   {
-   "dir": "breath",
-   "title": "You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.",
-   "hook": "You get one hundred thousand dollars every second you hold your breath. Breathe, and you lose it all.",
-   "stayed": 74.1,
-   "source": "owner Dec 10: \"over 70%\"",
-   "updated": "2026-12-11",
+   "source": "owner (YouTube Studio); API 2026-12-14",
+   "dir": "price99",
+   "hook": "Every price ends in 99. Chewbert knows why.",
+   "stayed": 52.5,
    "opener": "you",
-   "studio": {
-    "views": 6700,
-    "date": "2026-12-11"
-   }
-  },
-  {
-   "dir": "face",
-   "title": "You Sold Your Face for $1 Million. Chewbert Is Wearing It.",
-   "hook": "You sold your face for a million dollars. Chewbert is wearing it.",
-   "stayed": 49.2,
-   "source": "CLAUDE.md Dec 9",
-   "updated": "2026-12-11",
-   "opener": "you",
-   "studio": {
-    "views": 1000,
-    "date": "2026-12-11"
-   }
-  },
-  {
-   "dir": "blink2",
-   "title": "You Get $100,000 Every Time You Blink. Unless Someone Sees You.",
-   "hook": "You get a hundred thousand dollars every time you blink. Unless someone sees you.",
-   "stayed": 68.6,
-   "source": "owner Dec 10: \"over 70%\"",
-   "updated": "2026-12-11",
-   "opener": "you",
-   "studio": {
-    "views": 25100,
-    "date": "2026-12-11"
-   }
-  },
-  {
-   "source": "owner (YouTube Studio)",
-   "dir": "rent",
-   "hook": "You go back to 2010 and pay your rent in Bitcoin. Your landlord is Chewbert.",
-   "stayed": 61,
-   "opener": "you",
-   "updated": "2026-12-11",
-   "studio": {
-    "views": 2000,
-    "date": "2026-12-11"
-   }
-  },
-  {
-   "source": "owner (YouTube Studio)",
-   "dir": "pizzabtc",
-   "hook": "You just watched Chewbert eat eight hundred million.",
-   "stayed": 39.2,
-   "opener": "you",
-   "updated": "2026-12-11",
+   "updated": "2026-12-14",
    "studio": {
     "views": 1100,
     "date": "2026-12-11"
-   }
+   },
+   "videoId": "7t3_HIBn40Q",
+   "title": "Why Do Prices Always End in 99?",
+   "views": 1139,
+   "apv": 114.1,
+   "likes": 15,
+   "comments": 1,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 21,
+   "engagedPct": 44.6,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "Every price ends in 99. Chewbert knows why.",
+     "act": "stand",
+     "startRatio": 0.047619047619047616,
+     "endRatio": 0.1253968253968254,
+     "lossPerSec": 0.081
+    },
+    {
+     "id": "round",
+     "text": "Stores used to charge round prices. Then Chewbert showed up.",
+     "act": "stand",
+     "startRatio": 0.1253968253968254,
+     "endRatio": 0.25873015873015875,
+     "lossPerSec": 0.055
+    },
+    {
+     "id": "eat",
+     "text": "He ate the tag. Then the shelf. Then the store.",
+     "act": "stand",
+     "startRatio": 0.25873015873015875,
+     "endRatio": 0.36349206349206353,
+     "lossPerSec": 0.065
+    },
+    {
+     "id": "deal",
+     "text": "So the stores made a deal. One cent per price.",
+     "act": "stand",
+     "startRatio": 0.36349206349206353,
+     "endRatio": 0.46984126984126984,
+     "lossPerSec": 0.041
+    },
+    {
+     "id": "change",
+     "text": "Every cashier hands him the change. Every single day.",
+     "act": "stand",
+     "startRatio": 0.46984126984126984,
+     "endRatio": 0.5888888888888889,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "rich",
+     "text": "Four billion cents a day. He's rich.",
+     "act": "stand",
+     "startRatio": 0.5888888888888889,
+     "endRatio": 0.6873015873015873,
+     "lossPerSec": 0.044
+    },
+    {
+     "id": "fact",
+     "text": "Real reason: 99 looks cheaper than five. Meanwhile, Chewbert looks richer.",
+     "act": "stand",
+     "startRatio": 0.6873015873015873,
+     "endRatio": 0.8587301587301588,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "receipt",
+     "text": "He eats your receipt. Tomorrow, you walk in and notice that",
+     "act": "stand",
+     "startRatio": 0.8587301587301588,
+     "endRatio": 0.965079365079365,
+     "lossPerSec": 0.118
+    }
+   ]
   },
   {
    "dir": "backyard",
    "title": "You Buried Bitcoin in Your Backyard in 2010. It's a Mall Now.",
    "hook": "You went back to 2010 and buried Bitcoin in your backyard. Genius.",
    "stayed": 70.8,
-   "source": "CLAUDE.md Dec 9",
-   "updated": "2026-12-11",
+   "source": "CLAUDE.md Dec 9; API 2026-12-14",
+   "updated": "2026-12-14",
    "opener": "you",
    "studio": {
     "views": 21700,
     "date": "2026-12-11"
-   }
+   },
+   "videoId": "jNqYiCrAHFY",
+   "views": 22594,
+   "apv": 94.93,
+   "likes": 227,
+   "comments": 6,
+   "shares": 0,
+   "subs": 2,
+   "engage": "none",
+   "durationS": 22,
+   "engagedPct": 50.4,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You went back to 2010 and buried Bitcoin in your backyard. Genius.",
+     "act": "stand",
+     "startRatio": 0.045454545454545456,
+     "endRatio": 0.16363636363636364,
+     "lossPerSec": 0.122
+    },
+    {
+     "id": "stick",
+     "text": "Ten thousand coins on a USB stick. Worth eight hundred bucks.",
+     "act": "stand",
+     "startRatio": 0.16363636363636364,
+     "endRatio": 0.29545454545454547,
+     "lossPerSec": 0.055
+    },
+    {
+     "id": "mall",
+     "text": "You come back to 2026. Your backyard is a mall.",
+     "act": "stand",
+     "startRatio": 0.29545454545454547,
+     "endRatio": 0.41363636363636364,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "map",
+     "text": "The stick is under the food court. Right under the pretzel stand.",
+     "act": "stand",
+     "startRatio": 0.41363636363636364,
+     "endRatio": 0.5227272727272727,
+     "lossPerSec": 0.019
+    },
+    {
+     "id": "dig",
+     "text": "You dig through the floor. Mall security shows up. It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.5227272727272727,
+     "endRatio": 0.6575757575757576,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "detector",
+     "text": "He has a metal detector. He finds it first.",
+     "act": "stand",
+     "startRatio": 0.6575757575757576,
+     "endRatio": 0.746969696969697,
+     "lossPerSec": 0.008
+    },
+    {
+     "id": "eat",
+     "text": "He eats it. Nine hundred million dollars.",
+     "act": "stand",
+     "startRatio": 0.746969696969697,
+     "endRatio": 0.8454545454545456,
+     "lossPerSec": 0.019
+    },
+    {
+     "id": "beg",
+     "text": "You beg for it back. Chewbert just smiles.",
+     "act": "stand",
+     "startRatio": 0.8454545454545456,
+     "endRatio": 0.9424242424242425,
+     "lossPerSec": 0.038
+    },
+    {
+     "id": "loop",
+     "text": "He remembers the day",
+     "act": "stand",
+     "startRatio": 0.9424242424242425,
+     "endRatio": 0.9787878787878789,
+     "lossPerSec": 0.027
+    }
+   ]
   },
   {
-   "source": "owner (YouTube Studio)",
-   "dir": "price99",
-   "hook": "Every price ends in 99. Chewbert knows why.",
-   "stayed": 52.5,
+   "dir": "auction",
+   "videoId": "C1J-4hvhXqY",
+   "title": "Would You Press It? $1,000,000,000 vs. The Goat",
+   "hook": "One press gives you ten million dollars, if you beat Chewbert.",
+   "views": 0,
    "opener": "you",
-   "updated": "2026-12-11",
+   "likes": 0,
+   "comments": 0,
+   "engage": "none",
+   "durationS": 18,
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "source": "owner (YouTube Studio); API 2026-12-14",
+   "dir": "pizzabtc",
+   "hook": "You just watched Chewbert eat eight hundred million.",
+   "stayed": 39.2,
+   "opener": "you",
+   "updated": "2026-12-14",
    "studio": {
     "views": 1100,
     "date": "2026-12-11"
-   }
+   },
+   "videoId": "goKoxNdzY9k",
+   "title": "You Tipped the Pizza Guy Your Bitcoin",
+   "views": 1122,
+   "apv": 108.96,
+   "likes": 21,
+   "comments": 0,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 14,
+   "engagedPct": 34.8,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You just watched Chewbert eat eight hundred million.",
+     "act": "stand",
+     "startRatio": 0.07142857142857142,
+     "endRatio": 0.15476190476190474,
+     "lossPerSec": 0.077
+    },
+    {
+     "id": "rewind",
+     "text": "You went back to 2010, ordered two pizzas, and forgot tip money.",
+     "act": "stand",
+     "startRatio": 0.15476190476190474,
+     "endRatio": 0.4119047619047619,
+     "lossPerSec": 0.113
+    },
+    {
+     "id": "tip",
+     "text": "So you tipped the driver your Bitcoin drive.",
+     "act": "stand",
+     "startRatio": 0.4119047619047619,
+     "endRatio": 0.5619047619047619,
+     "lossPerSec": 0.064
+    },
+    {
+     "id": "driver",
+     "text": "I hate greasy tips.",
+     "act": "stand",
+     "startRatio": 0.5619047619047619,
+     "endRatio": 0.6714285714285715,
+     "lossPerSec": 0.031
+    },
+    {
+     "id": "goat",
+     "text": "You dive in and grab it. Then Chewbert throws it in a garbage truck.",
+     "act": "stand",
+     "startRatio": 0.6714285714285715,
+     "endRatio": 0.8857142857142858,
+     "lossPerSec": 0.065
+    },
+    {
+     "id": "loop",
+     "text": "Which means right now...",
+     "act": "stand",
+     "startRatio": 0.8857142857142858,
+     "endRatio": 0.9523809523809524,
+     "lossPerSec": 0.076
+    }
+   ]
   },
   {
-   "source": "owner (YouTube Studio)",
-   "dir": "brick2016",
-   "hook": "2016. Ten thousand dollars. You're buying Bitcoin. Genius.",
-   "stayed": 65.3,
+   "source": "owner (YouTube Studio); API 2026-12-14",
+   "dir": "rent",
+   "hook": "You go back to 2010 and pay your rent in Bitcoin. Your landlord is Chewbert.",
+   "stayed": 61,
    "opener": "you",
-   "updated": "2026-12-11",
+   "updated": "2026-12-14",
    "studio": {
-    "views": 10100,
+    "views": 2000,
     "date": "2026-12-11"
-   }
+   },
+   "videoId": "rA4s0RuPg1U",
+   "title": "You Paid Your 2010 Rent in Bitcoin. Your Landlord Is a Goat.",
+   "views": 2081,
+   "apv": 78.39,
+   "likes": 29,
+   "comments": 1,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 20,
+   "engagedPct": 53,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You go back to 2010 and pay your rent in Bitcoin. Your landlord is Chewbert.",
+     "act": "stand",
+     "startRatio": 0.05,
+     "endRatio": 0.2066666666666667,
+     "lossPerSec": 0.046
+    },
+    {
+     "id": "take",
+     "text": "He takes it, shreds the receipt, and eats the welcome mat.",
+     "act": "stand",
+     "startRatio": 0.2066666666666667,
+     "endRatio": 0.355,
+     "lossPerSec": 0.096
+    },
+    {
+     "id": "vault",
+     "text": "He hides it in the mailbox. A year later, the mailbox is a vault.",
+     "act": "stand",
+     "startRatio": 0.355,
+     "endRatio": 0.53,
+     "lossPerSec": 0.064
+    },
+    {
+     "id": "tower",
+     "text": "Today, it's Chewbert Tower. Rent is due in Bitcoin. One a day.",
+     "act": "stand",
+     "startRatio": 0.53,
+     "endRatio": 0.6983333333333334,
+     "lossPerSec": 0.038
+    },
+    {
+     "id": "late",
+     "text": "He adds a late fee. For 2010.",
+     "act": "stand",
+     "startRatio": 0.6983333333333334,
+     "endRatio": 0.805,
+     "lossPerSec": 0.032
+    },
+    {
+     "id": "lease",
+     "text": "So you read the lease. It says, signed, you.",
+     "act": "stand",
+     "startRatio": 0.805,
+     "endRatio": 0.9316666666666666,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "loop",
+     "text": "Which is why, every month, you...",
+     "act": "stand",
+     "startRatio": 0.9316666666666666,
+     "endRatio": 0.9816666666666667,
+     "lossPerSec": 0.022
+    }
+   ]
+  },
+  {
+   "dir": "blink2",
+   "title": "You Get $100,000 Every Time You Blink. Unless Someone Sees You.",
+   "hook": "You get a hundred thousand dollars every time you blink. Unless someone sees you.",
+   "stayed": 68.6,
+   "source": "owner Dec 10: \"over 70%\"; API 2026-12-14",
+   "updated": "2026-12-14",
+   "opener": "you",
+   "studio": {
+    "views": 25100,
+    "date": "2026-12-11"
+   },
+   "videoId": "25NwNdPBBo4",
+   "views": 29030,
+   "apv": 100.29999999999998,
+   "likes": 151,
+   "comments": 4,
+   "shares": 2,
+   "subs": 16,
+   "engage": "none",
+   "durationS": 18,
+   "engagedPct": 46,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You get a hundred thousand dollars every time you blink. Unless someone sees you.",
+     "act": "stand",
+     "startRatio": 0.05555555555555555,
+     "endRatio": 0.2074074074074074,
+     "lossPerSec": 0.126
+    },
+    {
+     "id": "glasses",
+     "text": "Easy. You wear sunglasses indoors, and print money.",
+     "act": "stand",
+     "startRatio": 0.2074074074074074,
+     "endRatio": 0.3796296296296296,
+     "lossPerSec": 0.059
+    },
+    {
+     "id": "noon",
+     "text": "By noon, you're up ten million. You just have to get home.",
+     "act": "stand",
+     "startRatio": 0.3796296296296296,
+     "endRatio": 0.537037037037037,
+     "lossPerSec": 0.035
+    },
+    {
+     "id": "mirror",
+     "text": "Finally alone. You take off the glasses, and blink. Hard.",
+     "act": "stand",
+     "startRatio": 0.537037037037037,
+     "endRatio": 0.7277777777777777,
+     "lossPerSec": 0.012
+    },
+    {
+     "id": "balance",
+     "text": "Your balance drops to zero. Because that's not you in the mirror.",
+     "act": "stand",
+     "startRatio": 0.7277777777777777,
+     "endRatio": 0.9351851851851851,
+     "lossPerSec": 0.007
+    },
+    {
+     "id": "twist",
+     "text": "It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.9351851851851851,
+     "endRatio": 0.9685185185185186,
+     "lossPerSec": 0.038
+    }
+   ]
+  },
+  {
+   "dir": "face",
+   "title": "You Sold Your Face for $1 Million. Chewbert Is Wearing It.",
+   "hook": "You sold your face for a million dollars. Chewbert is wearing it.",
+   "stayed": 49.2,
+   "source": "CLAUDE.md Dec 9; API 2026-12-14",
+   "updated": "2026-12-14",
+   "opener": "you",
+   "studio": {
+    "views": 1000,
+    "date": "2026-12-11"
+   },
+   "videoId": "CmJ2HeO8Kls",
+   "views": 1052,
+   "apv": 78.19,
+   "likes": 10,
+   "comments": 1,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 15,
+   "engagedPct": 47.2,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You sold your face for a million dollars. Chewbert is wearing it.",
+     "act": "stand",
+     "startRatio": 0.06666666666666667,
+     "endRatio": 0.1888888888888889,
+     "lossPerSec": 0.083
+    },
+    {
+     "id": "job",
+     "text": "He takes your job. Then your bank. Then your birthday.",
+     "act": "stand",
+     "startRatio": 0.1888888888888889,
+     "endRatio": 0.35333333333333333,
+     "lossPerSec": 0.123
+    },
+    {
+     "id": "posters",
+     "text": "He becomes a movie star. Your face is on four million posters.",
+     "act": "stand",
+     "startRatio": 0.35333333333333333,
+     "endRatio": 0.5577777777777778,
+     "lossPerSec": 0.079
+    },
+    {
+     "id": "town",
+     "text": "Every wall. Every bus. Every window.",
+     "act": "stand",
+     "startRatio": 0.5577777777777778,
+     "endRatio": 0.7133333333333333,
+     "lossPerSec": 0.056
+    },
+    {
+     "id": "refund",
+     "text": "You ask for a refund. He says, faces are non-refundable.",
+     "act": "stand",
+     "startRatio": 0.7133333333333333,
+     "endRatio": 0.9022222222222223,
+     "lossPerSec": 0.025
+    },
+    {
+     "id": "loop",
+     "text": "So you sell him the other one. And you...",
+     "act": "stand",
+     "startRatio": 0.9022222222222223,
+     "endRatio": 1,
+     "lossPerSec": 0.016
+    }
+   ]
+  },
+  {
+   "dir": "breath",
+   "title": "You Get $100,000 Every Second You Hold Your Breath. Don't Breathe.",
+   "hook": "You get one hundred thousand dollars every second you hold your breath. Breathe, and you lose it all.",
+   "stayed": 74.1,
+   "source": "owner Dec 10: \"over 70%\"; API 2026-12-14",
+   "updated": "2026-12-14",
+   "opener": "you",
+   "studio": {
+    "views": 6700,
+    "date": "2026-12-11"
+   },
+   "videoId": "DFnxaYIoxz4",
+   "views": 7571,
+   "apv": 98.16,
+   "likes": 38,
+   "comments": 2,
+   "shares": 0,
+   "subs": 2,
+   "engage": "none",
+   "durationS": 21,
+   "engagedPct": 49.2,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You get one hundred thousand dollars every second you hold your breath. Breathe, and you lose it all.",
+     "act": "stand",
+     "startRatio": 0.047619047619047616,
+     "endRatio": 0.19206349206349205,
+     "lossPerSec": 0.131
+    },
+    {
+     "id": "meeting",
+     "text": "Ten seconds in a meeting. One million. Your boss asks if you're okay.",
+     "act": "stand",
+     "startRatio": 0.19206349206349205,
+     "endRatio": 0.33809523809523806,
+     "lossPerSec": 0.058
+    },
+    {
+     "id": "lift",
+     "text": "One minute in the lift. Six million. Your face is now a very interesting colour.",
+     "act": "stand",
+     "startRatio": 0.33809523809523806,
+     "endRatio": 0.5142857142857143,
+     "lossPerSec": 0.04
+    },
+    {
+     "id": "street",
+     "text": "Two minutes. Twelve million. Your vision goes dark. You keep walking.",
+     "act": "stand",
+     "startRatio": 0.5142857142857143,
+     "endRatio": 0.6666666666666666,
+     "lossPerSec": 0.023
+    },
+    {
+     "id": "home",
+     "text": "You get home. Twenty million. One more second. Just one more.",
+     "act": "stand",
+     "startRatio": 0.6666666666666666,
+     "endRatio": 0.8285714285714285,
+     "lossPerSec": 0.009
+    },
+    {
+     "id": "hear",
+     "text": "Then you hear it. Someone else is breathing.",
+     "act": "stand",
+     "startRatio": 0.8285714285714285,
+     "endRatio": 0.9555555555555555,
+     "lossPerSec": 0.002
+    },
+    {
+     "id": "twist",
+     "text": "It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.9555555555555555,
+     "endRatio": 0.9825396825396825,
+     "lossPerSec": 0.001
+    }
+   ]
+  },
+  {
+   "source": "owner (YouTube Studio); API 2026-12-14",
+   "dir": "beatcoin",
+   "hook": "You get one Bitcoin every time your heart beats. But only in 2010.",
+   "stayed": 68.4,
+   "opener": "you",
+   "updated": "2026-12-14",
+   "studio": {
+    "apv": 94.8,
+    "views": 2400,
+    "date": "2026-12-11"
+   },
+   "videoId": "ug7yTsBEj6o",
+   "title": "You Get 1 Bitcoin Every Time Your Heart Beats. Only in 2010.",
+   "views": 4312,
+   "apv": 94.57,
+   "likes": 29,
+   "comments": 1,
+   "shares": 0,
+   "subs": 0,
+   "engage": "none",
+   "durationS": 22,
+   "engagedPct": 48.3,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You get one Bitcoin every time your heart beats. But only in 2010.",
+     "act": "stand",
+     "startRatio": 0.045454545454545456,
+     "endRatio": 0.13636363636363635,
+     "lossPerSec": 0.154
+    },
+    {
+     "id": "cheap",
+     "text": "One Bitcoin is worth less than a penny. So you spend them on everything.",
+     "act": "stand",
+     "startRatio": 0.13636363636363635,
+     "endRatio": 0.26515151515151514,
+     "lossPerSec": 0.043
+    },
+    {
+     "id": "pizza",
+     "text": "Two pizzas? Ten thousand heartbeats.",
+     "act": "stand",
+     "startRatio": 0.26515151515151514,
+     "endRatio": 0.3333333333333333,
+     "lossPerSec": 0.034
+    },
+    {
+     "id": "run",
+     "text": "So you run everywhere. Faster heart, more coins.",
+     "act": "stand",
+     "startRatio": 0.3333333333333333,
+     "endRatio": 0.42424242424242425,
+     "lossPerSec": 0.033
+    },
+    {
+     "id": "summer",
+     "text": "By summer, you own more Bitcoin than will ever exist.",
+     "act": "stand",
+     "startRatio": 0.42424242424242425,
+     "endRatio": 0.5303030303030303,
+     "lossPerSec": 0.024
+    },
+    {
+     "id": "today",
+     "text": "Then it's 2026. Every one of those heartbeats is worth a fortune.",
+     "act": "stand",
+     "startRatio": 0.5303030303030303,
+     "endRatio": 0.6515151515151515,
+     "lossPerSec": 0.012
+    },
+    {
+     "id": "wallet",
+     "text": "You check your wallet. Zero. You spent them all. On pizza.",
+     "act": "stand",
+     "startRatio": 0.6515151515151515,
+     "endRatio": 0.7727272727272727,
+     "lossPerSec": 0.006
+    },
+    {
+     "id": "saved",
+     "text": "The pizza guy saved every coin.",
+     "act": "stand",
+     "startRatio": 0.7727272727272727,
+     "endRatio": 0.8333333333333333,
+     "lossPerSec": 0.004
+    },
+    {
+     "id": "twist",
+     "text": "It's Chewbert.",
+     "act": "stand",
+     "startRatio": 0.8333333333333333,
+     "endRatio": 0.893939393939394,
+     "lossPerSec": 0.014
+    }
+   ]
+  },
+  {
+   "dir": "yawn",
+   "videoId": "rLClVgiTyrI",
+   "title": "You Get $10,000 Every Time You Yawn",
+   "hook": "You get ten thousand dollars every time you yawn. But you're never tired.",
+   "views": 10221,
+   "apv": 91.79,
+   "opener": "you",
+   "likes": 104,
+   "comments": 0,
+   "shares": 0,
+   "subs": 4,
+   "engage": "none",
+   "durationS": 20,
+   "engagedPct": 50.4,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You get ten thousand dollars every time you yawn. But you're never tired.",
+     "act": "stand",
+     "startRatio": 0.05,
+     "endRatio": 0.145,
+     "lossPerSec": 0.122
+    },
+    {
+     "id": "deal",
+     "text": "Don't worry. Chewbert has a deal for you.",
+     "act": "stand",
+     "startRatio": 0.145,
+     "endRatio": 0.23333333333333334,
+     "lossPerSec": 0.051
+    },
+    {
+     "id": "catch",
+     "text": "Now you yawn every time someone else yawns.",
+     "act": "stand",
+     "startRatio": 0.23333333333333334,
+     "endRatio": 0.3383333333333333,
+     "lossPerSec": 0.077
+    },
+    {
+     "id": "class",
+     "text": "In class, one kid yawns. Ten thousand.",
+     "act": "stand",
+     "startRatio": 0.3383333333333333,
+     "endRatio": 0.445,
+     "lossPerSec": 0.04
+    },
+    {
+     "id": "bus",
+     "text": "On the bus, everyone yawns. Half a million.",
+     "act": "stand",
+     "startRatio": 0.445,
+     "endRatio": 0.5583333333333333,
+     "lossPerSec": 0.033
+    },
+    {
+     "id": "stadium",
+     "text": "So you give the most boring speech in history. Eighty thousand yawns.",
+     "act": "stand",
+     "startRatio": 0.5583333333333333,
+     "endRatio": 0.7083333333333333,
+     "lossPerSec": 0.02
+    },
+    {
+     "id": "balance",
+     "text": "You check your balance. Zero.",
+     "act": "stand",
+     "startRatio": 0.7083333333333333,
+     "endRatio": 0.7866666666666666,
+     "lossPerSec": 0.014
+    },
+    {
+     "id": "first",
+     "text": "The money goes to whoever yawned first.",
+     "act": "stand",
+     "startRatio": 0.7866666666666666,
+     "endRatio": 0.885,
+     "lossPerSec": 0.011
+    },
+    {
+     "id": "reveal",
+     "text": "It's always the goat.",
+     "act": "stand",
+     "startRatio": 0.885,
+     "endRatio": 0.9366666666666668,
+     "lossPerSec": 0.014
+    },
+    {
+     "id": "loop",
+     "text": "And now he's yawning at you.",
+     "act": "stand",
+     "startRatio": 0.9366666666666668,
+     "endRatio": 0.99,
+     "lossPerSec": 0.013
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "hiccup",
+   "videoId": "gFYQSA8IJkM",
+   "title": "You Get $50,000 Every Time You Hiccup",
+   "hook": "You get fifty thousand dollars every time you hiccup. But you never get hiccups.",
+   "views": 2704,
+   "apv": 77.59,
+   "opener": "you",
+   "likes": 12,
+   "comments": 0,
+   "shares": 0,
+   "subs": 1,
+   "engage": "none",
+   "durationS": 19,
+   "engagedPct": 51,
+   "lines": [
+    {
+     "id": "hook",
+     "text": "You get fifty thousand dollars every time you hiccup. But you never get hiccups.",
+     "act": "stand",
+     "startRatio": 0.05263157894736842,
+     "endRatio": 0.18771929824561404,
+     "lossPerSec": 0.07
+    },
+    {
+     "id": "deal",
+     "text": "Don't worry. Chewbert has a deal for you.",
+     "act": "stand",
+     "startRatio": 0.18771929824561404,
+     "endRatio": 0.2789473684210526,
+     "lossPerSec": 0.071
+    },
+    {
+     "id": "catch",
+     "text": "Now you hiccup every time you get scared.",
+     "act": "stand",
+     "startRatio": 0.2789473684210526,
+     "endRatio": 0.38070175438596493,
+     "lossPerSec": 0.076
+    },
+    {
+     "id": "movie",
+     "text": "So you watch a horror movie. One jump scare. Fifty grand.",
+     "act": "stand",
+     "startRatio": 0.38070175438596493,
+     "endRatio": 0.4964912280701754,
+     "lossPerSec": 0.038
+    },
+    {
+     "id": "house",
+     "text": "A haunted house? Two million.",
+     "act": "stand",
+     "startRatio": 0.4964912280701754,
+     "endRatio": 0.5719298245614035,
+     "lossPerSec": 0.06
+    },
+    {
+     "id": "bed",
+     "text": "Then something moves under your bed. Ten million.",
+     "act": "stand",
+     "startRatio": 0.5719298245614035,
+     "endRatio": 0.6824561403508772,
+     "lossPerSec": 0.046
+    },
+    {
+     "id": "balance",
+     "text": "You check your balance. Zero.",
+     "act": "stand",
+     "startRatio": 0.6824561403508772,
+     "endRatio": 0.756140350877193,
+     "lossPerSec": 0.026
+    },
+    {
+     "id": "first",
+     "text": "The money goes to whoever scared you.",
+     "act": "stand",
+     "startRatio": 0.756140350877193,
+     "endRatio": 0.8526315789473684,
+     "lossPerSec": 0.011
+    },
+    {
+     "id": "reveal",
+     "text": "It's always the goat.",
+     "act": "stand",
+     "startRatio": 0.8526315789473684,
+     "endRatio": 0.9157894736842105,
+     "lossPerSec": 0.028
+    },
+    {
+     "id": "loop",
+     "text": "And he's right behind you.",
+     "act": "stand",
+     "startRatio": 0.9157894736842105,
+     "endRatio": 0.9771929824561404,
+     "lossPerSec": 0.025
+    }
+   ],
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "sneeze",
+   "videoId": "0b65ytDqrTM",
+   "title": "You Get $50,000 Every Time You Sneeze",
+   "hook": "You get fifty thousand dollars every time you sneeze. But you never sneeze.",
+   "views": 6277,
+   "opener": "you",
+   "likes": 43,
+   "comments": 1,
+   "engage": "none",
+   "durationS": 17,
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
+  },
+  {
+   "dir": "asleep",
+   "videoId": "fUrGySivxkI",
+   "title": "You Get $1,000,000 Every Time You Fall Asleep",
+   "hook": "You get a million dollars every time you fall asleep. But you can't sleep.",
+   "views": 2969,
+   "opener": "you",
+   "likes": 21,
+   "comments": 0,
+   "engage": "question",
+   "durationS": 19,
+   "source": "YouTube API 2026-12-14",
+   "updated": "2026-12-14"
   }
  ],
- "lineStats": {},
- "engageStats": {},
- "goatCount": 55,
+ "lineStats": {
+  "stand": {
+   "n": 395,
+   "meanLossPerSec": 0.041
+  }
+ },
+ "engageStats": {
+  "none": {
+   "n": 40,
+   "views": 200532,
+   "likesPer1k": 7.4,
+   "commentsPer1k": 0.1,
+   "sharesPer1k": 0.02,
+   "subsPer1k": 0.25
+  },
+  "question": {
+   "n": 1,
+   "views": 2969,
+   "likesPer1k": 7.07,
+   "commentsPer1k": 0,
+   "sharesPer1k": 0,
+   "subsPer1k": 0
+  }
+ },
+ "goatCount": 56,
  "abTest": {
   "name": "opener",
   "note": "Ended 10 Dec 2026: owner chose the \"You + premise\" first line, then the signature line \"Don't worry. Chewbert has a deal for you.\" by ~6 s.",

@@ -68,6 +68,7 @@ import {Yawn, YAWN_FRAMES} from './compositions/Yawn';
 import {Hiccup, HICCUP_FRAMES} from './compositions/Hiccup';
 import {Sneeze, SNEEZE_FRAMES} from './compositions/Sneeze';
 import {Asleep, ASLEEP_FRAMES} from './compositions/Asleep';
+import {Bro, BRO_FRAMES} from './compositions/Bro';
 import {Beatcoin, BEATCOIN_FRAMES} from './compositions/Beatcoin';
 import {KitchenBefore, KitchenAfter, KITCHEN_TEST_FRAMES} from './compositions/KitchenTest';
 import {CityShowcase, SHOWCASE_FRAMES} from './compositions/CityShowcase';
@@ -172,6 +173,7 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="Hiccup" component={Hiccup} width={1080} height={1920} fps={30} durationInFrames={HICCUP_FRAMES} />
 			<Composition id="Sneeze" component={Sneeze} width={1080} height={1920} fps={30} durationInFrames={SNEEZE_FRAMES} />
 			<Composition id="Asleep" component={Asleep} width={1080} height={1920} fps={30} durationInFrames={ASLEEP_FRAMES} />
+			<Composition id="Bro" component={Bro} width={1080} height={1920} fps={30} durationInFrames={BRO_FRAMES} />
 			<Composition id="Beatcoin" component={Beatcoin} width={1080} height={1920} fps={30} durationInFrames={BEATCOIN_FRAMES} />
 			<Composition id="KitchenBefore" component={KitchenBefore} width={1080} height={1920} fps={30} durationInFrames={KITCHEN_TEST_FRAMES} />
 			<Composition id="KitchenAfter" component={KitchenAfter} width={1080} height={1920} fps={30} durationInFrames={KITCHEN_TEST_FRAMES} />
