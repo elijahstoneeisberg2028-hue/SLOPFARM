@@ -1,0 +1,37 @@
+{
+ "title": "Money Mistakes - 1 Bitcoin Every High Five. Only in 2010.",
+ "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+ "comp": "HighFive",
+ "out": "money-mistakes-57-highfive",
+ "seed": 57,
+ "tempo": 1.2,
+ "scenes": [
+  {"id": "hook", "text": "You get one Bitcoin every time someone high-fives you. But only in *2010.*", "pause": 0.25},
+  {"id": "city", "text": "So you high-five the whole city. *Ten thousand Bitcoin.*", "pause": 0.25},
+  {"id": "hand", "text": "Then your hand *breaks.*", "pause": 0.25},
+  {"id": "deal", "text": "Don't worry. *Chewbert* has a deal for you.", "pause": 0.25},
+  {"id": "hoof", "text": "He high-fives for you. *One million Bitcoin.*", "pause": 0.35},
+  {"id": "rule", "text": "Then you read the rule again. It pays the *hand.*", "pause": 0.35, "twist": true},
+  {"id": "reveal", "text": "It's always the **goat.**", "pause": 0.25},
+  {"id": "loop", "text": "So you go back to 2010. And this *time*", "pause": 0}
+ ],
+ "sfx": [
+  ["pop", "hook", "high-fives", 0, 0.5],
+  ["coinhit", "hook", "bitcoin", 0, 0.4],
+  ["pop", "city", "so", 0, 0.4],
+  ["coinpour", "city", "ten", 0, 0.35],
+  ["crash", "hand", "breaks", 0, 0.4],
+  ["pop", "hoof", "he", 0, 0.45],
+  ["coinpour", "hoof", "one", 0, 0.4],
+  ["sadtrombone", "rule", "hand", 0, 0.35],
+  ["boom", "reveal", "goat", 0, 0.4],
+  ["swish", "loop", "back", 0, 0.3]
+ ],
+ "engage": {"kind": "question", "text": "Would you still take Chewbert's deal?"},
+ "hear": {"chewbird": "chewbert", "schubert": "chewbert", "chewburt": "chewbert", "high": "high-fives", "fives": "high-fives", "twenty": "2010", "ten": "2010"},
+ "post": {
+  "title": "You Get 1 Bitcoin Every Time Someone High-Fives You. Only in 2010.",
+  "description": "Every high five pays. Just not you. Would you still take Chewbert's deal? YOU 0 | GOAT 57. Subscribe for the day it says YOU 1. Fictional 3D comedy sketch with made-up characters. Not financial advice. Goat advice. #shorts #comedy #chewbert #bitcoin",
+  "tags": ["shorts", "comedy", "funny", "animation", "3d", "chewbert", "bitcoin", "goat", "skit", "2010"]
+ }
+}

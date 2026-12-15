@@ -126,3 +126,5 @@ Preset us-deadpan-comedy voice (no pitch shift, tempo 1.2), 34.4 s, 11 beats: Ch
 
 - You Get $10,000 Every Time Someone Says Bro: uploaded 2026-12-13 (now) https://youtu.be/bmXiv8xwXgs — samples/money-mistakes-56-bro.mp4
 - #56 Bro: built from docs/RESEARCH_13DEC.md (social trigger, readable $ on frame 0 wall sign, goat hidden at the back desk, contract-flip twist, "new contract. It says" loop). 14.1 s. Short 2 (2010 Bitcoin high-five, Goat 57) paused before building on the owner's request, 14 Dec.
+
+- You Get 1 Bitcoin Every Time Someone High-Fives You. Only in 2010.: uploaded 2026-12-14 (now) https://youtu.be/NOeHZH29CCg — samples/money-mistakes-57-highfive.mp4

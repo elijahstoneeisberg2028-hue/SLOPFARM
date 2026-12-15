@@ -344,10 +344,18 @@ EV_LOTTERY = lambda: [
 ]
 # sound effects can live in script.json: [name, scene, word|null, offset_s, volume(, nth occurrence of the word)]
 EV = [(n_, (word_t(s_, w_, rest[0] if rest else 0) if w_ else cues[s_] / FPS) + off, vol) for n_, s_, w_, off, vol, *rest in SCRIPT["sfx"]] if "sfx" in SCRIPT else EV_LOTTERY()
+SFX_MAX = float(SCRIPT.get("sfxMax", 1.5))
 for name, at, vol in EV:
     if vol <= 0:
         continue
     s = sfx(name)
+    # one-shot effects only: long recordings (crowdamb 9.5 s, tension 21 s, party 5.6 s) used to play in full and
+    # roared under the voice. Cap every word-triggered effect at SFX_MAX s with a short fade; beds go in "ambience".
+    cap = int(SFX_MAX * SR)
+    if len(s) > cap:
+        s = s[:cap].copy()
+        fl = int(0.3 * SR)
+        s[-fl:] *= np.linspace(1, 0, fl)
     a = int(max(0, at) * SR)
     b = min(n, a + len(s))
     if a < n:
