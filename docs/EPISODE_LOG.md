@@ -128,3 +128,5 @@ Preset us-deadpan-comedy voice (no pitch shift, tempo 1.2), 34.4 s, 11 beats: Ch
 - #56 Bro: built from docs/RESEARCH_13DEC.md (social trigger, readable $ on frame 0 wall sign, goat hidden at the back desk, contract-flip twist, "new contract. It says" loop). 14.1 s. Short 2 (2010 Bitcoin high-five, Goat 57) paused before building on the owner's request, 14 Dec.
 
 - You Get 1 Bitcoin Every Time Someone High-Fives You. Only in 2010.: uploaded 2026-12-14 (now) https://youtu.be/NOeHZH29CCg — samples/money-mistakes-57-highfive.mp4
+
+- Money Mistakes #58 "Doorbell" RENDERED, NOT POSTED (16 Dec 2026, autopilot): samples/money-mistakes-58-doorbell.mp4 (14.7 s) from samples/doorbell/ + scenes/Doorbell3D.tsx + compositions/Doorbell.tsx. YouTube API connection had expired (weekly Testing-mode expiry) and Studio was signed out, so it could not be uploaded. After the owner reconnects (`npm run it -- youtube connect`): `python tools/episode.py samples/doorbell post now`, then `npx tsx tools/engine/cli.mts goat 58`. Checks: all 8 lines aligned + every word heard, seam SSIM 0.94, frame check clean, engine check no errors, peak -4.8 dB.

@@ -1,0 +1,162 @@
+{
+ "title": "Money Mistakes - 1 Bitcoin Every Doorbell Ring. Only in 2010.",
+ "note": "FICTIONAL comedy. Made-up characters; no brands, no real people.",
+ "comp": "Doorbell",
+ "out": "money-mistakes-58-doorbell",
+ "seed": 58,
+ "tempo": 1.2,
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "You get one Bitcoin every time someone rings your doorbell. But only in *2010.*",
+   "pause": 0.25
+  },
+  {
+   "id": "pizza",
+   "text": "So you order pizza every minute. *Three hundred Bitcoin.*",
+   "pause": 0.25
+  },
+  {
+   "id": "quit",
+   "text": "Then the pizza guy *quit.*",
+   "pause": 0.25,
+   "take": "quit-t0.wav"
+  },
+  {
+   "id": "deal",
+   "text": "Don't worry. *Chewbert* has a deal for you.",
+   "pause": 0.25
+  },
+  {
+   "id": "head",
+   "text": "He rings it with his *head.* Every second. *One million Bitcoin.*",
+   "pause": 0.3
+  },
+  {
+   "id": "rule",
+   "text": "Then you read the deal. You gave him your *house.*",
+   "pause": 0.35,
+   "twist": true
+  },
+  {
+   "id": "reveal",
+   "text": "It's always the **goat.**",
+   "pause": 0.25,
+   "take": "reveal-t2.wav"
+  },
+  {
+   "id": "loop",
+   "text": "So you buy the house next door. And *again*",
+   "pause": 0
+  }
+ ],
+ "sfx": [
+  [
+   "ding",
+   "hook",
+   "rings",
+   0,
+   0.45
+  ],
+  [
+   "coinhit",
+   "hook",
+   "bitcoin",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "pizza",
+   "so",
+   0,
+   0.35
+  ],
+  [
+   "coinpour",
+   "pizza",
+   "three",
+   0,
+   0.35
+  ],
+  [
+   "sadtrombone",
+   "quit",
+   "quit",
+   0.3,
+   0.25
+  ],
+  [
+   "pop",
+   "head",
+   "he",
+   0,
+   0.4
+  ],
+  [
+   "ding",
+   "head",
+   "head",
+   0,
+   0.4
+  ],
+  [
+   "coinpour",
+   "head",
+   "one",
+   0,
+   0.4
+  ],
+  [
+   "paper",
+   "rule",
+   "read",
+   0,
+   0.35
+  ],
+  [
+   "boom",
+   "reveal",
+   "goat",
+   0,
+   0.3
+  ],
+  [
+   "swish",
+   "loop",
+   "buy",
+   0,
+   0.3
+  ]
+ ],
+ "engage": {
+  "kind": "question",
+  "text": "Would you still take Chewbert's deal?"
+ },
+ "hear": {
+  "chewbird": "chewbert",
+  "schubert": "chewbert",
+  "chewburt": "chewbert",
+  "twenty": "2010",
+  "ten": "2010",
+  "door": "doorbell",
+  "bell": "doorbell"
+ },
+ "post": {
+  "title": "You Get 1 Bitcoin Every Time Someone Rings Your Doorbell. In 2010.",
+  "description": "Every ring pays. Just not you. Would you still take Chewbert's deal? YOU 0 | GOAT 58. Subscribe for the day it says YOU 1. Give Chewbert his next deal. Best reply becomes a future Short. Fictional 3D comedy sketch with made-up characters. Not financial advice. Goat advice. #shorts #comedy #chewbert #bitcoin",
+  "tags": [
+   "shorts",
+   "comedy",
+   "funny",
+   "animation",
+   "3d",
+   "chewbert",
+   "bitcoin",
+   "goat",
+   "skit",
+   "2010",
+   "doorbell"
+  ]
+ }
+}

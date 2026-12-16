@@ -1,0 +1,1166 @@
+{
+ "fps": 30,
+ "end": 442,
+ "scenes": {
+  "hook": 0,
+  "pizza": 94,
+  "quit": 154,
+  "deal": 189,
+  "head": 235,
+  "rule": 306,
+  "reveal": 361,
+  "loop": 399
+ },
+ "words": [
+  {
+   "scene": "hook",
+   "text": "You",
+   "start": 0,
+   "end": 3,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "get",
+   "start": 3,
+   "end": 7,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "one",
+   "start": 7,
+   "end": 13,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "Bitcoin",
+   "start": 13,
+   "end": 20,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "every",
+   "start": 20,
+   "end": 29,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "time",
+   "start": 29,
+   "end": 35,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "someone",
+   "start": 35,
+   "end": 42,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "rings",
+   "start": 42,
+   "end": 47,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "your",
+   "start": 47,
+   "end": 52,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "doorbell.",
+   "start": 52,
+   "end": 61,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "But",
+   "start": 62,
+   "end": 64,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "only",
+   "start": 64,
+   "end": 68,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "in",
+   "start": 68,
+   "end": 73,
+   "emphasis": null
+  },
+  {
+   "scene": "hook",
+   "text": "2010.",
+   "start": 73,
+   "end": 80,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "pizza",
+   "text": "So",
+   "start": 94,
+   "end": 97,
+   "emphasis": null
+  },
+  {
+   "scene": "pizza",
+   "text": "you",
+   "start": 97,
+   "end": 99,
+   "emphasis": null
+  },
+  {
+   "scene": "pizza",
+   "text": "order",
+   "start": 99,
+   "end": 104,
+   "emphasis": null
+  },
+  {
+   "scene": "pizza",
+   "text": "pizza",
+   "start": 104,
+   "end": 112,
+   "emphasis": null
+  },
+  {
+   "scene": "pizza",
+   "text": "every",
+   "start": 112,
+   "end": 120,
+   "emphasis": null
+  },
+  {
+   "scene": "pizza",
+   "text": "minute.",
+   "start": 120,
+   "end": 126,
+   "emphasis": null
+  },
+  {
+   "scene": "pizza",
+   "text": "Three",
+   "start": 129,
+   "end": 135,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "pizza",
+   "text": "hundred",
+   "start": 131,
+   "end": 135,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "pizza",
+   "text": "Bitcoin.",
+   "start": 135,
+   "end": 140,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "quit",
+   "text": "Then",
+   "start": 154,
+   "end": 159,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "the",
+   "start": 159,
+   "end": 164,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "pizza",
+   "start": 164,
+   "end": 171,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "guy",
+   "start": 171,
+   "end": 176,
+   "emphasis": null
+  },
+  {
+   "scene": "quit",
+   "text": "quit.",
+   "start": 176,
+   "end": 181,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "Don't",
+   "start": 189,
+   "end": 195,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "worry.",
+   "start": 195,
+   "end": 200,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "Chewbert",
+   "start": 203,
+   "end": 209,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "deal",
+   "text": "has",
+   "start": 209,
+   "end": 214,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "a",
+   "start": 214,
+   "end": 217,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "deal",
+   "start": 217,
+   "end": 221,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "for",
+   "start": 221,
+   "end": 226,
+   "emphasis": null
+  },
+  {
+   "scene": "deal",
+   "text": "you.",
+   "start": 226,
+   "end": 226,
+   "emphasis": null
+  },
+  {
+   "scene": "head",
+   "text": "He",
+   "start": 235,
+   "end": 237,
+   "emphasis": null
+  },
+  {
+   "scene": "head",
+   "text": "rings",
+   "start": 237,
+   "end": 244,
+   "emphasis": null
+  },
+  {
+   "scene": "head",
+   "text": "it",
+   "start": 244,
+   "end": 247,
+   "emphasis": null
+  },
+  {
+   "scene": "head",
+   "text": "with",
+   "start": 247,
+   "end": 251,
+   "emphasis": null
+  },
+  {
+   "scene": "head",
+   "text": "his",
+   "start": 251,
+   "end": 254,
+   "emphasis": null
+  },
+  {
+   "scene": "head",
+   "text": "head.",
+   "start": 254,
+   "end": 258,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "head",
+   "text": "Every",
+   "start": 260,
+   "end": 265,
+   "emphasis": null
+  },
+  {
+   "scene": "head",
+   "text": "second.",
+   "start": 265,
+   "end": 273,
+   "emphasis": null
+  },
+  {
+   "scene": "head",
+   "text": "One",
+   "start": 277,
+   "end": 279,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "head",
+   "text": "million",
+   "start": 279,
+   "end": 285,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "head",
+   "text": "Bitcoin.",
+   "start": 285,
+   "end": 290,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "rule",
+   "text": "Then",
+   "start": 306,
+   "end": 311,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "you",
+   "start": 311,
+   "end": 315,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "read",
+   "start": 315,
+   "end": 319,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "the",
+   "start": 319,
+   "end": 323,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "deal.",
+   "start": 323,
+   "end": 328,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "You",
+   "start": 331,
+   "end": 332,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "gave",
+   "start": 332,
+   "end": 337,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "him",
+   "start": 337,
+   "end": 341,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "your",
+   "start": 341,
+   "end": 345,
+   "emphasis": null
+  },
+  {
+   "scene": "rule",
+   "text": "house.",
+   "start": 345,
+   "end": 349,
+   "emphasis": "gold"
+  },
+  {
+   "scene": "reveal",
+   "text": "It's",
+   "start": 361,
+   "end": 368,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "always",
+   "start": 368,
+   "end": 375,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "the",
+   "start": 375,
+   "end": 382,
+   "emphasis": null
+  },
+  {
+   "scene": "reveal",
+   "text": "goat.",
+   "start": 382,
+   "end": 390,
+   "emphasis": "crimson"
+  },
+  {
+   "scene": "loop",
+   "text": "So",
+   "start": 399,
+   "end": 402,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "you",
+   "start": 402,
+   "end": 405,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "buy",
+   "start": 405,
+   "end": 411,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "the",
+   "start": 411,
+   "end": 414,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "house",
+   "start": 414,
+   "end": 420,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "next",
+   "start": 420,
+   "end": 425,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "door.",
+   "start": 425,
+   "end": 432,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "And",
+   "start": 433,
+   "end": 436,
+   "emphasis": null
+  },
+  {
+   "scene": "loop",
+   "text": "again",
+   "start": 436,
+   "end": 441,
+   "emphasis": "gold"
+  }
+ ],
+ "pages": [
+  {
+   "start": 0,
+   "end": 13,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "You",
+     "start": 0,
+     "end": 3,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "get",
+     "start": 3,
+     "end": 7,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "one",
+     "start": 7,
+     "end": 13,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "end": 35,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "Bitcoin",
+     "start": 13,
+     "end": 20,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "every",
+     "start": 20,
+     "end": 29,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "time",
+     "start": 29,
+     "end": 35,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 35,
+   "end": 52,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "someone",
+     "start": 35,
+     "end": 42,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "rings",
+     "start": 42,
+     "end": 47,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "your",
+     "start": 47,
+     "end": 52,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 52,
+   "end": 62,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "doorbell.",
+     "start": 52,
+     "end": 61,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 62,
+   "end": 73,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "But",
+     "start": 62,
+     "end": 64,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "only",
+     "start": 64,
+     "end": 68,
+     "emphasis": null
+    },
+    {
+     "scene": "hook",
+     "text": "in",
+     "start": 68,
+     "end": 73,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 73,
+   "end": 94,
+   "words": [
+    {
+     "scene": "hook",
+     "text": "2010.",
+     "start": 73,
+     "end": 80,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 94,
+   "end": 104,
+   "words": [
+    {
+     "scene": "pizza",
+     "text": "So",
+     "start": 94,
+     "end": 97,
+     "emphasis": null
+    },
+    {
+     "scene": "pizza",
+     "text": "you",
+     "start": 97,
+     "end": 99,
+     "emphasis": null
+    },
+    {
+     "scene": "pizza",
+     "text": "order",
+     "start": 99,
+     "end": 104,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 104,
+   "end": 129,
+   "words": [
+    {
+     "scene": "pizza",
+     "text": "pizza",
+     "start": 104,
+     "end": 112,
+     "emphasis": null
+    },
+    {
+     "scene": "pizza",
+     "text": "every",
+     "start": 112,
+     "end": 120,
+     "emphasis": null
+    },
+    {
+     "scene": "pizza",
+     "text": "minute.",
+     "start": 120,
+     "end": 126,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 129,
+   "end": 154,
+   "words": [
+    {
+     "scene": "pizza",
+     "text": "Three",
+     "start": 129,
+     "end": 135,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "pizza",
+     "text": "hundred",
+     "start": 131,
+     "end": 135,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "pizza",
+     "text": "Bitcoin.",
+     "start": 135,
+     "end": 140,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 154,
+   "end": 171,
+   "words": [
+    {
+     "scene": "quit",
+     "text": "Then",
+     "start": 154,
+     "end": 159,
+     "emphasis": null
+    },
+    {
+     "scene": "quit",
+     "text": "the",
+     "start": 159,
+     "end": 164,
+     "emphasis": null
+    },
+    {
+     "scene": "quit",
+     "text": "pizza",
+     "start": 164,
+     "end": 171,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 171,
+   "end": 189,
+   "words": [
+    {
+     "scene": "quit",
+     "text": "guy",
+     "start": 171,
+     "end": 176,
+     "emphasis": null
+    },
+    {
+     "scene": "quit",
+     "text": "quit.",
+     "start": 176,
+     "end": 181,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 189,
+   "end": 203,
+   "words": [
+    {
+     "scene": "deal",
+     "text": "Don't",
+     "start": 189,
+     "end": 195,
+     "emphasis": null
+    },
+    {
+     "scene": "deal",
+     "text": "worry.",
+     "start": 195,
+     "end": 200,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 203,
+   "end": 217,
+   "words": [
+    {
+     "scene": "deal",
+     "text": "Chewbert",
+     "start": 203,
+     "end": 209,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "deal",
+     "text": "has",
+     "start": 209,
+     "end": 214,
+     "emphasis": null
+    },
+    {
+     "scene": "deal",
+     "text": "a",
+     "start": 214,
+     "end": 217,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 217,
+   "end": 235,
+   "words": [
+    {
+     "scene": "deal",
+     "text": "deal",
+     "start": 217,
+     "end": 221,
+     "emphasis": null
+    },
+    {
+     "scene": "deal",
+     "text": "for",
+     "start": 221,
+     "end": 226,
+     "emphasis": null
+    },
+    {
+     "scene": "deal",
+     "text": "you.",
+     "start": 226,
+     "end": 226,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 235,
+   "end": 247,
+   "words": [
+    {
+     "scene": "head",
+     "text": "He",
+     "start": 235,
+     "end": 237,
+     "emphasis": null
+    },
+    {
+     "scene": "head",
+     "text": "rings",
+     "start": 237,
+     "end": 244,
+     "emphasis": null
+    },
+    {
+     "scene": "head",
+     "text": "it",
+     "start": 244,
+     "end": 247,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 247,
+   "end": 260,
+   "words": [
+    {
+     "scene": "head",
+     "text": "with",
+     "start": 247,
+     "end": 251,
+     "emphasis": null
+    },
+    {
+     "scene": "head",
+     "text": "his",
+     "start": 251,
+     "end": 254,
+     "emphasis": null
+    },
+    {
+     "scene": "head",
+     "text": "head.",
+     "start": 254,
+     "end": 258,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 260,
+   "end": 277,
+   "words": [
+    {
+     "scene": "head",
+     "text": "Every",
+     "start": 260,
+     "end": 265,
+     "emphasis": null
+    },
+    {
+     "scene": "head",
+     "text": "second.",
+     "start": 265,
+     "end": 273,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 277,
+   "end": 306,
+   "words": [
+    {
+     "scene": "head",
+     "text": "One",
+     "start": 277,
+     "end": 279,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "head",
+     "text": "million",
+     "start": 279,
+     "end": 285,
+     "emphasis": "gold"
+    },
+    {
+     "scene": "head",
+     "text": "Bitcoin.",
+     "start": 285,
+     "end": 290,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 306,
+   "end": 319,
+   "words": [
+    {
+     "scene": "rule",
+     "text": "Then",
+     "start": 306,
+     "end": 311,
+     "emphasis": null
+    },
+    {
+     "scene": "rule",
+     "text": "you",
+     "start": 311,
+     "end": 315,
+     "emphasis": null
+    },
+    {
+     "scene": "rule",
+     "text": "read",
+     "start": 315,
+     "end": 319,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 319,
+   "end": 331,
+   "words": [
+    {
+     "scene": "rule",
+     "text": "the",
+     "start": 319,
+     "end": 323,
+     "emphasis": null
+    },
+    {
+     "scene": "rule",
+     "text": "deal.",
+     "start": 323,
+     "end": 328,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 331,
+   "end": 341,
+   "words": [
+    {
+     "scene": "rule",
+     "text": "You",
+     "start": 331,
+     "end": 332,
+     "emphasis": null
+    },
+    {
+     "scene": "rule",
+     "text": "gave",
+     "start": 332,
+     "end": 337,
+     "emphasis": null
+    },
+    {
+     "scene": "rule",
+     "text": "him",
+     "start": 337,
+     "end": 341,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 341,
+   "end": 361,
+   "words": [
+    {
+     "scene": "rule",
+     "text": "your",
+     "start": 341,
+     "end": 345,
+     "emphasis": null
+    },
+    {
+     "scene": "rule",
+     "text": "house.",
+     "start": 345,
+     "end": 349,
+     "emphasis": "gold"
+    }
+   ]
+  },
+  {
+   "start": 361,
+   "end": 382,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "It's",
+     "start": 361,
+     "end": 368,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "always",
+     "start": 368,
+     "end": 375,
+     "emphasis": null
+    },
+    {
+     "scene": "reveal",
+     "text": "the",
+     "start": 375,
+     "end": 382,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 382,
+   "end": 399,
+   "words": [
+    {
+     "scene": "reveal",
+     "text": "goat.",
+     "start": 382,
+     "end": 390,
+     "emphasis": "crimson"
+    }
+   ]
+  },
+  {
+   "start": 399,
+   "end": 411,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "So",
+     "start": 399,
+     "end": 402,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "you",
+     "start": 402,
+     "end": 405,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "buy",
+     "start": 405,
+     "end": 411,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 411,
+   "end": 425,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "the",
+     "start": 411,
+     "end": 414,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "house",
+     "start": 414,
+     "end": 420,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "next",
+     "start": 420,
+     "end": 425,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 425,
+   "end": 433,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "door.",
+     "start": 425,
+     "end": 432,
+     "emphasis": null
+    }
+   ]
+  },
+  {
+   "start": 433,
+   "end": 442,
+   "words": [
+    {
+     "scene": "loop",
+     "text": "And",
+     "start": 433,
+     "end": 436,
+     "emphasis": null
+    },
+    {
+     "scene": "loop",
+     "text": "again",
+     "start": 436,
+     "end": 441,
+     "emphasis": "gold"
+    }
+   ]
+  }
+ ]
+}

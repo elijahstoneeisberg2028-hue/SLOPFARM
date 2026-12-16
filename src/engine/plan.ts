@@ -153,7 +153,7 @@ export const moneyIn = (text: string): number | undefined => {
 	return best;
 };
 /** A word that carries money ("$1,000,000", "million", "grand", "dollars"). */
-export const isMoneyWord = (w: string) => /\$|\d|\b(thousand|grand|million|billion|dollars?|bucks|cents?)\b/i.test(w.replace(/\*/g, ''));
+export const isMoneyWord = (w: string) => /\$|\d|\b(thousand|grand|million|billion|dollars?|bucks|cents?|bitcoins?|btc)\b/i.test(w.replace(/\*/g, ''));
 /** The stake named in the hook, for the frame-0 chip: "$1,000,000" and "BLINK" from "...$1,000,000 every time you blink." */
 export const stakeOf = (hook: string): {amount: number; per?: string} | undefined => {
 	const amount = moneyIn(hook);
